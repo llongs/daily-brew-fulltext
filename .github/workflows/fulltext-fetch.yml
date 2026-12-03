@@ -1,0 +1,50 @@
+name: Malta Full-Text Fetch
+
+# Production collector for the Daily Brew briefing: fetches full article
+# text for Malta outlets that the runner can reach directly, and records
+# title + direct link for the two Cloudflare-blocked ones (MaltaToday,
+# Independent). Runs at 04:30 UTC so the merged document is committed
+# before the 05:00 UTC briefing run picks it up.
+
+on:
+  schedule:
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-fulltext:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+        cache: 'pip'
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install requests googlenewsdecoder
+
+    - name: Fetch Malta full texts
+      run: python .github/workflows/fetch_fulltext.py
+
+    - name: Commit and push full-text digest
+      run: |
+        git config --global user.name 'github-actions[bot]'
+        git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+        git add fulltext/
+        if ! git diff --staged --quiet; then
+          git commit -m "chore(fulltext): Malta full-text digest for $(date -u +'%Y-%m-%d')"
+          git pull --rebase origin main
+          git push origin main
+        else
+          echo "No full-text files to commit."
+        fi

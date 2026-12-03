@@ -325,7 +325,7 @@ def main() -> None:
 
     doc = render_document(now, results)
 
-    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    repo_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     out_dir = os.path.join(repo_root, "fulltext")
     os.makedirs(out_dir, exist_ok=True)
     dated_path = os.path.join(out_dir, now.strftime("%Y-%m-%d") + ".md")

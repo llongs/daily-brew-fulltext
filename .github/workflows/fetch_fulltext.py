@@ -97,12 +97,13 @@ def decode_gnews_link(link: str) -> str | None:
 
 
 def is_listing_page(url: str) -> bool:
-      """True for section/listing pages (e.g. Times /news/national?cursor=...),
-          which Google News sometimes returns instead of an article URL."""
-      path = urlparse(url).path.rstrip("/")
-      return "cursor=" in url or path.endswith("/news/national")
-  
-  def parse_feed_items(xml: str, n: int = ITEMS_PER_SOURCE) -> list[dict]:
+    """True for section/listing pages (e.g. Times /news/national?cursor=...),
+    which Google News sometimes returns instead of an article URL."""
+    path = urlparse(url).path.rstrip("/")
+    return "cursor=" in url or path.endswith("/news/national")
+
+
+def parse_feed_items(xml: str, n: int = ITEMS_PER_SOURCE) -> list[dict]:
     """Parse <item> blocks of an RSS 2.0 feed; return title/link/pubDate."""
     items: list[dict] = []
     for block in re.findall(r"<item>(.*?)</item>", xml, flags=re.S | re.I):
@@ -212,8 +213,8 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
             return result
         for item in items:
             decoded = decode_gnews_link(item["link"])
-                      if decoded and is_listing_page(decoded):
-                                        continue  # section/listing page, not an article; try next
+            if decoded and is_listing_page(decoded):
+                continue  # section/listing page, not an article; try next
             article = {"title": item["title"], "pubDate": item["pubDate"]}
             if decoded:
                 article["link"] = decoded
@@ -226,8 +227,8 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
                     article["title_only"] = True
                     article["text"] = ""
             else:
-                              if expect_fulltext:
-                                                    continue  # decode failed: no article to fetch; try next
+                if expect_fulltext:
+                    continue  # decode failed: no article to fetch; try next
                 article["link"] = item["link"]
                 article["status"] = None
                 article["final_url"] = item["link"]
@@ -236,10 +237,10 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
                 article["title_only"] = True
                 article["error"] = "CBMi decode failed"
             result["articles"].append(article)
-                      if len(result["articles"]) >= ITEMS_PER_SOURCE:
-                                        break
-                                if not result["articles"] and not result["error"]:
-                                              result["error"] = "no usable articles in feed"
+            if len(result["articles"]) >= ITEMS_PER_SOURCE:
+                break
+        if not result["articles"] and not result["error"]:
+            result["error"] = "no usable articles in feed"
     except Exception as e:  # noqa: BLE001
         result["error"] = str(e)
     return result
@@ -286,11 +287,11 @@ def render_document(now: datetime, results: list[dict]) -> str:
         lines.append(f"## {result['name']}")
         lines.append("")
         if result["error"] and not result["articles"]:
-            lines.append(f"_Source failed: {result['error']}_" )
+            lines.append(f"_Source failed: {result['error']}_")
             lines.append("")
             continue
         if result["error"]:
-            lines.append(f"_Note: {result['error']}_" )
+            lines.append(f"_Note: {result['error']}_")
             lines.append("")
         for art in result["articles"]:
             lines.append(f"### {art['title']}")

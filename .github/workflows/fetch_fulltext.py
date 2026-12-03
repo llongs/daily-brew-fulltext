@@ -13,7 +13,10 @@ Sources (proven by the test runs):
 - Full text, via Google News RSS + CBMi decode (googlenewsdecoder):
   Times of Malta article pages fetch fine; only URL discovery was the
   problem (the rssamp proxy feed returns 402). Decoding gives clean
-  direct article URLs.
+  direct article URLs. -- SUPERSEDED 2026-12-03 (diagnostic v7): the
+  Times Google News RSS now returns only the section/listing page
+  (4/4 items, all /news/national?cursor=...), no article links at all.
+  Times discovery now uses its sitemap index -> sitemap_latest.xml.
 - Title-only: MaltaToday and Independent. Their whole domains return
   Cloudflare 403 from the runner (sitemap, section pages and article
   pages all 403; the Jina Reader proxy also hits the Cloudflare
@@ -34,7 +37,7 @@ import re
 import subprocess
 import sys
 from datetime import datetime, timezone
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 import requests
 
@@ -57,11 +60,11 @@ NATIVE_FEEDS = {
     "Lovin Malta": "https://lovinmalta.com/feed/",
 }
 
+# Times of Malta: sitemap index (Google News RSS only returns the section
+# page for this site now -- diagnostic v7, 2026-12-03).
+TIMES_SITEMAP_INDEX = "https://timesofmalta.com/sitemap.xml"
+
 # Google News RSS (24h window) for sources without a usable native feed.
-TIMES_GNEWS = (
-    "https://news.google.com/rss/search"
-    "?q=site:timesofmalta.com/news/national+when:24h"
-)
 MALTATODAY_GNEWS = (
     "https://news.google.com/rss/search"
     "?q=site:maltatoday.com.mt/news+when:24h"
@@ -190,6 +193,65 @@ def collect_native_feed(session: requests.Session, name: str, feed_url: str) -> 
         for item in items:
             art = fetch_article(session, item["link"])
             result["articles"].append({**item, **art})
+    except Exception as e:  # noqa: BLE001
+        result["error"] = str(e)
+    return result
+
+
+def collect_times_sitemap(session: requests.Session) -> dict:
+    """Times of Malta via its sitemap index -> sitemap_latest.xml.
+
+    The Times Google News RSS only returns the section/listing page now
+    (diagnostic v7, 2026-12-03: 4/4 items decoded to
+    /news/national?cursor=...), so it cannot discover articles. The
+    sitemap index (HTTP 200) lists sitemap_latest.xml; its <loc> entries
+    are direct /article/ URLs, newest first by <lastmod>.
+    """
+    result = {"name": "Times of Malta", "articles": [], "error": None}
+    try:
+        idx = session.get(TIMES_SITEMAP_INDEX, headers=UA, timeout=FEED_TIMEOUT)
+        idx.raise_for_status()
+        subs = re.findall(r"<loc>(.*?)</loc>", idx.text, flags=re.I)
+        latest = [u for u in subs if "latest" in u.lower()]
+        if not latest:
+            result["error"] = "no latest sub-sitemap in index"
+            return result
+        target = urljoin(TIMES_SITEMAP_INDEX, latest[0].strip())
+        r = session.get(target, headers=UA, timeout=FEED_TIMEOUT)
+        r.raise_for_status()
+        arts: list[dict] = []
+        for entry in re.findall(r"<url>(.*?)</url>", r.text, flags=re.S | re.I):
+            loc_m = re.search(r"<loc>(.*?)</loc>", entry, flags=re.I)
+            if not loc_m:
+                continue
+            url = urljoin(TIMES_SITEMAP_INDEX, loc_m.group(1).strip())
+            if "/article/" not in url:
+                continue
+            date_m = re.search(r"<lastmod>(.*?)</lastmod>", entry, flags=re.I)
+            title_m = re.search(
+                r"<news:title>(.*?)</news:title>", entry, flags=re.S | re.I
+            )
+            if title_m:
+                title = re.sub(
+                    r"<!\[CDATA\[(.*?)\]\]>", r"\1", title_m.group(1), flags=re.S
+                )
+                title = html_lib.unescape(title).strip()
+            else:
+                title = url.rsplit("/", 1)[-1].replace("-", " ")
+            arts.append(
+                {
+                    "title": title or "Untitled",
+                    "link": url,
+                    "pubDate": date_m.group(1).strip() if date_m else "",
+                }
+            )
+        # Newest first by lastmod when present.
+        arts.sort(key=lambda a: a.get("pubDate", ""), reverse=True)
+        for item in arts[:ITEMS_PER_SOURCE]:
+            art = fetch_article(session, item["link"])
+            result["articles"].append({**item, **art})
+        if not result["articles"]:
+            result["error"] = "no /article/ URLs in latest sitemap"
     except Exception as e:  # noqa: BLE001
         result["error"] = str(e)
     return result
@@ -331,8 +393,7 @@ def main() -> None:
     for name, feed_url in NATIVE_FEEDS.items():
         results.append(collect_native_feed(session, name, feed_url))
 
-    results.append(collect_gnews_source(session, "Times of Malta",
-                                        TIMES_GNEWS, expect_fulltext=True))
+    results.append(collect_times_sitemap(session))
     results.append(collect_gnews_source(session, "MaltaToday",
                                         MALTATODAY_GNEWS, expect_fulltext=False))
     results.append(collect_gnews_source(session, "Independent",

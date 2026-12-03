@@ -1,19 +1,20 @@
 # Malta full-text digest — 2026-12-03
 
-Run: 2026-12-03 13:10 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-03 15:28 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, TVM, The Shift, Lovin Malta
 Title-only: MaltaToday, Independent
+Failed this run: Times of Malta
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
 
 ## Newsbook
 
-### Dog rescued from Siġġiewi fireworks factory runs back to blast site
+### Media reform bill falls short despite progress, journalists and NGOs warn
 
-- Link: https://newsbook.com.mt/en/dog-rescued-from-siggiewi-fireworks-factory-runs-back-to-blast-site/
-- Published: Thu, 03 Dec 2026 10:24:31 +0000
-- Status: full text (HTTP 200, ~4133 chars)
+- Link: https://newsbook.com.mt/en/media-reform-bill-falls-short-despite-progress-journalists-and-ngos-warn/
+- Published: Thu, 03 Dec 2026 13:45:20 +0000
+- Status: full text (HTTP 200, ~7975 chars)
 
 EN
 
@@ -113,7 +114,7 @@ News
 
 Local
 
-Dog rescued from Siġġiewi fireworks factory runs back to blast site
+Media reform bill falls short despite progress, journalists and NGOs warn
 
 Add as a preferred
 
@@ -123,31 +124,57 @@ By
 
 Jurgen Balzan -
 
-December 3, 2026 11:24 AM
+December 3, 2026 2:45 PM
 
 Ritratt: Miguela Xuereb
 
-A dog rescued from the site of a devastating explosion at the Siġġiewi fireworks factory has escaped from her rescuers and run back to the wreckage.
+The new proposed law on the protection of freedom of expression, journalism and the rule of law has been welcomed by journalists and civil society, who however warned that several of its provisions fall short of what is needed to protect journalists effectively.
 
-Brownie, the resident dog at the San Nikola fireworks factory in Siġġiewi, had been trapped inside the building following Wednesday evening’s blast. She was not injured but was unable to leave the area.
+In a joint statement issued on Thursday, the Daphne Caruana Galizia Foundation, Repubblika and PEN Malta said the bill, tabled in parliament on Wednesday, includes measures they have called for over the years and called for an independent international review before it is adopted.
 
-On Thursday morning, members of the Armed Forces of Malta entered the site, secured it sufficiently, and brought her out to safety.
+Likewise, the Institute of Maltese Journalists (IĠM) separately welcomed the tabling of the package, saying several of its proposals had been taken on board.
 
-However, the dog then escaped from the soldiers and ran back to the fireworks factory, the place she is used to living in.
+The three organisations said the progress represented “nine years of determined work and campaigning” following the assassination of Daphne Caruana Galizia in October 2017. They highlighted the extension of anti-SLAPP protections to purely domestic cases, the legal recognition of independent self-regulation of the journalism sector, the constitutional recognition of journalism’s importance in a democratic society, and the treatment of certain crimes against journalists as aggravated offences.
 
-The AFM’s Explosive Ordnance Disposal team had earlier described the rescue as “a much-needed moment of relief” amid challenging circumstances, adding it was “a heartwarming reminder that every life matters”.
+The public inquiry into Caruana Galizia’s murder, concluded in July 2021, made 26 recommendations. The Daphne Caruana Galizia Foundation has found that only two of those 26 have been fully implemented. The inquiry found that the Maltese state bore direct responsibility for her murder, having failed to protect her from a clear and present threat, and that the highest levels of government had created a culture of impunity.
 
-The explosion on Wednesday evening injured three men. Ian Muscat, 40, remains in a critical condition with severe facial burns.
+PN says government acted only after Opposition forced its hand on reforms
 
-The other two were treated for slight injuries. Emergency operations at the site remain ongoing, with fires still burning in parts of the premises and authorities warning of potential further explosions. Members of the public have been urged to stay away from the area.
+The bill’s media provisions would enshrine media freedom and pluralism in the Constitution, protect journalistic sources including private communications, prohibit precautionary warrants in libel claims, postpone court registry fees until proceedings conclude, and allow courts to impose a €10,000 penalty on abusive lawsuits. The government has said the reforms are “very one-sided in favour of journalists and that’s how it should be”.
+
+The organisations also welcomed the proposed protection of heirs of deceased authors or editors from damages awards. But they noted that the draft bill still allows proceedings to be brought or continued against heirs and for the court to decide on costs, saying this “falls short of ending the inheritance of libel suits”.
+
+The joint statement raised “serious reservations” about the Committee for the Oversight of the Management of, and Response to, Threats to Life. Although the bill describes the committee as independent, its members are exclusively representatives of the executive and security institutions, the Malta Security Service, the police commissioner, the army commander and the Home Affairs Ministry’s permanent secretary. Its proceedings will be confidential, and it will report to the minister responsible for security without external scrutiny.
+
+The organisations also said the committee is restricted to threats that are “imminent and deadly”, limiting preventive action until threats have escalated to the extreme. They called for a multi-level model of protection similar to that operating in the Netherlands.
+
+Government presents bill with four reforms, including stronger protections for journalists
+
+The joint statement further noted that the bill’s constitutional recognition of journalism is not supported by reforms to Access to Information procedures, and that the bill does not address several other public inquiry recommendations, including reform of the Broadcasting Authority, the editorial independence of public broadcasting, the Freedom of Information Act, transparency in the allocation of state advertising, safeguards against surveillance of journalists, and genuinely independent whistleblower protection mechanisms.
+
+The IĠM said it welcomed the wider anti-SLAPP scope, stronger constitutional safeguards, and the removal of precautionary warrants in libel cases. But it expressed concern that the €10,000 penalty for frivolous libel suits “may not be high enough to discourage abusive litigation by companies or individuals with significant financial resources”. It also said it would seek clarification on mandatory media registration to ensure self-regulation remains voluntary and that registration is never a precondition for invoking source protection or anti-SLAPP remedies.
+
+The three NGOs and the IĠM called on the government to invite the OSCE Representative on Freedom of the Media to conduct an independent legal review of the bill before its final adoption. The organisations said such a review would help identify amendments needed to ensure the law meets international standards.
+
+The joint statement called for a clear implementation programme with defined deadlines for the remaining public inquiry recommendations, saying that “more than five years after the publication of its report” full implementation is still outstanding.
 
 Stay updated. Download the free app.
 
 TAGS
 
-Dog
+Daphne Caruana Galizia
 
-Siġġiewi
+Daphne Caruana Galizia Foundation
+
+IĠM
+
+Journalists
+
+Media Reform
+
+PEN Malta
+
+Press Freedom
 
 Share this story
 
@@ -159,7 +186,7 @@ WhatsApp
 
 Copy Link
 
-Previous article Siġġiewi fireworks factory blast: crews begin work after site declared safe
+Previous article Municipal waste reaches record 362,006 tonnes in 2025
 
 Jurgen Balzan
 
@@ -167,47 +194,47 @@ RELATED ARTICLES MORE FROM AUTHOR
 
 Local
 
-Planning Authority urged to reject agricultural store beside Għar il-Kbir
+Government presents bill with four reforms, including stronger protections for journalists
 
 Local
 
-Siġġiewi local council files appeal against Ta’ Brija crematorium permit
+Repubblika demands public consultation before government tables rule-of-law reforms
 
 Local
 
-Siġġiewi local council to appeal against permit to build crematorium in Ta’ Brija
-
-Lifestyle
-
-Family dog dies in Buskett house fire
+PN says Abela rushed reforms to pre-empt Opposition’s rule-of-law bill
 
 Local
 
-Vandals target multiple Siġġiewi traffic mirrors… on Siġġiewi Day
+Abela promises justice and media reforms ‘in the coming days’
 
-Local
+Court
 
-AFM rescues man and dog after boat runs aground in rough seas
+Court says it is too early to rule on Fenech’s fair-trial claim over Theuma’s pardon
+
+Daphne's Murder
+
+Yorgen Fenech seeks Chief Justice’s removal from appeal against Daphne murder acquittal
 
 MORE ARTICLES
 
-Fireworks factory explodes in Siġġiewi, one man suffers severe burns
+My Dearest Mother by Michael Bonello Ghio on this week’s Kre-Attivi on RTK103
+
+Angele Galea December 1, 2026
+
+Kre-attivi is broadcast every Thursday at 2pm and Saturdays at 7:30pm on RTK103.
+
+Man in critical condition after being hit by van in Rabat
 
 Jurgen Balzan December 2, 2026
 
-A powerful explosion was reported at a fireworks factory in the countryside between Siġġiewi and Żebbuġ on Wednesday evening, with a large plume of smoke visible across the area.
+A 61-year-old man is in critical condition after being hit by a van in Rabat on Wednesday morning.
 
-Polish-language mass to celebrate the solemnity of the Immaculate Conception at Ta’ Pinu
+The voices of The Lion King to feature in Malta concert
 
-Christine Muscat December 1, 2026
+Newsbook Malta December 1, 2026
 
-A special Mass in Polish will be celebrated at the Ta’ Pinu Sanctuary in Gozo on Tuesday, 8 December 2026, marking the Solemnity of the Immaculate Conception of the Blessed Virgin Mary.
-
-Dog rescued from Siġġiewi fireworks factory runs back to blast site
-
-Jurgen Balzan December 3, 2026
-
-A dog rescued from the site of a devastating explosion at the Siġġiewi fireworks factory has escaped from her rescuers and run back to the wreckage.
+The legendary voices associated with Disney's The Lion King, Lebo M and Refi, are coming to Malta as special guest performers in The Big 3 - Cinematic Legends, taking place on Saturday, 16 January 2027, at the Malta Fairs & Conventions Centre (MFCC), Ta’ Qali.
 
 Your Story
 
@@ -239,23 +266,23 @@ Vacancies
 
 MORE STORIES
 
-Man spared jail over aggravated drug and firearm possession
+Swatar residents allowed to collect personal belongings
+
+December 2, 2026
+
+No injuries as truck overturns in Baħar iċ-Ċagħaq
 
 December 1, 2026
 
-MFPA calls for meaningful consultation and respect for the professions
+At least three ex-PN MPs offered ambassadorial posts
 
 December 2, 2026
 
-€8m emergency care scheme failed to prove it reduced Mater Dei...
+### Municipal waste reaches record 362,006 tonnes in 2025
 
-December 2, 2026
-
-### Siġġiewi fireworks factory blast: crews begin work after site declared safe
-
-- Link: https://newsbook.com.mt/en/watch-danger-continues-to-prevent-civil-protection-from-entering-siggiewi-fireworks-factory/
-- Published: Thu, 03 Dec 2026 08:36:48 +0000
-- Status: full text (HTTP 200, ~6541 chars)
+- Link: https://newsbook.com.mt/en/municipal-waste-reaches-record-362006-tonnes-in-2025/
+- Published: Thu, 03 Dec 2026 13:23:47 +0000
+- Status: full text (HTTP 200, ~5108 chars)
 
 EN
 
@@ -355,9 +382,7 @@ News
 
 Local
 
-Siġġiewi fireworks factory blast: crews begin work after site declared safe
-
-Updated 11:01 AM
+Municipal waste reaches record 362,006 tonnes in 2025
 
 Add as a preferred
 
@@ -365,49 +390,37 @@ source on Google
 
 By
 
-Christine Muscat -
+Jurgen Balzan -
 
-December 3, 2026 9:36 AM
+December 3, 2026 2:23 PM
 
-Read in
+Ritratt: Wasteserve
 
-Malti .
+Municipal waste generation in Malta rose by 2.3% in 2025 to 362,006 tonnes, the highest total in the National Statistics Office (NSO) series, which begins in 2010.
 
-Civil Protection personnel and other officials have begun working at the San Nikola fireworks factory in Siġġiewi after it was confirmed that the area is no longer dangerous, more than 12 hours after a powerful explosion tore through the site.
+The increase of 8,236 tonnes follows a 6.2% rise in 2024. Generation is 40.1% above the 258,344 tonnes recorded in 2010, and has passed the pre-pandemic peak of 351,353 tonnes in 2019.
 
-The blast, which occurred shortly before 8pm on Wednesday, injured three men. Ian Muscat, 40, from Siġġiewi, remains in a critical condition with severe facial burns.
+Per resident, output edged up 0.2% to 623kg. Once the net tourist daily population is included, it fell 0.2% to 573kg. The resident figure was 698kg in 2019.
 
-The other two, a 27-year-old from San Ġwann and a 49-year-old from Siġġiewi, suffered slight injuries, were released from Mater Dei Hospital and returned to the site on Thursday morning to assist the investigation.
+The largest rises were in garden and park bio-waste (3,534 tonnes), other waste (3,133) and kitchen and canteen bio-waste (1,859). Paper and cardboard (down 2,106 tonnes), mixed municipal waste (1,864) and metals (798) fell. Mixed municipal waste still accounts for 40.4% of the total.
 
-A fire caused by the explosion was still burning overnight, preventing emergency crews from approaching amid fears of further blasts. Civil Protection members also rescued a dog, Brownie, which had been trapped inside the factory.
+The recycling rate rose from 16.9% to 18.9%, more than double the 8.8% recorded in 2010. Material recycling grew 7.4% to 62,774 tonnes, and composting and digestion increased by 4,016 tonnes, mainly kitchen bio-waste.
 
-The explosion was felt on four University of Malta seismic stations, most strongly at Ħaġar Qim and Wied Dalam.
+The EU target is 55% preparing for re-use and recycling of municipal waste by 2025. The European Commission’s 2023 early warning report named Malta among 10 member states at risk of missing both the municipal and packaging waste targets for 2025. The report noted that Malta’s recycling rate was 10.5% in 2020, with 82.5% of waste landfilled, over three times the EU average.
 
-Sources close to the investigation told this newsroom that the case is being treated as involving different circumstances from the Salini fireworks factory explosion earlier this year.
+Landfilling also rose. The landfilling rate increased from 72.1% to 74.6%, with 14,883 more tonnes (5.8%) landfilled, mainly because of higher rejects from the mechanical treatment of waste. Mixed municipal waste going to landfill fell by 39,114 tonnes. The landfilling rate was 87.4% in 2010.
 
-Fireworks factory explodes in Siġġiewi, one man suffers severe burns
+The EU Landfill Directive limits municipal waste landfilling to a maximum of 10% by 2035. The European Environment Agency lists Malta among 13 member states at risk of missing that target if efforts are not stepped up.
 
-The Għaqda Piroteknika Maltija expressed solidarity with the Siġġiewi fireworks factory and its members, and said its thoughts were with the man critically injured and his family. The association reiterated the importance of caution, responsibility and adherence to safety measures, and said it would cooperate fully with the authorities. It also urged against speculation on the cause of the blast until investigations conclude.
+Black-bag collections by local councils rose by 3,770 tonnes to 95,408 tonnes, while those from businesses and institutions fell by 5,634 tonnes to 50,688 tonnes. Source-segregated collection accounted for 36.6% of generation, up from 36.3%. Street cleaning rose by 3,461 tonnes.
 
-ADPD-The Green Party said the government must publish reports in its possession. Deputy Chairperson Carmel Cacopardo noted that Magistrate Joe Mifsud had recently concluded an inquiry into the Salina explosion last May, and that the government also holds the report of the commission chaired by lawyer Stefan Zrinzo Azzopardi, set up in September to review pyrotechnics law.
-
-The Salina blast in June 2026 was found to have been caused by an illegal electricity supply, and it damaged homes up to two kilometres away. The Zrinzo Azzopardi committee brings together sector professionals, band club representatives and the Opposition.
-
-A new fireworks law will come into force next year and that the committee is considering Magistrate Mifsud’s recommendations. Wednesday’s explosion was the twelfth factory blast in as many years.
-
-Home affairs minister Glenn Bedingfield said he had called a meeting with the committee on Thursday morning to discuss changes to Maltese law, with the aim of introducing a more comprehensive legal framework.
-
-The committee is expected to consider the recommendations in a report prepared by Magistrate Joe Mifsud. The Għaqda Piroteknika Maltija reiterated the importance of caution and responsibility and expressed its willingness to cooperate fully with the authorities.
-
-The San Nikola parish and Siġġiewi mayor Ryan Cachia offered prayers and support to the victims and their families, as the community prepares for Sunday’s feast of St Nicholas.
+The Beverage Container Refund Scheme, launched on 14 November 2022, collected 10,965 tonnes. Treated municipal waste totalled 347,629 tonnes, up 7.8%.
 
 Stay updated. Download the free app.
 
 TAGS
 
-Explosion
-
-Fireworks Factory
+Waste
 
 Share this story
 
@@ -419,45 +432,43 @@ WhatsApp
 
 Copy Link
 
-Previous article Alex Borg questions government support for Gozo tourism sector over tourist tax hike
+Previous article Accused in Bidnija road-rage shooting admits to murdering Jean Paul Busuttil
 
-Next article Dog rescued from Siġġiewi fireworks factory runs back to blast site
-
-Christine Muscat
+Jurgen Balzan
 
 RELATED ARTICLES MORE FROM AUTHOR
 
 Local
 
-Two dogs that escaped during fireworks factory explosion found
+PN blames centralised system for post-storm waste ‘chaos’
 
 Local
 
-Last-minute route change saves group from fireworks factory explosion
+Greens propose reduction in bottled water and expanding refill systems
 
 Local
 
-Swatar residents allowed to collect personal belongings
+Malta hits record 353,000 tonnes of waste as landfills struggle to keep pace
+
+European Union
+
+Malta faces triple EU infringement procedures over waste, energy and tax failures
+
+Lifestyle
+
+143kg of waste collected from Mistra Bay by children and employees
 
 Local
 
-Watch: “We did not know what was happening, we were really scared”
-
-Local
-
-Watch: No injuries as explosion rips through Swatar shop
-
-Local
-
-Plans to replace Gozo fireworks factory with tourist bungalows slated for refusal…
+Construction waste surge drives 200,000-tonne increase in waste generation
 
 MORE ARTICLES
 
-Chantelle Chetcuti’s killer jailed for 40 years in plea deal opposed by her family
+Daily Mass and Rosary
 
-John Paul Cordina December 1, 2026
+Newsbook Malta December 3, 2026
 
-The man who murdered Chantelle Chetcuti has been spared a life sentence after pleading guilty to the crime just as his trial by jury was set to begin, in a plea deal which was opposed by her family but accepted by the judge.
+On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am.
 
 No consultation held on transfer of Mellieħa open space to developer – NAO
 
@@ -465,11 +476,11 @@ John Paul Cordina November 30, 2026
 
 The controversial transfer of a government-owned open space in Mellieħa to a developer who plans to build apartments and a guesthouse on site did not consider the public interest, an investigation by the National Audit Office has found.
 
-€8m emergency care scheme failed to prove it reduced Mater Dei waiting times, NAO...
+Beyond the headlines: How media a shapes Malta’s perception of migrants
 
-Jurgen Balzan December 2, 2026
+African Media Association Malta December 1, 2026
 
-A National Audit Office performance audit has concluded that Malta’s €8 million scheme to outsource non-life-threatening emergency care to private hospitals was undermined by inadequate planning, procurement irregularities, unexplained cost increases and a monitoring vacuum so complete that the scheme’s central objective, reducing waiting times at Mater Dei Hospital, could not be measured.
+Empower to Integrate airs every Monday at 2pm on RTK103.
 
 Your Story
 
@@ -501,17 +512,17 @@ Vacancies
 
 MORE STORIES
 
-Works underway at Għar Lapsi to protect coastline and improve access
+Charity tournament risks legitimising illegal Manoel Island padel complex
+
+December 3, 2026
+
+Alex Borg questions government support for Gozo tourism sector over tourist...
+
+December 3, 2026
+
+PN says government acted only after Opposition forced its hand on...
 
 December 2, 2026
-
-Man spared jail over aggravated drug and firearm possession
-
-December 1, 2026
-
-Watch: “We did not know what was happening, we were really...
-
-December 1, 2026
 
 ## TVM
 
@@ -1769,11 +1780,11 @@ Insert
 
 ## Lovin Malta
 
-### Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
+### Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
 
-- Link: https://lovinmalta.com/news/local/watch-glenn-bedingfield-pledges-urgent-fireworks-law-reform-following-siggiewi-explosion/
-- Published: Thu, 03 Dec 2026 12:58:33 +0000
-- Status: full text (HTTP 200, ~5318 chars)
+- Link: https://lovinmalta.com/news/local/protest-announced-ahead-of-israeli-owned-cruise-ships-arrival-in-malta/
+- Published: Thu, 03 Dec 2026 15:19:59 +0000
+- Status: full text (HTTP 200, ~5479 chars)
 
 د . إ AED SR ر . س
 
@@ -1887,11 +1898,11 @@ or try...
 
 Inspire Me
 
-Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
+Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
 
 By Gabriel Falzon
 
-December 3, 2026 at 1:58 pm
+December 3, 2026 at 4:19 pm
 
 Share:
 
@@ -1907,33 +1918,27 @@ Share this restaurant by email
 
 -->
 
-Home Affairs Minister Glenn Bedingfield has pledged to take the necessary decisions to reform Malta’s fireworks sector following yesterday’s devastating explosion in Siġġiewi .
+Pro-Palestinian activists are set to gather at the Valletta Waterfront tomorrow as the Israeli-owned cruise liner Crown Iris is expected to dock in Malta’s Grand Harbour.
 
-In a video shared on social media, Bedingfield said the incident had placed greater responsibility on the government to act swiftly and strengthen safety measures within the pyrotechnics sector.
+Ġustizzja għall-Palestina announced the demonstration for Friday 4th December, at noon, calling on Maltese authorities to uphold international humanitarian law and ensure accountability for alleged war crimes.
 
-“These will not be easy decisions, but they are decisions that need to be taken, and we will take them,” Bedingfield said.
+According to the organisation, the cruise liner arrived in Messina yesterday following an unscheduled diversion after its planned stop at the Greek port of Kalamata was cancelled, where a protest had already been announced.
 
-The minister stressed the importance of safeguarding not only those working with fireworks but also residents and the wider public.
+The diversion also prompted a reaction from Palestinian solidarity groups in Sicily.
 
-Bedingfield also revealed that he convened a meeting this morning with the committee that has been working since September on recommendations to amend Malta’s pyrotechnics legislation.
+Ġustizzja għall-Palestina expressed concerns that some passengers and crew members could be serving or reserve members of the Israeli military, although the organisation did not provide evidence regarding specific individuals on board.
 
-View this post on Instagram
+Activists are calling for individualised checks of passengers and crew against international databases, as well as investigations and prosecutions where evidence of war crimes or crimes against humanity exists.
 
-A post shared by Lovin Malta (@lovinmalta)
+The organisation is also demanding an end to visa exemptions for Israeli citizens entering the Schengen area, the arrest of individuals subject to international warrants and full cooperation with the International Criminal Court.
 
-“We will take the necessary decisions regarding fireworks factories to strengthen this sector and ensure that the safety of those working in it, as well as that of the public, is protected,” he wrote.
+“Standing against genocide is not hostility. It is resistance to impunity. It is a demand for accountability,” the organisation said.
 
-The minister stressed that action must be taken as quickly as possible.
+The demonstration comes following the recent launch of Port of Peace, a joint initiative between Friends of the Earth Malta and Ġustizzja għall-Palestina aimed at documenting maritime movements linked to Israel in and around Maltese waters.
 
-His comments come following the explosion at the San Nikola fireworks factory in Siġġiewi, which left three people injured, one of whom remains in critical condition at Mater Dei Hospital.
+The protest is scheduled to take place at the Valletta Waterfront at noon tomorrow.
 
-Emergency operations have continued at the site, with authorities urging members of the public to stay away due to ongoing hazards.
-
-Bedingfield has yet to outline the specific legislative changes being considered.
-
-Video credits to Glenn Bedingfield
-
-READ NEXT: Malta Pyrotechnics Association Appeals Against Speculation Following Siġġiewi Explosion
+READ NEXT: Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
 
 Gabriel Falzon
 
@@ -1943,7 +1948,7 @@ Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-URL
+Instagram
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1971,21 +1976,21 @@ Share this restaurant by email
 
 Latest
 
+Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+
+Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
+
+Service Dogs Pay Special Visit To Malta’s Parliament
+
+Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
+
 WATCH: President Metsola Announces Study Visit Opportunities In Brussels For Young Gozitans
-
-Erasmus+ Can Help Adults Get Back Into Education And Workers Pick Up New Skills For Their Next Career Move
-
-Animal Welfare On Standby To Assist Animals Following Siġġiewi Fireworks Factory Explosion
-
-Malta Pyrotechnics Association Appeals Against Speculation Following Siġġiewi Explosion
-
-Malta Records Largest Drop In Share Of STEM Students Across EU
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-X/Twitter
+LinkedIn
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2017,13 +2022,13 @@ You may also love
 
 View All
 
-Malta Pyrotechnics Association Appeals Against Speculation Following Siġġiewi Explosion
+Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
 
-Malta Records Largest Drop In Share Of STEM Students Across EU
+Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
 
-Man Admits To Murdering Jean Paul Busuttil Following Bidnija Road Rage Incident
+Service Dogs Pay Special Visit To Malta’s Parliament
 
-Watch: Brownie The Dog Rescued From Siġġiewi Fireworks Factory Only To Run Back Towards Site
+Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
 
 __NO_LOCALE_go_to_homepage__
 
@@ -2065,11 +2070,11 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### WATCH: President Metsola Announces Study Visit Opportunities In Brussels For Young Gozitans
+### Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
 
-- Link: https://lovinmalta.com/sponsored/watch-president-metsola-announces-study-visit-opportunities-in-brussels-for-young-gozitans/
-- Published: Thu, 03 Dec 2026 12:55:19 +0000
-- Status: full text (HTTP 200, ~5136 chars)
+- Link: https://lovinmalta.com/news/esplora-to-transform-into-santas-steam-factory-for-a-magical-christmas-celebration/
+- Published: Thu, 03 Dec 2026 14:55:14 +0000
+- Status: full text (HTTP 200, ~7122 chars)
 
 د . إ AED SR ر . س
 
@@ -2183,13 +2188,13 @@ or try...
 
 Inspire Me
 
-WATCH: President Metsola Announces Study Visit Opportunities In Brussels For Young Gozitans
+Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
 
 By Mariam Grima
 
-December 3, 2026 at 1:55 pm
+December 3, 2026 at 3:55 pm
 
-Sponsored
+Press Release
 
 Share:
 
@@ -2203,47 +2208,39 @@ Share this restaurant in Messenger
 
 Share this restaurant by email
 
-Five young Gozitans will have the opportunity to participate in a study visit with the President of the European Parliament Roberta Metsola in 2027 and experience first-hand how decisions taken at European level are shaping the future of Gozo.
+-->
 
-The initiative was announced by the MEP for Malta and Gozo Roberta Metsola during an interview with Lovin Malta.
+Esplora Interactive Science Centre has announced an exciting line-up of Christmas activities as it gets ready to welcome families to Santa’s STEAM Factory from 21st December to 6th January 2027.
 
-As part of the programme, five young Gozitans are being invited to submit a short video outlining what they would like the European Union to focus on ensuring that Gozo benefits further from EU membership. This follows multiple opportunities given to young people since President Metsola was elected as an MEP for Malta and Gozo.
+Blending the festive spirit with Science, Technology, Engineering, Arts and Mathematics (STEAM), the programme promises an engaging experience where learning, experimentation and Christmas fun come together.
 
-View this post on Instagram
+Addressing guests at the launch, Esplora Senior Director Mary Ann Cauchi spoke about the importance of inspiring curiosity and making science an enjoyable experience for everyone, regardless of age. Deputy Director Kiki Mizzi also introduced the programme, highlighting the range of activities planned for the festive season.
 
-A post shared by Lovin Malta (@lovinmalta)
+“At Esplora, we want everyone, regardless of age, to find something that sparks their curiosity. With Santa’s STEAM Factory, we are taking a tradition that many of us hold dear and giving it a new dimension. Even a Christmas decoration can spark a question that leads us to experiment, create and learn from one another. This is how we are bringing our vision for Esplora towards 2030,” Ms Cauchi said.
 
-The experience gives young people an opportunity to share their ideas, raise issues that matter to them and put forward their proposals for the future of their island.
+The event concluded with an address by Xjenza Malta CEO, Silvio Scerri, who emphasised the importance of creating opportunities for children and families to engage with science beyond the classroom. He highlighted Esplora’s role in making science accessible and relevant through hands-on experiences that encourage creativity, critical thinking and a spirit of discovery.
 
-Through the study visit in Brussels, participants will have the opportunity to gain a better understanding of the workings of the European Parliament, how decisions are taken and the role that young people can play in shaping Europe’s future.
+“Science is not something that happens only in laboratories or through textbooks; it is part of our everyday lives. Initiatives such as Santa’s STEAM Factory show how we can bring scientific concepts to life in ways that are engaging, accessible and enjoyable for everyone. By encouraging children to experiment, create and explore from an early age, we are helping them develop the skills, confidence and imagination they will need to shape the future,” Mr Scerri said.
 
-The initiative forms part of President Metsola’s engagement with young people in Malta and Gozo, bringing them closer to the European institutions and providing opportunities for them to learn more about the European Union and its work.
+The programme will feature science shows, interactive workshops, sensory activities, creative drop-in experiences and Planetarium screenings. Families will also have the opportunity to meet Santa and his elves, enjoy face painting and chocolate treats, making their visit a memorable part of the Christmas holidays.
 
-The study visits will take place in 2027.
+Among the main attractions is Santa’s Elf Recruits, where children will join Santa’s senior elf in a series of science experiments inspired by the different departments of Santa’s workshop. Other activities include Behind the Scenes, exploring the science behind Christmas films, Greeting Crafters, introducing younger children to chemistry through festive card-making and Merry Quizmas, where families will build electrical buzzers before taking part in a Christmas quiz.
 
-Submissions are to be received by Thursday 31st December at noon.
+Younger visitors can explore textures, colours and sounds through Season’s Senses, a sensory experience for children aged up to three. Meanwhile, Science on the Spots will invite families to make wrapping paper from recycled materials, create paints from food scraps, build Christmas catapults and tackle cybersecurity challenges. The Planetarium will also screen Dr Nyan Meow-It-All: Wondrous Aurora, exploring the science behind the Northern Lights.
 
-Application form here .
+A dedicated sensory-friendly experience will take place on Wednesday, 30th December, between 9am and 1pm, providing a quieter environment for visitors who prefer a more relaxed experience. Santa’s STEAM Factory will be open daily from 10am to 5pm. Tickets are available through ShowsHappening or directly at the door.
 
-Tag someone you know is interested
+This Christmas, Esplora invites families to step into Santa’s workshop, where festive magic meets the excitement of scientific discovery.
 
-READ NEXT: Rome From €329? That’s Your Next City Break Sorted
+Tag someone you are going with
 
-Sponsored By
-
-EPP - European People's Party
-
-Visit EPP - European People's Party
-
-EPP - European People's Party on Facebook
-
-EPP - European People's Party on Instagram
+READ NEXT: Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Comments
+Facebook
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2271,21 +2268,21 @@ Share this restaurant by email
 
 Latest
 
+Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
+
+Service Dogs Pay Special Visit To Malta’s Parliament
+
 Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
 
+WATCH: President Metsola Announces Study Visit Opportunities In Brussels For Young Gozitans
+
 Erasmus+ Can Help Adults Get Back Into Education And Workers Pick Up New Skills For Their Next Career Move
-
-Animal Welfare On Standby To Assist Animals Following Siġġiewi Fireworks Factory Explosion
-
-Malta Pyrotechnics Association Appeals Against Speculation Following Siġġiewi Explosion
-
-Malta Records Largest Drop In Share Of STEM Students Across EU
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Facebook
+Phone
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2317,13 +2314,13 @@ You may also love
 
 View All
 
-Rome From €329? That’s Your Next City Break Sorted
+Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
 
-A New Holistic Healthcare Clinic Has Opened In Malta’s South, Bringing Multiple Services Under One Roof
+Service Dogs Pay Special Visit To Malta’s Parliament
 
-FIDI Burgers Launches New Menu With Loaded Hot Dogs, Wraps And More
+Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
 
-A Personal Number Combination Secures Second €500,000 Lotto Quaterno Jackpot Of 2026
+Malta Pyrotechnics Association Appeals Against Speculation Following Siġġiewi Explosion
 
 __NO_LOCALE_go_to_homepage__
 
@@ -2367,17 +2364,7 @@ Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
-### Malta News Today: Politics & Local Updates - Times of Malta
-
-- Link: https://timesofmalta.com/news/national?cursor=eyJhcnRpY2xlcy5kYXRlIjoiMjAyNi0wNi0xNCAxMjozMzowMCIsIl9wb2ludHNUb05leHRJdGVtcyI6ZmFsc2V9
-- Published: Wed, 02 Dec 2026 14:45:46 GMT
-- Status: fetch failed (HTTP 200)
-
-### Malta News Today: Politics & Local Updates - Times of Malta
-
-- Link: https://timesofmalta.com/news/national?cursor=eyJhcnRpY2xlcy5kYXRlIjoiMjAxOS0wOS0xMCAxMzowMjowMCIsIl9wb2ludHNUb05leHRJdGVtcyI6ZmFsc2V9
-- Published: Tue, 04 Mar 2025 07:09:34 GMT
-- Status: fetch failed (HTTP 200)
+_Source failed: no usable articles in feed_
 
 ## MaltaToday
 
@@ -2395,14 +2382,14 @@ Copyright © 2026 Lovin Malta
 
 ## Independent
 
-### Man seriously injured after being hit by van - The Malta Independent Online
+### PN presents new Statute to party councillors - The Malta Independent Online
 
-- Link: https://www.independent.com.mt/articles/2026-12-02/local-news/Man-seriously-injured-after-being-hit-by-van-6736295165
-- Published: Wed, 02 Dec 2026 13:47:00 GMT
+- Link: https://www.independent.com.mt/articles/2026-12-02/local-news/PN-presents-new-Statute-to-party-councillors-6736295178
+- Published: Wed, 02 Dec 2026 18:52:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Farsons announces Chairman’s planned retirement and succession - The Malta Independent Online
+### Siggiewi fireworks factory blast rocks Malta, leaving three injured - The Malta Independent Online
 
-- Link: https://www.independent.com.mt/articles/2026-12-02/business-news/Farsons-announces-Chairman-s-planned-retirement-and-succession-6736295169
-- Published: Wed, 02 Dec 2026 15:04:00 GMT
+- Link: https://www.independent.com.mt/articles/2026-12-02/local-news/Massive-explosion-rocks-Zebbug-Siggiewi-6736295180
+- Published: Wed, 02 Dec 2026 19:15:00 GMT
 - Status: title-only (article fetch HTTP 403)

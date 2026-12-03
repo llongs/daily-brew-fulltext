@@ -1,10 +1,10 @@
 # Malta full-text digest — 2026-12-03
 
-Run: 2026-12-03 15:28 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-03 15:40 UTC (GitHub-hosted ubuntu-latest runner)
 
-Full text: Newsbook, TVM, The Shift, Lovin Malta
+Full text: Newsbook, TVM, Lovin Malta, Times of Malta
 Title-only: MaltaToday, Independent
-Failed this run: Times of Malta
+Failed this run: The Shift
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
 
@@ -282,7 +282,7 @@ December 2, 2026
 
 - Link: https://newsbook.com.mt/en/municipal-waste-reaches-record-362006-tonnes-in-2025/
 - Published: Thu, 03 Dec 2026 13:23:47 +0000
-- Status: full text (HTTP 200, ~5108 chars)
+- Status: full text (HTTP 200, ~5478 chars)
 
 EN
 
@@ -434,6 +434,8 @@ Copy Link
 
 Previous article Accused in Bidnija road-rage shooting admits to murdering Jean Paul Busuttil
 
+Next article Media reform bill falls short despite progress, journalists and NGOs warn
+
 Jurgen Balzan
 
 RELATED ARTICLES MORE FROM AUTHOR
@@ -464,23 +466,23 @@ Construction waste surge drives 200,000-tonne increase in waste generation
 
 MORE ARTICLES
 
-Daily Mass and Rosary
+Watch: Abela reiterates familiar but opaque assurances on Nigret
 
-Newsbook Malta December 3, 2026
+Jurgen Balzan December 2, 2026
 
-On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am.
+Robert Abela has insisted he has not changed his position on development in Nigret, Żurrieq, despite the Planning Authority approving two more large residential blocks in defiance of residents' fierce objections.
 
-No consultation held on transfer of Mellieħa open space to developer – NAO
+Victims should have legal standing in plea deals – Chantelle Chetcuti’s family
 
-John Paul Cordina November 30, 2026
+John Paul Cordina December 1, 2026
 
-The controversial transfer of a government-owned open space in Mellieħa to a developer who plans to build apartments and a guesthouse on site did not consider the public interest, an investigation by the National Audit Office has found.
+The family of Chantelle Chetcuti is calling for victims to have legal standing in plea bargaining proceedings after a plea deal ensured that her killer could avoid a jury trial and a potential life sentence on Tuesday.
 
-Beyond the headlines: How media a shapes Malta’s perception of migrants
+Two face extradition to Spain over human trafficking charges
 
-African Media Association Malta December 1, 2026
+Jurgen Balzan December 2, 2026
 
-Empower to Integrate airs every Monday at 2pm on RTK103.
+A 30-year-old Colombian woman has agreed to be extradited to Spain to face charges of human trafficking for the purpose of prostitution, while a 32-year-old Colombian man facing similar allegations has not consented to his surrender, court has heard.
 
 Your Story
 
@@ -512,17 +514,17 @@ Vacancies
 
 MORE STORIES
 
-Charity tournament risks legitimising illegal Manoel Island padel complex
-
-December 3, 2026
-
-Alex Borg questions government support for Gozo tourism sector over tourist...
-
-December 3, 2026
-
-PN says government acted only after Opposition forced its hand on...
+IOM Malta trains 141 fleet operators, couriers and drivers
 
 December 2, 2026
+
+Man in critical condition after being hit by van in Rabat
+
+December 2, 2026
+
+No injuries as truck overturns in Baħar iċ-Ċagħaq
+
+December 1, 2026
 
 ## TVM
 
@@ -974,809 +976,7 @@ Served from: tvmnews.mt @ 2026-12-01 11:07:33 by W3 Total Cache
 
 ## The Shift
 
-### Dalli’s new failure: Rubbish hits record high – NSO
-
-- Link: https://theshiftnews.com/2026/12/03/dallis-new-failure-rubbish-hits-record-high-nso/
-- Published: Thu, 03 Dec 2026 10:39:45 +0000
-- Status: full text (HTTP 200, ~7240 chars)
-
-Skip to content
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Search for:
-
-/
-
-Donate
-
-Search for:
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Home / News / Article
-
-Dalli’s new failure: Rubbish hits record high – NSO
-
-News
-
-Image: Richard Bilocca and Miriam Dalli
-
-Share
-
-Facebook
-
-Linkedin
-
-Twitter
-
-The Shift Team
-
--
-
-03. December. 2026
-
-Malta sent nearly 15,000 more tonnes of municipal waste to landfill in 2025, the second consecutive annual increase, as the country generated a record 362,006 tonnes of rubbish. The figures mark a setback for Environment Minister Miriam Dalli and WasteServ, the state waste agency led by CEO Richard Bilocca.
-
-The National Statistics Office said on Thursday that 269,968 tonnes were landfilled last year, up 5.8% from 2024. The landfill rate climbed from 72.1% to 74.6%, meaning Malta buried the equivalent of almost three-quarters of the municipal waste it generated. The amount sent to landfill was the highest since 2022.
-
-The biggest increase came from waste that had already passed through mechanical treatment. Landfills took in 55,342 more tonnes of rejects from that process, more than wiping out a 39,114-tonne drop in the amount classified as mixed municipal waste sent to landfill. The NSO figures leave open whether the jump in rejects came from plants handling more waste or from a greater share of what they processed ending up in landfill.
-
-In January, Dalli and Bilocca used a press conference at the ECOHIVE complex to hail progress in waste separation. Dalli said the government’s long-term waste management plan was working, citing roughly 412,000 tonnes she said had been diverted from landfill over five years through increased separation of organic and packaging waste. The new figures show how much Malta still depends on landfill even as separation and recycling improve.
-
-The recycling rate rose from 16.9% to 18.9%, including composting, digestion and preparation for reuse. Glass accounted for the biggest gain in material recycling, while the amount of plastic recycled fell by more than 1,100 tonnes.
-
-As previously reported , WasteServ moved in October to add more than 2.9 million cubic metres of landfill capacity at Magħtab while its flagship waste-to-energy plant remained stalled. The government had promised the plant would be operational by 2023. The procurement closed without a successful award in December 2025, and by mid-October Dalli’s ministry had provided no replacement timetable.
-
-Malta generated about 8,200 more tonnes of municipal waste last year, an increase of 2.3%. Once the NSO adjusted for the net daily presence of tourists, waste per person fell slightly to 573 kilograms. The volume the system had to handle still reached a record, and the share it buried grew with it.
-
--->
-
-Sign up to our newsletter Stay in the know
-
-" * " indicates required fields
-
-Email Address *
-
-Consent I agree to the privacy policy
-
-Subscribe
-
-Subscribe
-
-Login
-
-Notify of
-
-new follow-up comments
-
-new replies to my comments
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-0 Comments
-
-Oldest
-
-Newest
-
-Most Voted
-
-News
-
-Din l-Art Ħelwa blasts Coleiro Preca’s charity event
-
-Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-PA officials call for refusal of minister’s driver’s 99% ODZ home
-
-Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-€8 million emergency care gamble fails as private hospitals profit
-
-Former health minister Jo Etienne Abela’s €8 million experiment in outsourcing emergency... View more
-
-Ivan Camilleri
-
--
-
-02. December. 2026
-
-News
-
-Simone Cini is the new Broadcasting Authority boss
-
-Former Labour television reporter Simone Cini, a familiar face on Super One... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-Tags
-
-#failure
-
-#record
-
-#recycling
-
-#waste
-
-Other News
-
-News
-
-Din l-Art Ħelwa blasts Coleiro Preca’s charity event
-
-Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-PA officials call for refusal of minister’s driver’s 99% ODZ home
-
-Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-€8 million emergency care gamble fails as private hospitals profit
-
-Former health minister Jo Etienne Abela’s €8 million experiment in outsourcing emergency... View more
-
-Ivan Camilleri
-
--
-
-02. December. 2026
-
-News
-
-Simone Cini is the new Broadcasting Authority boss
-
-Former Labour television reporter Simone Cini, a familiar face on Super One... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Landlords, employers and the rich gained most from Labour’s cheap-labour model – Caruana report
-
-Landlords collected higher rents, employers filled vacancies without offering substantially higher starting... View more
-
-Ivan Camilleri
-
--
-
-02. December. 2026
-
-News
-
-PBS director withdraws allegation of wrongdoing against Delia, defamation suit discontinued
-
-PBS board director and government employee Jeremy James Camilleri has withdrawn allegations... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Minister’s sister and her partner put on same consultancy list
-
-Justice Minister Jonathan Attard has placed Energy Minister Miriam Dalli’s sister, Veronique... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Street sweeping in Żebbuġ found ‘dirty’ by Auditor General
-
-The Żebbuġ local council paid tens of thousands of euros to a... View more
-
-Ivan Camilleri
-
--
-
-01. December. 2026
-
-News
-
-Competition watchdog begins scrutiny of Ta’ Bandallu’s Welbee’s takeover
-
-Malta’s competition watchdog, the MCCAA, has begun scrutinising the proposed takeover of... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-More trouble for Vaswani as linked company hit with €177,000 payment order
-
-Alison Investments Limited, which lists businessman Andrew Vaswani as a company secretary,... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-Mellieħa mayor challenges Abela to walk his talk and reclaim public land
-
-Mellieħa mayor Gabriel Micallef has challenged Prime Minister Robert Abela to honour... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-Bormla residents still waiting for garden promised in 2023
-
-More than three years after Environment Minister Miriam Dalli promised Bormla residents... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-Create positive change with your business
-
-Join our Corporate Democratic Responsibility Program.
-
-Find out more
-
-The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
-
-Menu
-
-Home
-
-News
-
-About us
-
-Donate
-
-Contact us
-
-Advertising Rates
-
-Advertising Policy
-
-Financials
-
-Contact
-
-[email protected]
-
-Follow
-
-X
-
-Instagram
-
-Facebook
-
-Youtube
-
-© 2026.
-
-The Shift News .
-
-All Rights Reserved.
-
-Privacy
-
-Terms
-
-wpDiscuz
-
-Insert
-
-### Din l-Art Ħelwa blasts Coleiro Preca’s charity event
-
-- Link: https://theshiftnews.com/2026/12/03/din-l-art-helwa-blasts-coleiro-precas-charity-event/
-- Published: Thu, 03 Dec 2026 10:21:11 +0000
-- Status: full text (HTTP 200, ~7404 chars)
-
-Skip to content
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Search for:
-
-/
-
-Donate
-
-Search for:
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Home / News / Article
-
-Din l-Art Ħelwa blasts Coleiro Preca’s charity event
-
-News
-
-Image: Illegal sports pitches that are currently being built in Manoel island. Photo - Manoel Island: Post Għalina campaign
-
-Share
-
-Facebook
-
-Linkedin
-
-Twitter
-
-The Shift Team
-
--
-
-03. December. 2026
-
-Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired by former President Marie-Louise Coleiro Preca, for choosing Sharlon Pace’s controversial padel complex on Manoel Island to host a charity tournament while the development remains the subject of legal proceedings.
-
-The Ex Football Players Padel Cup is intended to raise funds for the former president’s foundation.
-
-While acknowledging the foundation’s valuable charitable work and the good intentions behind the initiative, Din l-Art Ħelwa said the choice of venue was inappropriate and risked lending legitimacy to a commercial development built in blatant disregard of planning and heritage laws.
-
-As previously revealed by The Shift, Gżira United FC president and businessman Sharlon Pace developed 20 padel courts without planning permission on public land at the former Nicholl Ground.
-
-Last July, the Planning Authority voted 11-1 to sanction the illegalities and permit the construction of another 10 courts against a €25,000 planning gain contribution, inclusive of sanctioning fines.
-
-The decision is currently being challenged before the Environment and Planning Review Tribunal.
-
-Marie Louise Coleiro with Sharlon Pace and other organisers in Gzira
-
-Din l-Art Ħelwa pointed out that the tribunal had already heard testimony that Gżira United FC has no current agreement with the Lands Authority covering the site.
-
-This is particularly significant given The Shift’s earlier revelations that Pace had declared in his planning application that he had been authorised by the landowner to undertake the development.
-
-The heritage organisation warned that hosting a high-profile charity event at the complex inevitably provides publicity and legitimacy to a private commercial venture occupying land promised to the public as a national park.
-
-“It sets a precedent that a noble cause can be used to set aside Malta’s heritage and planning laws for private interests,” Din l-Art Ħelwa said.
-
-The sanctioning of the complex had already drawn strong condemnation from Moviment Graffitti and Momentum, which accused Prime Minister Robert Abela of betraying his promise to return Manoel Island to the people.
-
-The government spent around €43 million in taxpayers’ funds to regain control of the island from MIDI, following years of campaigning by civil society for its transformation into a public park.
-
--->
-
-Sign up to our newsletter Stay in the know
-
-" * " indicates required fields
-
-Email Address *
-
-Consent I agree to the privacy policy
-
-Subscribe
-
-Subscribe
-
-Login
-
-Notify of
-
-new follow-up comments
-
-new replies to my comments
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-0 Comments
-
-Oldest
-
-Newest
-
-Most Voted
-
-News
-
-PA officials call for refusal of minister’s driver’s 99% ODZ home
-
-Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-€8 million emergency care gamble fails as private hospitals profit
-
-Former health minister Jo Etienne Abela’s €8 million experiment in outsourcing emergency... View more
-
-Ivan Camilleri
-
--
-
-02. December. 2026
-
-News
-
-Simone Cini is the new Broadcasting Authority boss
-
-Former Labour television reporter Simone Cini, a familiar face on Super One... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Landlords, employers and the rich gained most from Labour’s cheap-labour model – Caruana report
-
-Landlords collected higher rents, employers filled vacancies without offering substantially higher starting... View more
-
-Ivan Camilleri
-
--
-
-02. December. 2026
-
-Tags
-
-#charity
-
-#coleiro preca
-
-#Din l-Art Helwa
-
-#Sharlon Pace
-
-Other News
-
-News
-
-PA officials call for refusal of minister’s driver’s 99% ODZ home
-
-Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-€8 million emergency care gamble fails as private hospitals profit
-
-Former health minister Jo Etienne Abela’s €8 million experiment in outsourcing emergency... View more
-
-Ivan Camilleri
-
--
-
-02. December. 2026
-
-News
-
-Simone Cini is the new Broadcasting Authority boss
-
-Former Labour television reporter Simone Cini, a familiar face on Super One... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Landlords, employers and the rich gained most from Labour’s cheap-labour model – Caruana report
-
-Landlords collected higher rents, employers filled vacancies without offering substantially higher starting... View more
-
-Ivan Camilleri
-
--
-
-02. December. 2026
-
-News
-
-PBS director withdraws allegation of wrongdoing against Delia, defamation suit discontinued
-
-PBS board director and government employee Jeremy James Camilleri has withdrawn allegations... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Minister’s sister and her partner put on same consultancy list
-
-Justice Minister Jonathan Attard has placed Energy Minister Miriam Dalli’s sister, Veronique... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Street sweeping in Żebbuġ found ‘dirty’ by Auditor General
-
-The Żebbuġ local council paid tens of thousands of euros to a... View more
-
-Ivan Camilleri
-
--
-
-01. December. 2026
-
-News
-
-Competition watchdog begins scrutiny of Ta’ Bandallu’s Welbee’s takeover
-
-Malta’s competition watchdog, the MCCAA, has begun scrutinising the proposed takeover of... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-More trouble for Vaswani as linked company hit with €177,000 payment order
-
-Alison Investments Limited, which lists businessman Andrew Vaswani as a company secretary,... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-Mellieħa mayor challenges Abela to walk his talk and reclaim public land
-
-Mellieħa mayor Gabriel Micallef has challenged Prime Minister Robert Abela to honour... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-Bormla residents still waiting for garden promised in 2023
-
-More than three years after Environment Minister Miriam Dalli promised Bormla residents... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-PA acts after The Shift exposes Ta’ Dirjanu’s second illegal batching plant
-
-The Planning Authority has issued an enforcement notice against Gozitan developer Mark... View more
-
-Ivan Camilleri
-
--
-
-01. December. 2026
-
-Create positive change with your business
-
-Join our Corporate Democratic Responsibility Program.
-
-Find out more
-
-The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
-
-Menu
-
-Home
-
-News
-
-About us
-
-Donate
-
-Contact us
-
-Advertising Rates
-
-Advertising Policy
-
-Financials
-
-Contact
-
-[email protected]
-
-Follow
-
-X
-
-Instagram
-
-Facebook
-
-Youtube
-
-© 2026.
-
-The Shift News .
-
-All Rights Reserved.
-
-Privacy
-
-Terms
-
-wpDiscuz
-
-Insert
+_Source failed: feed returned HTTP 200 but no items_
 
 ## Lovin Malta
 
@@ -1784,7 +984,7 @@ Insert
 
 - Link: https://lovinmalta.com/news/local/protest-announced-ahead-of-israeli-owned-cruise-ships-arrival-in-malta/
 - Published: Thu, 03 Dec 2026 15:19:59 +0000
-- Status: full text (HTTP 200, ~5479 chars)
+- Status: full text (HTTP 200, ~5472 chars)
 
 د . إ AED SR ر . س
 
@@ -1948,7 +1148,7 @@ Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Instagram
+URL
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1990,7 +1190,7 @@ Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-LinkedIn
+Company
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2364,7 +1564,279 @@ Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
-_Source failed: no usable articles in feed_
+### Italian salami sticks flagged over possible Listeria contamination
+
+- Link: https://timesofmalta.com/article/italian-salami-sticks-flagged-possible-listeria-contamination.1138072
+- Published: 2026-12-03T16:22:00+01:00
+- Status: full text (HTTP 200, ~2700 chars)
+
+Skip to content
+
+Italian salami sticks flagged over possible Listeria contamination
+
+Consumers warned not to eat affected batch of Querceta organic salami sticks
+
+National
+
+Food and drink
+
+Health
+
+3 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+1 min read
+
+The Querceta brand of organic salami sticks may be contaminated with Listeria. Photo: Food Safety Authority
+
+The Food Safety Authority has warned that a brand of Italian salami sticks should not be eaten as they may be contaminated with Listeria.
+
+In a statement on Thursday, the authority said the organic salami sticks “ Sticks Salamini da agricoltura biologica ” from the Italian brand Querceta , “must not be consumed in view that it may potentially be contaminated with Listeria monocytogenes”.
+
+The affected product bears the Lot No: 036BA68-07102026 with a best before date of 19/04/2027.
+
+Symptoms of Listeria monocytogenes infection can include mild flu-like symptoms, or gastrointestinal symptoms such as nausea, vomiting and diarrhoea.
+
+In rare cases, the infection can be more severe, causing serious complications.
+
+The authority said some people are more vulnerable to Listeria monocytogenes infections, including pregnant women, babies, and people with weakened immune systems, including the elderly. The incubation period (time between initial infection and first appearing symptoms) is on average three weeks but can range between three and 70 days.
+
+Consumers have been advised not to eat the product and either throw it away or return it to the shop where it was bought.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+BCA and architects reach agreement on construction rules
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### BCA and architects reach agreement on construction rules
+
+- Link: https://timesofmalta.com/article/bca-architects-reach-agreement-construction-rules.1138071
+- Published: 2026-12-03T16:09:00+01:00
+- Status: full text (HTTP 200, ~3485 chars)
+
+Skip to content
+
+BCA and architects reach agreement on construction rules
+
+Direct financial assistance announced for those affected by construction works, but no details given
+
+National
+
+Construction
+
+3 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+2 min read
+
+The Building and Construction Authority said the agreement showed that architects' legitimate concerns could be addressed without compromising the reforms. File photo: Times of Malta
+
+The Building and Construction Authority and the Kamra tal-Periti have reached an agreement on amendments to regulations aimed at protecting people whose properties are damaged by neighbouring construction works.
+
+The BCA also announced the introduction of "direct financial assistance for those affected by construction", although it gave no details of how the assistance would work.
+
+In a statement on Thursday, the authority said the agreed amendments to the Avoidance of Damage to Third Party Property Regulations had been submitted for Cabinet’s consideration earlier this week and had now been cleared for publication.
+
+The agreement follows a series of meetings and technical discussions between the two sides to address concerns raised by the profession over regulations introduced through Legal Notice 305 of 2026.
+
+Last month architects were instructed to stop submitting clearance applications to the BCA in protest over new rules they said could make them legally responsible for developers’ planning breaches.
+
+The KTP was concerned the changes “unfairly” shifted responsibility for complying with planning permits from property owners and developers to architects, exposing them to liability over work they have little control over.
+
+While it stopped short of revealing the details of the amendments, on Thursday the BCA said the changes would still preserve the fundamental objective of the reform: strengthening protections for people who may suffer damage as a result of construction works.
+
+The authority said the agreement demonstrated that the legitimate concerns of architects could be addressed without compromising the objectives of the reform.
+
+It pledged to continue strengthening the construction sector’s regulatory framework, particularly to protect people exposed to risks and damage arising from development on neighbouring properties.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Planning Board renews permit for 85 homes in Kalkara Valley despite objections
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
 
 ## MaltaToday
 

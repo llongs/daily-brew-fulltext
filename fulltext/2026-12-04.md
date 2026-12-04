@@ -1,6 +1,6 @@
 # Malta full-text digest — 2026-12-04
 
-Run: 2026-12-04 06:53 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-04 13:55 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, TVM, The Shift, Lovin Malta, Times of Malta
 Title-only: MaltaToday, Independent
@@ -9,11 +9,11 @@ Title-only means the article page could not be fetched from the runner (MaltaTod
 
 ## Newsbook
 
-### Planning Authority renews permit for 85 homes in Kalkara Valley
+### Former Serie A goalkeeper Sébastien Frey in Malta for Hospice charity events
 
-- Link: https://newsbook.com.mt/en/planning-authority-renews-permit-for-85-homes-in-kalkara-valley/
-- Published: Thu, 03 Dec 2026 16:24:00 +0000
-- Status: full text (HTTP 200, ~5495 chars)
+- Link: https://newsbook.com.mt/en/former-serie-a-goalkeeper-sebastien-frey-in-malta-for-hospice-charity-events/
+- Published: Fri, 04 Dec 2026 13:54:35 +0000
+- Status: full text (HTTP 200, ~4269 chars)
 
 EN
 
@@ -111,11 +111,11 @@ Aqleb għall-Malti 🇲🇹
 
 News
 
-Local
+Charity
 
-Planning
+Sport
 
-Planning Authority renews permit for 85 homes in Kalkara Valley
+Former Serie A goalkeeper Sébastien Frey in Malta for Hospice charity events
 
 Add as a preferred
 
@@ -123,35 +123,29 @@ source on Google
 
 By
 
-Jurgen Balzan -
+Newsbook Malta -
 
-December 3, 2026 5:24 PM
+December 4, 2026 2:54 PM
 
-Photomontage submitted as part of planning application PA/4615/22.
+Sebastien Frey in Malta for Hospice
 
-The image carries the disclaimer that it "is not representative of scale and distance from the actual viewpoint and shows the proposed development in its context only."
+Former French international goalkeeper Sébastien Frey is in Malta this weekend for a three-day series of charity events aimed at raising funds for Hospice Malta and promoting literacy among young people.
 
-The Planning Authority has approved the renewal of a permit for Portokal Limited to build 85 residences and 130 parking spaces on approximately 6,500 square metres of undeveloped land in Kalkara Valley, reviving a scheme originally permitted in 2012. The board voted 9-2 in favour.
+Running until Sunday 6 December under the banner “Istinto Puro – Sébastien Frey for Hospice Malta” , the initiative brings together local football fans, youth players, and the wider community. Alongside supporting Hospice Malta’s palliative care services, Frey is using the visit to encourage reading through his autobiography, Istinto Puro .
 
-The site, between Triq il-Kapuccini, Triq il-Progress and Triq il-Ġenista, lies within an Urban Conservation Area, an Area of High Landscape Value and a Site of Scientific Importance.
+The weekend programme kicks off tonight, with a gala dinner at 7.30pm at The Victoria Hotel in Sliema, featuring a meet-and-greet with the former shot-stopper, a Q&A session, photo opportunities, and prize competitions.
 
-Objectors, including Moviment Graffitti, Kalkara Local Council and residents’ architect William Lewis, argued the project should be assessed under post-2012 frameworks such as the Strategic Plan for the Environment and Development (SPED) and DC15 design guidelines, citing a July 2023 Planning Board directive that the application be treated as a full development application rather than a renewal.
+On Saturday 5 December, Frey will attend “Torneo Insieme a Frey” , a five-a-side youth football tournament for players born between 2015 and 2017. The tournament starts at 1pm in Żurrieq and is being organised in collaboration with Żurrieq FC.
 
-Board chairman Johann Buttigieg said legal advice supported treating it as a permit renewal. Developer representative Ian Stafrace, a former PA chief executive, noted that SPED was introduced in 2015, three years after the original permit was granted in December 2012. The authority maintained there had been no change in applicable policies during the process warranting reassessment.
+The visit concludes on Sunday 6 December, when Frey will spend time meeting Hospice Malta patients during a dedicated private visit.
 
-Kalkara council’s representative voted against, describing the valley as an important green lung. NGO representative Romano Cassar also voted against, questioning the development’s compatibility with the site’s conservation status and why members were voting if the renewal was effectively automatic.
+Born in 1980, Frey began his professional career with Cannes in 1997 before establishing himself as one of Serie A’s most recognisable goalkeepers across spells with Inter Milan, Hellas Verona, Parma, Fiorentina, and Genoa. He retired in 2015 after a stint with Turkish side Bursaspor. His career honours include the 2000 Guerin d’Oro award, the 2001–02 Coppa Italia title with Parma, and a 2022 induction into the Fiorentina Hall of Fame.
 
-Lewis raised concerns about excavation on steeply sloping land containing caves and wells, protected tree loss, flooding, drainage and traffic impacts on narrow residential streets.
+Organisers Memorabilia for Charity Malta thanked Visit Malta, the Housing Authority, AX The Victoria Hotel, AX Verdala Wellness Hotel, Trattoria X-Xatba, and Hans Travel and Lifestyle for supporting the initiative.
 
-The original permit was granted in December 2012 and renewed in April 2018. A further renewal application was submitted in 2022. Works had begun under the 2018 permit after a legal notice extended its validity until December 2026. The approval carries conditions covering construction management, landscaping, public stairways and road formation.
-
-Opposition to development in the valley stretches back more than two decades. In 2003, the Save Kalkara Valley Front, led by Mark Montebello, staged protests against plans to retain the valley within development zones.
+Members of the public seeking further details can follow Memorabilia for Charity Malta on Facebook and Instagram or email footballlegendsmalta@gmail.com .
 
 Stay updated. Download the free app.
-
-TAGS
-
-planning
 
 Share this story
 
@@ -163,55 +157,29 @@ WhatsApp
 
 Copy Link
 
-Previous article Momentum calls for spouses’ assets in MPs’ declarations
+Previous article Roberta Metsola submits bid for historic third term as EP President
 
-Jurgen Balzan
-
-RELATED ARTICLES MORE FROM AUTHOR
-
-Local
-
-Planning Commission refuses Paola UCA apartment block
-
-Local
-
-Momentum says Nigret development exposes failure of planning reforms
-
-Local
-
-Thirty-eight sheep and goat farm applications pending as 88 permits issued since 2021
-
-Local
-
-PA caps height at Qrendi site but stops short of refusing development
-
-Local
-
-New system introduced to verify qualified Geologists in construction
-
-Local
-
-PA approves development of Mosta fields despite 400 objections
+Newsbook Malta
 
 MORE ARTICLES
 
-Watch: Chemical reaction likely caused Siġġiewi fireworks factory explosion
-
-Christine Muscat December 3, 2026
-
-Civil Protection personnel and other officials are still unable to approach the Siġġiewi fireworks factory due to the serious risks that remain in the area.
-
-Media reform bill falls short despite progress, journalists and NGOs warn
-
-Jurgen Balzan December 3, 2026
-
-The new proposed law on the protection of freedom of expression, journalism and the rule of law has been welcomed by journalists and civil society, who however warned that several of its provisions fall short of what is needed to protect journalists effectively.
-
-At least three ex-PN MPs offered ambassadorial posts
+IOM Malta trains 141 fleet operators, couriers and drivers
 
 Newsbook Malta December 2, 2026
 
-At least three former Nationalist Party MPs have been offered ambassadorial posts by the government, Newsbook Malta is informed, with Ivan J. Bartolo set to become the country’s non-resident ambassador to Monaco.
+The International Organisation for Migration (IOM), the UN Migration Agency, has completed a year-long programme supported by the Bolt Urban Fund to improve the integration of migrant workers in Malta’s ride-hailing and food delivery sector.
+
+Cappella Sanctae Catharinae to stage three Christmas concerts
+
+Frederick Zammit December 4, 2026
+
+Titled Gaudete!, the concerts will feature festive choral music and rarely heard Christmas carols. Bass-baritone Miguel Rosales will join the choir for this year’s performances.
+
+Man spared jail over aggravated drug and firearm possession
+
+John Paul Cordina December 1, 2026
+
+A 47-year-old man was spared jail on Tuesday after he was found guilty of the aggravated possession of cannabis and cocaine and the unlawful possession of multiple firearms after a magistrate took the defendant’s efforts to improve his situation after his arrest into account.
 
 Your Story
 
@@ -241,25 +209,11 @@ Vacancies
 
 © 2024 - Beacon Media Group • Developed by iSupport™
 
-MORE STORIES
+### Roberta Metsola submits bid for historic third term as EP President
 
-Planning Commission refuses Paola UCA apartment block
-
-December 3, 2026
-
-Man grievously injured after car overturns in Gozo
-
-December 2, 2026
-
-Watch: Abela reiterates familiar but opaque assurances on Nigret
-
-December 2, 2026
-
-### Momentum calls for spouses’ assets in MPs’ declarations
-
-- Link: https://newsbook.com.mt/en/momentum-calls-for-spouses-assets-in-mps-declarations/
-- Published: Thu, 03 Dec 2026 16:03:29 +0000
-- Status: full text (HTTP 200, ~5150 chars)
+- Link: https://newsbook.com.mt/en/roberta-metsola-submits-bid-for-historic-third-term-as-ep-president/
+- Published: Fri, 04 Dec 2026 13:29:28 +0000
+- Status: full text (HTTP 200, ~6530 chars)
 
 EN
 
@@ -357,9 +311,9 @@ Aqleb għall-Malti 🇲🇹
 
 News
 
-Local
+European Union
 
-Momentum calls for spouses’ assets in MPs’ declarations
+Roberta Metsola submits bid for historic third term as EP President
 
 Add as a preferred
 
@@ -367,35 +321,37 @@ source on Google
 
 By
 
-Jurgen Balzan -
+Matthew Xuereb -
 
-December 3, 2026 5:03 PM
+December 4, 2026 2:29 PM
 
-Ritratt: Miguela Xuereb
+Photo by Erika Lanzafame
 
-Momentum has welcomed the government’s proposed reform of the Code of Ethics and MPs’ asset declarations but insisted it must include the financial interests and assets of spouses and partners, warning that their exclusion would weaken transparency.
+Roberta Metsola has formally put her name forward to become the European People’s Party (EPP) group’s nominee for the presidency of the European Parliament, setting the stage for an unprecedented bid for a third consecutive term when MEPs vote on 19 January.
 
-The reform, part of a wider governance package tabled in parliament on Wednesday, introduces a single declaration for all MPs, including ministers. It expands disclosure to cover three years of prior employment, property acquisition details, company shares, bank deposits, cryptocurrencies, loans, intangible assets and paid roles.
+Sources close to the president told Newsbook Malta that Metsola decided to enter the race after weeks of consultations across the chamber left her “extremely encouraged and humbled by the cross-party support her possible candidature has generated.”
 
-However, the declaration does not apply to spouses. Prime inister Robert Abela has justified the exclusion by saying spouses are already scrutinised as politically exposed persons (PEPs) by banks and other institutions.
+“She will run again,” the sources confirmed. “It is a responsibility and duty that weighs heavily on her as an elected representative of the people of Malta & Gozo and a step that she takes with immense pride.”
 
-Momentum argued that PEP checks do not provide public transparency. It noted that the Standards Commissioner has previously raised concerns about the exclusion of spouses’ assets, describing the removal of the obligation to declare property held by spouses under the community of acquests regime as a step backwards for public transparency.
+The centre-right EPP, the largest political grouping in the Parliament, is scheduled to meet next Wednesday to formally ratify its candidate. Metsola is expected to secure the group’s official nomination without facing any internal challengers.
 
-Momentum leader Arnold Cassola said: “A declaration of assets is only meaningful if it allows the public to understand not just what elected representatives own, but also their financial interests and potential conflicts of interest.”
+Regarded in Brussels as a reformer and consensus-builder capable of bridging political divides, Metsola is also anticipated to draw backing from other centrist factions, including the Socialists and Democrats (S&D), though broader negotiations between the main political groups over the second half of the parliamentary term remain active. If elected in January, she would become the first president since direct European elections began in 1979 to serve three consecutive mandates, extending her leadership of the institution until 2029.
 
-The party also called on Abela to publish his complete ministerial declarations for 2023, 2024 and 2025 immediately. Ministerial declarations have not been published since 2023, and for 2024 ministers did not submit the traditional, more detailed declarations. The Standards Commissioner wrote to Abela in January 2026 describing the change as a “setback for transparency in public life”.
+European Parliament presidents are elected for renewable two-and-a-half-year terms, with the office traditionally rotated between the chamber’s largest political families over a five-year legislature. However, the EPP’s political weight has enabled it to push to retain the presidency. Prior to Metsola, only German socialist Martin Schulz, who led the assembly between 2012 and 2017, had ever won back-to-back terms since 1979.
 
-Momentum further called for the reform to be accompanied by a register of lobbying activities and meetings between ministers, MPs and interest groups. The OECD has recommended that Malta regulate lobbying and introduce a register of gifts received by MPs and ministers.
+Metsola was first elected president on 18 January 2022, succeeding the late Italian socialist David Sassoli. Securing 458 votes in the first round, she became the institution’s youngest-ever president, the first Maltese national to hold the post, and only the third woman in the role. She won a commanding re-election in July 2024 with 562 votes, comfortably defeating her sole rival, Spanish MEP Irene Montero of The Left group, who polled 61.
+
+Throughout her tenure, Metsola has sought to raise the profile of the presidency and move beyond the “Brussels bubble” by frequently travelling across member states to engage directly with young people and civil society.
+
+Her leadership has coincided with major geopolitical upheaval, notably Russia’s invasion of Ukraine and the rise of right-wing parties across Europe. A staunch advocate for Kyiv, she became the first head of an EU institution to visit the Ukrainian capital in April 2022 following Russia’s full-scale invasion. At the same time, her term had drawn criticism from detractors over her stance on the Middle East, particularly after she visited Israel in the immediate wake of the 7 October 2023 Hamas attacks, with critics accusing her of failing to condemn Israel’s military offensive in Gaza with the same resolve she showed against Moscow.
+
+A European law specialist and mother of four, Metsola began her political career campaigning for Malta’s EU membership. She entered the European Parliament in 2013 and was re-elected on the Nationalist Party ticket in 2014, 2019, and 2024, securing a record-breaking 87,473 first-count votes in the most recent election. Prior to assuming the presidency, she served as the Parliament’s first vice-president and focused heavily on migration, civil liberties, and the protection of journalists.
 
 Stay updated. Download the free app.
 
 TAGS
 
-ADPD
-
-assets
-
-declaration of assets
+European Parliament
 
 Share this story
 
@@ -407,57 +363,57 @@ WhatsApp
 
 Copy Link
 
-Previous article Blood flows through all of us – the artistic performance on this week’s Kre-attivi on RTK103
+Previous article PN pledges to re-establish Malta Maritime Authority
 
-Next article Planning Authority renews permit for 85 homes in Kalkara Valley
+Matthew Xuereb
 
-Jurgen Balzan
+Matthew Xuereb huwa l-Editur ta' Newsbook Malta u RTK103
 
 RELATED ARTICLES MORE FROM AUTHOR
 
-Local
+Daphne's Murder
 
-Councils still waiting for promised tourism tax revenue as Caruana rules out direct payments
+MEP visit finds no sign of meaningful progress since Daphne’s murder
 
-Local
+European Union
 
-ADPD condemns continued finch trapping after fresh EU warning
+MEPs approve support for farmers amid soaring fertiliser prices
 
-Local
+Business
 
-Greens welcome cycling strategy but warn it risks becoming a ‘wishlist’
+Decarbonising corporate fleets in a land-constrained Malta
 
-Local
+Int fl-Ewropa
 
-ADPD seek publication of government-MHRA eco-tax agreement
+After years behind bars, Belarusian journalist brings democracy plea to European Parliament
 
-Local
+Business
 
-Momentum, ADPD question authorities’ appeasement of zoos
+The Turnberry Truce: How the EU’s conditional tariff deal shields transatlantic trade
 
-Budget 2027
+Int fl-Ewropa
 
-ADPD says government is squeezing foreign workers to fund electoral promises
+Over 1,000 workplace accidents reported in Malta – EU moves to strengthen worker protection
 
 MORE ARTICLES
 
-Planning Authority renews permit for 85 homes in Kalkara Valley
+No injuries as truck overturns in Baħar iċ-Ċagħaq
 
-Jurgen Balzan December 3, 2026
+John Paul Cordina December 1, 2026
 
-The Planning Authority has approved the renewal of a permit for Portokal Limited to build 85 residences and 130 parking spaces on approximately 6,500 square metres of undeveloped land in Kalkara Valley, reviving a scheme originally permitted in 2012. The board voted 9-2 in favour.
+No one was injured after a truck ended up on its side in Baħar iċ-Ċagħaq on Tuesday afternoon.
 
-Greece considers asylum suspension as migrant arrivals surge in Crete
-
-Christine Muscat December 1, 2026
-
-Crete is facing growing pressure from an increase in migrant arrivals, with hundreds of people reaching the Greek island every day in recent weeks, prompting the government to consider tougher measures, including a possible suspension of asylum applications.
-
-Man grievously injured after car overturns in Gozo
+Over 220 people dead after crossing dangerous migration route to Spain
 
 Christine Muscat December 2, 2026
 
-A car overturned yesterday at around 8pm in Nadur, Gozo.
+Over 220 people have died after a boat capsized off the coast of Mauritania whilst carrying migrants from Senegal to Spain.
+
+The impact of uncertainty around access to services
+
+Newsbook Malta December 2, 2026
+
+We urge government service providers from all areas to work with communities to understand their needs, inform them better of what certain services entail, and strive to improve services by listening to how things could be improved.
 
 Your Story
 
@@ -489,17 +445,9 @@ Vacancies
 
 MORE STORIES
 
-MFPA calls for meaningful consultation and respect for the professions
+Malta must look beyond national envelope to tap direct EU funds...
 
-December 2, 2026
-
-€8m emergency care scheme failed to prove it reduced Mater Dei...
-
-December 2, 2026
-
-Accused in Bidnija road-rage shooting admits to murdering Jean Paul Busuttil
-
-December 3, 2026
+December 4, 2026
 
 ## TVM
 
@@ -951,11 +899,11 @@ Served from: tvmnews.mt @ 2026-12-01 11:07:33 by W3 Total Cache
 
 ## The Shift
 
-### Birgu’s accounts in a mess for 12 years running
+### Taxpayers paid €335 per referral to private hospitals in botched emergency deal
 
-- Link: https://theshiftnews.com/2026/12/03/birgus-accounts-in-a-mess-for-12-years-running/
-- Published: Thu, 03 Dec 2026 18:46:34 +0000
-- Status: full text (HTTP 200, ~6853 chars)
+- Link: https://theshiftnews.com/2026/12/04/taxpayers-paid-e335-per-referral-to-private-hospitals-in-botched-emergency-deal/
+- Published: Fri, 04 Dec 2026 11:20:26 +0000
+- Status: full text (HTTP 200, ~6680 chars)
 
 Skip to content
 
@@ -1001,11 +949,11 @@ Donate
 
 Home / News / Article
 
-Birgu’s accounts in a mess for 12 years running
+Taxpayers paid €335 per referral to private hospitals in botched emergency deal
 
 News
 
-Image: Birgu's local council premises and ita Mayor John Boxoll
+Image: St James Hospital in Sliema
 
 Share
 
@@ -1015,33 +963,35 @@ Linkedin
 
 Twitter
 
-The Shift Team
+Ivan Camilleri
 
 -
 
-03. December. 2026
+04. December. 2026
 
-For at least 12 years running, auditors have been unable to give an opinion on Birgu local council’s accounts.
+Taxpayers paid approximately €335 per referral under former health minister Jo Etienne Abela’s emergency outsourcing scheme , while the government agreed substantially higher private hospital rates without leaving an adequate record explaining the increases.
 
-The latest audit found that the council recorded EU funding from earlier years as 2025 income and carried balances it could not substantiate.
+Reported parliamentary figures put expenditure between April and August 2025 at €512,000 for 1,530 referrals — an average of €334.64 each.
 
-The Auditor General described the situation as untenable and called for urgent action. Birgu was one of two local councils to receive a disclaimer of opinion on their 2025 accounts, meaning auditors could not obtain enough evidence to form an opinion. The other was Żebbuġ in Malta, which received a disclaimer for the first time.
+That bill covered just five months. The full expenditure and the amounts received by individual operators remain unestablished in the published information examined.
 
-In Birgu, the council recorded €70,540 in EU funding as income for 2025 even though it related to earlier periods. The error overstated the year’s income and affected the amounts shown as deferred income and retained earnings.
+The figures measure spending per referral, rather than a standard treatment fee. They do not confirm how many referred patients attended and completed treatment.
 
-Auditors also flagged €80,720 relating to capital project grants.
+But they provide a concrete measure of the public money committed to Abela’s experiment.
 
-Of that sum, €56,428 related to assets the council had entered in its books in 2022 and 2023, but the corresponding income was recorded under the wrong heading and outside the relevant accounting periods. Auditors could not confirm whether the amount booked as receivable was still due.
+The National Audit Office’s December 2026 investigation found that final contracted rates for non-surgical emergency services averaged approximately 64% above the initial procurement pricing schedule.
 
-The council also carried €7,435 in longstanding receivables without providing enough evidence that the sum could still be recovered. It said a further €5,421 represented advance payments to suppliers for purchases that remained unclaimed, but produced no documents to support that explanation.
+For major surgical procedures, the average increase was approximately 120% – more than double. Minor surgical rates fell by around 42%.
 
-One creditor confirmed a balance that differed by €12,490 from the figure in the council’s books. The council had not adequately investigated or resolved the discrepancy, and auditors could not verify the balance through other checks.
+The auditors acknowledged limitations in comparing the schedules. Yet missing minutes and correspondence meant they could not establish why significant changes had occurred.
 
-Of the 60 local government audit reports received by the National Audit Office, 26 carried clean opinions, 32 were qualified, and two carried disclaimers.
+The arrangement had an estimated contract value of €8 million , with provision for another €1.6 million in additional services. Neither figure establishes how much was actually paid.
 
-The Auditor General called for an urgent review of operating procedures at Birgu and Żebbuġ.
+Even the additional services presented an accountability gap. The NAO lacked sufficient information about what had been procured, from which providers and at what prices.
 
-In Birgu’s case, the latest audit leaves residents without an independent opinion on whether the council’s accounts fairly reflect its finances for at least a dozen consecutive years.
+St Thomas’ Hospital has defended its charges, saying the initial schedule reflected decade-old prices and that revised rates were proposed by government. It maintains its billing followed agreed terms.
+
+The scheme was supposed to relieve Mater Dei . The audit could not establish its effect on emergency waiting times.
 
 -->
 
@@ -1099,6 +1049,42 @@ Most Voted
 
 News
 
+Developers eyeing Baħrija hamlet next
+
+Developers have set their sights on Baħrija, where plans for 26 apartments... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+PM’s hotel project manager exempt from signing in at government job
+
+Ray Pellicano, a government executive coordinating Prime Minister Robert Abela’s private hotel... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+Birgu’s accounts in a mess for 12 years running
+
+For at least 12 years running, auditors have been unable to give... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
 Abela keeps loophole to hide spouse’s assets
 
 Robert Abela’s government is pushing ahead with an ethics reform that could... View more
@@ -1109,51 +1095,53 @@ Ivan Camilleri
 
 03. December. 2026
 
-News
-
-Dalli’s new failure: Rubbish hits record high – NSO
-
-Malta sent nearly 15,000 more tonnes of municipal waste to landfill in... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-Din l-Art Ħelwa blasts Coleiro Preca’s charity event
-
-Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-PA officials call for refusal of minister’s driver’s 99% ODZ home
-
-Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
 Tags
 
-#accounts
+#bills
 
-#Birgu
+#experiment
 
-#NAO
+#Jo Etienne Abela
+
+#taxpayers
 
 Other News
+
+News
+
+Developers eyeing Baħrija hamlet next
+
+Developers have set their sights on Baħrija, where plans for 26 apartments... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+PM’s hotel project manager exempt from signing in at government job
+
+Ray Pellicano, a government executive coordinating Prime Minister Robert Abela’s private hotel... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+Birgu’s accounts in a mess for 12 years running
+
+For at least 12 years running, auditors have been unable to give... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
 
 News
 
@@ -1262,42 +1250,6 @@ The Shift Team
 -
 
 02. December. 2026
-
-News
-
-Street sweeping in Żebbuġ found ‘dirty’ by Auditor General
-
-The Żebbuġ local council paid tens of thousands of euros to a... View more
-
-Ivan Camilleri
-
--
-
-01. December. 2026
-
-News
-
-Competition watchdog begins scrutiny of Ta’ Bandallu’s Welbee’s takeover
-
-Malta’s competition watchdog, the MCCAA, has begun scrutinising the proposed takeover of... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-More trouble for Vaswani as linked company hit with €177,000 payment order
-
-Alison Investments Limited, which lists businessman Andrew Vaswani as a company secretary,... View more
-
-The Shift Team
-
--
-
-01. December. 2026
 
 Create positive change with your business
 
@@ -1353,11 +1305,11 @@ wpDiscuz
 
 Insert
 
-### Abela keeps loophole to hide spouse’s assets
+### Developers eyeing Baħrija hamlet next
 
-- Link: https://theshiftnews.com/2026/12/03/abela-keeps-loophole-to-hide-spouses-assets/
-- Published: Thu, 03 Dec 2026 15:56:16 +0000
-- Status: full text (HTTP 200, ~7367 chars)
+- Link: https://theshiftnews.com/2026/12/04/developers-eyeing-bahrija-hamlet-next/
+- Published: Fri, 04 Dec 2026 10:01:35 +0000
+- Status: full text (HTTP 200, ~6447 chars)
 
 Skip to content
 
@@ -1403,11 +1355,9 @@ Donate
 
 Home / News / Article
 
-Abela keeps loophole to hide spouse’s assets
+Developers eyeing Baħrija hamlet next
 
 News
-
-Image: Robert Abela refuses to reveal his wife's assets
 
 Share
 
@@ -1417,31 +1367,29 @@ Linkedin
 
 Twitter
 
-Ivan Camilleri
+The Shift Team
 
 -
 
-03. December. 2026
+04. December. 2026
 
-Robert Abela’s government is pushing ahead with an ethics reform that could leave spouses’ assets off the public register, more than two years after The Shift raised questions about why the prime minister’s own declarations omitted financial information about his wife, Lydia.
+Developers have set their sights on Baħrija, where plans for 26 apartments on a site containing archaeological remains have prompted residents to file a collective objection.
 
-The government announced on Wednesday that ministers and MPs would file a single, more detailed declaration covering income, outstanding loans, cryptocurrency and intangible assets. At the launch, Abela defended excluding spouses and partners by saying they already face extra scrutiny from banks and other authorities as politically exposed persons. That scrutiny does not put their holdings on the public record.
+Momentum has backed the residents and called on the Planning Authority to refuse the application (PA/07376/26) in its current form. The proposed block, on Triq il-Palazz and Triq Dun Nerik Bonnici, would rise above neighbouring buildings, the party said.
 
-According to the proposals, MPs would still have to disclose assets held by a spouse if they benefit financially from them.
+The plans provide for six garages.
 
-However, the government’s announcement does not define financial benefit, and Bill 16 contains no new asset declaration rules. It remains unclear whether the requirement would catch indirect benefits, such as rental income used to pay a couple’s household bills or the costs of refurbishing an old farmhouse into a hotel.
+Momentum says that falls short of what 26 apartments would need and that a payment instead of parking would do nothing to free up space on streets where residents already struggle to park.
 
-When Prime Minister Robert Abela’s last declarations raised questions, he shut down the process in place for 30 years.
+Momentum political adviser Karl Anthony Borg pointed to a March 2023 Court of Appeal ruling concerning a proposed five-storey block on a street of two-storey homes in Santa Luċija. He said the ruling made clear that the Planning Authority must consider neighbouring building heights and the established streetscape even when a proposal falls within the local plan’s height limit.
 
-The issue goes back to February 2024, when The Shift reported that Abela’s ministerial declarations omitted details of his wife’s assets.
+“Residents should not have to go all the way to the courts to protect the character of their village,” Borg said.
 
-The Standards Commissioner’s office confirmed that the ministerial form required Cabinet members, including the prime minister, to declare a spouse’s property, shareholdings, bank deposits and other financial interests covered by the community of acquests. Abela told The Shift his declaration was “complete and correct” .
+The application also raises questions about how the archaeological remains would be protected during construction. According to Momentum, the Superintendence of Cultural Heritage has confirmed that several archaeological features have already been found and that part of the site has yet to be investigated.
 
-Registry searches by The Shift found no separation-of-assets agreement between Robert and Lydia Abela. The Shift also questioned how the couple financed additional land purchases in Xewkija and why those purchases were not separately identified in his declarations. Abela said the adjoining plots formed part of the Xewkija property he had already declared.
+The heritage watchdog has indicated it has no objection in principle and has asked for a method statement explaining how foundations and piling would be carried out near the remains. Momentum says the applicant has yet to submit it.
 
-By January 2026, Standards Commissioner Joseph Azzopardi had disclosed that Cabinet had already switched to the less detailed MPs’ form for the 2024 reporting year. When the government put forward a draft reform in March, the Opposition called for spouse disclosures to be retained. Azzopardi warned that dropping them was a serious concern unless his office could obtain information from relatives to verify what MPs declared.
-
-The motion lapsed when Parliament was dissolved in April.
+The party questioned why the watchdog had taken that position while part of the site remained unexplored and it was still waiting for details of the works.
 
 -->
 
@@ -1499,6 +1447,42 @@ Most Voted
 
 News
 
+PM’s hotel project manager exempt from signing in at government job
+
+Ray Pellicano, a government executive coordinating Prime Minister Robert Abela’s private hotel... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+Birgu’s accounts in a mess for 12 years running
+
+For at least 12 years running, auditors have been unable to give... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+Abela keeps loophole to hide spouse’s assets
+
+Robert Abela’s government is pushing ahead with an ethics reform that could... View more
+
+Ivan Camilleri
+
+-
+
+03. December. 2026
+
+News
+
 Dalli’s new failure: Rubbish hits record high – NSO
 
 Malta sent nearly 15,000 more tonnes of municipal waste to landfill in... View more
@@ -1509,11 +1493,33 @@ The Shift Team
 
 03. December. 2026
 
+Tags
+
+#Bahrija
+
+#development
+
+#Momentum
+
+Other News
+
 News
 
-Din l-Art Ħelwa blasts Coleiro Preca’s charity event
+PM’s hotel project manager exempt from signing in at government job
 
-Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired... View more
+Ray Pellicano, a government executive coordinating Prime Minister Robert Abela’s private hotel... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+Birgu’s accounts in a mess for 12 years running
+
+For at least 12 years running, auditors have been unable to give... View more
 
 The Shift Team
 
@@ -1523,37 +1529,15 @@ The Shift Team
 
 News
 
-PA officials call for refusal of minister’s driver’s 99% ODZ home
+Abela keeps loophole to hide spouse’s assets
 
-Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-€8 million emergency care gamble fails as private hospitals profit
-
-Former health minister Jo Etienne Abela’s €8 million experiment in outsourcing emergency... View more
+Robert Abela’s government is pushing ahead with an ethics reform that could... View more
 
 Ivan Camilleri
 
 -
 
-02. December. 2026
-
-Tags
-
-#code of ethics
-
-#declarations
-
-#spouses
-
-Other News
+03. December. 2026
 
 News
 
@@ -1658,42 +1642,6 @@ Street sweeping in Żebbuġ found ‘dirty’ by Auditor General
 The Żebbuġ local council paid tens of thousands of euros to a... View more
 
 Ivan Camilleri
-
--
-
-01. December. 2026
-
-News
-
-Competition watchdog begins scrutiny of Ta’ Bandallu’s Welbee’s takeover
-
-Malta’s competition watchdog, the MCCAA, has begun scrutinising the proposed takeover of... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-More trouble for Vaswani as linked company hit with €177,000 payment order
-
-Alison Investments Limited, which lists businessman Andrew Vaswani as a company secretary,... View more
-
-The Shift Team
-
--
-
-01. December. 2026
-
-News
-
-Mellieħa mayor challenges Abela to walk his talk and reclaim public land
-
-Mellieħa mayor Gabriel Micallef has challenged Prime Minister Robert Abela to honour... View more
-
-The Shift Team
 
 -
 
@@ -1755,11 +1703,11 @@ Insert
 
 ## Lovin Malta
 
-### Watch: Heartwarming Moment Elias Hugs Red Cross Rescuer Who Found Him
+### Roberta Metsola Set To Run Again For European Parliament President
 
-- Link: https://lovinmalta.com/news/local/watch-heartwarming-moment-elias-hugs-red-cross-rescuer-who-found-him/
-- Published: Thu, 03 Dec 2026 17:10:14 +0000
-- Status: full text (HTTP 200, ~4355 chars)
+- Link: https://lovinmalta.com/news/local/roberta-metsola-set-to-run-again-for-european-parliament-president/
+- Published: Fri, 04 Dec 2026 13:20:29 +0000
+- Status: full text (HTTP 200, ~5283 chars)
 
 د . إ AED SR ر . س
 
@@ -1873,11 +1821,11 @@ or try...
 
 Inspire Me
 
-Watch: Heartwarming Moment Elias Hugs Red Cross Rescuer Who Found Him
+Roberta Metsola Set To Run Again For European Parliament President
 
 By Gabriel Falzon
 
-December 3, 2026 at 6:10 pm
+December 4, 2026 at 2:20 pm
 
 Share:
 
@@ -1893,23 +1841,23 @@ Share this restaurant by email
 
 -->
 
-A heartwarming video shows Elias embracing the Red Cross member who found him in Żejtun following an intensive search.
+Roberta Metsola is set to seek another term as President of the European Parliament, with sources close to the President confirming her intention to run again.
 
-Elias’ family welcomed members of the Red Cross, giving him the opportunity to reunite with the man who helped bring the search to a happy conclusion.
+“She will run again. Over the last weeks, she has spoken to a number of MEPs and is extremely encouraged and humbled by the cross-party support her possible candidature has generated. It is a responsibility and duty that weighs heavily on her as an elected representative of the people of Malta & Gozo and a step that she takes with immense pride,” sources told Lovin Malta.
 
-The touching footage captures Elias wrapping his arms around his rescuer in a beautiful moment following what must have been an incredibly worrying ordeal for his family.
+Her European People’s Party (EPP) Group is expected to formally nominate her during a meeting next Wednesday, with the Maltese politician not expected to face a challenger from within her own political group.
 
-The reunion serves as a reminder of the invaluable work carried out by search and rescue volunteers across Malta.
+Metsola’s potential candidature appears to have garnered support beyond her own political group, with sources describing her as a reformer and bridge-building figure capable of bringing together different political groups despite their differences.
 
-Well done to everyone involved in bringing Elias home safely!
+Throughout her presidency, Metsola has sought to break through the so-called Brussels bubble, regularly visiting EU member states and engaging directly with young people and civil society.
 
-Video credits pvcsaudimalta1 on tiktok
+Her tenure has also focused on increasing the prominence of the European Parliament presidency and bringing the institution closer to European citizens.
 
-View this post on Instagram
+The EPP Group is expected to take the next formal step towards her candidature on Wednesday 9th December.
 
-A post shared by Lovin Malta (@lovinmalta)
+Should she secure another term, Metsola would continue to occupy one of the European Union’s most prominent political positions and being the first time for a european to do a third mandate.
 
-READ NEXT: Government To Intensify Fireworks Safety Reform Following Siġġiewi Explosion
+READ NEXT: Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
 
 Gabriel Falzon
 
@@ -1947,21 +1895,21 @@ Share this restaurant by email
 
 Latest
 
-Government To Intensify Fireworks Safety Reform Following Siġġiewi Explosion
+Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
 
-Santa, Ice Skating And A Floating Book Fair: Valletta Waterfront Is Going All Out This Christmas
+Your Tuesday Supermarket And Grocery Shopping Could Win You €10 Cashback
 
-Warm Scones And Truffle Arancini Await At Hard Rock Hotel Malta’s Afternoon Tea
+33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
 
-Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+Malta’s SPERO Team Travels To Sicily To Strengthen Support For People With Visual Impairments
 
-Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+Gozitan Chef Pasquale Sammut Takes Third Place At European Young Chef Awards
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Instagram
+URL
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1993,13 +1941,13 @@ You may also love
 
 View All
 
-Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
 
-Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
 
-Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
+Gozitan Chef Pasquale Sammut Takes Third Place At European Young Chef Awards
 
-Service Dogs Pay Special Visit To Malta’s Parliament
+‘Dwejra Is Under Threat Once Again’: Wirt Għawdex Objects To Proposed Restaurant In Gozo
 
 __NO_LOCALE_go_to_homepage__
 
@@ -2041,11 +1989,11 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### Government To Intensify Fireworks Safety Reform Following Siġġiewi Explosion
+### Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
 
-- Link: https://lovinmalta.com/news/government-to-intensify-fireworks-safety-reform-following-siggiewi-explosion/
-- Published: Thu, 03 Dec 2026 17:07:48 +0000
-- Status: full text (HTTP 200, ~5743 chars)
+- Link: https://lovinmalta.com/news/local/watch-siggiewi-fireworks-factory-catches-fire-again-two-days-after-massive-explosion/
+- Published: Fri, 04 Dec 2026 13:15:24 +0000
+- Status: full text (HTTP 200, ~4647 chars)
 
 د . إ AED SR ر . س
 
@@ -2159,11 +2107,11 @@ or try...
 
 Inspire Me
 
-Government To Intensify Fireworks Safety Reform Following Siġġiewi Explosion
+Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
 
-By Charlene Galea
+By Dylan Attard
 
-December 3, 2026 at 6:07 pm
+December 4, 2026 at 2:15 pm
 
 Share:
 
@@ -2179,37 +2127,33 @@ Share this restaurant by email
 
 -->
 
-Home Affairs and Security Minister Glenn Bedingfield has pledged to intensify work on a reform aimed at strengthening safety standards across Malta’s fireworks sector following the explosion at the San Nikola fireworks factory in Siġġiewi.
+Black smoke has been spotted rising from the San Nikola fireworks factory in Siġġiewi again this afternoon, two days after a powerful explosion left three men injured.
 
-The minister convened the committee responsible for the reform after visiting the site of the explosion, just days after announcing that new legislation regulating the pyrotechnics sector would come into force in 2027.
+View this post on Instagram
 
-Bedingfield expressed solidarity with everyone affected by the incident and thanked law enforcement officers and Civil Protection Department personnel for their work.
+A post shared by Lovin Malta (@lovinmalta)
 
-The minister reiterated the government’s commitment to accelerating the reform, which was announced last Saturday during the National Maltese Pyrotechnics Conference, to ensure legislation reflects present-day realities and establishes higher safety standards.
+Footage from the site shows a thick plume of smoke rising above the countryside surrounding the factory as another fire breaks out at the site.
 
-“We had already started working on this reform because there are decisions that need to be taken. They will not be easy decisions, but we will agree that they are the decisions that need to be taken,” Bedingfield said.
+The latest scenes come after Wednesday evening’s explosion , which left 40-year-old Ian Muscat with extensive burns. He remains in intensive care at Mater Dei Hospital, where his condition was most recently reported as stable but critical.
 
-Among the reform’s main priorities are strengthening preventative measures, improving safety standards in the manufacturing, storage and setting off of fireworks, and increasing oversight to ensure regulations are being followed.
+Two other men were also hospitalised following the blast, traeated mainly for shock.
 
-The committee, chaired by former minister Stefan Zrinzo Azzopardi, includes experts in the sector, representatives from the Malta Police Force, the Armed Forces of Malta and the Civil Protection Department, as well as a representative of the Opposition leader.
+Home Affairs Minister Glenn Bedingfield said on Thursday that fires were still burning at the site and temperatures remained high, making parts of the factory too dangerous for emergency responders to enter.
 
-Representatives from the Malta Pyrotechnics Association and the Malta Band Clubs Association also form part of the committee.
+It is not yet clear what caused the latest fire or whether it has affected the ongoing emergency operations.
 
-The committee will continue consulting stakeholders within the sector while examining the recommendations made in the inquiry led by Magistrate Joe Mifsud.
+READ NEXT: 33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
 
-Bedingfield stressed that the government’s objective is to safeguard Malta’s fireworks tradition, which forms an integral part of the country’s cultural identity, while ensuring the highest possible safety standards for both those working in the sector and the general public.
+Dylan Attard
 
-READ NEXT: Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
-
-Charlene Galea
-
-Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
+Dylan Attard is a Social Media Executive at Lovin Malta and a proud Gozitan with a passion for digital media, content creation, and social trends. Outside of work, you’ll usually find him at the gym, watching series or doomscrolling.
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Instagram
+Phone
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2237,21 +2181,21 @@ Share this restaurant by email
 
 Latest
 
-Santa, Ice Skating And A Floating Book Fair: Valletta Waterfront Is Going All Out This Christmas
+Your Tuesday Supermarket And Grocery Shopping Could Win You €10 Cashback
 
-Warm Scones And Truffle Arancini Await At Hard Rock Hotel Malta’s Afternoon Tea
+33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
 
-Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+Malta’s SPERO Team Travels To Sicily To Strengthen Support For People With Visual Impairments
 
-Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+Gozitan Chef Pasquale Sammut Takes Third Place At European Young Chef Awards
 
-Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
+‘Dwejra Is Under Threat Once Again’: Wirt Għawdex Objects To Proposed Restaurant In Gozo
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-LinkedIn
+Email
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2283,13 +2227,13 @@ You may also love
 
 View All
 
-Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
 
-Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+Gozitan Chef Pasquale Sammut Takes Third Place At European Young Chef Awards
 
-Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
+‘Dwejra Is Under Threat Once Again’: Wirt Għawdex Objects To Proposed Restaurant In Gozo
 
-Service Dogs Pay Special Visit To Malta’s Parliament
+Viral Internet Stars Beavo And Modeen Set To Face Off In Malta Boxing Match Tonight
 
 __NO_LOCALE_go_to_homepage__
 
@@ -2333,45 +2277,57 @@ Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
-### Feast of the Immaculate Conception in Victoria
+### OSCE in limbo as summit ends with no agreement on path forward
 
-- Link: https://timesofmalta.com/article/feast-immaculate-conception-victoria.1138075
-- Published: 2026-12-04T07:30:00+01:00
-- Status: full text (HTTP 200, ~3214 chars)
+- Link: https://timesofmalta.com/article/osce-limbo-summit-ends-no-agreement-path-forward.1138136
+- Published: 2026-12-04T14:37:00+01:00
+- Status: full text (HTTP 200, ~3576 chars)
 
 Skip to content
 
-Feast of the Immaculate Conception in Victoria
+OSCE in limbo as summit ends with no agreement on path forward
 
-Translation of the relic to occur on December 7, followed by celebrations
+Switzerland warns organisation's future is at stake if no decision on leadership is taken by New Year's Eve
 
-Community
+World
 
-Gozo
-
-Religion
-
-Victoria
+Switzerland
 
 4 December 2026
 
 |
 
-Times Of Malta
+AFP
 
 | Comments:
 
 2 min read
 
-The processional statue of the Immaculate Conception venerated at St Francis of Assisi church in Victoria. Photo: Charles Spiteri
+Secretary General of OSCE Feridun Sinirlioglu attends a press conference during the 33rd Organization for Security and Co-operation in Europe (OSCE) Ministerial Council in Lugano, Switzerland. Photo: AFP
 
-The feast of the Immaculate Conception will be celebrated at St Francis of Assisi church in Victoria on Tuesday, December 8. Mgr Paul Carmel Vella will lead a concelebrated mass at 9.30am, while Mgr Joseph Sultana will deliver the panegyric. The Laudate Pueri choir, under the direction of Mro Can. George Frendo, will take part.
+The world's largest regional security organisation ended its annual summit in deep crisis on Friday, with polarisation over the Ukraine war blocking even minimal agreement and no decision on its path forward.
 
-Adoration of the Blessed Sacrament, led by members of the Legion of Mary, will begin at 3pm, followed by mass celebrated by Gozo seminary rector Joseph Bajada at 4pm. Can. Joe Cardona will preside over the solemn singing of Second Vespers, with the participation of the Laudate Pueri choir, at 5pm.
+Switzerland -- which holds the annually rotating chairmanship of the 57-member Organization for Security and Co-operation in Europe -- acknowledged that the ministerial meeting had failed to reach agreement on which country would take the helm from January, leaving the OSCE in unprecedented limbo.
 
-The procession with the statue of the Immaculate Conception, led by Can. Cardona and accompanied by the Franciscan Friars, will start at 6pm. The La Stella Civic Band will take part. The Mnarja Band of Nadur will perform a march from the major seminary to St Francis Square at 6.30pm, followed by a musical programme.
+"We yet have to find consensus on future chairs for the organisation," Alexandre Fasel, state secretary at the Swiss foreign ministry, said when he closed the two-day meeting in the southern Swiss city of Lugano.
 
-The translation of the relic will take place on Monday, December 7 at 5.15pm. It will be led by provincial vicar Fr Paul Darmanin, OFM Conv. The Laudate Pueri choir will take part. Bishop Anton Teuma will celebrate sung mass, with the participation of the Chorus Urbanus, directed by Mro John Galea, at 6.30pm. The La Stella Civic Band and the Santa Margerita Band will accompany the street statue of the Immaculate Conception, sculpted by Pawlu Aquilina in 2002, at 8.30pm. The march will start from the Franciscan Centre. The statue will then be placed on a pedestal at St Francis Square. The pedestal is by Michael Camilleri Cauchi (2003). The hymn to Mary Immaculate, with lyrics by Fr Mikiel Bezzina OFM Conv and music by Mro Joseph Vella, will be played.
+The OSCE -- a rare international forum of which Russia is a member along with Ukraine and its Western allies -- has been grappling with rising tension and questions over its continued relevance ever since Moscow launched its full-scale invasion of Ukraine in February 2022.
+
+With polarisation reaching boiling point, it had been clear from the start that it would be difficult for the organisation to agree on much at this year's summit.
+
+But Switzerland had voiced hope that at least the leadership question for 2027 would be resolved.
+
+Switzerland had proposed to line up the next three presidencies to "bring the organisation much-needed institutional stability and predictability in leadership" but no agreement had been reached, Fasel said.
+
+If no solution is found by December 31, the OSCE will find itself in uncharted territory.
+
+This "would have disastrous consequences for our organisation", Fasel insisted.
+
+"Without a chair, there will be no permanent council, no committee meetings, no decisions, no special representatives, no dialogue," he said.
+
+"Is that what we want?" he asked, urging member states to take "quick action".
+
+"We need a decision on the OSCE's future chairs before New Year's Eve. Our organisation is at stake."
 
 Sign up to our free newsletters
 
@@ -2381,7 +2337,7 @@ Subscribe
 
 PREVIOUS
 
-Today's front pages - December 4, 2026
+Italian ship to replace Gozo Channel's Nikolaos
 
 Checking your account…
 
@@ -2465,53 +2421,63 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Today's front pages - December 4, 2026
+### Italian ship to replace Gozo Channel's Nikolaos
 
-- Link: https://timesofmalta.com/article/today-front-pages-december-4-2026.1138087
-- Published: 2026-12-04T07:25:00+01:00
-- Status: full text (HTTP 200, ~2370 chars)
+- Link: https://timesofmalta.com/article/italian-caronte-touris-ship-tender-nikolaus-gozo-channel.1138133
+- Published: 2026-12-04T14:32:00+01:00
+- Status: full text (HTTP 200, ~3434 chars)
 
 Skip to content
 
-Today's front pages - December 4, 2026
+Italian ship to replace Gozo Channel's Nikolaos
 
-The top stories in Malta's newspapers on Friday
+The 35-year-old ship is set to begin operating in early summer
 
 National
 
-Fire
+Gozo
 
-Siġġiewi
+Gozo Channel
 
-Court
+Maritime
 
-Murder
+Tourism
 
 4 December 2026
 
 |
 
-Times Of Malta
+Daniel Ellul
 
 | Comments:
 
-1 min read
+2 min read
 
-File photo: Times of Malta
+The ship currently ferries passengers and cars across the Strait of Messina between Sicily and mainland Italy.
 
-These are the leading stories making front-page headlines in Malta this Friday.
+An Italian company's ship has been selected to replace the Nikolaos as part of Gozo Channel’s fleet.
 
-Times of Malta reports that a chemical reaction was the likely cause of a massive explosion at a fireworks factory in Siġġiewi.
+Caronte e Tourist S.p.A. will lease a ship to Gozo Channel for two years, starting from next summer, after it was awarded a lease contract on the back of €7.7 million tender bid.
 
-It separately covers a court case where a driver admitted to murdering a businessman in a road-rage shooting.
+Built in Norway in 1991, the ship currently ferries passengers and cars across the Strait of Messina between Sicily and mainland Italy. It can carry some 590 passengers and 165 vehicles. It also comes equipped with a lift and is accessible to wheelchair users.
 
-The Malta Independent leads with the admission of guilt by Mohamed Hamdan for the fatal road-rage shooting in Bidnija.
+Caronte e Tourist S.p.A. operates several ferries, mostly to and from Sicily, including to nearby islands such as Pantelleria and Lampedusa, as well as to mainland Italy. It is jointly owned and controlled by the Franza and Matacena families.
 
-The newspaper also reports on the rescue of a dog named Brownie from the Siġġiewi factory rubble.
+It was one of two companies to have submitted a bid to lease a ship to Gozo Channel, alongside Ragusa Xpress Ltd, which submitted a bid for €10.9 million.
 
-L-Orizzont focuses on the ongoing efforts to secure the site of the fireworks factory blast and quotes Minister Glenn Bedingfield on the need for legislative reform regarding such facilities.
+Currently, three of the four ferries operating between Ċirkewwa and Mġarr are government-owned, while the fourth, the Greek-owned MV Nikolaos , has been on lease since 2019.
 
-In-Nazzjon highlights the shock and sadness following the Siġġiewi explosion and covers the Nationalist Party’s General Council discussions concerning a new party statute.
+The ageing Nikolaos regularly attracts complaints from users. It is also fuel inefficient, costing taxpayers around €10,000 a day to operate.
+
+The leased ferry that Caronte e Tourist will provide should begin operations in early summer when Gozo Channel's existing contract with the Greek ship expires.
+
+Like the Nikolaos , the ship will have its own crew.
+
+The €7.6 million contract covers the staffing of the vessel, insurance and maintenance but does not cover fuel costs, which the Gozo Channel company will pay for.
+
+The contract is for two years. Caronte e Tourist S.p.A.’s ship should serve as Gozo Channel’s fourth ship until two new purpose-built ferries begin operating in 2029.
+
+Under public procurement laws, Ragusa Xpress Ltd have 10 days to appeal the decision.
 
 Sign up to our free newsletters
 
@@ -2521,11 +2487,11 @@ Subscribe
 
 PREVIOUS
 
-From tiles to pastizzi: These young people are keeping Malta's traditions alive
+Have you seen this man?
 
 NEXT
 
-Feast of the Immaculate Conception in Victoria
+OSCE in limbo as summit ends with no agreement on path forward
 
 Checking your account…
 
@@ -2617,22 +2583,22 @@ Copyright © 2026 Times of Malta. All rights reserved.
 - Published: Thu, 03 Dec 2026 16:38:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Police Commissioner acknowledges difficulty of investigating online crimes - MaltaToday
+### Pyrotechnic Association urges public not to speculate over Siġġiewi explosion - MaltaToday
 
-- Link: https://www.maltatoday.com.mt/news/xtra/146143/police_commissioner_acknowledges_difficulty_of_investigating_online_crimes
-- Published: Thu, 03 Dec 2026 22:59:00 GMT
+- Link: https://www.maltatoday.com.mt/news/national/146140/pyrotechnic_association_urges_public_not_to_speculate_over_siiewi_explosion
+- Published: Thu, 03 Dec 2026 15:53:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ## Independent
 
-### Civil society groups welcome media reforms but warn of gaps in journalist protection - The Malta Independent Online
+### Ugly is forever - The Malta Independent Online
 
-- Link: https://www.independent.com.mt/articles/2026-12-03/local-news/Civil-society-groups-welcome-media-reforms-but-warn-of-gaps-in-journalist-protection-6736295212
-- Published: Thu, 03 Dec 2026 12:31:00 GMT
+- Link: https://www.independent.com.mt/articles/2026-12-04/blogs-opinions/Ugly-is-forever-6736295228
+- Published: Fri, 04 Dec 2026 07:23:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### BCA and KTP reach agreement on amended construction regulations - The Malta Independent Online
+### Borg calls for dedicated maritime authority and national strategy - The Malta Independent Online
 
-- Link: https://www.independent.com.mt/articles/2026-12-03/local/BCA-and-KTP-reach-agreement-on-amended-construction-regulations-6736295215
-- Published: Thu, 03 Dec 2026 13:38:00 GMT
+- Link: https://www.independent.com.mt/articles/2026-12-04/local-news/Borg-calls-for-dedicated-maritime-authority-and-national-strategy-6736295236
+- Published: Fri, 04 Dec 2026 11:50:00 GMT
 - Status: title-only (article fetch HTTP 403)

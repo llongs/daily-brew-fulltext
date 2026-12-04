@@ -1,20 +1,19 @@
-# Malta full-text digest — 2026-12-03
+# Malta full-text digest — 2026-12-04
 
-Run: 2026-12-03 15:40 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-04 06:18 UTC (GitHub-hosted ubuntu-latest runner)
 
-Full text: Newsbook, TVM, Lovin Malta, Times of Malta
+Full text: Newsbook, TVM, The Shift, Lovin Malta, Times of Malta
 Title-only: MaltaToday, Independent
-Failed this run: The Shift
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
 
 ## Newsbook
 
-### Media reform bill falls short despite progress, journalists and NGOs warn
+### Planning Authority renews permit for 85 homes in Kalkara Valley
 
-- Link: https://newsbook.com.mt/en/media-reform-bill-falls-short-despite-progress-journalists-and-ngos-warn/
-- Published: Thu, 03 Dec 2026 13:45:20 +0000
-- Status: full text (HTTP 200, ~7975 chars)
+- Link: https://newsbook.com.mt/en/planning-authority-renews-permit-for-85-homes-in-kalkara-valley/
+- Published: Thu, 03 Dec 2026 16:24:00 +0000
+- Status: full text (HTTP 200, ~5495 chars)
 
 EN
 
@@ -113,128 +112,106 @@ Aqleb għall-Malti 🇲🇹
 News
 
 Local
+
+Planning
+
+Planning Authority renews permit for 85 homes in Kalkara Valley
+
+Add as a preferred
+
+source on Google
+
+By
+
+Jurgen Balzan -
+
+December 3, 2026 5:24 PM
+
+Photomontage submitted as part of planning application PA/4615/22.
+
+The image carries the disclaimer that it "is not representative of scale and distance from the actual viewpoint and shows the proposed development in its context only."
+
+The Planning Authority has approved the renewal of a permit for Portokal Limited to build 85 residences and 130 parking spaces on approximately 6,500 square metres of undeveloped land in Kalkara Valley, reviving a scheme originally permitted in 2012. The board voted 9-2 in favour.
+
+The site, between Triq il-Kapuccini, Triq il-Progress and Triq il-Ġenista, lies within an Urban Conservation Area, an Area of High Landscape Value and a Site of Scientific Importance.
+
+Objectors, including Moviment Graffitti, Kalkara Local Council and residents’ architect William Lewis, argued the project should be assessed under post-2012 frameworks such as the Strategic Plan for the Environment and Development (SPED) and DC15 design guidelines, citing a July 2023 Planning Board directive that the application be treated as a full development application rather than a renewal.
+
+Board chairman Johann Buttigieg said legal advice supported treating it as a permit renewal. Developer representative Ian Stafrace, a former PA chief executive, noted that SPED was introduced in 2015, three years after the original permit was granted in December 2012. The authority maintained there had been no change in applicable policies during the process warranting reassessment.
+
+Kalkara council’s representative voted against, describing the valley as an important green lung. NGO representative Romano Cassar also voted against, questioning the development’s compatibility with the site’s conservation status and why members were voting if the renewal was effectively automatic.
+
+Lewis raised concerns about excavation on steeply sloping land containing caves and wells, protected tree loss, flooding, drainage and traffic impacts on narrow residential streets.
+
+The original permit was granted in December 2012 and renewed in April 2018. A further renewal application was submitted in 2022. Works had begun under the 2018 permit after a legal notice extended its validity until December 2026. The approval carries conditions covering construction management, landscaping, public stairways and road formation.
+
+Opposition to development in the valley stretches back more than two decades. In 2003, the Save Kalkara Valley Front, led by Mark Montebello, staged protests against plans to retain the valley within development zones.
+
+Stay updated. Download the free app.
+
+TAGS
+
+planning
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article Momentum calls for spouses’ assets in MPs’ declarations
+
+Jurgen Balzan
+
+RELATED ARTICLES MORE FROM AUTHOR
+
+Local
+
+Planning Commission refuses Paola UCA apartment block
+
+Local
+
+Momentum says Nigret development exposes failure of planning reforms
+
+Local
+
+Thirty-eight sheep and goat farm applications pending as 88 permits issued since 2021
+
+Local
+
+PA caps height at Qrendi site but stops short of refusing development
+
+Local
+
+New system introduced to verify qualified Geologists in construction
+
+Local
+
+PA approves development of Mosta fields despite 400 objections
+
+MORE ARTICLES
+
+Watch: Chemical reaction likely caused Siġġiewi fireworks factory explosion
+
+Christine Muscat December 3, 2026
+
+Civil Protection personnel and other officials are still unable to approach the Siġġiewi fireworks factory due to the serious risks that remain in the area.
 
 Media reform bill falls short despite progress, journalists and NGOs warn
 
-Add as a preferred
-
-source on Google
-
-By
-
-Jurgen Balzan -
-
-December 3, 2026 2:45 PM
-
-Ritratt: Miguela Xuereb
+Jurgen Balzan December 3, 2026
 
 The new proposed law on the protection of freedom of expression, journalism and the rule of law has been welcomed by journalists and civil society, who however warned that several of its provisions fall short of what is needed to protect journalists effectively.
 
-In a joint statement issued on Thursday, the Daphne Caruana Galizia Foundation, Repubblika and PEN Malta said the bill, tabled in parliament on Wednesday, includes measures they have called for over the years and called for an independent international review before it is adopted.
+At least three ex-PN MPs offered ambassadorial posts
 
-Likewise, the Institute of Maltese Journalists (IĠM) separately welcomed the tabling of the package, saying several of its proposals had been taken on board.
+Newsbook Malta December 2, 2026
 
-The three organisations said the progress represented “nine years of determined work and campaigning” following the assassination of Daphne Caruana Galizia in October 2017. They highlighted the extension of anti-SLAPP protections to purely domestic cases, the legal recognition of independent self-regulation of the journalism sector, the constitutional recognition of journalism’s importance in a democratic society, and the treatment of certain crimes against journalists as aggravated offences.
-
-The public inquiry into Caruana Galizia’s murder, concluded in July 2021, made 26 recommendations. The Daphne Caruana Galizia Foundation has found that only two of those 26 have been fully implemented. The inquiry found that the Maltese state bore direct responsibility for her murder, having failed to protect her from a clear and present threat, and that the highest levels of government had created a culture of impunity.
-
-PN says government acted only after Opposition forced its hand on reforms
-
-The bill’s media provisions would enshrine media freedom and pluralism in the Constitution, protect journalistic sources including private communications, prohibit precautionary warrants in libel claims, postpone court registry fees until proceedings conclude, and allow courts to impose a €10,000 penalty on abusive lawsuits. The government has said the reforms are “very one-sided in favour of journalists and that’s how it should be”.
-
-The organisations also welcomed the proposed protection of heirs of deceased authors or editors from damages awards. But they noted that the draft bill still allows proceedings to be brought or continued against heirs and for the court to decide on costs, saying this “falls short of ending the inheritance of libel suits”.
-
-The joint statement raised “serious reservations” about the Committee for the Oversight of the Management of, and Response to, Threats to Life. Although the bill describes the committee as independent, its members are exclusively representatives of the executive and security institutions, the Malta Security Service, the police commissioner, the army commander and the Home Affairs Ministry’s permanent secretary. Its proceedings will be confidential, and it will report to the minister responsible for security without external scrutiny.
-
-The organisations also said the committee is restricted to threats that are “imminent and deadly”, limiting preventive action until threats have escalated to the extreme. They called for a multi-level model of protection similar to that operating in the Netherlands.
-
-Government presents bill with four reforms, including stronger protections for journalists
-
-The joint statement further noted that the bill’s constitutional recognition of journalism is not supported by reforms to Access to Information procedures, and that the bill does not address several other public inquiry recommendations, including reform of the Broadcasting Authority, the editorial independence of public broadcasting, the Freedom of Information Act, transparency in the allocation of state advertising, safeguards against surveillance of journalists, and genuinely independent whistleblower protection mechanisms.
-
-The IĠM said it welcomed the wider anti-SLAPP scope, stronger constitutional safeguards, and the removal of precautionary warrants in libel cases. But it expressed concern that the €10,000 penalty for frivolous libel suits “may not be high enough to discourage abusive litigation by companies or individuals with significant financial resources”. It also said it would seek clarification on mandatory media registration to ensure self-regulation remains voluntary and that registration is never a precondition for invoking source protection or anti-SLAPP remedies.
-
-The three NGOs and the IĠM called on the government to invite the OSCE Representative on Freedom of the Media to conduct an independent legal review of the bill before its final adoption. The organisations said such a review would help identify amendments needed to ensure the law meets international standards.
-
-The joint statement called for a clear implementation programme with defined deadlines for the remaining public inquiry recommendations, saying that “more than five years after the publication of its report” full implementation is still outstanding.
-
-Stay updated. Download the free app.
-
-TAGS
-
-Daphne Caruana Galizia
-
-Daphne Caruana Galizia Foundation
-
-IĠM
-
-Journalists
-
-Media Reform
-
-PEN Malta
-
-Press Freedom
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Municipal waste reaches record 362,006 tonnes in 2025
-
-Jurgen Balzan
-
-RELATED ARTICLES MORE FROM AUTHOR
-
-Local
-
-Government presents bill with four reforms, including stronger protections for journalists
-
-Local
-
-Repubblika demands public consultation before government tables rule-of-law reforms
-
-Local
-
-PN says Abela rushed reforms to pre-empt Opposition’s rule-of-law bill
-
-Local
-
-Abela promises justice and media reforms ‘in the coming days’
-
-Court
-
-Court says it is too early to rule on Fenech’s fair-trial claim over Theuma’s pardon
-
-Daphne's Murder
-
-Yorgen Fenech seeks Chief Justice’s removal from appeal against Daphne murder acquittal
-
-MORE ARTICLES
-
-My Dearest Mother by Michael Bonello Ghio on this week’s Kre-Attivi on RTK103
-
-Angele Galea December 1, 2026
-
-Kre-attivi is broadcast every Thursday at 2pm and Saturdays at 7:30pm on RTK103.
-
-Man in critical condition after being hit by van in Rabat
-
-Jurgen Balzan December 2, 2026
-
-A 61-year-old man is in critical condition after being hit by a van in Rabat on Wednesday morning.
-
-The voices of The Lion King to feature in Malta concert
-
-Newsbook Malta December 1, 2026
-
-The legendary voices associated with Disney's The Lion King, Lebo M and Refi, are coming to Malta as special guest performers in The Big 3 - Cinematic Legends, taking place on Saturday, 16 January 2027, at the Malta Fairs & Conventions Centre (MFCC), Ta’ Qali.
+At least three former Nationalist Party MPs have been offered ambassadorial posts by the government, Newsbook Malta is informed, with Ivan J. Bartolo set to become the country’s non-resident ambassador to Monaco.
 
 Your Story
 
@@ -266,23 +243,23 @@ Vacancies
 
 MORE STORIES
 
-Swatar residents allowed to collect personal belongings
+Planning Commission refuses Paola UCA apartment block
+
+December 3, 2026
+
+Man grievously injured after car overturns in Gozo
 
 December 2, 2026
 
-No injuries as truck overturns in Baħar iċ-Ċagħaq
-
-December 1, 2026
-
-At least three ex-PN MPs offered ambassadorial posts
+Watch: Abela reiterates familiar but opaque assurances on Nigret
 
 December 2, 2026
 
-### Municipal waste reaches record 362,006 tonnes in 2025
+### Momentum calls for spouses’ assets in MPs’ declarations
 
-- Link: https://newsbook.com.mt/en/municipal-waste-reaches-record-362006-tonnes-in-2025/
-- Published: Thu, 03 Dec 2026 13:23:47 +0000
-- Status: full text (HTTP 200, ~5478 chars)
+- Link: https://newsbook.com.mt/en/momentum-calls-for-spouses-assets-in-mps-declarations/
+- Published: Thu, 03 Dec 2026 16:03:29 +0000
+- Status: full text (HTTP 200, ~5150 chars)
 
 EN
 
@@ -382,7 +359,7 @@ News
 
 Local
 
-Municipal waste reaches record 362,006 tonnes in 2025
+Momentum calls for spouses’ assets in MPs’ declarations
 
 Add as a preferred
 
@@ -392,35 +369,33 @@ By
 
 Jurgen Balzan -
 
-December 3, 2026 2:23 PM
+December 3, 2026 5:03 PM
 
-Ritratt: Wasteserve
+Ritratt: Miguela Xuereb
 
-Municipal waste generation in Malta rose by 2.3% in 2025 to 362,006 tonnes, the highest total in the National Statistics Office (NSO) series, which begins in 2010.
+Momentum has welcomed the government’s proposed reform of the Code of Ethics and MPs’ asset declarations but insisted it must include the financial interests and assets of spouses and partners, warning that their exclusion would weaken transparency.
 
-The increase of 8,236 tonnes follows a 6.2% rise in 2024. Generation is 40.1% above the 258,344 tonnes recorded in 2010, and has passed the pre-pandemic peak of 351,353 tonnes in 2019.
+The reform, part of a wider governance package tabled in parliament on Wednesday, introduces a single declaration for all MPs, including ministers. It expands disclosure to cover three years of prior employment, property acquisition details, company shares, bank deposits, cryptocurrencies, loans, intangible assets and paid roles.
 
-Per resident, output edged up 0.2% to 623kg. Once the net tourist daily population is included, it fell 0.2% to 573kg. The resident figure was 698kg in 2019.
+However, the declaration does not apply to spouses. Prime inister Robert Abela has justified the exclusion by saying spouses are already scrutinised as politically exposed persons (PEPs) by banks and other institutions.
 
-The largest rises were in garden and park bio-waste (3,534 tonnes), other waste (3,133) and kitchen and canteen bio-waste (1,859). Paper and cardboard (down 2,106 tonnes), mixed municipal waste (1,864) and metals (798) fell. Mixed municipal waste still accounts for 40.4% of the total.
+Momentum argued that PEP checks do not provide public transparency. It noted that the Standards Commissioner has previously raised concerns about the exclusion of spouses’ assets, describing the removal of the obligation to declare property held by spouses under the community of acquests regime as a step backwards for public transparency.
 
-The recycling rate rose from 16.9% to 18.9%, more than double the 8.8% recorded in 2010. Material recycling grew 7.4% to 62,774 tonnes, and composting and digestion increased by 4,016 tonnes, mainly kitchen bio-waste.
+Momentum leader Arnold Cassola said: “A declaration of assets is only meaningful if it allows the public to understand not just what elected representatives own, but also their financial interests and potential conflicts of interest.”
 
-The EU target is 55% preparing for re-use and recycling of municipal waste by 2025. The European Commission’s 2023 early warning report named Malta among 10 member states at risk of missing both the municipal and packaging waste targets for 2025. The report noted that Malta’s recycling rate was 10.5% in 2020, with 82.5% of waste landfilled, over three times the EU average.
+The party also called on Abela to publish his complete ministerial declarations for 2023, 2024 and 2025 immediately. Ministerial declarations have not been published since 2023, and for 2024 ministers did not submit the traditional, more detailed declarations. The Standards Commissioner wrote to Abela in January 2026 describing the change as a “setback for transparency in public life”.
 
-Landfilling also rose. The landfilling rate increased from 72.1% to 74.6%, with 14,883 more tonnes (5.8%) landfilled, mainly because of higher rejects from the mechanical treatment of waste. Mixed municipal waste going to landfill fell by 39,114 tonnes. The landfilling rate was 87.4% in 2010.
-
-The EU Landfill Directive limits municipal waste landfilling to a maximum of 10% by 2035. The European Environment Agency lists Malta among 13 member states at risk of missing that target if efforts are not stepped up.
-
-Black-bag collections by local councils rose by 3,770 tonnes to 95,408 tonnes, while those from businesses and institutions fell by 5,634 tonnes to 50,688 tonnes. Source-segregated collection accounted for 36.6% of generation, up from 36.3%. Street cleaning rose by 3,461 tonnes.
-
-The Beverage Container Refund Scheme, launched on 14 November 2022, collected 10,965 tonnes. Treated municipal waste totalled 347,629 tonnes, up 7.8%.
+Momentum further called for the reform to be accompanied by a register of lobbying activities and meetings between ministers, MPs and interest groups. The OECD has recommended that Malta regulate lobbying and introduce a register of gifts received by MPs and ministers.
 
 Stay updated. Download the free app.
 
 TAGS
 
-Waste
+ADPD
+
+assets
+
+declaration of assets
 
 Share this story
 
@@ -432,9 +407,9 @@ WhatsApp
 
 Copy Link
 
-Previous article Accused in Bidnija road-rage shooting admits to murdering Jean Paul Busuttil
+Previous article Blood flows through all of us – the artistic performance on this week’s Kre-attivi on RTK103
 
-Next article Media reform bill falls short despite progress, journalists and NGOs warn
+Next article Planning Authority renews permit for 85 homes in Kalkara Valley
 
 Jurgen Balzan
 
@@ -442,47 +417,47 @@ RELATED ARTICLES MORE FROM AUTHOR
 
 Local
 
-PN blames centralised system for post-storm waste ‘chaos’
+Councils still waiting for promised tourism tax revenue as Caruana rules out direct payments
 
 Local
 
-Greens propose reduction in bottled water and expanding refill systems
+ADPD condemns continued finch trapping after fresh EU warning
 
 Local
 
-Malta hits record 353,000 tonnes of waste as landfills struggle to keep pace
-
-European Union
-
-Malta faces triple EU infringement procedures over waste, energy and tax failures
-
-Lifestyle
-
-143kg of waste collected from Mistra Bay by children and employees
+Greens welcome cycling strategy but warn it risks becoming a ‘wishlist’
 
 Local
 
-Construction waste surge drives 200,000-tonne increase in waste generation
+ADPD seek publication of government-MHRA eco-tax agreement
+
+Local
+
+Momentum, ADPD question authorities’ appeasement of zoos
+
+Budget 2027
+
+ADPD says government is squeezing foreign workers to fund electoral promises
 
 MORE ARTICLES
 
-Watch: Abela reiterates familiar but opaque assurances on Nigret
+Planning Authority renews permit for 85 homes in Kalkara Valley
 
-Jurgen Balzan December 2, 2026
+Jurgen Balzan December 3, 2026
 
-Robert Abela has insisted he has not changed his position on development in Nigret, Żurrieq, despite the Planning Authority approving two more large residential blocks in defiance of residents' fierce objections.
+The Planning Authority has approved the renewal of a permit for Portokal Limited to build 85 residences and 130 parking spaces on approximately 6,500 square metres of undeveloped land in Kalkara Valley, reviving a scheme originally permitted in 2012. The board voted 9-2 in favour.
 
-Victims should have legal standing in plea deals – Chantelle Chetcuti’s family
+Greece considers asylum suspension as migrant arrivals surge in Crete
 
-John Paul Cordina December 1, 2026
+Christine Muscat December 1, 2026
 
-The family of Chantelle Chetcuti is calling for victims to have legal standing in plea bargaining proceedings after a plea deal ensured that her killer could avoid a jury trial and a potential life sentence on Tuesday.
+Crete is facing growing pressure from an increase in migrant arrivals, with hundreds of people reaching the Greek island every day in recent weeks, prompting the government to consider tougher measures, including a possible suspension of asylum applications.
 
-Two face extradition to Spain over human trafficking charges
+Man grievously injured after car overturns in Gozo
 
-Jurgen Balzan December 2, 2026
+Christine Muscat December 2, 2026
 
-A 30-year-old Colombian woman has agreed to be extradited to Spain to face charges of human trafficking for the purpose of prostitution, while a 32-year-old Colombian man facing similar allegations has not consented to his surrender, court has heard.
+A car overturned yesterday at around 8pm in Nadur, Gozo.
 
 Your Story
 
@@ -514,17 +489,17 @@ Vacancies
 
 MORE STORIES
 
-IOM Malta trains 141 fleet operators, couriers and drivers
+MFPA calls for meaningful consultation and respect for the professions
 
 December 2, 2026
 
-Man in critical condition after being hit by van in Rabat
+€8m emergency care scheme failed to prove it reduced Mater Dei...
 
 December 2, 2026
 
-No injuries as truck overturns in Baħar iċ-Ċagħaq
+Accused in Bidnija road-rage shooting admits to murdering Jean Paul Busuttil
 
-December 1, 2026
+December 3, 2026
 
 ## TVM
 
@@ -976,15 +951,815 @@ Served from: tvmnews.mt @ 2026-12-01 11:07:33 by W3 Total Cache
 
 ## The Shift
 
-_Source failed: feed returned HTTP 200 but no items_
+### Birgu’s accounts in a mess for 12 years running
+
+- Link: https://theshiftnews.com/2026/12/03/birgus-accounts-in-a-mess-for-12-years-running/
+- Published: Thu, 03 Dec 2026 18:46:34 +0000
+- Status: full text (HTTP 200, ~6853 chars)
+
+Skip to content
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Search for:
+
+/
+
+Donate
+
+Search for:
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Home / News / Article
+
+Birgu’s accounts in a mess for 12 years running
+
+News
+
+Image: Birgu's local council premises and ita Mayor John Boxoll
+
+Share
+
+Facebook
+
+Linkedin
+
+Twitter
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+For at least 12 years running, auditors have been unable to give an opinion on Birgu local council’s accounts.
+
+The latest audit found that the council recorded EU funding from earlier years as 2025 income and carried balances it could not substantiate.
+
+The Auditor General described the situation as untenable and called for urgent action. Birgu was one of two local councils to receive a disclaimer of opinion on their 2025 accounts, meaning auditors could not obtain enough evidence to form an opinion. The other was Żebbuġ in Malta, which received a disclaimer for the first time.
+
+In Birgu, the council recorded €70,540 in EU funding as income for 2025 even though it related to earlier periods. The error overstated the year’s income and affected the amounts shown as deferred income and retained earnings.
+
+Auditors also flagged €80,720 relating to capital project grants.
+
+Of that sum, €56,428 related to assets the council had entered in its books in 2022 and 2023, but the corresponding income was recorded under the wrong heading and outside the relevant accounting periods. Auditors could not confirm whether the amount booked as receivable was still due.
+
+The council also carried €7,435 in longstanding receivables without providing enough evidence that the sum could still be recovered. It said a further €5,421 represented advance payments to suppliers for purchases that remained unclaimed, but produced no documents to support that explanation.
+
+One creditor confirmed a balance that differed by €12,490 from the figure in the council’s books. The council had not adequately investigated or resolved the discrepancy, and auditors could not verify the balance through other checks.
+
+Of the 60 local government audit reports received by the National Audit Office, 26 carried clean opinions, 32 were qualified, and two carried disclaimers.
+
+The Auditor General called for an urgent review of operating procedures at Birgu and Żebbuġ.
+
+In Birgu’s case, the latest audit leaves residents without an independent opinion on whether the council’s accounts fairly reflect its finances for at least a dozen consecutive years.
+
+-->
+
+Sign up to our newsletter Stay in the know
+
+" * " indicates required fields
+
+Email Address *
+
+Consent I agree to the privacy policy
+
+Subscribe
+
+Subscribe
+
+Login
+
+Notify of
+
+new follow-up comments
+
+new replies to my comments
+
+Label
+
+{}
+
+[+]
+
+Name*
+
+Email*
+
+Website
+
+Label
+
+{}
+
+[+]
+
+Name*
+
+Email*
+
+Website
+
+0 Comments
+
+Oldest
+
+Newest
+
+Most Voted
+
+News
+
+Abela keeps loophole to hide spouse’s assets
+
+Robert Abela’s government is pushing ahead with an ethics reform that could... View more
+
+Ivan Camilleri
+
+-
+
+03. December. 2026
+
+News
+
+Dalli’s new failure: Rubbish hits record high – NSO
+
+Malta sent nearly 15,000 more tonnes of municipal waste to landfill in... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+Din l-Art Ħelwa blasts Coleiro Preca’s charity event
+
+Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+PA officials call for refusal of minister’s driver’s 99% ODZ home
+
+Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+Tags
+
+#accounts
+
+#Birgu
+
+#NAO
+
+Other News
+
+News
+
+Abela keeps loophole to hide spouse’s assets
+
+Robert Abela’s government is pushing ahead with an ethics reform that could... View more
+
+Ivan Camilleri
+
+-
+
+03. December. 2026
+
+News
+
+Dalli’s new failure: Rubbish hits record high – NSO
+
+Malta sent nearly 15,000 more tonnes of municipal waste to landfill in... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+Din l-Art Ħelwa blasts Coleiro Preca’s charity event
+
+Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+PA officials call for refusal of minister’s driver’s 99% ODZ home
+
+Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+€8 million emergency care gamble fails as private hospitals profit
+
+Former health minister Jo Etienne Abela’s €8 million experiment in outsourcing emergency... View more
+
+Ivan Camilleri
+
+-
+
+02. December. 2026
+
+News
+
+Simone Cini is the new Broadcasting Authority boss
+
+Former Labour television reporter Simone Cini, a familiar face on Super One... View more
+
+The Shift Team
+
+-
+
+02. December. 2026
+
+News
+
+Landlords, employers and the rich gained most from Labour’s cheap-labour model – Caruana report
+
+Landlords collected higher rents, employers filled vacancies without offering substantially higher starting... View more
+
+Ivan Camilleri
+
+-
+
+02. December. 2026
+
+News
+
+PBS director withdraws allegation of wrongdoing against Delia, defamation suit discontinued
+
+PBS board director and government employee Jeremy James Camilleri has withdrawn allegations... View more
+
+The Shift Team
+
+-
+
+02. December. 2026
+
+News
+
+Minister’s sister and her partner put on same consultancy list
+
+Justice Minister Jonathan Attard has placed Energy Minister Miriam Dalli’s sister, Veronique... View more
+
+The Shift Team
+
+-
+
+02. December. 2026
+
+News
+
+Street sweeping in Żebbuġ found ‘dirty’ by Auditor General
+
+The Żebbuġ local council paid tens of thousands of euros to a... View more
+
+Ivan Camilleri
+
+-
+
+01. December. 2026
+
+News
+
+Competition watchdog begins scrutiny of Ta’ Bandallu’s Welbee’s takeover
+
+Malta’s competition watchdog, the MCCAA, has begun scrutinising the proposed takeover of... View more
+
+The Shift Team
+
+-
+
+01. December. 2026
+
+News
+
+More trouble for Vaswani as linked company hit with €177,000 payment order
+
+Alison Investments Limited, which lists businessman Andrew Vaswani as a company secretary,... View more
+
+The Shift Team
+
+-
+
+01. December. 2026
+
+Create positive change with your business
+
+Join our Corporate Democratic Responsibility Program.
+
+Find out more
+
+The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
+
+Menu
+
+Home
+
+News
+
+About us
+
+Donate
+
+Contact us
+
+Advertising Rates
+
+Advertising Policy
+
+Financials
+
+Contact
+
+[email protected]
+
+Follow
+
+X
+
+Instagram
+
+Facebook
+
+Youtube
+
+© 2026.
+
+The Shift News .
+
+All Rights Reserved.
+
+Privacy
+
+Terms
+
+wpDiscuz
+
+Insert
+
+### Abela keeps loophole to hide spouse’s assets
+
+- Link: https://theshiftnews.com/2026/12/03/abela-keeps-loophole-to-hide-spouses-assets/
+- Published: Thu, 03 Dec 2026 15:56:16 +0000
+- Status: full text (HTTP 200, ~7367 chars)
+
+Skip to content
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Search for:
+
+/
+
+Donate
+
+Search for:
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Home / News / Article
+
+Abela keeps loophole to hide spouse’s assets
+
+News
+
+Image: Robert Abela refuses to reveal his wife's assets
+
+Share
+
+Facebook
+
+Linkedin
+
+Twitter
+
+Ivan Camilleri
+
+-
+
+03. December. 2026
+
+Robert Abela’s government is pushing ahead with an ethics reform that could leave spouses’ assets off the public register, more than two years after The Shift raised questions about why the prime minister’s own declarations omitted financial information about his wife, Lydia.
+
+The government announced on Wednesday that ministers and MPs would file a single, more detailed declaration covering income, outstanding loans, cryptocurrency and intangible assets. At the launch, Abela defended excluding spouses and partners by saying they already face extra scrutiny from banks and other authorities as politically exposed persons. That scrutiny does not put their holdings on the public record.
+
+According to the proposals, MPs would still have to disclose assets held by a spouse if they benefit financially from them.
+
+However, the government’s announcement does not define financial benefit, and Bill 16 contains no new asset declaration rules. It remains unclear whether the requirement would catch indirect benefits, such as rental income used to pay a couple’s household bills or the costs of refurbishing an old farmhouse into a hotel.
+
+When Prime Minister Robert Abela’s last declarations raised questions, he shut down the process in place for 30 years.
+
+The issue goes back to February 2024, when The Shift reported that Abela’s ministerial declarations omitted details of his wife’s assets.
+
+The Standards Commissioner’s office confirmed that the ministerial form required Cabinet members, including the prime minister, to declare a spouse’s property, shareholdings, bank deposits and other financial interests covered by the community of acquests. Abela told The Shift his declaration was “complete and correct” .
+
+Registry searches by The Shift found no separation-of-assets agreement between Robert and Lydia Abela. The Shift also questioned how the couple financed additional land purchases in Xewkija and why those purchases were not separately identified in his declarations. Abela said the adjoining plots formed part of the Xewkija property he had already declared.
+
+By January 2026, Standards Commissioner Joseph Azzopardi had disclosed that Cabinet had already switched to the less detailed MPs’ form for the 2024 reporting year. When the government put forward a draft reform in March, the Opposition called for spouse disclosures to be retained. Azzopardi warned that dropping them was a serious concern unless his office could obtain information from relatives to verify what MPs declared.
+
+The motion lapsed when Parliament was dissolved in April.
+
+-->
+
+Sign up to our newsletter Stay in the know
+
+" * " indicates required fields
+
+Email Address *
+
+Consent I agree to the privacy policy
+
+Subscribe
+
+Subscribe
+
+Login
+
+Notify of
+
+new follow-up comments
+
+new replies to my comments
+
+Label
+
+{}
+
+[+]
+
+Name*
+
+Email*
+
+Website
+
+Label
+
+{}
+
+[+]
+
+Name*
+
+Email*
+
+Website
+
+0 Comments
+
+Oldest
+
+Newest
+
+Most Voted
+
+News
+
+Dalli’s new failure: Rubbish hits record high – NSO
+
+Malta sent nearly 15,000 more tonnes of municipal waste to landfill in... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+Din l-Art Ħelwa blasts Coleiro Preca’s charity event
+
+Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+PA officials call for refusal of minister’s driver’s 99% ODZ home
+
+Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+€8 million emergency care gamble fails as private hospitals profit
+
+Former health minister Jo Etienne Abela’s €8 million experiment in outsourcing emergency... View more
+
+Ivan Camilleri
+
+-
+
+02. December. 2026
+
+Tags
+
+#code of ethics
+
+#declarations
+
+#spouses
+
+Other News
+
+News
+
+Dalli’s new failure: Rubbish hits record high – NSO
+
+Malta sent nearly 15,000 more tonnes of municipal waste to landfill in... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+Din l-Art Ħelwa blasts Coleiro Preca’s charity event
+
+Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+PA officials call for refusal of minister’s driver’s 99% ODZ home
+
+Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+€8 million emergency care gamble fails as private hospitals profit
+
+Former health minister Jo Etienne Abela’s €8 million experiment in outsourcing emergency... View more
+
+Ivan Camilleri
+
+-
+
+02. December. 2026
+
+News
+
+Simone Cini is the new Broadcasting Authority boss
+
+Former Labour television reporter Simone Cini, a familiar face on Super One... View more
+
+The Shift Team
+
+-
+
+02. December. 2026
+
+News
+
+Landlords, employers and the rich gained most from Labour’s cheap-labour model – Caruana report
+
+Landlords collected higher rents, employers filled vacancies without offering substantially higher starting... View more
+
+Ivan Camilleri
+
+-
+
+02. December. 2026
+
+News
+
+PBS director withdraws allegation of wrongdoing against Delia, defamation suit discontinued
+
+PBS board director and government employee Jeremy James Camilleri has withdrawn allegations... View more
+
+The Shift Team
+
+-
+
+02. December. 2026
+
+News
+
+Minister’s sister and her partner put on same consultancy list
+
+Justice Minister Jonathan Attard has placed Energy Minister Miriam Dalli’s sister, Veronique... View more
+
+The Shift Team
+
+-
+
+02. December. 2026
+
+News
+
+Street sweeping in Żebbuġ found ‘dirty’ by Auditor General
+
+The Żebbuġ local council paid tens of thousands of euros to a... View more
+
+Ivan Camilleri
+
+-
+
+01. December. 2026
+
+News
+
+Competition watchdog begins scrutiny of Ta’ Bandallu’s Welbee’s takeover
+
+Malta’s competition watchdog, the MCCAA, has begun scrutinising the proposed takeover of... View more
+
+The Shift Team
+
+-
+
+01. December. 2026
+
+News
+
+More trouble for Vaswani as linked company hit with €177,000 payment order
+
+Alison Investments Limited, which lists businessman Andrew Vaswani as a company secretary,... View more
+
+The Shift Team
+
+-
+
+01. December. 2026
+
+News
+
+Mellieħa mayor challenges Abela to walk his talk and reclaim public land
+
+Mellieħa mayor Gabriel Micallef has challenged Prime Minister Robert Abela to honour... View more
+
+The Shift Team
+
+-
+
+01. December. 2026
+
+Create positive change with your business
+
+Join our Corporate Democratic Responsibility Program.
+
+Find out more
+
+The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
+
+Menu
+
+Home
+
+News
+
+About us
+
+Donate
+
+Contact us
+
+Advertising Rates
+
+Advertising Policy
+
+Financials
+
+Contact
+
+[email protected]
+
+Follow
+
+X
+
+Instagram
+
+Facebook
+
+Youtube
+
+© 2026.
+
+The Shift News .
+
+All Rights Reserved.
+
+Privacy
+
+Terms
+
+wpDiscuz
+
+Insert
 
 ## Lovin Malta
 
-### Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+### Watch: Heartwarming Moment Elias Hugs Red Cross Rescuer Who Found Him
 
-- Link: https://lovinmalta.com/news/local/protest-announced-ahead-of-israeli-owned-cruise-ships-arrival-in-malta/
-- Published: Thu, 03 Dec 2026 15:19:59 +0000
-- Status: full text (HTTP 200, ~5472 chars)
+- Link: https://lovinmalta.com/news/local/watch-heartwarming-moment-elias-hugs-red-cross-rescuer-who-found-him/
+- Published: Thu, 03 Dec 2026 17:10:14 +0000
+- Status: full text (HTTP 200, ~4355 chars)
 
 د . إ AED SR ر . س
 
@@ -1098,11 +1873,11 @@ or try...
 
 Inspire Me
 
-Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+Watch: Heartwarming Moment Elias Hugs Red Cross Rescuer Who Found Him
 
 By Gabriel Falzon
 
-December 3, 2026 at 4:19 pm
+December 3, 2026 at 6:10 pm
 
 Share:
 
@@ -1118,27 +1893,23 @@ Share this restaurant by email
 
 -->
 
-Pro-Palestinian activists are set to gather at the Valletta Waterfront tomorrow as the Israeli-owned cruise liner Crown Iris is expected to dock in Malta’s Grand Harbour.
+A heartwarming video shows Elias embracing the Red Cross member who found him in Żejtun following an intensive search.
 
-Ġustizzja għall-Palestina announced the demonstration for Friday 4th December, at noon, calling on Maltese authorities to uphold international humanitarian law and ensure accountability for alleged war crimes.
+Elias’ family welcomed members of the Red Cross, giving him the opportunity to reunite with the man who helped bring the search to a happy conclusion.
 
-According to the organisation, the cruise liner arrived in Messina yesterday following an unscheduled diversion after its planned stop at the Greek port of Kalamata was cancelled, where a protest had already been announced.
+The touching footage captures Elias wrapping his arms around his rescuer in a beautiful moment following what must have been an incredibly worrying ordeal for his family.
 
-The diversion also prompted a reaction from Palestinian solidarity groups in Sicily.
+The reunion serves as a reminder of the invaluable work carried out by search and rescue volunteers across Malta.
 
-Ġustizzja għall-Palestina expressed concerns that some passengers and crew members could be serving or reserve members of the Israeli military, although the organisation did not provide evidence regarding specific individuals on board.
+Well done to everyone involved in bringing Elias home safely!
 
-Activists are calling for individualised checks of passengers and crew against international databases, as well as investigations and prosecutions where evidence of war crimes or crimes against humanity exists.
+Video credits pvcsaudimalta1 on tiktok
 
-The organisation is also demanding an end to visa exemptions for Israeli citizens entering the Schengen area, the arrest of individuals subject to international warrants and full cooperation with the International Criminal Court.
+View this post on Instagram
 
-“Standing against genocide is not hostility. It is resistance to impunity. It is a demand for accountability,” the organisation said.
+A post shared by Lovin Malta (@lovinmalta)
 
-The demonstration comes following the recent launch of Port of Peace, a joint initiative between Friends of the Earth Malta and Ġustizzja għall-Palestina aimed at documenting maritime movements linked to Israel in and around Maltese waters.
-
-The protest is scheduled to take place at the Valletta Waterfront at noon tomorrow.
-
-READ NEXT: Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+READ NEXT: Government To Intensify Fireworks Safety Reform Following Siġġiewi Explosion
 
 Gabriel Falzon
 
@@ -1148,7 +1919,7 @@ Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-URL
+Email
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1176,21 +1947,21 @@ Share this restaurant by email
 
 Latest
 
+Government To Intensify Fireworks Safety Reform Following Siġġiewi Explosion
+
+Santa, Ice Skating And A Floating Book Fair: Valletta Waterfront Is Going All Out This Christmas
+
+Warm Scones And Truffle Arancini Await At Hard Rock Hotel Malta’s Afternoon Tea
+
+Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+
 Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
-
-Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
-
-Service Dogs Pay Special Visit To Malta’s Parliament
-
-Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
-
-WATCH: President Metsola Announces Study Visit Opportunities In Brussels For Young Gozitans
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Company
+Instagram
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1222,13 +1993,13 @@ You may also love
 
 View All
 
+Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+
 Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
 
 Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
 
 Service Dogs Pay Special Visit To Malta’s Parliament
-
-Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
 
 __NO_LOCALE_go_to_homepage__
 
@@ -1270,11 +2041,11 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+### Government To Intensify Fireworks Safety Reform Following Siġġiewi Explosion
 
-- Link: https://lovinmalta.com/news/esplora-to-transform-into-santas-steam-factory-for-a-magical-christmas-celebration/
-- Published: Thu, 03 Dec 2026 14:55:14 +0000
-- Status: full text (HTTP 200, ~7122 chars)
+- Link: https://lovinmalta.com/news/government-to-intensify-fireworks-safety-reform-following-siggiewi-explosion/
+- Published: Thu, 03 Dec 2026 17:07:48 +0000
+- Status: full text (HTTP 200, ~5743 chars)
 
 د . إ AED SR ر . س
 
@@ -1388,13 +2159,11 @@ or try...
 
 Inspire Me
 
-Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+Government To Intensify Fireworks Safety Reform Following Siġġiewi Explosion
 
-By Mariam Grima
+By Charlene Galea
 
-December 3, 2026 at 3:55 pm
-
-Press Release
+December 3, 2026 at 6:07 pm
 
 Share:
 
@@ -1410,37 +2179,37 @@ Share this restaurant by email
 
 -->
 
-Esplora Interactive Science Centre has announced an exciting line-up of Christmas activities as it gets ready to welcome families to Santa’s STEAM Factory from 21st December to 6th January 2027.
+Home Affairs and Security Minister Glenn Bedingfield has pledged to intensify work on a reform aimed at strengthening safety standards across Malta’s fireworks sector following the explosion at the San Nikola fireworks factory in Siġġiewi.
 
-Blending the festive spirit with Science, Technology, Engineering, Arts and Mathematics (STEAM), the programme promises an engaging experience where learning, experimentation and Christmas fun come together.
+The minister convened the committee responsible for the reform after visiting the site of the explosion, just days after announcing that new legislation regulating the pyrotechnics sector would come into force in 2027.
 
-Addressing guests at the launch, Esplora Senior Director Mary Ann Cauchi spoke about the importance of inspiring curiosity and making science an enjoyable experience for everyone, regardless of age. Deputy Director Kiki Mizzi also introduced the programme, highlighting the range of activities planned for the festive season.
+Bedingfield expressed solidarity with everyone affected by the incident and thanked law enforcement officers and Civil Protection Department personnel for their work.
 
-“At Esplora, we want everyone, regardless of age, to find something that sparks their curiosity. With Santa’s STEAM Factory, we are taking a tradition that many of us hold dear and giving it a new dimension. Even a Christmas decoration can spark a question that leads us to experiment, create and learn from one another. This is how we are bringing our vision for Esplora towards 2030,” Ms Cauchi said.
+The minister reiterated the government’s commitment to accelerating the reform, which was announced last Saturday during the National Maltese Pyrotechnics Conference, to ensure legislation reflects present-day realities and establishes higher safety standards.
 
-The event concluded with an address by Xjenza Malta CEO, Silvio Scerri, who emphasised the importance of creating opportunities for children and families to engage with science beyond the classroom. He highlighted Esplora’s role in making science accessible and relevant through hands-on experiences that encourage creativity, critical thinking and a spirit of discovery.
+“We had already started working on this reform because there are decisions that need to be taken. They will not be easy decisions, but we will agree that they are the decisions that need to be taken,” Bedingfield said.
 
-“Science is not something that happens only in laboratories or through textbooks; it is part of our everyday lives. Initiatives such as Santa’s STEAM Factory show how we can bring scientific concepts to life in ways that are engaging, accessible and enjoyable for everyone. By encouraging children to experiment, create and explore from an early age, we are helping them develop the skills, confidence and imagination they will need to shape the future,” Mr Scerri said.
+Among the reform’s main priorities are strengthening preventative measures, improving safety standards in the manufacturing, storage and setting off of fireworks, and increasing oversight to ensure regulations are being followed.
 
-The programme will feature science shows, interactive workshops, sensory activities, creative drop-in experiences and Planetarium screenings. Families will also have the opportunity to meet Santa and his elves, enjoy face painting and chocolate treats, making their visit a memorable part of the Christmas holidays.
+The committee, chaired by former minister Stefan Zrinzo Azzopardi, includes experts in the sector, representatives from the Malta Police Force, the Armed Forces of Malta and the Civil Protection Department, as well as a representative of the Opposition leader.
 
-Among the main attractions is Santa’s Elf Recruits, where children will join Santa’s senior elf in a series of science experiments inspired by the different departments of Santa’s workshop. Other activities include Behind the Scenes, exploring the science behind Christmas films, Greeting Crafters, introducing younger children to chemistry through festive card-making and Merry Quizmas, where families will build electrical buzzers before taking part in a Christmas quiz.
+Representatives from the Malta Pyrotechnics Association and the Malta Band Clubs Association also form part of the committee.
 
-Younger visitors can explore textures, colours and sounds through Season’s Senses, a sensory experience for children aged up to three. Meanwhile, Science on the Spots will invite families to make wrapping paper from recycled materials, create paints from food scraps, build Christmas catapults and tackle cybersecurity challenges. The Planetarium will also screen Dr Nyan Meow-It-All: Wondrous Aurora, exploring the science behind the Northern Lights.
+The committee will continue consulting stakeholders within the sector while examining the recommendations made in the inquiry led by Magistrate Joe Mifsud.
 
-A dedicated sensory-friendly experience will take place on Wednesday, 30th December, between 9am and 1pm, providing a quieter environment for visitors who prefer a more relaxed experience. Santa’s STEAM Factory will be open daily from 10am to 5pm. Tickets are available through ShowsHappening or directly at the door.
+Bedingfield stressed that the government’s objective is to safeguard Malta’s fireworks tradition, which forms an integral part of the country’s cultural identity, while ensuring the highest possible safety standards for both those working in the sector and the general public.
 
-This Christmas, Esplora invites families to step into Santa’s workshop, where festive magic meets the excitement of scientific discovery.
+READ NEXT: Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
 
-Tag someone you are going with
+Charlene Galea
 
-READ NEXT: Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Facebook
+Instagram
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1468,21 +2237,21 @@ Share this restaurant by email
 
 Latest
 
+Santa, Ice Skating And A Floating Book Fair: Valletta Waterfront Is Going All Out This Christmas
+
+Warm Scones And Truffle Arancini Await At Hard Rock Hotel Malta’s Afternoon Tea
+
+Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+
+Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+
 Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
-
-Service Dogs Pay Special Visit To Malta’s Parliament
-
-Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
-
-WATCH: President Metsola Announces Study Visit Opportunities In Brussels For Young Gozitans
-
-Erasmus+ Can Help Adults Get Back Into Education And Workers Pick Up New Skills For Their Next Career Move
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Phone
+LinkedIn
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1514,13 +2283,13 @@ You may also love
 
 View All
 
+Protest Announced Ahead Of Israeli-Owned Cruise Ship’s Arrival In Malta
+
+Esplora To Transform Into Santa’s STEAM Factory For A Magical Christmas Celebration
+
 Brownie Safely Reunited With Her Owners Following Siġġiewi Fireworks Factory Rescue
 
 Service Dogs Pay Special Visit To Malta’s Parliament
-
-Watch: Glenn Bedingfield Pledges Urgent Fireworks Law Reform Following Siġġiewi Explosion
-
-Malta Pyrotechnics Association Appeals Against Speculation Following Siġġiewi Explosion
 
 __NO_LOCALE_go_to_homepage__
 
@@ -1564,49 +2333,219 @@ Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
-### Italian salami sticks flagged over possible Listeria contamination
+### From tiles to pastizzi: These young people are keeping Malta's traditions alive
 
-- Link: https://timesofmalta.com/article/italian-salami-sticks-flagged-possible-listeria-contamination.1138072
-- Published: 2026-12-03T16:22:00+01:00
-- Status: full text (HTTP 200, ~2700 chars)
+- Link: https://timesofmalta.com/article/young-people-keeping-malta-traditions-alive.1137837
+- Published: 2026-12-04T06:50:00+01:00
+- Status: full text (HTTP 200, ~13350 chars)
 
 Skip to content
 
-Italian salami sticks flagged over possible Listeria contamination
+From tiles to pastizzi: These young people are keeping Malta's traditions alive
 
-Consumers warned not to eat affected batch of Querceta organic salami sticks
+Nicole Meilak discovers how the next generation is finding ways to keep traditional skills alive
 
 National
 
-Food and drink
+Tradition
 
-Health
+Employment
 
-3 December 2026
+Economy
+
+Features
+
+4 December 2026
 
 |
 
-Times Of Malta
+Nicole Meilak
 
 | Comments:
 
-1 min read
+9 min read
 
-The Querceta brand of organic salami sticks may be contaminated with Listeria. Photo: Food Safety Authority
+A growing number of young people have taken it upon themselves to learn Maltese crafts and keep their traditions alive. From left: Rebecca Lia, Jade Vella and Michela Cammorata Cefai.
 
-The Food Safety Authority has warned that a brand of Italian salami sticks should not be eaten as they may be contaminated with Listeria.
+Rebecca Lia is taking orders for October 2027, yet the 24-year-old has no intention of speeding up production at her family’s tile-making workshop.
 
-In a statement on Thursday, the authority said the organic salami sticks “ Sticks Salamini da agricoltura biologica ” from the Italian brand Querceta , “must not be consumed in view that it may potentially be contaminated with Listeria monocytogenes”.
+Automation would mean sacrificing the very thing that makes traditional Maltese tiles valuable: the human touch.
 
-The affected product bears the Lot No: 036BA68-07102026 with a best before date of 19/04/2027.
+She is among a younger generation finding ways to sustain Maltese traditions in a world increasingly shaped by mass production and changing consumer tastes.
 
-Symptoms of Listeria monocytogenes infection can include mild flu-like symptoms, or gastrointestinal symptoms such as nausea, vomiting and diarrhoea.
+“We’ve been asked many times whether we would consider automation – you’d lose the entire value of the tiles like that. It’s definitely something we would never do.”
 
-In rare cases, the infection can be more severe, causing serious complications.
+At a workshop in the Kordin Industrial Estate, she and her family create traditional Maltese tiles, using methods that have been handed down through generations.
 
-The authority said some people are more vulnerable to Listeria monocytogenes infections, including pregnant women, babies, and people with weakened immune systems, including the elderly. The incubation period (time between initial infection and first appearing symptoms) is on average three weeks but can range between three and 70 days.
+Two men working on a set of tiles at the Kordin workshop. Photo: Jonathan Borg
 
-Consumers have been advised not to eat the product and either throw it away or return it to the shop where it was bought.
+Each tile at Malta Tiles is handmade, with workers producing around 50 to 60 tiles per person every day. The process takes time, particularly when intricate designs are involved.
+
+Yet, preserving the craft comes at a price.
+
+“Our tiles are not as cheap as common ceramics, which can be bought for €10-€12 per square metre. Our prices are comparable to marble, especially since we don’t have mass production,” she said.
+
+Changing trends
+
+Raw materials must be imported from abroad, and volatile shipping prices further complicate the process. Supply chain issues resulting from geopolitical conflicts have pushed costs upwards, and Lia says prices never seem to come back down.
+
+Ironically, cement tiles like those made by her family’s business, Malta Tiles, were once considered the cheaper alternative to clay-based Mallorca tiles, which were handpainted and required fire.
+
+“We take fire for granted now, but in the 1700s, 1800s, fire used to cost a lot of money, which meant the tiles used to cost a lot of money,” Lia explained.
+
+Cement tiles, on the other hand, rely on pre-made forms and only need water and air, making them far more cost-effective.
+
+But as design trends changed, cement tiles were pushed out of fashion in the 1960s and 1970s, replaced by ceramic tiles, fitted carpets and later, terrazzo .
+
+“Things are different now. We have more choice in design, salaries aren’t what they used to be, and we have so many commercial, mass-made items. The expensive items are the things that are handmade, which were once considered reasonably priced.”
+
+For Lia, however, mass production is not the answer.
+
+“To go for mass production you’d need to create a linear process. You’d have less customisation. We want to move away from that.”
+
+“We’re living in a materialistic world, and a big part of why I love what I do is that people can come here and be in a more relaxing environment. This isn’t corporate. It’s a family business. We’re creating a human-to- human experience.”
+
+Rebecca Lia at her family’s workshop. Photo: Jonathan Borg
+
+A changing landscape
+
+Jade Vella, also 24, faces similar challenges working with another material closely associated with Maltese identity: limestone.
+
+A full-time junior architect, Vella spends her weekends at her family’s limestone factory in Iklin, J. Vella (Ta’ Ċomba) Stoneworks, developing her sculpture skills and working on traditional air vent covers and bespoke decorative stonework.
+
+Her family has a long relationship with limestone, but she is the first to offer sculpting and decorative services.
+
+During her architecture studies, she began exploring stonework, starting by copying designs before moving on to original house names, numbers and relief sculptures.
+
+Jade Vella at her family’s limestone factory in Iklin. Photo: Christian Sant Fournier
+
+Vella’s latest commission is a tombstone with relief torches around the sides. Photo: Christian Sant Fournier
+
+Yet, elaborate limestone façades are no longer in vogue, largely because of their cost. Her most common commissions are now traditional air vent covers, although she has worked on larger decorative designs.
+
+“Most of the things we do are for houses that are being restored, not new builds. Most of the new builds don’t use limestone, at most just stick a niche in the middle, which in my opinion, is worse.”
+
+A human touch
+
+The material itself is also becoming increasingly expensive.
+
+“Limestone is being depleted, so quarries are decreasing and the limestone is becoming expensive. That’s why most buildings are being built using concrete with just a limestone façade.”
+
+Vella feels fortunate to work through her family’s factory, which gives her easier access to the material. Her father also collects and recycles limestone from buildings earmarked for demolition.
+
+She believes there is still room for limestone in contemporary architecture, provided it is considered from the beginning of the design process rather than added as an afterthought.
+
+Unlike Lia, Vella does not feel particularly threatened by computer-assisted production methods, such as CNC technology, which can create designs more cheaply.
+
+“With computers, everything is exactly the same. There isn’t the human touch to it. I try to make everything look the same, but since they’re handmade there are going to be imperfections.
+
+“It looks like it was made by a human, which I think is nice.”
+
+Nevertheless, she sees value in technology making designs more accessible. There is still a person behind the computer-generated design, she argues, even if the finished product is not handcrafted.
+
+She has also noticed that the handmade look is becoming fashionable, with bigger brands using automated production to create products that appear to have been made by hand.
+
+Wrought iron forms allow for various designs on the traditional tiles. Photo: Christian Sant Fournier
+
+Keeping traditions relevant
+
+Back at Malta Tiles, Lia believes traditional crafts can only survive if they adapt to modern tastes and demands.
+
+New patterns, symbols and colours can be integrated into the designs, while the tiles themselves can be used on walls or tables rather than exclusively as flooring.
+
+Still, certain elements remain essential to the craft.
+
+“The machinery, the forms, the methods used, and most importantly, the fact that the tiles are handmade.”
+
+Lia was 10 when her father bought the tile-making business. It had been handed down through generations but was about to close for good.
+
+Her father, who was working on a restoration project at the time, became acquainted with its owner and offered to buy the company and learn the trade. The Lia family subsequently established Malta Tiles.
+
+Today, alongside tiling and restoration work, the family offers workshops where visitors can learn about the craft.
+
+Although most weekday participants are tourists, Lia tries to reserve Saturdays for locals. She is particularly surprised by the interest shown by younger people.
+
+“People my age, we grew up in a very multicultural country – even I’ve seen the country change since I was younger – and it’s only natural to want to feel connected to your country,” she said.
+
+“It’s something you do yourself, with your own hands, and it’s something traditional that we all grew up with.”
+
+For Lia, the workshops are a way of giving something back to the community and passing on knowledge, especially to children.
+
+Another entrepreneur has built an entire business around a similar idea, this time through one of Malta’s best-loved traditional foods.
+
+The art of pastizzi-making
+
+Michela Cammorata Cefai shares the art of pastizzi-making to locals and tourists alike. Photo: Jonathan Borg
+
+From a small atelier in Birkirkara’s urban core, Michela Cammorata Cefai, 35, teaches locals and tourists alike the art of pastizzi-making.
+
+On a recent visit, the space was filled with the aroma of Maltese spiced coffee and flaky pastizzi baking in the oven.
+
+Cefai describes her journey into food tourism as a road filled with love, faith and hard work.
+
+She wanted to become a chef growing up, but working in a restaurant kitchen convinced her otherwise. She later began teaching English as a foreign language, until her workplace closed down.
+
+This led her to study food tourism at university, combining her passion for cooking with her love of travel.
+
+After discovering Airbnb Experiences, she ventured into cooking lessons tailored for tourists, initially working from her mother’s kitchen, with one cupboard and a shelf in the fridge dedicated to the business.
+
+As the workshops became more popular, she moved into her own atelier and what started as a small venture is now her full-time job.
+
+Her first classes focused on traditional Maltese dishes such as qarabagħli mimli and timpana , but foreign participants kept requesting pastizzi-making lessons.
+
+Freshly baked pastizzi, courtesy of Michela Cammorata Cefai. Photo: Jonathan Borg
+
+Without a family recipe to rely on, she researched the pastry and developed her own recipe from scratch. Although her workshops, A Pastizzi Experience, began as a tourism product, plenty of Maltese people have attended too.
+
+For Cefai, keeping a tradition alive does not necessarily mean preserving it unchanged.
+
+Pastizzi themselves have evolved over time, with different fillings reflecting changing tastes and influences. Today, pastizzerias periodically introduce limited-edition pastries with trendier fillings.
+
+Cefai welcomes these changes.
+
+“Pastizzi are trending, and they have been for a long time. Other pastizzars are bringing them back to life with new flavours, which is good – otherwise, traditions die.”
+
+She believes Maltese people are particularly open to changes in their traditions because of the diversity of their personal heritage.
+
+“My dad is Italian, yours might be French. Everybody has different backgrounds and that brings different flavours to the table,” she said.
+
+While Maltese people now have access to far more dishes from around the world than their ancestors did 50 years ago, Cefai believes this should not come at the expense of local culture.
+
+Eating pastizzi, and learning how to make them, is one way of celebrating that culture.
+
+More than a product
+
+For these craftspeople, tradition is not simply about reproducing objects or recipes from the past. It is also about the knowledge, skills and personal connections behind them.
+
+Vella, who was recently selected for Arts Council Malta’s Artivisti programme, is exploring the symbolic importance of limestone in Maltese heritage.
+
+“When I go to Mdina or Birgu, I feel at home because it’s all limestone,” she said.
+
+Some of Vella’s recent stonework. Photo: Christian Sant Fournier
+
+Her project will examine how Maltese villages are changing as limestone becomes less prominent in the streetscape.
+
+“Is it still as prominent in our identity? As a material, it has a lot of embedded memory in it of us Maltese. We’re very proud of it. It’s in all the tourist posters.”
+
+For Vella, even the stone itself tells a story. Working with limestone means navigating fossils, cracks and imperfections, any one of which can alter the finished sculpture.
+
+“I find it quite interesting. It’s a reminder that you’re working with a living material,” she said.
+
+The economic pressures facing traditional crafts may be changing how they are produced, sold and appreciated. But for those keeping them alive, their value goes beyond what a customer pays.
+
+As Lia puts it, the goal is to create something that mass production cannot easily replicate: “a human-to-human experience.”
+
+Have a story we should know about?
+
+Get in touch with our newsroom.
+
+Go beyond the headlines.
+
+Get our editors’ perspective on the week’s news. Sign up to our free weekly newsletter.
+
+Support independent journalism.
+
+Subscribe to Times of Malta for unlimited access and invitations to exclusive events.
 
 Sign up to our free newsletters
 
@@ -1616,7 +2555,7 @@ Subscribe
 
 PREVIOUS
 
-BCA and architects reach agreement on construction rules
+Russia attacks Kyiv as diplomatic hostilities intensify
 
 Checking your account…
 
@@ -1700,51 +2639,93 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### BCA and architects reach agreement on construction rules
+### Russia attacks Kyiv as diplomatic hostilities intensify
 
-- Link: https://timesofmalta.com/article/bca-architects-reach-agreement-construction-rules.1138071
-- Published: 2026-12-03T16:09:00+01:00
-- Status: full text (HTTP 200, ~3485 chars)
+- Link: https://timesofmalta.com/article/russia-attacks-kyiv-diplomatic-hostilities-intensify.1138086
+- Published: 2026-12-04T06:45:00+01:00
+- Status: full text (HTTP 200, ~5885 chars)
 
 Skip to content
 
-BCA and architects reach agreement on construction rules
+Russia attacks Kyiv as diplomatic hostilities intensify
 
-Direct financial assistance announced for those affected by construction works, but no details given
+Third day of heavy strikes killed at least eight people
 
-National
+World
 
-Construction
+Ukraine
 
-3 December 2026
+Ukraine invasion
+
+Russia
+
+Academy Awards
+
+4 December 2026
 
 |
 
-Times Of Malta
+AFP
 
 | Comments:
 
-2 min read
+3 min read
 
-The Building and Construction Authority said the agreement showed that architects' legitimate concerns could be addressed without compromising the reforms. File photo: Times of Malta
+Employees of the National Opera of Ukraine look at burned vehicles in the music theatre's parking in Kyiv on December 3, 2026, a day after a Russian aerial attack. Photo: AFP
 
-The Building and Construction Authority and the Kamra tal-Periti have reached an agreement on amendments to regulations aimed at protecting people whose properties are damaged by neighbouring construction works.
+Russian strikes killed at least eight people in Ukraine on Thursday, as the Kremlin intensified its criticism of the UK and France over a leaked phone call denounced as "fake".
 
-The BCA also announced the introduction of "direct financial assistance for those affected by construction", although it gave no details of how the assistance would work.
+The third day of heavy strikes on Ukraine's capital on Thursday included one on a shopping centre that accounted for four of the dead.
 
-In a statement on Thursday, the authority said the agreed amendments to the Avoidance of Damage to Third Party Property Regulations had been submitted for Cabinet’s consideration earlier this week and had now been cleared for publication.
+The strikes killed another person in Kyiv and one in the wider capital region, according to the authorities.
 
-The agreement follows a series of meetings and technical discussions between the two sides to address concerns raised by the profession over regulations introduced through Legal Notice 305 of 2026.
+The city's mayor, Vitaly Klitschko, said at least 36 people have now been wounded in Kyiv as a result of the attacks on the city.
 
-Last month architects were instructed to stop submitting clearance applications to the BCA in protest over new rules they said could make them legally responsible for developers’ planning breaches.
+Two people were also killed in the southern Zaporizhzhia region.
 
-The KTP was concerned the changes “unfairly” shifted responsibility for complying with planning permits from property owners and developers to architects, exposing them to liability over work they have little control over.
+At least 24 people were killed, and the German embassy in Kyiv was damaged in missile and drone attacks across the country a day earlier. Ukraine responded by firing hundreds of drones into Russia during the night.
 
-While it stopped short of revealing the details of the amendments, on Thursday the BCA said the changes would still preserve the fundamental objective of the reform: strengthening protections for people who may suffer damage as a result of construction works.
+Moscow has intensified its aerial bombardment of Ukraine as winter sets in, launching repeat strikes on the country's energy network, bridges and other infrastructure.
 
-The authority said the agreement demonstrated that the legitimate concerns of architects could be addressed without compromising the objectives of the reform.
+A UN spokesperson said the latest attacks were "some of the most intense" on Kyiv since the start of the Russian invasion in 2022.
 
-It pledged to continue strengthening the construction sector’s regulatory framework, particularly to protect people exposed to risks and damage arising from development on neighbouring properties.
+Envoys summoned
+
+Russia's defence ministry said it shot down more than 900 Ukrainian drones overnight across numerous regions and annexed Crimea. Ukraine has been striking Russia's oil refineries for months, seeking to cut off a vital supply of funds.
+
+Germany said Thursday that it would send more IRIS-T SLM air defence missiles to Ukraine and summoned the Russian ambassador to Berlin over the strike on the German embassy in Kyiv.
+
+German Defence Minister Boris Pistorius said the attack had signalled "significant potential for escalation" in the war.
+
+Russia denied that any proof had been given to show its forces carried out the strike in which the embassy was damaged.
+
+Russia's foreign ministry in turn summoned the British and French ambassadors to Moscow over an alleged "transcript" of a conversation between French President Emmanuel Macron and British Prime Minister Andy Burnham that both London and Paris say was forged.
+
+Russian Foreign Minister Sergei Lavrov said in a statement that he had "all grounds to believe the transcript is authentic", without providing evidence.
+
+The alleged transcript, which the Russian-language Meduza news outlet said was first published in Japanese, purports to show Macron calling for an extension of the Ukraine war "until at least 2029" and Burnham expressing hope Russia would lose the annexed Crimean peninsula and Kaliningrad exclave.
+
+Burnham's office called the document "fake". "All readouts between the Prime Minister and other world leaders are published on gov.uk.," a spokeswoman added, referring to the government's official website.
+
+The French presidency told AFP the document was a "crude forgery", while the French foreign ministry ridiculed the document on social media.
+
+The origin of the document, which began circulating on Russian social media this week and which high-profile Russian officials suggested was genuine, was not immediately clear.
+
+In response to the leaked recording, Lavrov questioned future negotiations with the two countries.
+
+"Why should we even hold negotiations with them then?" said Lavrov, quoted by the Tass state news agency.
+
+"We ask them to come and tell us what they want to talk about and what approaches they intend to take. And now, it turns out, a month and a half ago, the two main European ringleaders already agreed on everything."
+
+The Kremlin said it had examined the document "very carefully".
+
+The Kremlin also warned Poland against shooting down Russian missiles over Ukraine's airspace -- something US Secretary of State Marco Rubio had said would not be "controversial" after Warsaw reported last month that three Russian cruise missiles hit its territory.
+
+Ukrainian Foreign Minister Andriy Sybiga voiced openness to the idea of Poland helping, telling AFP "we welcome all the decisions which could strengthen us".
+
+Top security officials from France, the United Kingdom and Germany were meanwhile in Washington for talks with US lawmakers and President Donald Trump's envoys about Ukraine.
+
+US envoys Steve Witkoff and Jared Kushner said their meeting with the three nations' national security advisors was "productive," without revealing details of what was discussed.
 
 Sign up to our free newsletters
 
@@ -1754,7 +2735,7 @@ Subscribe
 
 PREVIOUS
 
-Planning Board renews permit for 85 homes in Kalkara Valley despite objections
+The last loaf? Malta’s bread vans are dying out
 
 Checking your account…
 
@@ -1840,28 +2821,28 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ## MaltaToday
 
-### Massive explosion rattles the west of Malta, two injured in San Nikola fireworks factory blast - MaltaToday
+### Ukrainian woman admits to deepfake cryptocurrency scam featuring Robert Abela - MaltaToday
 
-- Link: https://www.maltatoday.com.mt/news/national/146122/massive_explosion_rattles_the_west_of_malta
-- Published: Wed, 02 Dec 2026 19:08:00 GMT
+- Link: https://www.maltatoday.com.mt/news/court_and_police/146142/ukrainian_woman_admits_to_deepfake_cryptocurrency_scam_featuring_robert_abela
+- Published: Thu, 03 Dec 2026 16:38:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Health minister reviewing private hospital agreements following NAO report - MaltaToday
+### Police Commissioner acknowledges difficulty of investigating online crimes - MaltaToday
 
-- Link: https://www.maltatoday.com.mt/news/national/146118/health_minister_reviewing_private_hospital_agreements_following_nao_report
-- Published: Wed, 02 Dec 2026 15:59:00 GMT
+- Link: https://www.maltatoday.com.mt/news/xtra/146143/police_commissioner_acknowledges_difficulty_of_investigating_online_crimes
+- Published: Thu, 03 Dec 2026 22:59:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ## Independent
 
-### PN presents new Statute to party councillors - The Malta Independent Online
+### Civil society groups welcome media reforms but warn of gaps in journalist protection - The Malta Independent Online
 
-- Link: https://www.independent.com.mt/articles/2026-12-02/local-news/PN-presents-new-Statute-to-party-councillors-6736295178
-- Published: Wed, 02 Dec 2026 18:52:00 GMT
+- Link: https://www.independent.com.mt/articles/2026-12-03/local-news/Civil-society-groups-welcome-media-reforms-but-warn-of-gaps-in-journalist-protection-6736295212
+- Published: Thu, 03 Dec 2026 12:31:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Siggiewi fireworks factory blast rocks Malta, leaving three injured - The Malta Independent Online
+### BCA and KTP reach agreement on amended construction regulations - The Malta Independent Online
 
-- Link: https://www.independent.com.mt/articles/2026-12-02/local-news/Massive-explosion-rocks-Zebbug-Siggiewi-6736295180
-- Published: Wed, 02 Dec 2026 19:15:00 GMT
+- Link: https://www.independent.com.mt/articles/2026-12-03/local/BCA-and-KTP-reach-agreement-on-amended-construction-regulations-6736295215
+- Published: Thu, 03 Dec 2026 13:38:00 GMT
 - Status: title-only (article fetch HTTP 403)

@@ -1,6 +1,6 @@
 # Malta full-text digest — 2026-12-04
 
-Run: 2026-12-04 06:18 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-04 06:53 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, TVM, The Shift, Lovin Malta, Times of Malta
 Title-only: MaltaToday, Independent
@@ -2333,219 +2333,45 @@ Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
-### From tiles to pastizzi: These young people are keeping Malta's traditions alive
+### Feast of the Immaculate Conception in Victoria
 
-- Link: https://timesofmalta.com/article/young-people-keeping-malta-traditions-alive.1137837
-- Published: 2026-12-04T06:50:00+01:00
-- Status: full text (HTTP 200, ~13350 chars)
+- Link: https://timesofmalta.com/article/feast-immaculate-conception-victoria.1138075
+- Published: 2026-12-04T07:30:00+01:00
+- Status: full text (HTTP 200, ~3214 chars)
 
 Skip to content
 
-From tiles to pastizzi: These young people are keeping Malta's traditions alive
+Feast of the Immaculate Conception in Victoria
 
-Nicole Meilak discovers how the next generation is finding ways to keep traditional skills alive
+Translation of the relic to occur on December 7, followed by celebrations
 
-National
+Community
 
-Tradition
+Gozo
 
-Employment
+Religion
 
-Economy
-
-Features
+Victoria
 
 4 December 2026
 
 |
 
-Nicole Meilak
+Times Of Malta
 
 | Comments:
 
-9 min read
+2 min read
 
-A growing number of young people have taken it upon themselves to learn Maltese crafts and keep their traditions alive. From left: Rebecca Lia, Jade Vella and Michela Cammorata Cefai.
+The processional statue of the Immaculate Conception venerated at St Francis of Assisi church in Victoria. Photo: Charles Spiteri
 
-Rebecca Lia is taking orders for October 2027, yet the 24-year-old has no intention of speeding up production at her family’s tile-making workshop.
+The feast of the Immaculate Conception will be celebrated at St Francis of Assisi church in Victoria on Tuesday, December 8. Mgr Paul Carmel Vella will lead a concelebrated mass at 9.30am, while Mgr Joseph Sultana will deliver the panegyric. The Laudate Pueri choir, under the direction of Mro Can. George Frendo, will take part.
 
-Automation would mean sacrificing the very thing that makes traditional Maltese tiles valuable: the human touch.
+Adoration of the Blessed Sacrament, led by members of the Legion of Mary, will begin at 3pm, followed by mass celebrated by Gozo seminary rector Joseph Bajada at 4pm. Can. Joe Cardona will preside over the solemn singing of Second Vespers, with the participation of the Laudate Pueri choir, at 5pm.
 
-She is among a younger generation finding ways to sustain Maltese traditions in a world increasingly shaped by mass production and changing consumer tastes.
+The procession with the statue of the Immaculate Conception, led by Can. Cardona and accompanied by the Franciscan Friars, will start at 6pm. The La Stella Civic Band will take part. The Mnarja Band of Nadur will perform a march from the major seminary to St Francis Square at 6.30pm, followed by a musical programme.
 
-“We’ve been asked many times whether we would consider automation – you’d lose the entire value of the tiles like that. It’s definitely something we would never do.”
-
-At a workshop in the Kordin Industrial Estate, she and her family create traditional Maltese tiles, using methods that have been handed down through generations.
-
-Two men working on a set of tiles at the Kordin workshop. Photo: Jonathan Borg
-
-Each tile at Malta Tiles is handmade, with workers producing around 50 to 60 tiles per person every day. The process takes time, particularly when intricate designs are involved.
-
-Yet, preserving the craft comes at a price.
-
-“Our tiles are not as cheap as common ceramics, which can be bought for €10-€12 per square metre. Our prices are comparable to marble, especially since we don’t have mass production,” she said.
-
-Changing trends
-
-Raw materials must be imported from abroad, and volatile shipping prices further complicate the process. Supply chain issues resulting from geopolitical conflicts have pushed costs upwards, and Lia says prices never seem to come back down.
-
-Ironically, cement tiles like those made by her family’s business, Malta Tiles, were once considered the cheaper alternative to clay-based Mallorca tiles, which were handpainted and required fire.
-
-“We take fire for granted now, but in the 1700s, 1800s, fire used to cost a lot of money, which meant the tiles used to cost a lot of money,” Lia explained.
-
-Cement tiles, on the other hand, rely on pre-made forms and only need water and air, making them far more cost-effective.
-
-But as design trends changed, cement tiles were pushed out of fashion in the 1960s and 1970s, replaced by ceramic tiles, fitted carpets and later, terrazzo .
-
-“Things are different now. We have more choice in design, salaries aren’t what they used to be, and we have so many commercial, mass-made items. The expensive items are the things that are handmade, which were once considered reasonably priced.”
-
-For Lia, however, mass production is not the answer.
-
-“To go for mass production you’d need to create a linear process. You’d have less customisation. We want to move away from that.”
-
-“We’re living in a materialistic world, and a big part of why I love what I do is that people can come here and be in a more relaxing environment. This isn’t corporate. It’s a family business. We’re creating a human-to- human experience.”
-
-Rebecca Lia at her family’s workshop. Photo: Jonathan Borg
-
-A changing landscape
-
-Jade Vella, also 24, faces similar challenges working with another material closely associated with Maltese identity: limestone.
-
-A full-time junior architect, Vella spends her weekends at her family’s limestone factory in Iklin, J. Vella (Ta’ Ċomba) Stoneworks, developing her sculpture skills and working on traditional air vent covers and bespoke decorative stonework.
-
-Her family has a long relationship with limestone, but she is the first to offer sculpting and decorative services.
-
-During her architecture studies, she began exploring stonework, starting by copying designs before moving on to original house names, numbers and relief sculptures.
-
-Jade Vella at her family’s limestone factory in Iklin. Photo: Christian Sant Fournier
-
-Vella’s latest commission is a tombstone with relief torches around the sides. Photo: Christian Sant Fournier
-
-Yet, elaborate limestone façades are no longer in vogue, largely because of their cost. Her most common commissions are now traditional air vent covers, although she has worked on larger decorative designs.
-
-“Most of the things we do are for houses that are being restored, not new builds. Most of the new builds don’t use limestone, at most just stick a niche in the middle, which in my opinion, is worse.”
-
-A human touch
-
-The material itself is also becoming increasingly expensive.
-
-“Limestone is being depleted, so quarries are decreasing and the limestone is becoming expensive. That’s why most buildings are being built using concrete with just a limestone façade.”
-
-Vella feels fortunate to work through her family’s factory, which gives her easier access to the material. Her father also collects and recycles limestone from buildings earmarked for demolition.
-
-She believes there is still room for limestone in contemporary architecture, provided it is considered from the beginning of the design process rather than added as an afterthought.
-
-Unlike Lia, Vella does not feel particularly threatened by computer-assisted production methods, such as CNC technology, which can create designs more cheaply.
-
-“With computers, everything is exactly the same. There isn’t the human touch to it. I try to make everything look the same, but since they’re handmade there are going to be imperfections.
-
-“It looks like it was made by a human, which I think is nice.”
-
-Nevertheless, she sees value in technology making designs more accessible. There is still a person behind the computer-generated design, she argues, even if the finished product is not handcrafted.
-
-She has also noticed that the handmade look is becoming fashionable, with bigger brands using automated production to create products that appear to have been made by hand.
-
-Wrought iron forms allow for various designs on the traditional tiles. Photo: Christian Sant Fournier
-
-Keeping traditions relevant
-
-Back at Malta Tiles, Lia believes traditional crafts can only survive if they adapt to modern tastes and demands.
-
-New patterns, symbols and colours can be integrated into the designs, while the tiles themselves can be used on walls or tables rather than exclusively as flooring.
-
-Still, certain elements remain essential to the craft.
-
-“The machinery, the forms, the methods used, and most importantly, the fact that the tiles are handmade.”
-
-Lia was 10 when her father bought the tile-making business. It had been handed down through generations but was about to close for good.
-
-Her father, who was working on a restoration project at the time, became acquainted with its owner and offered to buy the company and learn the trade. The Lia family subsequently established Malta Tiles.
-
-Today, alongside tiling and restoration work, the family offers workshops where visitors can learn about the craft.
-
-Although most weekday participants are tourists, Lia tries to reserve Saturdays for locals. She is particularly surprised by the interest shown by younger people.
-
-“People my age, we grew up in a very multicultural country – even I’ve seen the country change since I was younger – and it’s only natural to want to feel connected to your country,” she said.
-
-“It’s something you do yourself, with your own hands, and it’s something traditional that we all grew up with.”
-
-For Lia, the workshops are a way of giving something back to the community and passing on knowledge, especially to children.
-
-Another entrepreneur has built an entire business around a similar idea, this time through one of Malta’s best-loved traditional foods.
-
-The art of pastizzi-making
-
-Michela Cammorata Cefai shares the art of pastizzi-making to locals and tourists alike. Photo: Jonathan Borg
-
-From a small atelier in Birkirkara’s urban core, Michela Cammorata Cefai, 35, teaches locals and tourists alike the art of pastizzi-making.
-
-On a recent visit, the space was filled with the aroma of Maltese spiced coffee and flaky pastizzi baking in the oven.
-
-Cefai describes her journey into food tourism as a road filled with love, faith and hard work.
-
-She wanted to become a chef growing up, but working in a restaurant kitchen convinced her otherwise. She later began teaching English as a foreign language, until her workplace closed down.
-
-This led her to study food tourism at university, combining her passion for cooking with her love of travel.
-
-After discovering Airbnb Experiences, she ventured into cooking lessons tailored for tourists, initially working from her mother’s kitchen, with one cupboard and a shelf in the fridge dedicated to the business.
-
-As the workshops became more popular, she moved into her own atelier and what started as a small venture is now her full-time job.
-
-Her first classes focused on traditional Maltese dishes such as qarabagħli mimli and timpana , but foreign participants kept requesting pastizzi-making lessons.
-
-Freshly baked pastizzi, courtesy of Michela Cammorata Cefai. Photo: Jonathan Borg
-
-Without a family recipe to rely on, she researched the pastry and developed her own recipe from scratch. Although her workshops, A Pastizzi Experience, began as a tourism product, plenty of Maltese people have attended too.
-
-For Cefai, keeping a tradition alive does not necessarily mean preserving it unchanged.
-
-Pastizzi themselves have evolved over time, with different fillings reflecting changing tastes and influences. Today, pastizzerias periodically introduce limited-edition pastries with trendier fillings.
-
-Cefai welcomes these changes.
-
-“Pastizzi are trending, and they have been for a long time. Other pastizzars are bringing them back to life with new flavours, which is good – otherwise, traditions die.”
-
-She believes Maltese people are particularly open to changes in their traditions because of the diversity of their personal heritage.
-
-“My dad is Italian, yours might be French. Everybody has different backgrounds and that brings different flavours to the table,” she said.
-
-While Maltese people now have access to far more dishes from around the world than their ancestors did 50 years ago, Cefai believes this should not come at the expense of local culture.
-
-Eating pastizzi, and learning how to make them, is one way of celebrating that culture.
-
-More than a product
-
-For these craftspeople, tradition is not simply about reproducing objects or recipes from the past. It is also about the knowledge, skills and personal connections behind them.
-
-Vella, who was recently selected for Arts Council Malta’s Artivisti programme, is exploring the symbolic importance of limestone in Maltese heritage.
-
-“When I go to Mdina or Birgu, I feel at home because it’s all limestone,” she said.
-
-Some of Vella’s recent stonework. Photo: Christian Sant Fournier
-
-Her project will examine how Maltese villages are changing as limestone becomes less prominent in the streetscape.
-
-“Is it still as prominent in our identity? As a material, it has a lot of embedded memory in it of us Maltese. We’re very proud of it. It’s in all the tourist posters.”
-
-For Vella, even the stone itself tells a story. Working with limestone means navigating fossils, cracks and imperfections, any one of which can alter the finished sculpture.
-
-“I find it quite interesting. It’s a reminder that you’re working with a living material,” she said.
-
-The economic pressures facing traditional crafts may be changing how they are produced, sold and appreciated. But for those keeping them alive, their value goes beyond what a customer pays.
-
-As Lia puts it, the goal is to create something that mass production cannot easily replicate: “a human-to-human experience.”
-
-Have a story we should know about?
-
-Get in touch with our newsroom.
-
-Go beyond the headlines.
-
-Get our editors’ perspective on the week’s news. Sign up to our free weekly newsletter.
-
-Support independent journalism.
-
-Subscribe to Times of Malta for unlimited access and invitations to exclusive events.
+The translation of the relic will take place on Monday, December 7 at 5.15pm. It will be led by provincial vicar Fr Paul Darmanin, OFM Conv. The Laudate Pueri choir will take part. Bishop Anton Teuma will celebrate sung mass, with the participation of the Chorus Urbanus, directed by Mro John Galea, at 6.30pm. The La Stella Civic Band and the Santa Margerita Band will accompany the street statue of the Immaculate Conception, sculpted by Pawlu Aquilina in 2002, at 8.30pm. The march will start from the Franciscan Centre. The statue will then be placed on a pedestal at St Francis Square. The pedestal is by Michael Camilleri Cauchi (2003). The hymn to Mary Immaculate, with lyrics by Fr Mikiel Bezzina OFM Conv and music by Mro Joseph Vella, will be played.
 
 Sign up to our free newsletters
 
@@ -2555,7 +2381,7 @@ Subscribe
 
 PREVIOUS
 
-Russia attacks Kyiv as diplomatic hostilities intensify
+Today's front pages - December 4, 2026
 
 Checking your account…
 
@@ -2639,93 +2465,53 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Russia attacks Kyiv as diplomatic hostilities intensify
+### Today's front pages - December 4, 2026
 
-- Link: https://timesofmalta.com/article/russia-attacks-kyiv-diplomatic-hostilities-intensify.1138086
-- Published: 2026-12-04T06:45:00+01:00
-- Status: full text (HTTP 200, ~5885 chars)
+- Link: https://timesofmalta.com/article/today-front-pages-december-4-2026.1138087
+- Published: 2026-12-04T07:25:00+01:00
+- Status: full text (HTTP 200, ~2370 chars)
 
 Skip to content
 
-Russia attacks Kyiv as diplomatic hostilities intensify
+Today's front pages - December 4, 2026
 
-Third day of heavy strikes killed at least eight people
+The top stories in Malta's newspapers on Friday
 
-World
+National
 
-Ukraine
+Fire
 
-Ukraine invasion
+Siġġiewi
 
-Russia
+Court
 
-Academy Awards
+Murder
 
 4 December 2026
 
 |
 
-AFP
+Times Of Malta
 
 | Comments:
 
-3 min read
+1 min read
 
-Employees of the National Opera of Ukraine look at burned vehicles in the music theatre's parking in Kyiv on December 3, 2026, a day after a Russian aerial attack. Photo: AFP
+File photo: Times of Malta
 
-Russian strikes killed at least eight people in Ukraine on Thursday, as the Kremlin intensified its criticism of the UK and France over a leaked phone call denounced as "fake".
+These are the leading stories making front-page headlines in Malta this Friday.
 
-The third day of heavy strikes on Ukraine's capital on Thursday included one on a shopping centre that accounted for four of the dead.
+Times of Malta reports that a chemical reaction was the likely cause of a massive explosion at a fireworks factory in Siġġiewi.
 
-The strikes killed another person in Kyiv and one in the wider capital region, according to the authorities.
+It separately covers a court case where a driver admitted to murdering a businessman in a road-rage shooting.
 
-The city's mayor, Vitaly Klitschko, said at least 36 people have now been wounded in Kyiv as a result of the attacks on the city.
+The Malta Independent leads with the admission of guilt by Mohamed Hamdan for the fatal road-rage shooting in Bidnija.
 
-Two people were also killed in the southern Zaporizhzhia region.
+The newspaper also reports on the rescue of a dog named Brownie from the Siġġiewi factory rubble.
 
-At least 24 people were killed, and the German embassy in Kyiv was damaged in missile and drone attacks across the country a day earlier. Ukraine responded by firing hundreds of drones into Russia during the night.
+L-Orizzont focuses on the ongoing efforts to secure the site of the fireworks factory blast and quotes Minister Glenn Bedingfield on the need for legislative reform regarding such facilities.
 
-Moscow has intensified its aerial bombardment of Ukraine as winter sets in, launching repeat strikes on the country's energy network, bridges and other infrastructure.
-
-A UN spokesperson said the latest attacks were "some of the most intense" on Kyiv since the start of the Russian invasion in 2022.
-
-Envoys summoned
-
-Russia's defence ministry said it shot down more than 900 Ukrainian drones overnight across numerous regions and annexed Crimea. Ukraine has been striking Russia's oil refineries for months, seeking to cut off a vital supply of funds.
-
-Germany said Thursday that it would send more IRIS-T SLM air defence missiles to Ukraine and summoned the Russian ambassador to Berlin over the strike on the German embassy in Kyiv.
-
-German Defence Minister Boris Pistorius said the attack had signalled "significant potential for escalation" in the war.
-
-Russia denied that any proof had been given to show its forces carried out the strike in which the embassy was damaged.
-
-Russia's foreign ministry in turn summoned the British and French ambassadors to Moscow over an alleged "transcript" of a conversation between French President Emmanuel Macron and British Prime Minister Andy Burnham that both London and Paris say was forged.
-
-Russian Foreign Minister Sergei Lavrov said in a statement that he had "all grounds to believe the transcript is authentic", without providing evidence.
-
-The alleged transcript, which the Russian-language Meduza news outlet said was first published in Japanese, purports to show Macron calling for an extension of the Ukraine war "until at least 2029" and Burnham expressing hope Russia would lose the annexed Crimean peninsula and Kaliningrad exclave.
-
-Burnham's office called the document "fake". "All readouts between the Prime Minister and other world leaders are published on gov.uk.," a spokeswoman added, referring to the government's official website.
-
-The French presidency told AFP the document was a "crude forgery", while the French foreign ministry ridiculed the document on social media.
-
-The origin of the document, which began circulating on Russian social media this week and which high-profile Russian officials suggested was genuine, was not immediately clear.
-
-In response to the leaked recording, Lavrov questioned future negotiations with the two countries.
-
-"Why should we even hold negotiations with them then?" said Lavrov, quoted by the Tass state news agency.
-
-"We ask them to come and tell us what they want to talk about and what approaches they intend to take. And now, it turns out, a month and a half ago, the two main European ringleaders already agreed on everything."
-
-The Kremlin said it had examined the document "very carefully".
-
-The Kremlin also warned Poland against shooting down Russian missiles over Ukraine's airspace -- something US Secretary of State Marco Rubio had said would not be "controversial" after Warsaw reported last month that three Russian cruise missiles hit its territory.
-
-Ukrainian Foreign Minister Andriy Sybiga voiced openness to the idea of Poland helping, telling AFP "we welcome all the decisions which could strengthen us".
-
-Top security officials from France, the United Kingdom and Germany were meanwhile in Washington for talks with US lawmakers and President Donald Trump's envoys about Ukraine.
-
-US envoys Steve Witkoff and Jared Kushner said their meeting with the three nations' national security advisors was "productive," without revealing details of what was discussed.
+In-Nazzjon highlights the shock and sadness following the Siġġiewi explosion and covers the Nationalist Party’s General Council discussions concerning a new party statute.
 
 Sign up to our free newsletters
 
@@ -2735,7 +2521,11 @@ Subscribe
 
 PREVIOUS
 
-The last loaf? Malta’s bread vans are dying out
+From tiles to pastizzi: These young people are keeping Malta's traditions alive
+
+NEXT
+
+Feast of the Immaculate Conception in Victoria
 
 Checking your account…
 

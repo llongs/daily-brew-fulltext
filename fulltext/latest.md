@@ -1,6 +1,6 @@
-# Malta full-text digest — 2026-12-04
+# Malta full-text digest — 2026-12-05
 
-Run: 2026-12-04 13:55 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-05 04:52 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, TVM, The Shift, Lovin Malta, Times of Malta
 Title-only: MaltaToday, Independent
@@ -9,11 +9,11 @@ Title-only means the article page could not be fetched from the runner (MaltaTod
 
 ## Newsbook
 
-### Former Serie A goalkeeper Sébastien Frey in Malta for Hospice charity events
+### If you hear explosions tomorrow, don’t be alarmed!
 
-- Link: https://newsbook.com.mt/en/former-serie-a-goalkeeper-sebastien-frey-in-malta-for-hospice-charity-events/
-- Published: Fri, 04 Dec 2026 13:54:35 +0000
-- Status: full text (HTTP 200, ~4269 chars)
+- Link: https://newsbook.com.mt/en/if-you-hear-explosions-tomorrow-dont-be-alarmed/
+- Published: Fri, 04 Dec 2026 19:48:27 +0000
+- Status: full text (HTTP 200, ~3492 chars)
 
 EN
 
@@ -111,11 +111,9 @@ Aqleb għall-Malti 🇲🇹
 
 News
 
-Charity
+Local
 
-Sport
-
-Former Serie A goalkeeper Sébastien Frey in Malta for Hospice charity events
+If you hear explosions tomorrow, don’t be alarmed!
 
 Add as a preferred
 
@@ -123,235 +121,31 @@ source on Google
 
 By
 
-Newsbook Malta -
+Christine Muscat -
 
-December 4, 2026 2:54 PM
+December 4, 2026 8:48 PM
 
-Sebastien Frey in Malta for Hospice
+Ritratt: Miguela Cuereb
 
-Former French international goalkeeper Sébastien Frey is in Malta this weekend for a three-day series of charity events aimed at raising funds for Hospice Malta and promoting literacy among young people.
+Read in
 
-Running until Sunday 6 December under the banner “Istinto Puro – Sébastien Frey for Hospice Malta” , the initiative brings together local football fans, youth players, and the wider community. Alongside supporting Hospice Malta’s palliative care services, Frey is using the visit to encourage reading through his autobiography, Istinto Puro .
+Malti .
 
-The weekend programme kicks off tonight, with a gala dinner at 7.30pm at The Victoria Hotel in Sliema, featuring a meet-and-greet with the former shot-stopper, a Q&A session, photo opportunities, and prize competitions.
+The Armed Forces of Malta (AFM) will be heading directly to the site of the San Nikola Fireworks Factory to ensure that all remaining hazards at the premises are safely removed.
 
-On Saturday 5 December, Frey will attend “Torneo Insieme a Frey” , a five-a-side youth football tournament for players born between 2015 and 2017. The tournament starts at 1pm in Żurrieq and is being organised in collaboration with Żurrieq FC.
+Following a coordinated agreement between the law enforcement authorities, a decision has been taken to detonate all the material that remained untouched during and after the explosion in Siġġiewi. This controlled operation will ensure that all remaining dangers at the site are eliminated.
 
-The visit concludes on Sunday 6 December, when Frey will spend time meeting Hospice Malta patients during a dedicated private visit.
+Once this operation has been completed, the Armed Forces, together with Civil Protection and forensic experts, will be able to enter the premises and continue the ongoing investigation.
 
-Born in 1980, Frey began his professional career with Cannes in 1997 before establishing himself as one of Serie A’s most recognisable goalkeepers across spells with Inter Milan, Hellas Verona, Parma, Fiorentina, and Genoa. He retired in 2015 after a stint with Turkish side Bursaspor. His career honours include the 2000 Guerin d’Oro award, the 2001–02 Coppa Italia title with Parma, and a 2022 induction into the Fiorentina Hall of Fame.
-
-Organisers Memorabilia for Charity Malta thanked Visit Malta, the Housing Authority, AX The Victoria Hotel, AX Verdala Wellness Hotel, Trattoria X-Xatba, and Hans Travel and Lifestyle for supporting the initiative.
-
-Members of the public seeking further details can follow Memorabilia for Charity Malta on Facebook and Instagram or email footballlegendsmalta@gmail.com .
-
-Stay updated. Download the free app.
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Roberta Metsola submits bid for historic third term as EP President
-
-Newsbook Malta
-
-MORE ARTICLES
-
-IOM Malta trains 141 fleet operators, couriers and drivers
-
-Newsbook Malta December 2, 2026
-
-The International Organisation for Migration (IOM), the UN Migration Agency, has completed a year-long programme supported by the Bolt Urban Fund to improve the integration of migrant workers in Malta’s ride-hailing and food delivery sector.
-
-Cappella Sanctae Catharinae to stage three Christmas concerts
-
-Frederick Zammit December 4, 2026
-
-Titled Gaudete!, the concerts will feature festive choral music and rarely heard Christmas carols. Bass-baritone Miguel Rosales will join the choir for this year’s performances.
-
-Man spared jail over aggravated drug and firearm possession
-
-John Paul Cordina December 1, 2026
-
-A 47-year-old man was spared jail on Tuesday after he was found guilty of the aggravated possession of cannabis and cocaine and the unlawful possession of multiple firearms after a magistrate took the defendant’s efforts to improve his situation after his arrest into account.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-### Roberta Metsola submits bid for historic third term as EP President
-
-- Link: https://newsbook.com.mt/en/roberta-metsola-submits-bid-for-historic-third-term-as-ep-president/
-- Published: Fri, 04 Dec 2026 13:29:28 +0000
-- Status: full text (HTTP 200, ~6530 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-European Union
-
-Roberta Metsola submits bid for historic third term as EP President
-
-Add as a preferred
-
-source on Google
-
-By
-
-Matthew Xuereb -
-
-December 4, 2026 2:29 PM
-
-Photo by Erika Lanzafame
-
-Roberta Metsola has formally put her name forward to become the European People’s Party (EPP) group’s nominee for the presidency of the European Parliament, setting the stage for an unprecedented bid for a third consecutive term when MEPs vote on 19 January.
-
-Sources close to the president told Newsbook Malta that Metsola decided to enter the race after weeks of consultations across the chamber left her “extremely encouraged and humbled by the cross-party support her possible candidature has generated.”
-
-“She will run again,” the sources confirmed. “It is a responsibility and duty that weighs heavily on her as an elected representative of the people of Malta & Gozo and a step that she takes with immense pride.”
-
-The centre-right EPP, the largest political grouping in the Parliament, is scheduled to meet next Wednesday to formally ratify its candidate. Metsola is expected to secure the group’s official nomination without facing any internal challengers.
-
-Regarded in Brussels as a reformer and consensus-builder capable of bridging political divides, Metsola is also anticipated to draw backing from other centrist factions, including the Socialists and Democrats (S&D), though broader negotiations between the main political groups over the second half of the parliamentary term remain active. If elected in January, she would become the first president since direct European elections began in 1979 to serve three consecutive mandates, extending her leadership of the institution until 2029.
-
-European Parliament presidents are elected for renewable two-and-a-half-year terms, with the office traditionally rotated between the chamber’s largest political families over a five-year legislature. However, the EPP’s political weight has enabled it to push to retain the presidency. Prior to Metsola, only German socialist Martin Schulz, who led the assembly between 2012 and 2017, had ever won back-to-back terms since 1979.
-
-Metsola was first elected president on 18 January 2022, succeeding the late Italian socialist David Sassoli. Securing 458 votes in the first round, she became the institution’s youngest-ever president, the first Maltese national to hold the post, and only the third woman in the role. She won a commanding re-election in July 2024 with 562 votes, comfortably defeating her sole rival, Spanish MEP Irene Montero of The Left group, who polled 61.
-
-Throughout her tenure, Metsola has sought to raise the profile of the presidency and move beyond the “Brussels bubble” by frequently travelling across member states to engage directly with young people and civil society.
-
-Her leadership has coincided with major geopolitical upheaval, notably Russia’s invasion of Ukraine and the rise of right-wing parties across Europe. A staunch advocate for Kyiv, she became the first head of an EU institution to visit the Ukrainian capital in April 2022 following Russia’s full-scale invasion. At the same time, her term had drawn criticism from detractors over her stance on the Middle East, particularly after she visited Israel in the immediate wake of the 7 October 2023 Hamas attacks, with critics accusing her of failing to condemn Israel’s military offensive in Gaza with the same resolve she showed against Moscow.
-
-A European law specialist and mother of four, Metsola began her political career campaigning for Malta’s EU membership. She entered the European Parliament in 2013 and was re-elected on the Nationalist Party ticket in 2014, 2019, and 2024, securing a record-breaking 87,473 first-count votes in the most recent election. Prior to assuming the presidency, she served as the Parliament’s first vice-president and focused heavily on migration, civil liberties, and the protection of journalists.
+To date, no one has entered the fireworks factory itself since the explosion, apart from a few Armed Forces officers who decided to enter the premises and rescue Brownie the dog, despite the danger involved.
 
 Stay updated. Download the free app.
 
 TAGS
 
-European Parliament
+AFM
+
+explosions
 
 Share this story
 
@@ -363,45 +157,37 @@ WhatsApp
 
 Copy Link
 
-Previous article PN pledges to re-establish Malta Maritime Authority
+Previous article Finch researcher caught at unregistered trapping site
 
-Matthew Xuereb
-
-Matthew Xuereb huwa l-Editur ta' Newsbook Malta u RTK103
+Christine Muscat
 
 RELATED ARTICLES MORE FROM AUTHOR
 
-Daphne's Murder
+Local
 
-MEP visit finds no sign of meaningful progress since Daphne’s murder
+AFM stonewalls questions over 30 people allegedly pushed back to Libya
 
-European Union
+Local
 
-MEPs approve support for farmers amid soaring fertiliser prices
+AFM evacuates injured fisherman by helicopter
 
-Business
+Local
 
-Decarbonising corporate fleets in a land-constrained Malta
+49 fleeing Libya left adrift in Malta’s SAR zone, Alarm Phone warns
 
-Int fl-Ewropa
+Local
 
-After years behind bars, Belarusian journalist brings democracy plea to European Parliament
+Malta rescued fewer than 1% of migrants in distress as thousands returned to Libya
 
-Business
+Local
 
-The Turnberry Truce: How the EU’s conditional tariff deal shields transatlantic trade
+Two rescued from rough seas by AFM, CPD
 
-Int fl-Ewropa
+Local
 
-Over 1,000 workplace accidents reported in Malta – EU moves to strengthen worker protection
+Suspected drone strike destroys Russian gas tanker near Maltese waters
 
 MORE ARTICLES
-
-No injuries as truck overturns in Baħar iċ-Ċagħaq
-
-John Paul Cordina December 1, 2026
-
-No one was injured after a truck ended up on its side in Baħar iċ-Ċagħaq on Tuesday afternoon.
 
 Over 220 people dead after crossing dangerous migration route to Spain
 
@@ -409,11 +195,17 @@ Christine Muscat December 2, 2026
 
 Over 220 people have died after a boat capsized off the coast of Mauritania whilst carrying migrants from Senegal to Spain.
 
-The impact of uncertainty around access to services
+Man grievously injured after car overturns in Gozo
 
-Newsbook Malta December 2, 2026
+Christine Muscat December 2, 2026
 
-We urge government service providers from all areas to work with communities to understand their needs, inform them better of what certain services entail, and strive to improve services by listening to how things could be improved.
+A car overturned yesterday at around 8pm in Nadur, Gozo.
+
+Works underway at Għar Lapsi to protect coastline and improve access
+
+Christine Muscat December 2, 2026
+
+Works are underway at Għar Lapsi as part of an investment aimed at protecting the coastline and improving access to the popular coastal area.
 
 Your Story
 
@@ -445,7 +237,233 @@ Vacancies
 
 MORE STORIES
 
-Malta must look beyond national envelope to tap direct EU funds...
+Momentum calls for spouses’ assets in MPs’ declarations
+
+December 3, 2026
+
+Municipal waste reaches record 362,006 tonnes in 2025
+
+December 3, 2026
+
+Planning Commission refuses Paola UCA apartment block
+
+December 3, 2026
+
+### Finch researcher caught at unregistered trapping site
+
+- Link: https://newsbook.com.mt/en/finch-researcher-caught-at-unregistered-trapping-site/
+- Published: Fri, 04 Dec 2026 19:33:46 +0000
+- Status: full text (HTTP 200, ~3231 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Local
+
+Finch researcher caught at unregistered trapping site
+
+Add as a preferred
+
+source on Google
+
+By
+
+Christine Muscat -
+
+December 4, 2026 8:33 PM
+
+Ritratt provdut minn Malta Ranger Unit
+
+Read in
+
+Malti .
+
+The Police, with the assistance of the Rangers, caught an individual in the act while conducting what was supposed to be finch research at an unregistered trapping site in Ħal Għaxaq.
+
+The Rangers filed a report with the Police after the individual chose to carry out the activity at an unregistered site rather than at a registered one, where there is a greater likelihood of Police inspections.
+
+Officers from the Police Environmental Protection Unit (EPU) caught the suspect in the act. They confiscated a total of nine birds and a set of trapping nets, and seized his licence.
+
+The Rangers reminded the public that the Unit is provided with minimal resources and that the laws it is tasked with enforcing are weak and full of loopholes.
+
+They appealed to Ministers Miriam Dalli and Clint Camilleri, as well as the Opposition, to stop remaining silent while abuses continue unabated, day and night.
+
+Stay updated. Download the free app.
+
+TAGS
+
+Finch Researcher
+
+Trapping site
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article The Police is looking for this man
+
+Next article If you hear explosions tomorrow, don’t be alarmed!
+
+Christine Muscat
+
+MORE ARTICLES
+
+Daily Mass and Rosary
+
+Newsbook Malta December 4, 2026
+
+On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am.
+
+Italian Company wins tender to lease 4th Gozo Channel Ferry to replace Nikolaos
+
+Christine Muscat December 4, 2026
+
+The tender for the lease of a fourth ferry to replace the Nikolaos has been awarded to Italian company Caronte & Tourist S.p.A., following the evaluation process of the submitted bids.
+
+Simone Azzopardi appointed to chair Broadcasting Authority
+
+Jurgen Balzan December 2, 2026
+
+Simone Azzopardi has been appointed chairperson of the Broadcasting Authority, succeeding Frank V. Farrugia, who held the post from November 2019 until October this year.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+Watch: Chemical reaction likely caused Siġġiewi fireworks factory explosion
+
+December 3, 2026
+
+Momentum calls for spouses’ assets in MPs’ declarations
+
+December 3, 2026
+
+If you hear explosions tomorrow, don’t be alarmed!
 
 December 4, 2026
 
@@ -899,11 +917,11 @@ Served from: tvmnews.mt @ 2026-12-01 11:07:33 by W3 Total Cache
 
 ## The Shift
 
-### Taxpayers paid €335 per referral to private hospitals in botched emergency deal
+### ‘Turn people against her’ – the voice notes that outed Sigmond Mifsud
 
-- Link: https://theshiftnews.com/2026/12/04/taxpayers-paid-e335-per-referral-to-private-hospitals-in-botched-emergency-deal/
-- Published: Fri, 04 Dec 2026 11:20:26 +0000
-- Status: full text (HTTP 200, ~6680 chars)
+- Link: https://theshiftnews.com/2026/12/04/turn-people-against-her-the-voice-notes-that-outed-sigmond-mifsud/
+- Published: Fri, 04 Dec 2026 18:17:12 +0000
+- Status: full text (HTTP 200, ~7244 chars)
 
 Skip to content
 
@@ -949,11 +967,11 @@ Donate
 
 Home / News / Article
 
-Taxpayers paid €335 per referral to private hospitals in botched emergency deal
+‘Turn people against her’ – the voice notes that outed Sigmond Mifsud
 
 News
 
-Image: St James Hospital in Sliema
+Image: The former CEO of the National Orchestra, Sigmund Mifsud.
 
 Share
 
@@ -963,35 +981,41 @@ Linkedin
 
 Twitter
 
-Ivan Camilleri
+The Shift Team
 
 -
 
 04. December. 2026
 
-Taxpayers paid approximately €335 per referral under former health minister Jo Etienne Abela’s emergency outsourcing scheme , while the government agreed substantially higher private hospital rates without leaving an adequate record explaining the increases.
+In a WhatsApp voice note to Jean Noel Attard, then Malta Philharmonic Orchestra CEO Sigmond Mifsud described how he wanted to handle allegations that Attard had sexually harassed Mifsud’s personal assistant, Anastasia Megally Cassar.
 
-Reported parliamentary figures put expenditure between April and August 2025 at €512,000 for 1,530 referrals — an average of €334.64 each.
+“Quietly, intelligently turn people against her, that’s all,” Mifsud told Attard, in remarks translated from Maltese. In the same message, Mifsud said he did not want to take action to stop Megally Cassar “at this stage”.
 
-That bill covered just five months. The full expenditure and the amounts received by individual operators remain unestablished in the published information examined.
+The recording was among the evidence heard by Magistrate Gabriella Vella, who sentenced Mifsud to six months in prison for trying to stop Megally Cassar from reporting Attard to the police.
 
-The figures measure spending per referral, rather than a standard treatment fee. They do not confirm how many referred patients attended and completed treatment.
+The Shift first exposed the allegations in October 2022 and later revealed that Culture Minister Owen Bonnici had met Megally Cassar before police took action. Mifsud was initially denied bail when he was charged in November 2022.
 
-But they provide a concrete measure of the public money committed to Abela’s experiment.
+At a January hearing , the court heard how Mifsud called a meeting with orchestra staff after Megally Cassar submitted her resignation. In another voice note to Attard, Mifsud recalled telling staff, “I think she’s going to make a mistake.” If they could speak to Megally Cassar, he said, his advice would be for her “not to go ahead with it”.
 
-The National Audit Office’s December 2026 investigation found that final contracted rates for non-surgical emergency services averaged approximately 64% above the initial procurement pricing schedule.
+Financial comptroller Reuben Sammut testified that Mifsud had said “perhaps it would be better if someone spoke to her”. After hearing Mifsud warn of the damage the case could do to the orchestra, Sammut understood that Mifsud wanted them to talk Megally Cassar out of reporting Attard. Finance and administration official Shirley Farrugia Calleja came away with the same understanding. Neither approached Megally Cassar about the report.
 
-For major surgical procedures, the average increase was approximately 120% – more than double. Minor surgical rates fell by around 42%.
+Megally Cassar testified that Mifsud also pressed her to change her resignation letter.
 
-The auditors acknowledged limitations in comparing the schedules. Yet missing minutes and correspondence meant they could not establish why significant changes had occurred.
+“Either you change it, or I’ll have to speak to a lawyer and take action against you,” she recalled him saying. She said he called again two days later and told her the letter defamed him.
 
-The arrangement had an estimated contract value of €8 million , with provision for another €1.6 million in additional services. Neither figure establishes how much was actually paid.
+Mifsud testified that he had encouraged Megally Cassar to report Attard if she stood by what she was saying.
 
-Even the additional services presented an accountability gap. The NAO lacked sufficient information about what had been procured, from which providers and at what prices.
+The magistrate found that Mifsud was trying to protect Attard and, in doing so, himself. He feared the report could implicate him because Megally Cassar maintained she had already complained to him about Attard and he had failed to act.
 
-St Thomas’ Hospital has defended its charges, saying the initial schedule reflected decade-old prices and that revised rates were proposed by government. It maintains its billing followed agreed terms.
+Megally Cassar filed her police report on 9 October 2022. Attard pleaded guilty in separate proceedings.
 
-The scheme was supposed to relieve Mater Dei . The audit could not establish its effect on emergency waiting times.
+Mifsud later resigned.
+
+The Shift reported that PBS continued to engage him for consultancy work and withheld details of the payments.
+
+The court acquitted Mifsud of coercion through violence and causing fear of violence. It ordered him to pay €5,696.23 in court expert costs.
+
+Mifsud is appealing the sentence.
 
 -->
 
@@ -1049,6 +1073,42 @@ Most Voted
 
 News
 
+Safety warning over Twistees batch
+
+Malta’s Food Safety and Security Authority has warned consumers against eating a... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+Gozo Channel picks MV Telepass to replace ageing Nikolaos
+
+Gozo Channel is expected to replace the ageing MV Nikolaos with the... View more
+
+Ivan Camilleri
+
+-
+
+04. December. 2026
+
+News
+
+Taxpayers paid €335 per referral to private hospitals in botched emergency deal
+
+Taxpayers paid approximately €335 per referral under former health minister Jo Etienne... View more
+
+Ivan Camilleri
+
+-
+
+04. December. 2026
+
+News
+
 Developers eyeing Baħrija hamlet next
 
 Developers have set their sights on Baħrija, where plans for 26 apartments... View more
@@ -1059,11 +1119,17 @@ The Shift Team
 
 04. December. 2026
 
+Tags
+
+#Sigmund Mifsud
+
+Other News
+
 News
 
-PM’s hotel project manager exempt from signing in at government job
+Safety warning over Twistees batch
 
-Ray Pellicano, a government executive coordinating Prime Minister Robert Abela’s private hotel... View more
+Malta’s Food Safety and Security Authority has warned consumers against eating a... View more
 
 The Shift Team
 
@@ -1073,39 +1139,27 @@ The Shift Team
 
 News
 
-Birgu’s accounts in a mess for 12 years running
+Gozo Channel picks MV Telepass to replace ageing Nikolaos
 
-For at least 12 years running, auditors have been unable to give... View more
-
-The Shift Team
-
--
-
-03. December. 2026
-
-News
-
-Abela keeps loophole to hide spouse’s assets
-
-Robert Abela’s government is pushing ahead with an ethics reform that could... View more
+Gozo Channel is expected to replace the ageing MV Nikolaos with the... View more
 
 Ivan Camilleri
 
 -
 
-03. December. 2026
+04. December. 2026
 
-Tags
+News
 
-#bills
+Taxpayers paid €335 per referral to private hospitals in botched emergency deal
 
-#experiment
+Taxpayers paid approximately €335 per referral under former health minister Jo Etienne... View more
 
-#Jo Etienne Abela
+Ivan Camilleri
 
-#taxpayers
+-
 
-Other News
+04. December. 2026
 
 News
 
@@ -1208,42 +1262,6 @@ News
 Simone Cini is the new Broadcasting Authority boss
 
 Former Labour television reporter Simone Cini, a familiar face on Super One... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Landlords, employers and the rich gained most from Labour’s cheap-labour model – Caruana report
-
-Landlords collected higher rents, employers filled vacancies without offering substantially higher starting... View more
-
-Ivan Camilleri
-
--
-
-02. December. 2026
-
-News
-
-PBS director withdraws allegation of wrongdoing against Delia, defamation suit discontinued
-
-PBS board director and government employee Jeremy James Camilleri has withdrawn allegations... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Minister’s sister and her partner put on same consultancy list
-
-Justice Minister Jonathan Attard has placed Energy Minister Miriam Dalli’s sister, Veronique... View more
 
 The Shift Team
 
@@ -1305,11 +1323,11 @@ wpDiscuz
 
 Insert
 
-### Developers eyeing Baħrija hamlet next
+### Safety warning over Twistees batch
 
-- Link: https://theshiftnews.com/2026/12/04/developers-eyeing-bahrija-hamlet-next/
-- Published: Fri, 04 Dec 2026 10:01:35 +0000
-- Status: full text (HTTP 200, ~6447 chars)
+- Link: https://theshiftnews.com/2026/12/04/safety-warning-over-twistees-batch/
+- Published: Fri, 04 Dec 2026 17:50:42 +0000
+- Status: full text (HTTP 200, ~5577 chars)
 
 Skip to content
 
@@ -1355,7 +1373,7 @@ Donate
 
 Home / News / Article
 
-Developers eyeing Baħrija hamlet next
+Safety warning over Twistees batch
 
 News
 
@@ -1373,23 +1391,15 @@ The Shift Team
 
 04. December. 2026
 
-Developers have set their sights on Baħrija, where plans for 26 apartments on a site containing archaeological remains have prompted residents to file a collective objection.
+Malta’s Food Safety and Security Authority has warned consumers against eating a batch of Twistees after official tests indicated the popular cheesy snack may contain traces of two food dyes, one unauthorised for use in the product and the other undeclared on the label.
 
-Momentum has backed the residents and called on the Planning Authority to refuse the application (PA/07376/26) in its current form. The proposed block, on Triq il-Palazz and Triq Dun Nerik Bonnici, would rise above neighbouring buildings, the party said.
+The warning applies to 50g packets marked CODE 5 AM BOL DE , with a best-before date of 28 January 2027.
 
-The plans provide for six garages.
+The authority said the snack may contain traces of Sunset Yellow (E110), which EU rules do not authorise for use in this type of starch-based snack. Tests also indicated the possible presence of tartrazine (E102), a synthetic yellow dye that is not listed on the packet.
 
-Momentum says that falls short of what 26 apartments would need and that a payment instead of parking would do nothing to free up space on streets where residents already struggle to park.
+Under EU rules, foods containing tartrazine must carry a warning that it may adversely affect activity and attention in children. The authority did not disclose the concentrations of either dye in the samples tested.
 
-Momentum political adviser Karl Anthony Borg pointed to a March 2023 Court of Appeal ruling concerning a proposed five-storey block on a street of two-storey homes in Santa Luċija. He said the ruling made clear that the Planning Authority must consider neighbouring building heights and the established streetscape even when a proposal falls within the local plan’s height limit.
-
-“Residents should not have to go all the way to the courts to protect the character of their village,” Borg said.
-
-The application also raises questions about how the archaeological remains would be protected during construction. According to Momentum, the Superintendence of Cultural Heritage has confirmed that several archaeological features have already been found and that part of the site has yet to be investigated.
-
-The heritage watchdog has indicated it has no objection in principle and has asked for a method statement explaining how foundations and piling would be carried out near the remains. Momentum says the applicant has yet to submit it.
-
-The party questioned why the watchdog had taken that position while part of the site remained unexplored and it was still waiting for details of the works.
+Consumers who bought packets from the affected batch have been told to throw them away or return them to the shop where they bought them.
 
 -->
 
@@ -1447,6 +1457,42 @@ Most Voted
 
 News
 
+Gozo Channel picks MV Telepass to replace ageing Nikolaos
+
+Gozo Channel is expected to replace the ageing MV Nikolaos with the... View more
+
+Ivan Camilleri
+
+-
+
+04. December. 2026
+
+News
+
+Taxpayers paid €335 per referral to private hospitals in botched emergency deal
+
+Taxpayers paid approximately €335 per referral under former health minister Jo Etienne... View more
+
+Ivan Camilleri
+
+-
+
+04. December. 2026
+
+News
+
+Developers eyeing Baħrija hamlet next
+
+Developers have set their sights on Baħrija, where plans for 26 apartments... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
 PM’s hotel project manager exempt from signing in at government job
 
 Ray Pellicano, a government executive coordinating Prime Minister Robert Abela’s private hotel... View more
@@ -1457,51 +1503,49 @@ The Shift Team
 
 04. December. 2026
 
-News
+Tags
 
-Birgu’s accounts in a mess for 12 years running
+#twistees
 
-For at least 12 years running, auditors have been unable to give... View more
+#warning
 
-The Shift Team
-
--
-
-03. December. 2026
+Other News
 
 News
 
-Abela keeps loophole to hide spouse’s assets
+Gozo Channel picks MV Telepass to replace ageing Nikolaos
 
-Robert Abela’s government is pushing ahead with an ethics reform that could... View more
+Gozo Channel is expected to replace the ageing MV Nikolaos with the... View more
 
 Ivan Camilleri
 
 -
 
-03. December. 2026
+04. December. 2026
 
 News
 
-Dalli’s new failure: Rubbish hits record high – NSO
+Taxpayers paid €335 per referral to private hospitals in botched emergency deal
 
-Malta sent nearly 15,000 more tonnes of municipal waste to landfill in... View more
+Taxpayers paid approximately €335 per referral under former health minister Jo Etienne... View more
+
+Ivan Camilleri
+
+-
+
+04. December. 2026
+
+News
+
+Developers eyeing Baħrija hamlet next
+
+Developers have set their sights on Baħrija, where plans for 26 apartments... View more
 
 The Shift Team
 
 -
 
-03. December. 2026
-
-Tags
-
-#Bahrija
-
-#development
-
-#Momentum
-
-Other News
+04. December. 2026
 
 News
 
@@ -1610,42 +1654,6 @@ Ivan Camilleri
 -
 
 02. December. 2026
-
-News
-
-PBS director withdraws allegation of wrongdoing against Delia, defamation suit discontinued
-
-PBS board director and government employee Jeremy James Camilleri has withdrawn allegations... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Minister’s sister and her partner put on same consultancy list
-
-Justice Minister Jonathan Attard has placed Energy Minister Miriam Dalli’s sister, Veronique... View more
-
-The Shift Team
-
--
-
-02. December. 2026
-
-News
-
-Street sweeping in Żebbuġ found ‘dirty’ by Auditor General
-
-The Żebbuġ local council paid tens of thousands of euros to a... View more
-
-Ivan Camilleri
-
--
-
-01. December. 2026
 
 Create positive change with your business
 
@@ -1703,11 +1711,11 @@ Insert
 
 ## Lovin Malta
 
-### Roberta Metsola Set To Run Again For European Parliament President
+### Search Underway For Potential Victims Following Scaffolding Collapse In St Julian’s
 
-- Link: https://lovinmalta.com/news/local/roberta-metsola-set-to-run-again-for-european-parliament-president/
-- Published: Fri, 04 Dec 2026 13:20:29 +0000
-- Status: full text (HTTP 200, ~5283 chars)
+- Link: https://lovinmalta.com/news/local/search-underway-for-potential-victims-following-scaffolding-collapse-in-st-julians/
+- Published: Fri, 04 Dec 2026 21:30:41 +0000
+- Status: full text (HTTP 200, ~4890 chars)
 
 د . إ AED SR ر . س
 
@@ -1821,11 +1829,11 @@ or try...
 
 Inspire Me
 
-Roberta Metsola Set To Run Again For European Parliament President
+Search Underway For Potential Victims Following Scaffolding Collapse In St Julian’s
 
 By Gabriel Falzon
 
-December 4, 2026 at 2:20 pm
+December 4, 2026 at 10:30 pm
 
 Share:
 
@@ -1841,23 +1849,29 @@ Share this restaurant by email
 
 -->
 
-Roberta Metsola is set to seek another term as President of the European Parliament, with sources close to the President confirming her intention to run again.
+A search operation is currently underway following a scaffolding collapse on St George’s Road in St Julian’s this evening.
 
-“She will run again. Over the last weeks, she has spoken to a number of MEPs and is extremely encouraged and humbled by the cross-party support her possible candidature has generated. It is a responsibility and duty that weighs heavily on her as an elected representative of the people of Malta & Gozo and a step that she takes with immense pride,” sources told Lovin Malta.
+The Civil Protection Department (CPD) confirmed that it received reports of the collapse shortly after 9pm, with crews from five fire stations immediately dispatched to the scene.
 
-Her European People’s Party (EPP) Group is expected to formally nominate her during a meeting next Wednesday, with the Maltese politician not expected to face a challenger from within her own political group.
+Several cement blocks could also be seen among the debris, with some having fallen onto the road.
 
-Metsola’s potential candidature appears to have garnered support beyond her own political group, with sources describing her as a reformer and bridge-building figure capable of bringing together different political groups despite their differences.
+CPD rescuers and police officers have since reviewed CCTV footage from nearby buildings, which showed pedestrians visible on camera moving to safety as the scaffolding came crashing down.
 
-Throughout her presidency, Metsola has sought to break through the so-called Brussels bubble, regularly visiting EU member states and engaging directly with young people and civil society.
+However, searches are still ongoing to establish whether anyone may be trapped beneath the debris, with a search dog and life detection equipment deployed at the scene.
 
-Her tenure has also focused on increasing the prominence of the European Parliament presidency and bringing the institution closer to European citizens.
+Police, Transport Malta, the Building and Construction Authority (BCA), the Occupational Health and Safety Authority (OHSA) and a medical team from Mater Dei Hospital’s Emergency Department are also on site.
 
-The EPP Group is expected to take the next formal step towards her candidature on Wednesday 9th December.
+The cause of the collapse remains unclear, with no injuries confirmed so far in the CPD’s statement.
 
-Should she secure another term, Metsola would continue to occupy one of the European Union’s most prominent political positions and being the first time for a european to do a third mandate.
+This is a developing story.
 
-READ NEXT: Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
+View this post on Instagram
+
+A post shared by Lovin Malta (@lovinmalta)
+
+Photo credits to @civilprotectionmalta
+
+READ NEXT: Watch: Construction Site Collapses On St George’s Road As Police Investigate Incident
 
 Gabriel Falzon
 
@@ -1867,7 +1881,7 @@ Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Email
+Company
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1895,21 +1909,21 @@ Share this restaurant by email
 
 Latest
 
-Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
+Watch: Construction Site Collapses On St George’s Road As Police Investigate Incident
 
-Your Tuesday Supermarket And Grocery Shopping Could Win You €10 Cashback
+The Top Build Awards 2026-27 Have Announced Malta’s Best In Construction And Design
 
-33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
+Watch: Israeli Cruise Ship Arrives In Malta As Passengers Clash With Pro-Palestine Protesters
 
-Malta’s SPERO Team Travels To Sicily To Strengthen Support For People With Visual Impairments
+Public Warned Not To Consume Specific Batch Of Twistees Over Food Safety Concerns
 
-Gozitan Chef Pasquale Sammut Takes Third Place At European Young Chef Awards
+World-Renowned Padel Coach Mariano Amat Spotted At Malta Club
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-URL
+LinkedIn
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1941,13 +1955,13 @@ You may also love
 
 View All
 
-Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
+Watch: Construction Site Collapses On St George’s Road As Police Investigate Incident
 
-33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
+Watch: Israeli Cruise Ship Arrives In Malta As Passengers Clash With Pro-Palestine Protesters
 
-Gozitan Chef Pasquale Sammut Takes Third Place At European Young Chef Awards
+Public Warned Not To Consume Specific Batch Of Twistees Over Food Safety Concerns
 
-‘Dwejra Is Under Threat Once Again’: Wirt Għawdex Objects To Proposed Restaurant In Gozo
+World-Renowned Padel Coach Mariano Amat Spotted At Malta Club
 
 __NO_LOCALE_go_to_homepage__
 
@@ -1989,11 +2003,11 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
+### Watch: Construction Site Collapses On St George’s Road As Police Investigate Incident
 
-- Link: https://lovinmalta.com/news/local/watch-siggiewi-fireworks-factory-catches-fire-again-two-days-after-massive-explosion/
-- Published: Fri, 04 Dec 2026 13:15:24 +0000
-- Status: full text (HTTP 200, ~4647 chars)
+- Link: https://lovinmalta.com/news/local/watch-construction-site-collapses-on-st-georges-road-as-police-investigate-incident/
+- Published: Fri, 04 Dec 2026 20:52:14 +0000
+- Status: full text (HTTP 200, ~4204 chars)
 
 د . إ AED SR ر . س
 
@@ -2107,11 +2121,11 @@ or try...
 
 Inspire Me
 
-Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion
+Watch: Construction Site Collapses On St George’s Road As Police Investigate Incident
 
-By Dylan Attard
+By Gabriel Falzon
 
-December 4, 2026 at 2:15 pm
+December 4, 2026 at 9:52 pm
 
 Share:
 
@@ -2127,33 +2141,33 @@ Share this restaurant by email
 
 -->
 
-Black smoke has been spotted rising from the San Nikola fireworks factory in Siġġiewi again this afternoon, two days after a powerful explosion left three men injured.
+A collapse at a construction site on St George’s Road has taken place just moments ago, with police currently investigating the incident.
+
+Several cement blocks can be seen among the debris, with some having even fallen onto the road.
+
+Police are working to establish what exactly collapsed, what caused the incident and whether anyone was injured or affected.
+
+Further details are yet to emerge.
+
+This is a developing story.
+
+Video credits to @ an._.rod
 
 View this post on Instagram
 
 A post shared by Lovin Malta (@lovinmalta)
 
-Footage from the site shows a thick plume of smoke rising above the countryside surrounding the factory as another fire breaks out at the site.
+READ NEXT: The Top Build Awards 2026-27 Have Announced Malta’s Best In Construction And Design
 
-The latest scenes come after Wednesday evening’s explosion , which left 40-year-old Ian Muscat with extensive burns. He remains in intensive care at Mater Dei Hospital, where his condition was most recently reported as stable but critical.
+Gabriel Falzon
 
-Two other men were also hospitalised following the blast, traeated mainly for shock.
-
-Home Affairs Minister Glenn Bedingfield said on Thursday that fires were still burning at the site and temperatures remained high, making parts of the factory too dangerous for emergency responders to enter.
-
-It is not yet clear what caused the latest fire or whether it has affected the ongoing emergency operations.
-
-READ NEXT: 33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
-
-Dylan Attard
-
-Dylan Attard is a Social Media Executive at Lovin Malta and a proud Gozitan with a passion for digital media, content creation, and social trends. Outside of work, you’ll usually find him at the gym, watching series or doomscrolling.
+Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Phone
+X/Twitter
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2181,21 +2195,21 @@ Share this restaurant by email
 
 Latest
 
-Your Tuesday Supermarket And Grocery Shopping Could Win You €10 Cashback
+The Top Build Awards 2026-27 Have Announced Malta’s Best In Construction And Design
 
-33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
+Watch: Israeli Cruise Ship Arrives In Malta As Passengers Clash With Pro-Palestine Protesters
 
-Malta’s SPERO Team Travels To Sicily To Strengthen Support For People With Visual Impairments
+Public Warned Not To Consume Specific Batch Of Twistees Over Food Safety Concerns
 
-Gozitan Chef Pasquale Sammut Takes Third Place At European Young Chef Awards
+World-Renowned Padel Coach Mariano Amat Spotted At Malta Club
 
-‘Dwejra Is Under Threat Once Again’: Wirt Għawdex Objects To Proposed Restaurant In Gozo
+Waste Turns Into Wearable Art As Manzoni Fashion School Hosts Upcycle Fashion Show In Valletta
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Email
+URL
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2227,13 +2241,13 @@ You may also love
 
 View All
 
-33 Of Malta’s 34 Fireworks Factories Have Farm Tracks Within 183 Metres
+Watch: Israeli Cruise Ship Arrives In Malta As Passengers Clash With Pro-Palestine Protesters
 
-Gozitan Chef Pasquale Sammut Takes Third Place At European Young Chef Awards
+Public Warned Not To Consume Specific Batch Of Twistees Over Food Safety Concerns
 
-‘Dwejra Is Under Threat Once Again’: Wirt Għawdex Objects To Proposed Restaurant In Gozo
+World-Renowned Padel Coach Mariano Amat Spotted At Malta Club
 
-Viral Internet Stars Beavo And Modeen Set To Face Off In Malta Boxing Match Tonight
+Gozo Channel’s Nikolaos Set To Be Replaced By Italian Ferry In €7.66 Million Deal
 
 __NO_LOCALE_go_to_homepage__
 
@@ -2277,57 +2291,75 @@ Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
-### OSCE in limbo as summit ends with no agreement on path forward
+### Partly demolished building collapses in Paceville
 
-- Link: https://timesofmalta.com/article/osce-limbo-summit-ends-no-agreement-path-forward.1138136
-- Published: 2026-12-04T14:37:00+01:00
-- Status: full text (HTTP 200, ~3576 chars)
+- Link: https://timesofmalta.com/article/partly-demolished-building-collapses-paceville.1138166
+- Published: 2026-12-04T21:39:00+01:00
+- Status: full text (HTTP 200, ~4215 chars)
 
 Skip to content
 
-OSCE in limbo as summit ends with no agreement on path forward
+Partly demolished building collapses in Paceville
 
-Switzerland warns organisation's future is at stake if no decision on leadership is taken by New Year's Eve
+No one was injured as scaffolding brought down into busy street; hotel residents evacuated
 
-World
+National
 
-Switzerland
+Paceville
+
+Construction
 
 4 December 2026
 
 |
 
-AFP
+Times Of Malta
 
 | Comments:
 
 2 min read
 
-Secretary General of OSCE Feridun Sinirlioglu attends a press conference during the 33rd Organization for Security and Co-operation in Europe (OSCE) Ministerial Council in Lugano, Switzerland. Photo: AFP
+Before and after: The partly demolished building (left) collapsed pulling the scaffolding onto the street. Photo (right): Chris Sant Fournier
 
-The world's largest regional security organisation ended its annual summit in deep crisis on Friday, with polarisation over the Ukraine war blocking even minimal agreement and no decision on its path forward.
+Constantly updated.
 
-Switzerland -- which holds the annually rotating chairmanship of the 57-member Organization for Security and Co-operation in Europe -- acknowledged that the ministerial meeting had failed to reach agreement on which country would take the helm from January, leaving the OSCE in unprecedented limbo.
+A partly demolished multi-storey building adjacent to a construction site in Paceville collapsed on Friday evening pulling down its scaffolding into the street.
 
-"We yet have to find consensus on future chairs for the organisation," Alexandre Fasel, state secretary at the Swiss foreign ministry, said when he closed the two-day meeting in the southern Swiss city of Lugano.
+The incident happened just after 9pm. Home Affairs Minister Glenn Bedingfield said "no one was injured" in the incident.
 
-The OSCE -- a rare international forum of which Russia is a member along with Ukraine and its Western allies -- has been grappling with rising tension and questions over its continued relevance ever since Moscow launched its full-scale invasion of Ukraine in February 2022.
+Police said CCTV footage showed at least three people were walking past the building just before it collapsed. They ran to the other side of the street as the scaffolding came crashing down.
 
-With polarisation reaching boiling point, it had been clear from the start that it would be difficult for the organisation to agree on much at this year's summit.
+No one was injured in the incident. Photo: Glenn Bedingfield/Facebook
 
-But Switzerland had voiced hope that at least the leadership question for 2027 would be resolved.
+The multi-storey building on St George’s Street was adjacent to a former food outlet that had already been demolished. The block was already partly demolished when it collapsed bringing down the scaffolding that surrounded it. Tourists staying at the hotel adjacent to the site were evacuated.
 
-Switzerland had proposed to line up the next three presidencies to "bring the organisation much-needed institutional stability and predictability in leadership" but no agreement had been reached, Fasel said.
+The building had already been partly demolished before the remaining structure collapsed
 
-If no solution is found by December 31, the OSCE will find itself in uncharted territory.
+The site, which is directly opposite Mercury Towers, had been cordoned off for several months as demolition works were ongoing.
 
-This "would have disastrous consequences for our organisation", Fasel insisted.
+The building was already partly demolished before it collapsed into an adjacent construction site.
 
-"Without a chair, there will be no permanent council, no committee meetings, no decisions, no special representatives, no dialogue," he said.
+Members of the Civil Protection Department and police are currently on site. Sniffer dogs were used to check whether anyone was trapped under the rubble as the street is typically busy with people.
 
-"Is that what we want?" he asked, urging member states to take "quick action".
+CPD and police are on site. Photo: David Mallia
 
-"We need a decision on the OSCE's future chairs before New Year's Eve. Our organisation is at stake."
+CPD dispatched crews from Fire Stations 1, 3, 4, 5 and 11. Rescuers reviewed CCTV footage from nearby buildings. The footage showed the pedestrians visible on camera running to safety as the scaffolding collapsed.
+
+People on site reported seeing "a lot of dust" soon after the structure collapsed.
+
+Representatives of the Building and Construction Authority and the Occupational Health and Safety Authority are currently on site.
+
+Passers by who happened to be in the area at the time of the incident reported seeing "a lot of dust" as the structure collapsed. Photo: Chris Carabott
+
+CPD said a search dog and life detection equipment were used to check if anyone was trapped underneath the rubble. The sniffer dogs confirmed there was no one under the rubble.
+
+Rescuers reviewed CCTV footage from nearby buildings. Photo: CPD
+
+The structure was on St George's Road in Paceville, directly opposite Mercury Towers. Photo: David Mallia
+
+This the second time that a building collapsed in Paceville. In June last year, the multi-storey Tania Flats apartment block on Triq Paceville collapsed just hours after 32 student residents were evacuated due to safety concerns. No one was injured in that incident.
+
+More to follow.
 
 Sign up to our free newsletters
 
@@ -2337,7 +2369,7 @@ Subscribe
 
 PREVIOUS
 
-Italian ship to replace Gozo Channel's Nikolaos
+Poachers fined for using illegal bird callers in protected Mtaħleb area
 
 Checking your account…
 
@@ -2421,63 +2453,53 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Italian ship to replace Gozo Channel's Nikolaos
+### Poachers fined for using illegal bird callers in protected Mtaħleb area
 
-- Link: https://timesofmalta.com/article/italian-caronte-touris-ship-tender-nikolaus-gozo-channel.1138133
-- Published: 2026-12-04T14:32:00+01:00
-- Status: full text (HTTP 200, ~3434 chars)
+- Link: https://timesofmalta.com/article/poachers-fined-using-illegal-bird-callers-protected-mtahleb-area.1138165
+- Published: 2026-12-04T20:45:00+01:00
+- Status: full text (HTTP 200, ~2937 chars)
 
 Skip to content
 
-Italian ship to replace Gozo Channel's Nikolaos
+Poachers fined for using illegal bird callers in protected Mtaħleb area
 
-The 35-year-old ship is set to begin operating in early summer
+Rangers warn electronic callers are being used day and night and appeal for public assistance
 
 National
 
-Gozo
-
-Gozo Channel
-
-Maritime
-
-Tourism
+Hunting and trapping
 
 4 December 2026
 
 |
 
-Daniel Ellul
+Times Of Malta
 
 | Comments:
 
-2 min read
+1 min read
 
-The ship currently ferries passengers and cars across the Strait of Messina between Sicily and mainland Italy.
+The poachers were issued with a fine on the spot. Photo: Malta Ranger Unit/Facebook
 
-An Italian company's ship has been selected to replace the Nikolaos as part of Gozo Channel’s fleet.
+Poachers were caught using illegal electronic bird callers at a Natura 2000 site in Mtaħleb and fined by police, the Malta Ranger Unit said on Friday.
 
-Caronte e Tourist S.p.A. will lease a ship to Gozo Channel for two years, starting from next summer, after it was awarded a lease contract on the back of €7.7 million tender bid.
+The rangers said the illegal callers for golden plover were switched on at a trapping site while the rangers were patrolling the protected area of Mtaħleb.
 
-Built in Norway in 1991, the ship currently ferries passengers and cars across the Strait of Messina between Sicily and mainland Italy. It can carry some 590 passengers and 165 vehicles. It also comes equipped with a lift and is accessible to wheelchair users.
+“The accused realised their mistake rather fast and quickly switched it off when seeing our rangers,” the MRU said.
 
-Caronte e Tourist S.p.A. operates several ferries, mostly to and from Sicily, including to nearby islands such as Pantelleria and Lampedusa, as well as to mainland Italy. It is jointly owned and controlled by the Franza and Matacena families.
+“They know they are committing an offense.”
 
-It was one of two companies to have submitted a bid to lease a ship to Gozo Channel, alongside Ragusa Xpress Ltd, which submitted a bid for €10.9 million.
+Environmental Police were immediately alerted and the rangers remained on site to monitor the situation.
 
-Currently, three of the four ferries operating between Ċirkewwa and Mġarr are government-owned, while the fourth, the Greek-owned MV Nikolaos , has been on lease since 2019.
+The rangers said the police arrived less than 10 minutes later. All evidence of the illegal activity was passed on to the police.
 
-The ageing Nikolaos regularly attracts complaints from users. It is also fuel inefficient, costing taxpayers around €10,000 a day to operate.
+The poachers were issued a fine on the spot for breaching the Wild Birds Regulation.
 
-The leased ferry that Caronte e Tourist will provide should begin operations in early summer when Gozo Channel's existing contract with the Greek ship expires.
+MRU said illegal electronic bird callers for plover are being used “both day and night”, as they appealed to the public to alert them when they hear them switched on.
 
-Like the Nikolaos , the ship will have its own crew.
+“Not only is using a caller unsustainable for the taking of birds, it’s also a great nuisance to everyone around them, especially at night,” the MRU said.
 
-The €7.6 million contract covers the staffing of the vessel, insurance and maintenance but does not cover fuel costs, which the Gozo Channel company will pay for.
-
-The contract is for two years. Caronte e Tourist S.p.A.’s ship should serve as Gozo Channel’s fourth ship until two new purpose-built ferries begin operating in 2029.
-
-Under public procurement laws, Ragusa Xpress Ltd have 10 days to appeal the decision.
+The unit also questioned the designation of the site as a “protected” area. They added EPU police are “still left without proper equipment” and lack manpower to tackle the “large amount” of illegalities during bird migration.
 
 Sign up to our free newsletters
 
@@ -2487,11 +2509,11 @@ Subscribe
 
 PREVIOUS
 
-Have you seen this man?
+Controlled explosions to take place at Siġġiewi fireworks factory on Saturday
 
 NEXT
 
-OSCE in limbo as summit ends with no agreement on path forward
+Partly demolished building collapses in Paceville
 
 Checking your account…
 
@@ -2577,16 +2599,16 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ## MaltaToday
 
-### Ukrainian woman admits to deepfake cryptocurrency scam featuring Robert Abela - MaltaToday
+### Partly demolished building collapses in Paceville construction site - MaltaToday
 
-- Link: https://www.maltatoday.com.mt/news/court_and_police/146142/ukrainian_woman_admits_to_deepfake_cryptocurrency_scam_featuring_robert_abela
-- Published: Thu, 03 Dec 2026 16:38:00 GMT
+- Link: https://www.maltatoday.com.mt/news/national/146172/scaffolding_collapses_in_paceville_construction_site
+- Published: Fri, 04 Dec 2026 20:52:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Pyrotechnic Association urges public not to speculate over Siġġiewi explosion - MaltaToday
+### AFM to carry out controlled explosions at Siġġiewi fireworks factory on Saturday - MaltaToday
 
-- Link: https://www.maltatoday.com.mt/news/national/146140/pyrotechnic_association_urges_public_not_to_speculate_over_siiewi_explosion
-- Published: Thu, 03 Dec 2026 15:53:00 GMT
+- Link: https://www.maltatoday.com.mt/news/national/146150/siiewi_fireworks_factory_explosives_expert_to_enter_site_on_friday_to_determine_source_of_blast_1
+- Published: Fri, 04 Dec 2026 10:24:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ## Independent
@@ -2599,6 +2621,6 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ### Borg calls for dedicated maritime authority and national strategy - The Malta Independent Online
 
-- Link: https://www.independent.com.mt/articles/2026-12-04/local-news/Borg-calls-for-dedicated-maritime-authority-and-national-strategy-6736295236
+- Link: https://www.independent.com.mt/articles/2026-12-04/local/Borg-calls-for-dedicated-maritime-authority-and-national-strategy-6736295236
 - Published: Fri, 04 Dec 2026 11:50:00 GMT
 - Status: title-only (article fetch HTTP 403)

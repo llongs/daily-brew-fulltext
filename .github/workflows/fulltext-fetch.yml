@@ -5,6 +5,7 @@ name: Malta Full-Text Fetch
 # title + direct link for the two Cloudflare-blocked ones (MaltaToday,
 # Independent). Runs at 04:30 UTC so the merged document is committed
 # before the 05:00 UTC briefing run picks it up.
+# Re-registered 2026-12-05:  force GitHub to re-register the 04:30 UTC schedule
 
 on:
   schedule:

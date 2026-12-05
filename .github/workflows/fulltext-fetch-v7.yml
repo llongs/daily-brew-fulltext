@@ -1,0 +1,50 @@
+name: Malta Full-Text Fetch v7 (diagnostic)
+
+# DIAGNOSTIC ONLY -- manual trigger. Tests whether MaltaToday /
+# Independent article pages become fetchable from the runner when the
+# client stops looking like a Python script:
+#   Tier 0: plain requests + full Chrome headers + cookie warm-up + jitter
+#   Tier A: curl_cffi Chrome/Safari TLS impersonation (JA3/JA4 + HTTP/2)
+#   Tier B: headless Chromium via Playwright (real browser)
+# Commits NOTHING. The report is uploaded as an artifact
+# (v7-test-report.md) and the verdict is printed in the run log.
+# Success for one article = HTTP 200 AND >2000 chars visible text AND
+# no Cloudflare block markers. See fetch_fulltext_v7.py for the full
+# reasoning and the interpretation guide.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fetch-v7-test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install requests curl_cffi googlenewsdecoder playwright
+        python -m playwright install chromium --with-deps \
+          || python -m playwright install chromium \
+          || echo "Playwright browser install failed; Tier B will report unavailable"
+
+    - name: Run v7 diagnostic
+      run: python .github/workflows/fetch_fulltext_v7.py
+
+    - name: Upload test report
+      uses: actions/upload-artifact@v4
+      with:
+        name: v7-test-report
+        path: v7-test-report.md
+        retention-days: 7

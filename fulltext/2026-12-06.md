@@ -1,6 +1,6 @@
 # Malta full-text digest — 2026-12-06
 
-Run: 2026-12-06 04:52 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-06 08:48 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, TVM, The Shift, Lovin Malta, Times of Malta
 Title-only: MaltaToday, Independent
@@ -9,11 +9,11 @@ Title-only means the article page could not be fetched from the runner (MaltaTod
 
 ## Newsbook
 
-### Momentum calls for urgent review of fire and industrial safety measures
+### Momentum backs Chantelle Chetcuti’s family calls for criminal justice reform after plea deal exclusion
 
-- Link: https://newsbook.com.mt/en/momentum-calls-for-urgent-review-of-fire-and-industrial-safety-measures/
-- Published: Sat, 05 Dec 2026 16:49:01 +0000
-- Status: full text (HTTP 200, ~6685 chars)
+- Link: https://newsbook.com.mt/en/momentum-backs-chantelle-chetcutis-family-calls-for-criminal-justice-reform-after-plea-deal-exclusion/
+- Published: Sun, 06 Dec 2026 08:22:57 +0000
+- Status: full text (HTTP 200, ~6554 chars)
 
 EN
 
@@ -113,7 +113,7 @@ News
 
 Local
 
-Momentum calls for urgent review of fire and industrial safety measures
+Momentum backs Chantelle Chetcuti’s family calls for criminal justice reform after plea deal exclusion
 
 Add as a preferred
 
@@ -123,41 +123,35 @@ By
 
 Jurgen Balzan -
 
-December 5, 2026 5:49 PM
+December 6, 2026 9:22 AM
 
-Fire and smoke rise from the St Nicholas fireworks factory in Siġġiewi after explosion. (Photo: info@newsbook.com.mt)
+Ritratt: Miguela Xuereb
 
-Read in
+Momentum has expressed solidarity with the family of Chantelle Chetcuti following the sentencing of Justin Borg to 40 years in prison for her murder, and has backed the family’s calls for reform of Malta’s criminal justice system.
 
-Malti .
+The party said the family had raised serious concerns about how they were treated throughout the justice process, particularly their exclusion from the plea-bargaining process. The Attorney General and the defence negotiated the 40-year sentence without the family having a legal role in those discussions.
 
-Momentum has called for an urgent review of Malta’s fire and industrial safety measures, expressing concern about recurring explosions at fireworks factories and fires at industrial sites and waste-management facilities over the past year.
+“Justice cannot just be about court sentences, but it should also be about how victims and their families are treated,” Momentum said. “They need to have a voice in decisions that affect them, and they need to be protected from further distress throughout the process.”
 
-In a statement on Saturday, the party said the frequency and scale of the incidents raised serious questions about regulatory oversight, the adequacy of existing safety measures and whether inspection and enforcement mechanisms are working effectively.
+Chantelle’s family has called for several changes, including giving victims and their families the right to be heard before plea bargains are approved. They have also sought the introduction of a formal Victim Impact Statement process, allowing families to explain to the court how a crime has affected their lives before sentencing.
 
-It listed the St Nicholas Fireworks Factory in Siġġiewi this week, the Lourdes Fireworks Factory in Magħtab on 1 June, the Magħtab landfill flash fire on 6 May, the Mqabba recycling centre fire on 24 April, the Dingli quarry fire on 7 March, the Marsa scrapyard fire on 21 November 2025 and the Tal-Barrani scrapyard fire on 12 November 2025.
+The family has asked for strengthened protection for victims’ relatives during proceedings and after an offender’s release, and for improved transparency around sentencing, remission and parole, including clearer information about the time offenders may actually serve. They have also called for action to address unnecessary delays in the justice system, which can prolong the distress of families already dealing with the consequences of serious crime.
 
-Momentum said urban expansion was bringing residential communities closer to industrial activities and fireworks factories, while population growth and rising consumption were generating additional pressure on waste-management facilities. It said the government must ensure that high-risk facilities are properly licensed, regularly inspected and subject to effective enforcement, and that they maintain appropriate safety distances from residential areas.
+Momentum said it supports these proposals and believes they deserve the government’s serious attention and an appropriate legislative response.
 
-The party also questioned why fireworks factories are not required to hold compulsory third-party liability insurance covering damage caused by explosions. It noted that while insurance is mandatory for the discharge of fireworks at public events, no equivalent requirement applies to their manufacture. “Compulsory insurance should be a condition of every fireworks factory licence, ensuring that victims receive appropriate compensation,” it said.
+“Chantelle’s family has set out genuine changes they believe are necessary. The government has a responsibility to listen and act,” said Natasha Azzopardi, a member of Momentum’s Executive Committee. “We encourage the government to take up the proposals put forward by Chantelle’s family and implement the legislative changes needed to strengthen the rights and protection of victims and their families.”
 
-Momentum spokesperson Katya Compagno said: “These incidents are not simply isolated emergencies. Fires and explosions release hazardous substances into the atmosphere, contaminate soil and affect agricultural land, livestock, wildlife, domestic pets and surrounding communities.” She said the Lourdes fireworks factory explosion earlier this year demonstrated the wider consequences, with damage extending to distant properties and agricultural holdings.
+The reaction follows statements by the Malta Women’s Lobby, which expressed deep dismay at the sentence and backed the family’s reform demands. Among the Lobby’s demands were giving victims and families legal standing in plea-bargaining negotiations, guaranteeing families the right to address the court before an agreement is approved, introducing formal victim impact statements, allowing courts to restrict remission and parole in femicide cases, stricter bail conditions where an accused person has confessed, and allowing victims and relatives to obtain protection orders throughout criminal proceedings and after the offender’s release.
 
-“The government must explain how frequently high-risk facilities are inspected, whether safety regulations are being enforced and what measures are being taken to prevent further incidents,” Compagno said. “Public safety cannot depend solely on the response of our emergency services. Prevention, accountability and effective enforcement must come first.”
+On 5 December, Chantelle’s sister, Stacey Camilleri, wrote to prime minister Robert Abela asking him to consider changes to the law. She raised four main issues: bail conditions, delays in criminal proceedings, the exclusion of victims’ relatives from plea agreements, and the possibility of sentences being reduced through remission and parole. She stressed that the family was not seeking to overturn the court’s decision but wanted its experience to lead to changes that could protect other families.
 
-Momentum expressed appreciation to the Civil Protection Department and medical teams for their professionalism in responding to the emergencies, and wished a full recovery to those injured in the most recent accident.
-
-The Marsa scrapyard fire required approximately 24 hours of continuous firefighting, involving 153 firefighters, 16 senior officers, 4.7 million litres of water and 30,000 litres of foam. The Tal-Barrani fire required a 16-hour operation involving 97 firefighters, 12 senior officers, 24 fire appliances and 1.2 million litres of water. The Dingli quarry fire was extinguished by 34 firefighters and 6 senior officers, using 190,000 litres of water and 5,000 litres of foam.
-
-The Lourdes explosion injured two nearby farmers and a food courier, killed four cows and other animals, and caused significant damage to farms, properties and businesses.
+The prime minister said decisions on plea-bargaining agreements should be left to the Attorney General.
 
 Stay updated. Download the free app.
 
 TAGS
 
-Fireworks
-
-Momentum
+Chantelle Chetcuti
 
 Share this story
 
@@ -169,49 +163,37 @@ WhatsApp
 
 Copy Link
 
-Previous article PN welcomes withdrawal of MV Nikolaos but questions long-term plan
+Previous article RTK103 fundraiser raises €42,079 for Dar tal-Providenza
 
 Jurgen Balzan
 
 RELATED ARTICLES MORE FROM AUTHOR
 
-Local
+Court
 
-MCAST vote shows young people want more than two choices, Momentum says
-
-Local
-
-Momentum backs protest concert opposing budget measures targeting TCNs
+Chantelle Chetcuti’s killer jailed for 40 years in plea deal opposed by her family
 
 Local
 
-‘It belongs to the people’: Cassola demands release of population report
+Chantelle Chetcuti’s sister decries justice delayed on 6th anniversary of murder
 
 Local
 
-Momentum calls for greater investment in science on World Science Day
+Chantelle Chetcuti’s sister decries PM’s avoidance of her questions on justice delays
 
 Local
 
-Momentum calls on AG Victoria Buttigieg to resign over prosecution failures
+Malta must work harder for women to achieve their full potential, ADPD says
 
 Local
 
-Momentum, ADPD question authorities’ appeasement of zoos
+Family demands justice in delayed murder trial of Chantelle Chetcuti
+
+Local
+
+Chantelle Chetcuti’s murder: Four years is more than enough, victim’s sister says
 
 MORE ARTICLES
-
-Roberta Metsola submits bid for historic third term as EP President
-
-Matthew Xuereb December 4, 2026
-
-Roberta Metsola has formally put her name forward to become the European People’s Party (EPP) group's nominee for the presidency of the European Parliament, setting the stage for an unprecedented bid for a third consecutive term when MEPs vote on 19 January.
-
-Watch: AFM carries out controlled explosions at Siġġiewi fireworks factory
-
-Jurgen Balzan December 5, 2026
-
-The Armed Forces of Malta carried out controlled explosions at the San Nikola fireworks factory in Siġġiewi on Saturday to remove remaining hazards following Wednesday’s blast.
 
 Charity tournament risks legitimising illegal Manoel Island padel complex
 
@@ -219,6 +201,18 @@ Jurgen Balzan December 3, 2026
 
 Din l-Art Ħelwa has expressed disappointment that a charity padel tournament is being hosted at a complex on Manoel Island where 20 courts were built illegally, saying the choice of venue risks lending legitimacy to a commercial development that remains the subject of legal proceedings.
 
+Momentum calls for spouses’ assets in MPs’ declarations
+
+Jurgen Balzan December 3, 2026
+
+Momentum has welcomed the government’s proposed reform of the Code of Ethics and MPs’ asset declarations but insisted it must include the financial interests and assets of spouses and partners, warning that their exclusion would weaken transparency.
+
+BOV named The Banker’s Bank of the Year 2026 for Malta
+
+Newsbook Malta December 4, 2026
+
+Bank of Valletta has been named Bank of The Year 2026 for Malta by The Banker, the international banking publication of the Financial Times Group.
+
 Your Story
 
 We would like to hear your story. SUBMIT A STORY
@@ -249,7 +243,11 @@ Vacancies
 
 MORE STORIES
 
-If you hear explosions tomorrow, don’t be alarmed!
+‘Genociders are not welcome’: Protest held as Israeli cruise ship docks...
+
+December 4, 2026
+
+PN pledges to re-establish Malta Maritime Authority
 
 December 4, 2026
 
@@ -257,15 +255,11 @@ Saint James disputes suggestion of irregularity in €8 million emergency care..
 
 December 4, 2026
 
-ADPD accuses Caruana of using six-year-old report to justify ‘two-tier’ Budget
+### RTK103 fundraiser raises €42,079 for Dar tal-Providenza
 
-December 5, 2026
-
-### PN welcomes withdrawal of MV Nikolaos but questions long-term plan
-
-- Link: https://newsbook.com.mt/en/pn-welcomes-withdrawal-of-mv-nikolaos-but-questions-long-term-plan/
-- Published: Sat, 05 Dec 2026 15:51:15 +0000
-- Status: full text (HTTP 200, ~5826 chars)
+- Link: https://newsbook.com.mt/en/rtk103-fundraiser-raises-e42079-for-dar-tal-providenza/
+- Published: Sun, 06 Dec 2026 08:00:52 +0000
+- Status: full text (HTTP 200, ~4729 chars)
 
 EN
 
@@ -365,7 +359,9 @@ News
 
 Local
 
-PN welcomes withdrawal of MV Nikolaos but questions long-term plan
+RTK103
+
+RTK103 fundraiser raises €42,079 for Dar tal-Providenza
 
 Add as a preferred
 
@@ -375,41 +371,29 @@ By
 
 Jurgen Balzan -
 
-December 5, 2026 4:51 PM
+December 6, 2026 9:00 AM
 
-Ritratt: Matthew Xuereb
+Ritratt: Laura Galea
 
-The Nationalist Party has welcomed the decision to withdraw the MV Nikolaos from service on the Gozo Channel route, but questioned whether its replacement with another chartered vessel forms part of a long-term strategy or is simply another temporary measure.
+A 30-hour live broadcast marathon on RTK103, the culmination of a fundraising campaign for Dar tal-Providenza, raised a final total of €42,079.
 
-The MV Nikolaos has operated between Malta and Gozo since 2019 as a temporary solution. In a statement on Saturday, the PN said the vessel had come to symbolise the problems the government had allowed to build up. It noted that the ferry had no lift and that foot passengers had to climb a steep, narrow staircase.
+The marathon consisted of live music, magic, satire, comedy and entertainment from bands and personalities at the RTK103 studios in Blata l-Bajda. By 9:30am, more than €15,000 had been collected. The marathon began on Friday morning and ended on Saturday at 6pm. During the marathon, the studios were open to those who wished to see the operation up close and bring their donations.
 
-“For many people, this went beyond inconvenience and affected their ability to travel with dignity,” the party said, referring particularly to older people, people with disabilities and families with children.
+Speaking during the programme Għal Kulħadd , Fr Martin Micallef thanked a pharmacy from Gudja for a €500 donation and stressed the importance of public generosity to continue the Dar’s work.
 
-On Thursday, the tender for a fourth ferry to replace the Nikolaos was awarded to Italian company Caronte & Tourist S.p.A. The selected vessel, the Telepass, has a certified capacity of 586 passengers and 165 vehicles. It includes a lift connecting the vehicle deck to the passenger lounge and accessible toilet facilities. The financial bid for the lease amounts to approximately €7.66 million, excluding VAT. The deadline for appeals is 14 December.
+He said the Dar aims to offer residents a dignified environment, protect their rights and provide personalised services, requiring substantial investment in human resources, therapies and activities that help residents live more active and independent lives. He mentioned investment in two apartments as part of an independent living initiative.
 
-Italian Company wins tender to lease 4th Gozo Channel Ferry to replace Nikolaos
+Fr Martin also spoke about an art auction featuring more than 100 Maltese artists, with an exhibition to be inaugurated on 14 December at Parliament and an online auction towards the end of the year. A photography exhibition coordinated by presenter Stephen Buhagiar was also held as part of the campaign.
 
-The PN said it expected accessibility difficulties to have been taken into account when the new ferry was chosen. It asked the government when it expects new ferries to arrive and how far its plans have progressed, stating that Gozo deserves a long-term strategy rather than “a succession of temporary solutions”.
-
-The party noted that the three ferries still forming the backbone of the Gozo Channel fleet, the Ta’ Pinu, the Gaudos and the Malita, were delivered under a Nationalist government, describing them as the legacy of a strategic investment.
-
-The Gozo ministry said it welcomed the Opposition’s agreement on the fourth Caronte & Tourist vessel, while recalling that this is a temporary first step until two new ferries are built. It said the measure forms part of a clear plan to improve the service while preparing for fleet renewal through the acquisition of two new vessels announced in the strategy for the future of the Gozo Channel service.
-
-The ministry said building new ferries involves a complex process requiring planning and time, and the government remains committed to a long-term vision for connectivity between Malta and Gozo through a modern, reliable and accessible fleet.
+Donations can be made by phone on 5160 2012 (€10), 5170 2013 (€15), 5180 2014 (€25) and 5190 2085 (€50), by SMS on 5061 8922 (€7), and via BOV Mobile, myAPS and Revolut on 7932 4834.
 
 Stay updated. Download the free app.
 
 TAGS
 
-ferry
+Dar tal-Providenza
 
-Gozo
-
-Gozo Channel
-
-Nikolaos
-
-PN
+RTK103
 
 Share this story
 
@@ -421,57 +405,55 @@ WhatsApp
 
 Copy Link
 
-Previous article NGOs demand outright refusal of Dwejra restaurant application
-
-Next article Momentum calls for urgent review of fire and industrial safety measures
+Previous article Repubblika announces Civic Constitutional Convention programme
 
 Jurgen Balzan
 
 RELATED ARTICLES MORE FROM AUTHOR
 
-Church
+Arts
 
-Church revises safeguarding policy to address AI companions simulating minors
+Blood flows through all of us – the artistic performance on this week’s Kre-attivi on RTK103
 
-Local
+RTK103
 
-PN pledges to re-establish Malta Maritime Authority
+Beyond the headlines: How media a shapes Malta’s perception of migrants
 
-Local
+Arts
 
-Alex Borg questions government support for Gozo tourism sector over tourist tax hike
+My Dearest Mother by Michael Bonello Ghio on this week’s Kre-Attivi on RTK103
 
-Local
+Arts
 
-PN says government acted only after Opposition forced its hand on reforms
-
-Local
-
-Man grievously injured after car overturns in Gozo
+Everyday choices impacting our life – Kristina Borg on this week’s Kre-Attivi on RTK103
 
 Local
 
-Polish-language mass to celebrate the solemnity of the Immaculate Conception at Ta’ Pinu
+RTK103 launches fundraising campaign for Dar tal-Providenza ahead of 30-hour marathon
+
+RTK103
+
+Integration in Malta requires more than jobs and housing, say community advocates
 
 MORE ARTICLES
 
-Church revises safeguarding policy to address AI companions simulating minors
+Mark Bajada appointed JA Malta chairperson as Fabianne Ruggier concludes term
 
-Jurgen Balzan December 4, 2026
+Newsbook Malta December 4, 2026
 
-The Safeguarding Commissions of the Church in Malta and Gozo have launched a revised Safeguarding Policy that introduces provisions governing interactions with AI companions designed to simulate minors, with the aim of preventing patterns of behaviour that could create safeguarding risks for children in pastoral settings.
+Mark Bajada has been appointed chairperson of JA Malta, succeeding Fabianne Ruggier as she concludes her tenure at the helm of the enterprise education organisation.
 
-Last-minute route change saves group from fireworks factory explosion
+BCA suspends works at other sites linked to Paceville collapse
 
-Christine Muscat December 3, 2026
+Jurgen Balzan December 6, 2026
 
-A group of people who were walking in the countryside after sunset narrowly avoided being beside the San Nikola fireworks factory when it exploded, after deciding to change their route just minutes before the incident.
+The Building and Construction Authority and the Occupational Health and Safety Authority said on Saturday that the site of Friday’s building collapse in Paceville had been sealed off and St George’s Road reopened safely to the public and traffic in less than 24 hours.
 
-Planning Authority renews permit for 85 homes in Kalkara Valley
+NGOs demand outright refusal of Dwejra restaurant application
 
-Jurgen Balzan December 3, 2026
+Jurgen Balzan December 5, 2026
 
-The Planning Authority has approved the renewal of a permit for Portokal Limited to build 85 residences and 130 parking spaces on approximately 6,500 square metres of undeveloped land in Kalkara Valley, reviving a scheme originally permitted in 2012. The board voted 9-2 in favour.
+Twelve organisations have called on the Planning Authority to refuse outright a planning application to convert a building at Dwejra, Gozo, into a commercial restaurant, arguing that the proposal is incompatible with the approved planning framework governing the protected site.
 
 Your Story
 
@@ -503,15 +485,15 @@ Vacancies
 
 MORE STORIES
 
+Momentum calls for urgent review of fire and industrial safety measures
+
+December 5, 2026
+
 The Police is looking for this man
 
 December 4, 2026
 
-‘Genociders are not welcome’: Protest held as Israeli cruise ship docks...
-
-December 4, 2026
-
-PN pledges to re-establish Malta Maritime Authority
+Watch: Uncertainty over future of Swatar site where restaurant explosion occurred
 
 December 4, 2026
 
@@ -965,6 +947,408 @@ Served from: tvmnews.mt @ 2026-12-05 19:41:53 by W3 Total Cache
 
 ## The Shift
 
+### Stagno Navarra’s ‘fake’ government consultancy raised in court testimony
+
+- Link: https://theshiftnews.com/2026/12/06/stagno-navarras-fake-consultancy-raised-in-court-testimony/
+- Published: Sun, 06 Dec 2026 06:08:08 +0000
+- Status: full text (HTTP 200, ~7729 chars)
+
+Skip to content
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Search for:
+
+/
+
+Donate
+
+Search for:
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Home / News / Article
+
+Stagno Navarra’s ‘fake’ government consultancy raised in court testimony
+
+News
+
+Image: Karl Stagno Navarra
+
+Share
+
+Facebook
+
+Linkedin
+
+Twitter
+
+The Shift Team
+
+-
+
+06. December. 2026
+
+A senior government consultant suing ARMS Ltd for unpaid consultancy fees told the court that former Labour TV presenter and current attack dog Karl Stagno Navarra was paid through a Transport Malta consultancy even though he “never attended the offices”.
+
+Raymond Fava, himself a former Transport Malta consultant, raised Stagno Navarra’s direct order consultancy in sworn evidence while explaining how he first took his concerns to Prime Minister Robert Abela.
+
+Fava said he was angered by a June 2024 report in The Shift about another consultancy awarded to Stagno Navarra because it reminded him of what he said had happened while he worked at the regulator.
+
+His testimony about the Transport Malta consultancy followed The Shift’s earlier reporting that Stagno Navarra received €18,000 as a PR consultant for the regulator. A separate investigation found that he had also received more than €60,000 from the Office of the Prime Minister over three years for a separate consultancy.
+
+He was also given a senior Air Malta public relations post while presenting Pjazza on ONE TV. After he was moved to the Occupational Health and Safety Authority, The Shift reported plans to spend an extra €50,000 on another PR manager amid concerns about his availability. Stagno Navarra was then transferred to the government’s Plant Protection Directorate. He spends his time targeting government critics on social media.
+
+Fava told the court that Stagno Navarra was given a direct order during his time at Transport Malta. The judgment records : “Navarra qatt ma kien jersaq lejn l-uffiċini iżda jitħallas bla problemi” ( Stagno Navarra never came near the offices but was paid without problem).
+
+He told the court that he forwarded The Shift’s article to Abela after reading it. A meeting on 7 June 2024, which Fava described as cordial, lasted around 45 minutes. The discussion turned to his own consultancy.
+
+Fava said Abela called Noel Azzopardi, then chief officer for strategy at ARMS, and asked him to check whether the company could keep Fava involved once his contract ended, saying the consultant had something to offer.
+
+ARMS had hired Fava on a €10,000 direct order to help review staff promotion appeals and paid him in full for that assignment. The €8,000 dispute arose from a second round of work, including drafting job descriptions and reviewing the collective agreement.
+
+Fava said ARMS asked him to start before signing a new contract.
+
+He said the additional work was already underway, but he still had no signed contract. He went back to Abela and asked whether he should continue. According to Fava, Abela told him to carry on.
+
+Fava testified that incoming ARMS chief executive George Azzopardi, a former Labour Party CEO, objected to him going directly to the prime minister and told him to stop reporting for work while he reviewed the documents.
+
+In court, ARMS argued that it had paid Fava everything it owed and had never requested the additional services.
+
+Magistrate Joseph Gatt found that ARMS had instructed Fava to continue working. In his judgment, he ordered ARMS to pay Fava €8,000 plus interest and costs.
+
+-->
+
+Sign up to our newsletter Stay in the know
+
+" * " indicates required fields
+
+Email Address *
+
+Consent I agree to the privacy policy
+
+Subscribe
+
+Subscribe
+
+Login
+
+Notify of
+
+new follow-up comments
+
+new replies to my comments
+
+Label
+
+Name*
+
+Email*
+
+Website
+
+Label
+
+Name*
+
+Email*
+
+Website
+
+0 Comments
+
+Oldest
+
+Newest
+
+Most Voted
+
+News
+
+Transport Malta dished out €11 million in direct orders in six months
+
+Transport Malta handed out almost €11 million in direct contracts in just... View more
+
+The Shift Team
+
+-
+
+05. December. 2026
+
+News
+
+EXCLUSIVE: MHRA to make millions from secret eco-tax deal
+
+The MHRA secured a guaranteed €600,000 annual fee and additional commission from... View more
+
+Ivan Camilleri
+
+-
+
+05. December. 2026
+
+News
+
+‘Turn people against her’: The voice notes that outed Sigmond Mifsud
+
+In a WhatsApp voice note to Jean Noel Attard, then Malta Philharmonic... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+Gozo Channel picks MV Telepass to replace ageing Nikolaos
+
+Gozo Channel is expected to replace the ageing MV Nikolaos with the... View more
+
+Ivan Camilleri
+
+-
+
+04. December. 2026
+
+Tags
+
+#ARMS Ltd
+
+#consultancy
+
+#karl stagno-navarra
+
+#prime minister robert abela
+
+#raymond fava
+
+Other News
+
+News
+
+Transport Malta dished out €11 million in direct orders in six months
+
+Transport Malta handed out almost €11 million in direct contracts in just... View more
+
+The Shift Team
+
+-
+
+05. December. 2026
+
+News
+
+EXCLUSIVE: MHRA to make millions from secret eco-tax deal
+
+The MHRA secured a guaranteed €600,000 annual fee and additional commission from... View more
+
+Ivan Camilleri
+
+-
+
+05. December. 2026
+
+News
+
+‘Turn people against her’: The voice notes that outed Sigmond Mifsud
+
+In a WhatsApp voice note to Jean Noel Attard, then Malta Philharmonic... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+Gozo Channel picks MV Telepass to replace ageing Nikolaos
+
+Gozo Channel is expected to replace the ageing MV Nikolaos with the... View more
+
+Ivan Camilleri
+
+-
+
+04. December. 2026
+
+News
+
+Taxpayers paid €335 per referral to private hospitals in botched emergency deal
+
+Taxpayers paid approximately €335 per referral under former health minister Jo Etienne... View more
+
+Ivan Camilleri
+
+-
+
+04. December. 2026
+
+News
+
+Developers eyeing Baħrija hamlet next
+
+Developers have set their sights on Baħrija, where plans for 26 apartments... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+PM’s hotel project manager exempt from signing in at government job
+
+Ray Pellicano, a government executive coordinating Prime Minister Robert Abela’s private hotel... View more
+
+The Shift Team
+
+-
+
+04. December. 2026
+
+News
+
+Birgu’s accounts in a mess for 12 years running
+
+For at least 12 years running, auditors have been unable to give... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+Abela keeps loophole to hide spouse’s assets
+
+Robert Abela’s government is pushing ahead with an ethics reform that could... View more
+
+Ivan Camilleri
+
+-
+
+03. December. 2026
+
+News
+
+Dalli’s new failure: Rubbish hits record high – NSO
+
+Malta sent nearly 15,000 more tonnes of municipal waste to landfill in... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+Din l-Art Ħelwa blasts Coleiro Preca’s charity event
+
+Heritage NGO Din l-Art Ħelwa has criticised The Malta Trust Foundation, chaired... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+News
+
+PA officials call for refusal of minister’s driver’s 99% ODZ home
+
+Planning Authority officials have recommended refusing a bid by Gozo Minister Clint... View more
+
+The Shift Team
+
+-
+
+03. December. 2026
+
+Create positive change with your business
+
+Join our Corporate Democratic Responsibility Program.
+
+Find out more
+
+The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
+
+Menu
+
+Home
+
+News
+
+About us
+
+Donate
+
+Contact us
+
+Advertising Rates
+
+Advertising Policy
+
+Financials
+
+Contact
+
+[email protected]
+
+Follow
+
+X
+
+Instagram
+
+Facebook
+
+Youtube
+
+© 2026.
+
+The Shift News .
+
+All Rights Reserved.
+
+Privacy
+
+Terms
+
+Insert
+
 ### Transport Malta dished out €11 million in direct orders in six months
 
 - Link: https://theshiftnews.com/2026/12/05/transport-malta-dished-out-e11-million-in-direct-orders-in-six-months/
@@ -1383,447 +1767,13 @@ Terms
 
 Insert
 
-### Dr Jekyll and Mr Clyde
-
-- Link: https://theshiftnews.com/2026/12/05/dr-jackal-and-mr-clyde/
-- Published: Sat, 05 Dec 2026 08:58:26 +0000
-- Status: full text (HTTP 200, ~7913 chars)
-
-Skip to content
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Search for:
-
-/
-
-Donate
-
-Search for:
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Home / News / Article
-
-Dr Jekyll and Mr Clyde
-
-Analysis
-
-Share
-
-Facebook
-
-Linkedin
-
-Twitter
-
-Ivan Camilleri
-
--
-
-05. December. 2026
-
-For four hours on Monday, Finance Minister Clyde Caruana sought to convince the country that he had long been warning about the consequences of Malta’s population explosion.
-
-Yet his own public statements and political record tell a rather more complicated story.
-
-In August 2017, as executive chairman of Jobsplus, Caruana was advocating the recruitment of more foreign workers, describing attracting them in larger numbers as a top priority.
-
-In February 2018, he estimated that Malta would need another 28,000 to 30,000 foreign workers over four years to sustain economic growth.
-
-By September that year, Caruana had presented then prime minister Joseph Muscat with his detailed report warning of the consequences of rapid population growth. He was paid separately up to €90,000 for the assignment, effectively doubling the value of his annual Jobsplus remuneration package.
-
-What happened next is particularly revealing.
-
-In January 2019, just months after submitting his report, Caruana told Times of Malta that the country needed another 13,000 foreign workers that year. He argued that further economic expansion was necessary to finance better pensions and social benefits.
-
-He also warned that restricting labour supply could drive wages up sufficiently to undermine Malta’s competitiveness.
-
-In March 2019, he was still advocating the recruitment of another 10,000 foreign workers annually, despite acknowledging mounting pressure on housing, hospitals, schools and public transport.
-
-Fast forward to Monday, and a different Clyde Caruana emerged.
-
-The finance minister acknowledged that imported labour affected wage growth, that the benefits of economic expansion were unevenly distributed and that while some were making money from population growth, others were bearing its costs.
-
-Having previously defended foreign labour as necessary to sustain Maltese pensions and benefits, Caruana is now arguing that Maltese workers should not be subsidising foreigners.
-
-His own figures demonstrate the magnitude of what happened under Labour’s stewardship.
-
-The foreign workforce increased from approximately 42,000 in 2017 to 142,000 today, while the number of third-country nationals rose from around 12,000 to 100,000.
-
-Caruana cannot claim he lacked political influence during this period.
-
-In January 2020, he became Robert Abela’s chief of staff. By November, he was minister responsible for both finance and employment, retaining direct responsibility for employment until 2024.
-
-To his credit, Caruana publicly acknowledged the shortcomings of the economic model in 2021, launched a new employment policy and warned in 2023 that Malta’s population could reach 800,000 by 2040.
-
-Yet the economic model continued, and the foreign workforce approximately doubled during his tenure as finance minister.
-
-Six budgets later, Caruana is asking the country to believe that his latest measures targeting third-country nationals will finally address a problem he identified eight years ago.
-
-On Monday, he insisted that his position had remained consistent throughout and that he and Robert Abela were moving in the same direction.
-
-His own record, however, exposes the gulf between his warnings and the policies pursued under his stewardship.
-
-Caruana’s four-hour presentation may establish that he understood the consequences of Labour’s economic model.
-
-It does considerably less to absolve him of responsibility for it.
-
--->
-
-Sign up to our newsletter Stay in the know
-
-" * " indicates required fields
-
-Email Address *
-
-Consent I agree to the privacy policy
-
-Subscribe
-
-Subscribe
-
-Login
-
-Notify of
-
-new follow-up comments
-
-new replies to my comments
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-0 Comments
-
-Oldest
-
-Newest
-
-Most Voted
-
-Analysis
-
-Back to the ’80s: From Mintoff’s ‘Qawsalla’ to Abela’s ‘Malta Miegħek’
-
-As though a general election were around the corner – not a... View more
-
-Ivan Camilleri
-
--
-
-23. October. 2026
-
-Analysis
-
-Caruana’s shift in a few months – from confidence to warnings
-
-In the months before last May’s general elections, Finance Minister Clyde Caruana... View more
-
-Ivan Camilleri
-
--
-
-05. October. 2026
-
-Analysis
-
-Labour Party media targets critics at least 48 times less than four weeks after general elections
-
-After a gruelling electoral contest in which everyone claims to have run... View more
-
-Julian Delia
-
--
-
-23. June. 2026
-
-Analysis
-
-News
-
-Anġlu Farrugia’s greatest hits
-
-When the prime minister publicly announced that former minister Carmelo Abela would... View more
-
-Julian Delia
-
--
-
-19. June. 2026
-
-Tags
-
-#Clyde Caruana
-
-#Finance Minister
-
-#jobs plus
-
-#report
-
-Other News
-
-Analysis
-
-Back to the ’80s: From Mintoff’s ‘Qawsalla’ to Abela’s ‘Malta Miegħek’
-
-As though a general election were around the corner – not a... View more
-
-Ivan Camilleri
-
--
-
-23. October. 2026
-
-Analysis
-
-Caruana’s shift in a few months – from confidence to warnings
-
-In the months before last May’s general elections, Finance Minister Clyde Caruana... View more
-
-Ivan Camilleri
-
--
-
-05. October. 2026
-
-Analysis
-
-Labour Party media targets critics at least 48 times less than four weeks after general elections
-
-After a gruelling electoral contest in which everyone claims to have run... View more
-
-Julian Delia
-
--
-
-23. June. 2026
-
-Analysis
-
-News
-
-Anġlu Farrugia’s greatest hits
-
-When the prime minister publicly announced that former minister Carmelo Abela would... View more
-
-Julian Delia
-
--
-
-19. June. 2026
-
-Analysis
-
-News
-
-Abela’s record cabinet creates a two-tier government
-
-Six of Robert Abela’s newly appointed ministers appear to have little meaningful... View more
-
-Ivan Camilleri
-
--
-
-10. June. 2026
-
-Analysis
-
-Labour down in all districts as PN gains 13,500 votes – biggest swing in Gozo
-
-While the Labour Party is celebrating its fourth electoral victory in the... View more
-
-Ivan Camilleri
-
--
-
-01. June. 2026
-
-Analysis
-
-2026 Elections
-
-The hospitals they promised you a decade ago
-
-Over a decade after disgraced former prime minister Joseph Muscat first alluded... View more
-
-Julian Delia
-
--
-
-15. May. 2026
-
-2026 Elections
-
-Analysis
-
-Competing giveaways, collapsing trust
-
-Predictably, the first two weeks of the 2026 general elections brought an... View more
-
-Julian Delia
-
--
-
-08. May. 2026
-
-Analysis
-
-Who’s next?
-
-After all these years of reporting on democratic backsliding in the European... View more
-
-Julian Delia
-
--
-
-13. April. 2026
-
-Analysis
-
-Mediterranean Sweden, or far-fetched comparison?
-
-On Sunday, Prime Minister Robert Abela told the party faithful who tuned... View more
-
-Julian Delia
-
--
-
-03. April. 2026
-
-Analysis
-
-The country that wants to have its cake and eat it
-
-In the latest Eurobarometer survey, which was published earlier on Wednesday, Maltese... View more
-
-Julian Delia
-
--
-
-04. February. 2026
-
-Analysis
-
-Two addresses, not one bold proposal in sight
-
-Though this new year’s celebrations already feel like a distant memory in... View more
-
-Julian Delia
-
--
-
-05. January. 2026
-
-Create positive change with your business
-
-Join our Corporate Democratic Responsibility Program.
-
-Find out more
-
-The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
-
-Menu
-
-Home
-
-News
-
-About us
-
-Donate
-
-Contact us
-
-Advertising Rates
-
-Advertising Policy
-
-Financials
-
-Contact
-
-[email protected]
-
-Follow
-
-X
-
-Instagram
-
-Facebook
-
-Youtube
-
-© 2026.
-
-The Shift News .
-
-All Rights Reserved.
-
-Privacy
-
-Terms
-
-Insert
-
 ## Lovin Malta
 
-### McLaren F1 Designer And Award-Winning Senna Filmmaker Are Coming To Malta
+### Watch: Classrooms, Entrepreneurs And Qassatat – Lovin Malta Joins Roberta Metsola For A Day In Gozo
 
-- Link: https://lovinmalta.com/news/local/mclaren-f1-designer-and-award-winning-senna-filmmaker-are-coming-to-malta/
-- Published: Sat, 05 Dec 2026 16:00:02 +0000
-- Status: full text (HTTP 200, ~6122 chars)
+- Link: https://lovinmalta.com/news/watch-classrooms-entrepreneurs-and-qassatat-lovin-malta-joins-roberta-metsola-for-a-day-in-gozo/
+- Published: Sun, 06 Dec 2026 08:25:26 +0000
+- Status: full text (HTTP 200, ~6818 chars)
 
 د . إ AED SR ر . س
 
@@ -1937,11 +1887,13 @@ or try...
 
 Inspire Me
 
-McLaren F1 Designer And Award-Winning Senna Filmmaker Are Coming To Malta
+Watch: Classrooms, Entrepreneurs And Qassatat – Lovin Malta Joins Roberta Metsola For A Day In Gozo
 
-By Gabriel Falzon
+By Mariam Grima
 
-December 5, 2026 at 5:00 pm
+December 6, 2026 at 9:25 am
+
+Sponsored
 
 Share:
 
@@ -1955,51 +1907,59 @@ Share this restaurant in Messenger
 
 Share this restaurant by email
 
--->
+What does visiting Gozo look like for the President of the European Parliament?
 
-Two leading figures from the worlds of automotive design and filmmaking are heading to Malta this January for an evening of behind-the-scenes stories, creative insights and discussions about the future of transport.
+Lovin Malta joined EP President and MEP for Malta and Gozo Roberta Metsola during one of her regular visits to Gozo, following her as she met students, young entrepreneurs and local families.
 
-McLaren F1 designer Professor Peter Stevens and Dr Manish Pandey, the writer and producer behind the BAFTA-winning documentary Senna, will share a stage on Friday 15th January 2027 at the Malta Marriott Resort & Spa in St Julian’s.
+View this post on Instagram
 
-The event, titled Future Positive: Design, Creativity and the Road to Sustainable Transport, will explore the stories behind some of their most celebrated achievements and how creativity and innovation could shape the future of sustainable transport.
+A post shared by Lovin Malta (@lovinmalta)
 
-Stevens is the man behind the designs of some of the automotive world’s most iconic cars, including the McLaren F1, Jaguar XJR-15 and Lotus Esprit.
+The day began with a ferry crossing to Gozo, before heading to the Bishop’s Conservatory Girls’ School in Xewkija, where President Metsola met students. She encouraged them to stay true to their principles, believe in themselves and never give up on their ambitions.
 
-His career has also seen him work on projects involving Virgin Atlantic, the Hong Kong funicular and renowned architect Sir Norman Foster.
+Her next stop was 3Bit, a Gozitan software development company founded by three young entrepreneurs – Frank, Anthony and Nicholas. From a small office in Victoria, the three have built a business that now reaches international markets.
 
-Meanwhile, Pandey combines his background as an orthopaedic surgeon with a career as an award-winning filmmaker.
+Reflecting on her visit, President Metsola expressed her pride in seeing young Maltese and Gozitan entrepreneurs turn their ambitions into successful businesses, reaffirming her commitment to creating more opportunities for the self-employed and small businesses to grow and succeed.
 
-Beyond Senna, he has explored the lives of some of Formula One’s biggest personalities, including Bernie Ecclestone in Lucky! and former Ferrari chairman Luca di Montezemolo in Luca: Seeing Red.
+The day also included a more personal visit to Għarb, where President Metsola met the parents of Gozitan chef Giovann Attard, who has been making a name for himself in London and now across the Atlantic. While in New York for the United Nations General Assembly, she had visited his restaurant and promised to visit his parents at their house the next time she was in Gozo – a promise she kept. They welcomed her with qassatat tal-ġbejniet and a warm heart.
 
-The evening promises plenty of fascinating stories from the worlds of motorsport, design and cinema, with organisers stressing that guests don’t need to be petrolheads to enjoy the conversation.
+Since contesting her first European Parliament election in 2004, President Metsola has been meeting people across Malta and Gozo to listen to their concerns, discuss their aspirations and understand what the European Union can do to improve their everyday lives.
 
-Attendees are also invited to arrive early to check out a selection of cars designed by Stevens himself, with the talk followed by an audience Q&A and a drinks reception with canapés.
+It is a part of her role as an MEP for Malta and Gozo that she has continued to fulfil alongside her responsibilities as President of the European Parliament.
 
-“Peter and Manish are wonderful storytellers and very good company, so I’m expecting plenty of humour and a few surprises,” said Dr Michael Frendo, Chairman of St John Ambulance and Rescue Association Malta.
+From conversations in classrooms to meeting entrepreneurs and families, Lovin Malta followed a day that brought together the different communities, ambitions and stories that make up life in Gozo.
 
-“Every ticket also helps the St John volunteers who meant so much to Sir Martin.”
+During the visit, President Metsola announced study visit opportunities in Brussels for young Gozitans. Five young Gozitans will have the opportunity to participate in a study visit with the President of the European Parliament Roberta Metsola in 2027 and experience first-hand how decisions taken at European level are shaping the future of Gozo.
 
-The event forms part of Tomorrow Re-Imagined – The Laing Legacy Series, which honours the memory of Sir Martin Laing, one of St John Malta’s foremost benefactors.
+The initiative was announced by the MEP for Malta and Gozo Roberta Metsola during an interview with Lovin Malta.
 
-All proceeds from ticket sales will go towards St John Ambulance and Rescue Malta, a voluntary organisation providing first aid training, ambulance, rescue and firefighting services.
+As part of the programme, five young Gozitans are being invited to submit a short video outlining what they would like the European Union to focus on ensuring that Gozo benefits further from EU membership. This follows multiple opportunities given to young people since President Metsola was elected as an MEP for Malta and Gozo.
 
-The talk kicks off at 6.30pm, with tickets priced at €50 and available through ShowsHappening.
+The experience gives young people an opportunity to share their ideas, raise issues that matter to them and put forward their proposals for the future of their island.
 
-The event will also be streamed worldwide on a pay-per-view basis, with further details set to be announced.
+Apply here.
 
-Share with a motorsport fan who wouldn’t want to miss this!
+Watch the reel to follow President Metsola’s day on the island.
 
-READ NEXT: Malta’s Film Crews To Move To New 10+1-Hour Working Day In 2027
+Tag someone you know is interested
 
-Gabriel Falzon
+READ NEXT: McLaren F1 Designer And Award-Winning Senna Filmmaker Are Coming To Malta
 
-Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
+Sponsored By
+
+EPP - European People's Party
+
+Visit EPP - European People's Party
+
+EPP - European People's Party on Facebook
+
+EPP - European People's Party on Instagram
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Company
+LinkedIn
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2027,21 +1987,21 @@ Share this restaurant by email
 
 Latest
 
+From Malta To Cyprus: Studio 18 To Send Three Young People To Join International Climate Action Bootcamp
+
+McLaren F1 Designer And Award-Winning Senna Filmmaker Are Coming To Malta
+
 Malta’s Film Crews To Move To New 10+1-Hour Working Day In 2027
 
 Watch: From Mince Pies To Christmas Logs - Maypole Has Your Festive Treats Sorted
 
 Watch: AFM Shares Footage Of Controlled Explosions At Siġġiewi Fireworks Factory
 
-Paws For A Cause: Charity Dog Walk To Help Expand School In Africa
-
-ADPD Accuses Labour Of Ignoring Population Growth Warnings
-
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Comments
+Name
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2073,13 +2033,13 @@ You may also love
 
 View All
 
+McLaren F1 Designer And Award-Winning Senna Filmmaker Are Coming To Malta
+
 Malta’s Film Crews To Move To New 10+1-Hour Working Day In 2027
 
 Watch: AFM Shares Footage Of Controlled Explosions At Siġġiewi Fireworks Factory
 
 Paws For A Cause: Charity Dog Walk To Help Expand School In Africa
-
-ADPD Accuses Labour Of Ignoring Population Growth Warnings
 
 __NO_LOCALE_go_to_homepage__
 
@@ -2121,11 +2081,11 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### Malta’s Film Crews To Move To New 10+1-Hour Working Day In 2027
+### From Malta To Cyprus: Studio 18 To Send Three Young People To Join International Climate Action Bootcamp
 
-- Link: https://lovinmalta.com/news/local/maltas-film-crews-to-move-to-new-101-hour-working-day-in-2027/
-- Published: Sat, 05 Dec 2026 15:33:58 +0000
-- Status: full text (HTTP 200, ~5371 chars)
+- Link: https://lovinmalta.com/culture/from-malta-to-cyprus-studio-18-to-send-three-young-people-to-join-international-climate-action-bootcamp/
+- Published: Sun, 06 Dec 2026 07:45:19 +0000
+- Status: full text (HTTP 200, ~6537 chars)
 
 د . إ AED SR ر . س
 
@@ -2239,11 +2199,13 @@ or try...
 
 Inspire Me
 
-Malta’s Film Crews To Move To New 10+1-Hour Working Day In 2027
+From Malta To Cyprus: Studio 18 To Send Three Young People To Join International Climate Action Bootcamp
 
-By Dylan Attard
+By Ally Stivala
 
-December 5, 2026 at 4:33 pm
+December 6, 2026 at 8:45 am
+
+Press Release
 
 Share:
 
@@ -2259,41 +2221,49 @@ Share this restaurant by email
 
 -->
 
-Malta Film Commissioner Johann Grech has announced new working conditions for film crews, prompting fresh criticism from Maltese producer and director Pierre Ellul.
+When we think of climate action, creativity and culture might not be the first things that come to mind. But a new European project bringing together Malta, Cyprus and Greece is looking to change that.
 
-In a video published on Saturday, Grech announced that a 10+1-hour standard working day will be introduced in 2027, alongside stronger crew rate guidelines aimed at ensuring fair pay and better working conditions.
+CoRES: Creativity, Resilience, Environment, Sustainability, is a European cooperation project exploring how culture and creativity can contribute to climate awareness, sustainable practices and long-term environmental resilience, with Studio 18 leading the Maltese team.
 
-He insisted that productions benefiting from government cash rebates of up to 50% must comply with the Film Commission’s standards.
+And as part of the initiative, three young people from Malta will be heading to Cyprus in June 2027 for a week-long international bootcamp.
 
-“We will not allow injustices or abuse of Maltese film crews,” Grech said, adding that local workers deserve the same rights as foreign crews working in Malta.
+Bringing together creative professionals, sustainability specialists and young people, CoRES aims to answer an increasingly important question: what role can culture play in building a fairer and more sustainable future?
 
-Grech also highlighted the industry’s growth, claiming that more than 230 productions have been filmed in Malta over nine years, with over 1,000 Maltese workers now employed in the sector.
+With the motto “Awareness leads to change”, the project aims to bridge the gap between the creative and cultural sector, environmental scientists and policymakers, encouraging conversations that can lead to meaningful change.
 
-However, Ellul challenged the Commissioner’s position in a Facebook post, accusing him of defending crew rates while allegedly failing to address reports of exploitation on local film sets.
+Despite its potential to influence public attitudes and inspire action, the creative and cultural sector remains underrepresented in conversations surrounding the climate crisis.
 
-Ellul said he has witnessed abusive working conditions throughout his 30 years in the industry and questioned what action the Film Commission takes when such cases are reported.
+CoRES hopes to change that through research, workshops, international exchanges and discussions with policymakers, equipping creatives with the knowledge and tools to incorporate more sustainable practices into their work.
 
-He also argued that insisting on the Commission’s crew rates conflicts with Malta’s obligations under European cinematographic co-production conventions, although he did not identify specific provisions allegedly being breached.
+The project brings together three organisations from across Europe:
 
-Ellul went on to challenge Grech to a public debate.
+Studio 18 (Malta) – a learning organisation that uses creativity to support young people, arts education and personal and professional development.
 
-“I am very happy to have a debate on national television about this,” he wrote.
+AKTI Project and Research Centre (Cyprus) – an organisation specialising in environmental research, innovation and sustainability.
 
-The disagreement follows Ellul’s earlier criticism of Malta’s film co-production system, which he believes disadvantages smaller independent productions.
+RUNONART (Greece) – an artist-driven non-profit initiative supporting contemporary art, interdisciplinary collaboration and local artistic communities.
 
-What do you make of the disagreement over Malta’s film industry standards?
+Together, the partners will organise community workshops, encouraging cultural and creative practitioners to explore practical ways of addressing environmental challenges within their organisations, communities and everyday work.
 
-READ NEXT: Watch: AFM Shares Footage Of Controlled Explosions At Siġġiewi Fireworks Factory
+One of the highlights for Malta will be the international bootcamp taking place in Cyprus in June 2027.
 
-Dylan Attard
+Three local young participants will join others from across Europe for a week of collaborative learning, developing practical skills and exploring how creativity can contribute to a greener and more resilient cultural sector.
 
-Dylan Attard is a Social Media Executive at Lovin Malta and a proud Gozitan with a passion for digital media, content creation, and social trends. Outside of work, you’ll usually find him at the gym, watching series or doomscrolling.
+Beyond environmental sustainability, CoRES also champions public participation, gender equality and diversity, with the wider ambition of building an international network of empowered creative practitioners who can contribute to climate-related decision-making.
+
+Because tackling the climate crisis isn’t just about science and policy, there’s room for creative thinking, too.
+
+CoRES is co-funded by the European Education and Culture Executive Agency (EACEA) of the European Commission under the Culture strand of Creative Europe 2021–2027, and the Deputy Ministry of Culture in Cyprus.
+
+Share this with a creative
+
+READ NEXT: Watch: Hollywood Director Randy Zisk On His Career, Storytelling And Malta
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Phone
+Email
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2321,21 +2291,21 @@ Share this restaurant by email
 
 Latest
 
+McLaren F1 Designer And Award-Winning Senna Filmmaker Are Coming To Malta
+
+Malta’s Film Crews To Move To New 10+1-Hour Working Day In 2027
+
 Watch: From Mince Pies To Christmas Logs - Maypole Has Your Festive Treats Sorted
 
 Watch: AFM Shares Footage Of Controlled Explosions At Siġġiewi Fireworks Factory
 
 Paws For A Cause: Charity Dog Walk To Help Expand School In Africa
 
-ADPD Accuses Labour Of Ignoring Population Growth Warnings
-
-14 Artists Come Together For Dreamlike Landscape And Seascape Exhibition In Ta’ Qali
-
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Phone
+Email
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2367,13 +2337,13 @@ You may also love
 
 View All
 
-Watch: AFM Shares Footage Of Controlled Explosions At Siġġiewi Fireworks Factory
+Watch: Hollywood Director Randy Zisk On His Career, Storytelling And Malta
 
-Paws For A Cause: Charity Dog Walk To Help Expand School In Africa
+'Mount Carmel Prepared Me For Working With Artists': Attendees Confirm Culture Minister's Remarks
 
-ADPD Accuses Labour Of Ignoring Population Growth Warnings
+Over 500 People Sign Open Letter Demanding Culture Minister's Resignation Over Controversial Comments On Creatives
 
-14 Artists Come Together For Dreamlike Landscape And Seascape Exhibition In Ta’ Qali
+Guest Post: The Dangerous Business Of Being Creative
 
 __NO_LOCALE_go_to_homepage__
 
@@ -2417,81 +2387,67 @@ Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
-### Trump says pilot rescued after F-16 lost near Iran
+### Momentum backs calls for justice reform after Chantelle Chetcuti murder case
 
-- Link: https://timesofmalta.com/article/trump-says-pilot-rescued-f16-lost-near-iran.1138197
-- Published: 2026-12-05T19:01:00+01:00
-- Status: full text (HTTP 200, ~5081 chars)
+- Link: https://timesofmalta.com/article/momentum-backs-calls-justice-reform-chantelle-chetcuti-murder-case.1138203
+- Published: 2026-12-06T09:29:00+01:00
+- Status: full text (HTTP 200, ~4347 chars)
 
 Skip to content
 
-Trump says pilot rescued after F-16 lost near Iran
+Momentum backs calls for justice reform after Chantelle Chetcuti murder case
 
-Pilot 'in good condition' as cause of incident remains under investigation
+Party says victims’ families should have a voice in plea bargaining and sentencing proceedings
 
-World
+National
 
-Iran
+Crime
 
-Iran War
+Momentum
 
-USA
-
-Donald Trump
-
-5 December 2026
+6 December 2026
 
 |
 
-AFP
+Times Of Malta
 
 | Comments:
 
-3 min read
+2 min read
 
-US President Donald Trump said the pilot was 'in good shape' it was unclear what caused the loss of the aircraft. Photo: AFP
+Chetcuti was fatally stabbed outside St Patrick’s Club in Żabbar on February 2, 2020
 
-US President Donald Trump said on Friday the pilot of an F-16 was recovered and is in "great shape" after the warplane was lost near Iran.
+Momentum has urged the government to reform the criminal justice system to strengthen the rights of victims and their families following the sentencing of Chantelle Chetcuti’s killer.
 
-The pilot is "in good shape -- great shape actually," Trump told reporters, adding that it was unclear what caused the loss of the aircraft.
+Justin Borg, 39, was jailed for 40 years on Tuesday after admitting to murdering his former partner, avoiding a trial by jury following a plea agreement between the Attorney General and the defence.
 
-"We don't know exactly yet. Could have been hit or it could have been some kind of a problem with the plane itself, but maybe he was hit, you know, if you shoot enough, every once in a while you hit something," Trump said.
+Chetcuti, a 34-year-old mother of two, was fatally stabbed outside St Patrick’s Club in Żabbar on February 2, 2020.
 
-US Central Command (CENTCOM), which is responsible for American forces in the Middle East, said it "successfully rescued" the F-16 pilot on Friday.
+Her family has since spoken out against the sentence and expressed concern that Borg could spend considerably less time behind bars if granted remission or parole.
 
-The rescue took place "following an emergency ejection near the coast of Oman," CENTCOM wrote in a brief statement on X.
+The family also hit out at their exclusion from plea negotiations and the lack of adequate legal protection afforded to them throughout the proceedings.
 
-"The pilot remains in good condition," it said, adding that "the exact cause of the incident is under investigation."
+Borg was granted bail some nine months after the murder, with relatives describing how they changed their daily routines for fear of encountering him.
 
-Iran's Islamic Revolutionary Guard Corps said Saturday it had captured an unmanned surface vessel it identified as a Corsair and brought it ashore in Iran, claiming it had been sent to rescue the pilot by US forces.
+In a statement earlier this week, Chetcuti’s two daughters, who have been raised by their aunt since the murder, spoke of how their father had robbed them of their childhood.
 
-Iranian state TV showed footage of a boat matching the description, resting on a beach, in a post on X.
+Momentum expressed solidarity with the family, saying justice was not simply a question of the sentences handed down by the courts but also of how victims and their relatives were treated throughout criminal proceedings.
 
-The Pentagon did not immediately respond to a request for comment.
+The party backed the family’s calls for victims and their relatives to be given the right to be heard before plea agreements are approved.
 
-Iran's military command also said the US fighter jet was downed by friendly fire from another F-16, citing data received from the country's air defense systems.
+It also supported the introduction of formal victim impact statements, which would allow victims and their relatives to explain to the court how a crime had affected their lives before a sentence was handed down.
 
-"The incident resulted from a major operational error and misidentification by the US Central Command," Iran's Khatam al-Anbiya military command said in a statement aired by state television.
+Other proposed reforms include stronger protection for victims’ relatives both during criminal proceedings and after an offender’s release, as well as greater transparency over sentencing, remission and parole.
 
-"The exhausted and desperate US military mistakenly (targeted) its own fighter jet due to a malfunction in its guidance and control systems," it said.
+Momentum also called for action to address unnecessary delays in court proceedings, saying these could prolong the suffering of families already dealing with the consequences of serious crime.
 
-The United States and Israel launched the war against Iran on February 28. The conflict has engulfed the region, with retaliatory strikes by Tehran and its proxies targeting Washington's allies in the Gulf and elsewhere.
+“Chantelle’s family has set out genuine changes they believe are necessary. The government has a responsibility to listen and act,” Momentum executive committee member Natasha Azzopardi said.
 
-Tehran talks
+“We encourage the government to take up the proposals put forward by Chantelle’s family and implement the legislative changes needed to strengthen the rights and protection of victims and their families.”
 
-The United States has announced the loss of multiple crewed aircraft during the conflict, including four F-15s -- one of which was shot down by Iranian forces and three others by Kuwaiti friendly fire -- and a tanker plane that crashed in Iraq.
+The calls echo those made earlier this week by the Malta Women’s Lobby, which argued that existing legislation was failing victims of violence and their families.
 
-The Iran war has roiled the global economy, with Tehran seeking to block commercial shipping through the Strait of Hormuz -- a vital conduit for shipments of crude and gas -- and its Houthi allies in Yemen targeting Saudi Arabia's oil infrastructure and shipping.
-
-The United States has maintained a blockade of Iran's ports since July, an effort involving a major US military presence in the Middle East that includes warships and aircraft.
-
-Tehran has insisted Washington fulfill certain conditions -- including the release of frozen assets abroad, sanctions relief and an end to the ports blockade -- in exchange for reopening the Strait of Hormuz.
-
-Pakistan's Prime Minister Shehbaz Sharif and Iranian President Masoud Pezeshkian met for talks in Tehran earlier on Friday amid ongoing efforts to end the war.
-
-Pakistan brokered a June accord that led to a brief halt in fighting between the United States and Iran, and set a roadmap for further agreement on reopening the Strait of Hormuz and for negotiations on Tehran's nuclear program.
-
-However, the truce collapsed with Washington and Tehran accusing each other of violating the agreement and prompting months of shuttle diplomacy led principally by mediators Qatar and Pakistan to resuscitate the ceasefire.
+The lobby called on the government to incorporate such reforms into legislation being drafted to transpose the EU directive on combating violence against women.
 
 Sign up to our free newsletters
 
@@ -2501,7 +2457,7 @@ Subscribe
 
 PREVIOUS
 
-BCA halts works at all sites involving those behind collapsed Paceville building
+Actions speak louder than words
 
 Checking your account…
 
@@ -2585,65 +2541,65 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### BCA halts works at all sites involving those behind collapsed Paceville building
+### Actions speak louder than words
 
-- Link: https://timesofmalta.com/article/bca-halts-works-sites-involving-behind-collapsed-paceville-building.1138196
-- Published: 2026-12-05T18:51:00+01:00
-- Status: full text (HTTP 200, ~4311 chars)
+- Link: https://timesofmalta.com/article/actions-speak-louder-words-a2.1138010
+- Published: 2026-12-06T08:42:00+01:00
+- Status: full text (HTTP 200, ~6191 chars)
 
 Skip to content
 
-BCA halts works at all sites involving those behind collapsed Paceville building
+Actions speak louder than words
 
-Site sealed with concrete blocks and road reopened 24 hours after incident
+Implementation of projects meant to embellish our towns and villages
 
-National
+Community
 
-Paceville
+Local councils
 
-Construction
-
-5 December 2026
-
-|
-
-Times Of Malta
+6 December 2026
 
 | Comments:
 
-2 min read
+4 min read
 
-The site where a partly demolished building collapsed on Friday evening has now been sealed with concrete blocks. St George's Street in Paceville has now reopened. Photo: BCA
+Sponsored article
 
-The Building and Construction Authority has issued a stop-work order covering all construction sites across Malta and Gozo involving the same individuals responsible for the Paceville site where a partly demolished building collapsed on Friday evening.
+.
 
-In a joint update on Saturday, the BCA and the Occupational Health and Safety Authority said they had ordered the immediate suspension of all works at the Paceville site following the incident, except those urgently required to render the site safe.
+The quality of life of our citizens in both Malta and Gozo cannot be measured just by economic growth and personal income increases, but also by the implementation of projects meant to embellish our towns and villages. Residents need actions that give them new and upgraded open spaces, green zones for recreation and a cleaner general environment for families and their children.
 
-Less than 24 hours after the building collapsed, sending masonry and metal scaffolding crashing onto St George’s Street and engulfing the area in a huge cloud of dust, the site has been sealed off with concrete blocks and the road reopened to pedestrians and traffic.
+The Ministry for Local Government and Public Works recently announced a wide-ranging project of 10 playing-fields and open spaces across the Maltese Islands, a direct investment in our communities and their aspirations. Through Division for Local Government schemes, Local Councils are being supported in their projects aimed at embellishing and maintaining public spaces in their localities.
 
-The site had been sealed off with concrete blocks. Video: BCA
+During a visit to the ‘Fuq Verdala’ zone in Bormla, the Minister for Local Government and Public Works, Alison Zerafa Civelli, and Mr Simon Agius from the Local Government Division, could see the ongoing works, including the installation of new recreational equipment.
 
-BCA inspectors immediately began inspecting the other sites affected by the stop-work order to ensure compliance with the authority’s instructions.
+Four other such projects are at different stages of their implementation. While this year has seen the completion of similar projects at Nadur, Paola, Santa Venera, iż-Żejtun and is-Swieqi thanks to a €150,000 investment, the other five projects are well under way at Bormla, x-Xagħra, Santa Luċija, il-Ħamrun and is-Siġġiewi with an investment of more than €325,000. The works include the development and upgrading of playing-fields, embellishment of public gardens, upgrading of equipment and safety flooring, and the renovation of open gym zones. All of them expressly intended to create more places of recreation, socialisation and wellbeing.
 
-The authority said it would lift the stop-work orders on sites where demolition or excavation works were not underway.
+While restating the need for Local Councils to find the support they need to continue investing in public spaces by way of meeting the needs of their communities, Minister Zerafa Civelli said “Government is steadfast in its commitment to helping Local Councils in embellishing and maintaining their public spaces, while at the same time making sure such investments are meant to establish tangible improvement in people’s everyday lives.”
 
-“All works at the remaining sites will remain suspended until the necessary inspections have been carried out,” the BCA said in the joint statement.
+A new life to Senglea’s Ġnien tal-Gardjola
 
-Clearing the debris on Saturday morning following the collapse the night before. Photo: Matthew Mirabelli
+Turning hopes into deeds is an ongoing project. After all, actions speak louder than words. A case in point is the Ġnien il-Gardjola project in Senglea. This public garden, daily visited by locals and tourists alike, is deep in history and offers some incredibly beautiful panoramas of Grand Harbour. It is why the upgrading project is meant to meet the community’s needs without jeopardising the garden’s historical and environmental character.
 
-Investigations into the Paceville collapse are ongoing. The BCA has appointed two independent experts, Dr Adrian Mifsud and Dr Robert Musumeci, to carry out a technical investigation.
+Works include the changing of kerbs, planters and paving, as well as the installation of adequate lighting and CCTV systems that ensure better security and visibility. The circa €400,000 project will also see to better accessibility through improved entrances and passageways. Not a single tree will be uprooted.
 
-No one was injured in the incident, but CCTV footage showed at least five pedestrians running for their lives as the building collapsed just metres away from them.
+The Minister, who was accompanied by the Director General of Community Projects within the Public Works Department, Nadia Gatt, and Senglea Mayor Clive Pulis, said, “The project is yet another testimony to Government’s commitment to investing in our communities by creating and embellishing public spaces, making them secure and accessible for everyone.” She also referred to Budget 2027 in which “Government reiterated its support to Local Councils thanks to a €39 million allocation.”
 
-Planning Minister Jonathan Attard (fourth from left) visiting the site where the building collapsed in Paceville. Photo: BCA
+Manoel Island
 
-Guests at the Londoner hotel next door to the multi-storey building were evacuated. Hotel owner Daniel Farrugia told Times of Malta that guests would not return until the site had been properly cleaned, “perhaps on Monday”.
+Manoel Island’s much lauded return to the people has triggered a massive project aimed at turning it into a proper national park, as was the expressed public wish.
 
-A shop assistant recalled how a momentary distraction may have saved his life . He was about to take out the rubbish from the shop next door when he got distracted by his phone, moments before the building collapsed.
+During a visit to the works on Manoel Island, the Minister for Local Government and Public Works, Alison Zerafa Civelli, and the Minister for Energy, the Environment and Grand Harbour Regeneration, Miriam Dalli, had the opportunity to watch the project getting under way. Minister Zerafa Civelli said “The Cleansing and Maintenance Division is busily removing, in planned phases, the years-old waste and dereliction of the place. This is not just a cleansing process, but a part of our commitment to creating and embellishing public places that are well-kept and accessible to all families.”
 
-He was among the first to capture footage of the immediate aftermath , describing how he and others began calling out in case anyone was trapped under the rubble.
+Minister Dalli insisted “Manoel Island has huge potential to becoming one of the most beautiful open spaces on the island, while making sure all of its unique natural and historical character is protected.
 
-In their joint statement on Saturday evening, the BCA and OHSA thanked residents and businesses in the area for their cooperation, reiterating that “safety continues to be a priority”.
+Other works involve the removal of dead trees, removal of wild vegetation, cleaner entrances, and the removal of graffiti and posters off the walls. Disused iron structures and construction wastes such as limestone and concrete blocks as well as illegal structures will also be removed.
+
+Other community projects
+
+There are other projects that have been implemented or are still in process. The €600,000 Qrendi project to improve facilities, including a Civic Centre, is one of various examples of Government’s commitment to creating more open and recreation spaces. So is the restoration and refurbishment of “L-Isptar il-Qadim” at Mqabba which has given this historical heritage back to the community and other visitors who can now make use of the building for multi-purposes.
+
+Other regeneration and infrastructural works by the Public Works Department and contractors are still going on at Għar Lapsi following the extensive damage caused by Storm Harry.
 
 Sign up to our free newsletters
 
@@ -2653,31 +2609,7 @@ Subscribe
 
 PREVIOUS
 
-Disability NGO, veteran broadcaster honoured with Premju Mons. Mikiel Azzopardi
-
-NEXT
-
-Trump says pilot rescued after F-16 lost near Iran
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
+Today's front pages - December 6, 2026
 
 Sign up to our newsletters
 
@@ -2743,10 +2675,10 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ## MaltaToday
 
-### Bedingfield insists no information was leaked in Aquilina case, says investigation backs his claims - MaltaToday
+### Brussels probing government’s TCN Budget measures - MaltaToday
 
-- Link: https://www.maltatoday.com.mt/news/national/146175/bedingfield_insists_no_information_was_leaked_in_aquilina_case_says_investigation_backs_his_claims
-- Published: Sat, 05 Dec 2026 08:27:00 GMT
+- Link: https://www.maltatoday.com.mt/news/national/146181/brussels_probing_governments_tcn_budget_measures_
+- Published: Sun, 06 Dec 2026 05:15:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ### Momentum calls for tougher safety oversight and compulsory insurance following series of fires and explosions - MaltaToday
@@ -2757,14 +2689,14 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ## Independent
 
-### MCVS volunteer centres booked over 2,000 times in 2026 - The Malta Independent Online
+### Help wanted, Minister! - The Malta Independent Online
 
-- Link: https://www.independent.com.mt/articles/2026-12-05/local-news/MCVS-volunteer-centres-booked-over-2-000-times-in-2026-6736295270
-- Published: Sat, 05 Dec 2026 14:33:00 GMT
+- Link: https://www.independent.com.mt/articles/2026-12-06/blogs-opinions/Help-wanted-Minister-6736295186
+- Published: Sun, 06 Dec 2026 06:01:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### A Life in bloom - The Malta Independent Online
+### Who gets to say ‘home sweet home’? - The Malta Independent Online
 
-- Link: https://www.independent.com.mt/articles/2026-12-05/newspaper-lifestyleculture/A-Life-in-bloom-6736295233
-- Published: Sat, 05 Dec 2026 07:00:00 GMT
+- Link: https://www.independent.com.mt/articles/2026-12-06/blogs-opinions/Who-gets-to-say-home-sweet-home-6736295194
+- Published: Sun, 06 Dec 2026 05:37:00 GMT
 - Status: title-only (article fetch HTTP 403)

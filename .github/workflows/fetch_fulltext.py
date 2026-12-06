@@ -8,21 +8,29 @@ dry-run of the fetching to work -- this script is verified by code review
 and by the v2-v6 test runs (Dec 2-3, 2026) it is based on.
 
 Sources (proven by the test runs):
-- Full text, via native RSS feeds, 2 newest items each:
+- Full text, via native RSS feeds, ALL new items each run:
   Newsbook, TVM, The Shift, Lovin Malta.
-- Full text, via Google News RSS + CBMi decode (googlenewsdecoder):
-  Times of Malta article pages fetch fine; only URL discovery was the
-  problem (the rssamp proxy feed returns 402). Decoding gives clean
-  direct article URLs. -- SUPERSEDED 2026-12-03 (diagnostic v7): the
-  Times Google News RSS now returns only the section/listing page
-  (4/4 items, all /news/national?cursor=...), no article links at all.
-  Times discovery now uses its sitemap index -> sitemap_latest.xml.
+- Full text, via sitemap index -> sitemap_latest.xml (Times of Malta):
+  ALL new /article/ URLs with lastmod in the last 48 hours. The Times
+  Google News RSS only returns the section/listing page now, so it cannot
+  discover articles.
 - Title-only: MaltaToday and Independent. Their whole domains return
   Cloudflare 403 from the runner (sitemap, section pages and article
   pages all 403; the Jina Reader proxy also hits the Cloudflare
   challenge page). Decoding their Google News links works and gives real
   article URLs, so the document records title + decoded direct URL and
   one fetch attempt (status recorded); full text is not expected.
+
+Mode (changed 2026-12-06, user decision: fetch ALL incrementally, not
+just 2 per source): each run first reads every previous
+fulltext/*.md document in the checkout and builds the set of article
+URLs already fetched. It then fetches every NEW article the feeds
+expose (native feeds: all items; Times sitemap: lastmod within 48h;
+Google News feeds: the 24h window they already carry). Articles seen
+before are skipped, so a daily run only adds what is new, and a missed
+day is caught up by the next run. A per-source circuit breaker of 100
+new articles guards against a runaway feed; it is far above realistic
+daily volume and is recorded in the document when it binds.
 
 Output: fulltext/YYYY-MM-DD.md (UTC date) plus fulltext/latest.md, a copy
 of the same content -- one merged Markdown document for the later
@@ -48,9 +56,13 @@ UA = {
 
 FEED_TIMEOUT = 30
 ARTICLE_TIMEOUT = 30
-ITEMS_PER_SOURCE = 2
 FULLTEXT_MIN_CHARS = 2000
 MAX_ARTICLE_CHARS = 20000  # safety valve; real articles run ~4,000-7,500
+# Incremental mode: fetch every article not seen in previous docs.
+# Times sitemap entries older than this are skipped (the sitemap is deep;
+# the seen-set is the primary filter). Circuit breaker per source.
+TIMES_MAX_AGE_HOURS = 48
+MAX_NEW_PER_SOURCE = 100
 
 # Native RSS feeds: direct publisher links, full text fetchable.
 NATIVE_FEEDS = {
@@ -106,8 +118,37 @@ def is_listing_page(url: str) -> bool:
     return "cursor=" in url or path.endswith("/news/national")
 
 
-def parse_feed_items(xml: str, n: int = ITEMS_PER_SOURCE) -> list[dict]:
-    """Parse <item> blocks of an RSS 2.0 feed; return title/link/pubDate."""
+def norm_url(url: str) -> str:
+    """Normalize an article URL for seen-set matching."""
+    return url.strip().rstrip("/")
+
+
+def load_seen_urls(out_dir: str) -> set:
+    """URLs already fetched, from every previous fulltext/*.md document.
+
+    The documents record one `- Link: <url>` line per article, so the
+    seen-set is just those lines, normalized. Includes latest.md, which
+    duplicates the most recent dated document.
+    """
+    seen: set = set()
+    if not os.path.isdir(out_dir):
+        return seen
+    for name in sorted(os.listdir(out_dir)):
+        if not name.endswith(".md"):
+            continue
+        try:
+            with open(os.path.join(out_dir, name), encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if line.startswith("- Link: "):
+                        seen.add(norm_url(line[len("- Link: "):]))
+        except OSError:
+            continue
+    return seen
+
+
+def parse_feed_items(xml: str) -> list[dict]:
+    """Parse <item> blocks of an RSS 2.0 feed; return all title/link/pubDate."""
     items: list[dict] = []
     for block in re.findall(r"<item>(.*?)</item>", xml, flags=re.S | re.I):
         title_m = re.search(r"<title>(.*?)</title>", block, flags=re.S | re.I)
@@ -126,8 +167,6 @@ def parse_feed_items(xml: str, n: int = ITEMS_PER_SOURCE) -> list[dict]:
                 "pubDate": date_m.group(1).strip() if date_m else "",
             }
         )
-        if len(items) >= n:
-            break
     return items
 
 
@@ -180,9 +219,10 @@ def fetch_article(session: requests.Session, link: str) -> dict:
         }
 
 
-def collect_native_feed(session: requests.Session, name: str, feed_url: str) -> dict:
-    """One native-feed source: feed -> 2 items -> direct article fetch."""
-    result = {"name": name, "articles": [], "error": None}
+def collect_native_feed(session: requests.Session, name: str, feed_url: str,
+                        seen: set) -> dict:
+    """One native-feed source: feed -> every item not seen before -> fetch."""
+    result = {"name": name, "articles": [], "error": None, "skipped_seen": 0}
     try:
         resp = session.get(feed_url, headers=UA, timeout=FEED_TIMEOUT)
         resp.raise_for_status()
@@ -190,7 +230,19 @@ def collect_native_feed(session: requests.Session, name: str, feed_url: str) -> 
         if not items:
             result["error"] = f"feed returned HTTP {resp.status_code} but no items"
             return result
+        added: set = set()
         for item in items:
+            key = norm_url(item["link"])
+            if key in seen or key in added:
+                result["skipped_seen"] += 1
+                continue
+            if len(result["articles"]) >= MAX_NEW_PER_SOURCE:
+                result["error"] = (
+                    f"circuit breaker: more than {MAX_NEW_PER_SOURCE} new "
+                    "articles, kept the newest"
+                )
+                break
+            added.add(key)
             art = fetch_article(session, item["link"])
             result["articles"].append({**item, **art})
     except Exception as e:  # noqa: BLE001
@@ -198,7 +250,8 @@ def collect_native_feed(session: requests.Session, name: str, feed_url: str) -> 
     return result
 
 
-def collect_times_sitemap(session: requests.Session) -> dict:
+def collect_times_sitemap(session: requests.Session, seen: set,
+                          now: datetime) -> dict:
     """Times of Malta via its sitemap index -> sitemap_latest.xml.
 
     The Times Google News RSS only returns the section/listing page now
@@ -206,8 +259,12 @@ def collect_times_sitemap(session: requests.Session) -> dict:
     /news/national?cursor=...), so it cannot discover articles. The
     sitemap index (HTTP 200) lists sitemap_latest.xml; its <loc> entries
     are direct /article/ URLs, newest first by <lastmod>.
+
+    Incremental: fetch every /article/ URL with lastmod in the last
+    TIMES_MAX_AGE_HOURS hours that is not already seen.
     """
-    result = {"name": "Times of Malta", "articles": [], "error": None}
+    result = {"name": "Times of Malta", "articles": [], "error": None,
+              "skipped_seen": 0, "skipped_old": 0}
     try:
         idx = session.get(TIMES_SITEMAP_INDEX, headers=UA, timeout=FEED_TIMEOUT)
         idx.raise_for_status()
@@ -247,10 +304,37 @@ def collect_times_sitemap(session: requests.Session) -> dict:
             )
         # Newest first by lastmod when present.
         arts.sort(key=lambda a: a.get("pubDate", ""), reverse=True)
-        for item in arts[:ITEMS_PER_SOURCE]:
+        added: set = set()
+        for item in arts:
+            key = norm_url(item["link"])
+            if key in seen or key in added:
+                result["skipped_seen"] += 1
+                continue
+            # Sitemap is deep; only recent entries can be new. Missing or
+            # unparseable lastmod is treated as new, never skipped on age.
+            pub = item.get("pubDate", "")
+            if pub:
+                try:
+                    lastmod = datetime.fromisoformat(pub.replace("Z", "+00:00"))
+                    if lastmod.tzinfo is None:
+                        lastmod = lastmod.replace(tzinfo=timezone.utc)
+                    age_h = (now - lastmod).total_seconds() / 3600
+                    if age_h > TIMES_MAX_AGE_HOURS:
+                        result["skipped_old"] += 1
+                        continue
+                except ValueError:
+                    pass
+            if len(result["articles"]) >= MAX_NEW_PER_SOURCE:
+                result["error"] = (
+                    f"circuit breaker: more than {MAX_NEW_PER_SOURCE} new "
+                    "articles, kept the newest"
+                )
+                break
+            added.add(key)
             art = fetch_article(session, item["link"])
             result["articles"].append({**item, **art})
-        if not result["articles"]:
+        if not result["articles"] and not result["skipped_seen"] \
+                and not result["skipped_old"]:
             result["error"] = "no /article/ URLs in latest sitemap"
     except Exception as e:  # noqa: BLE001
         result["error"] = str(e)
@@ -258,21 +342,24 @@ def collect_times_sitemap(session: requests.Session) -> dict:
 
 
 def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
-                         expect_fulltext: bool) -> dict:
+                         expect_fulltext: bool, seen: set) -> dict:
     """One Google News source: feed -> decode CBMi -> fetch decoded URL.
 
     expect_fulltext=False (MaltaToday, Independent): the fetch is
     attempted once and its status recorded, but the article is kept as
     title-only regardless -- those domains 403 the runner.
+
+    Incremental: every usable item in the feed not already seen.
     """
-    result = {"name": name, "articles": [], "error": None}
+    result = {"name": name, "articles": [], "error": None, "skipped_seen": 0}
     try:
         resp = session.get(feed_url, headers=UA, timeout=FEED_TIMEOUT)
         resp.raise_for_status()
-        items = parse_feed_items(resp.text, n=5)
+        items = parse_feed_items(resp.text)
         if not items:
             result["error"] = f"feed returned HTTP {resp.status_code} but no items"
             return result
+        added: set = set()
         for item in items:
             decoded = decode_gnews_link(item["link"])
             if decoded and is_listing_page(decoded):
@@ -281,6 +368,22 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
             if decoded:
                 article["link"] = decoded
                 article["decoded_from"] = item["link"]
+            else:
+                if expect_fulltext:
+                    continue  # decode failed: no article to fetch; try next
+                article["link"] = item["link"]
+            key = norm_url(article["link"])
+            if key in seen or key in added:
+                result["skipped_seen"] += 1
+                continue
+            if len(result["articles"]) >= MAX_NEW_PER_SOURCE:
+                result["error"] = (
+                    f"circuit breaker: more than {MAX_NEW_PER_SOURCE} new "
+                    "articles, kept the newest"
+                )
+                break
+            added.add(key)
+            if decoded:
                 fetched = fetch_article(session, decoded)
                 article.update(fetched)
                 if not expect_fulltext:
@@ -289,9 +392,6 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
                     article["title_only"] = True
                     article["text"] = ""
             else:
-                if expect_fulltext:
-                    continue  # decode failed: no article to fetch; try next
-                article["link"] = item["link"]
                 article["status"] = None
                 article["final_url"] = item["link"]
                 article["text"] = ""
@@ -299,8 +399,6 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
                 article["title_only"] = True
                 article["error"] = "CBMi decode failed"
             result["articles"].append(article)
-            if len(result["articles"]) >= ITEMS_PER_SOURCE:
-                break
         if not result["articles"] and not result["error"]:
             result["error"] = "no usable articles in feed"
     except Exception as e:  # noqa: BLE001
@@ -343,6 +441,20 @@ def render_document(now: datetime, results: list[dict]) -> str:
         "runner (MaltaToday and Independent return Cloudflare 403); the "
         "title and direct link are recorded instead."
     )
+    lines.append(
+        "Mode: incremental -- this run fetched every article not seen in "
+        "previous fulltext/*.md documents (Times: lastmod within 48h; "
+        "circuit breaker 100 new articles per source)."
+    )
+    counts = []
+    for r in results:
+        part = f"{r['name']}: {len(r['articles'])} new"
+        if r.get("skipped_seen"):
+            part += f", {r['skipped_seen']} already seen"
+        if r.get("skipped_old"):
+            part += f", {r['skipped_old']} older than 48h"
+        counts.append(part)
+    lines.append("Counts: " + "; ".join(counts) + ".")
     lines.append("")
 
     for result in results:
@@ -388,22 +500,28 @@ def render_document(now: datetime, results: list[dict]) -> str:
 def main() -> None:
     now = datetime.now(timezone.utc)
     session = requests.Session()
-    results: list[dict] = []
-
-    for name, feed_url in NATIVE_FEEDS.items():
-        results.append(collect_native_feed(session, name, feed_url))
-
-    results.append(collect_times_sitemap(session))
-    results.append(collect_gnews_source(session, "MaltaToday",
-                                        MALTATODAY_GNEWS, expect_fulltext=False))
-    results.append(collect_gnews_source(session, "Independent",
-                                        INDEPENDENT_GNEWS, expect_fulltext=False))
-
-    doc = render_document(now, results)
 
     repo_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     out_dir = os.path.join(repo_root, "fulltext")
     os.makedirs(out_dir, exist_ok=True)
+    seen = load_seen_urls(out_dir)
+    print(f"Seen URLs from previous documents: {len(seen)}")
+
+    results: list[dict] = []
+
+    for name, feed_url in NATIVE_FEEDS.items():
+        results.append(collect_native_feed(session, name, feed_url, seen))
+
+    results.append(collect_times_sitemap(session, seen, now))
+    results.append(collect_gnews_source(session, "MaltaToday",
+                                        MALTATODAY_GNEWS, expect_fulltext=False,
+                                        seen=seen))
+    results.append(collect_gnews_source(session, "Independent",
+                                        INDEPENDENT_GNEWS, expect_fulltext=False,
+                                        seen=seen))
+
+    doc = render_document(now, results)
+
     dated_path = os.path.join(out_dir, now.strftime("%Y-%m-%d") + ".md")
     latest_path = os.path.join(out_dir, "latest.md")
     with open(dated_path, "w", encoding="utf-8") as f:
@@ -415,13 +533,19 @@ def main() -> None:
     for result in results:
         total = len(result["articles"])
         ok = sum(1 for a in result["articles"] if a.get("ok"))
+        detail = f"{result['name']}: {ok}/{total} full-text"
+        if result.get("skipped_seen"):
+            detail += f", {result['skipped_seen']} seen"
+        if result.get("skipped_old"):
+            detail += f", {result['skipped_old']} old"
         if result["error"] and not total:
             print(f"{result['name']}: FAILED ({result['error']})")
         elif total:
-            print(f"{result['name']}: {ok}/{total} full-text"
+            print(detail
                   + (f" (note: {result['error']})" if result["error"] else ""))
         else:
-            print(f"{result['name']}: no articles")
+            print(f"{result['name']}: no articles"
+                  + (f" (note: {result['error']})" if result["error"] else ""))
     print(f"Wrote {dated_path} and {latest_path} ({len(doc)} chars)")
 
 

@@ -1,6 +1,6 @@
 # Malta full-text digest — 2026-12-06
 
-Run: 2026-12-06 08:48 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-06 09:03 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, TVM, The Shift, Lovin Malta, Times of Malta
 Title-only: MaltaToday, Independent
@@ -1769,6 +1769,296 @@ Insert
 
 ## Lovin Malta
 
+### OASI’s Jump For Life Returns To Xlendi This December With A Message Of Hope And Recovery
+
+- Link: https://lovinmalta.com/lifestyle/things-to-do/oasis-jump-for-life-returns-to-xlendi-this-december-with-a-message-of-hope-and-recovery/
+- Published: Sun, 06 Dec 2026 09:00:27 +0000
+- Status: full text (HTTP 200, ~5163 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+OASI’s Jump For Life Returns To Xlendi This December With A Message Of Hope And Recovery
+
+By Charlene Galea
+
+December 6, 2026 at 10:00 am
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+Get ready to take the plunge for a meaningful cause as the OASI Foundation’s Jump for Life returns for its fifth edition on Sunday 27th December at Xlendi Bay, Gozo.
+
+The annual event brings people together through outdoor activities and community spirit, aiming to raise awareness about addiction recovery and mental well-being while encouraging healthy, active lifestyles.
+
+Participants can look forward to a morning packed with activities, including scenic hikes, kayaking experiences and, of course, the much-anticipated symbolic jump into the sea.
+
+More than just a physical challenge, the jump represents courage, new beginnings and taking the first step towards positive change.
+
+Organised by the OASI Foundation, an NGO dedicated to supporting individuals and families affected by addiction through prevention, rehabilitation and recovery services, the initiative carries an important message: nobody has to face life’s challenges alone.
+
+With the festive season often proving particularly challenging for some individuals and families, the foundation also hopes to remind people that meaningful celebrations do not need to involve alcohol or other substances.
+
+Instead, the event encourages people to spend quality time together, support one another and create positive memories.
+
+Families, friends and individuals of all ages are encouraged to participate, whether by joining the outdoor activities, taking the symbolic plunge or simply showing up to support the cause.
+
+Tickets and further information are available through the OASI Foundation’s website.
+
+Would you take the plunge for a good cause this December?
+
+READ NEXT: From The Block To The Rock: Jennifer Lopez Is Coming To Malta In July 2027
+
+Charlene Galea
+
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Facebook
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+Watch: Classrooms, Entrepreneurs And Qassatat - Lovin Malta Joins Roberta Metsola For A Day In Gozo
+
+From Malta To Cyprus: Studio 18 To Send Three Young People To Join International Climate Action Bootcamp
+
+McLaren F1 Designer And Award-Winning Senna Filmmaker Are Coming To Malta
+
+Malta’s Film Crews To Move To New 10+1-Hour Working Day In 2027
+
+Watch: From Mince Pies To Christmas Logs - Maypole Has Your Festive Treats Sorted
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Email
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+From The Block To The Rock: Jennifer Lopez Is Coming To Malta In July 2027
+
+Darts Fans, Get Ready: Something Big Is Coming To Malta
+
+Viral Burger Spot Bodega Opens Second Location In Msida
+
+Gozo Charity Music Night To Raise Funds For Puttinu Cares
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
 ### Watch: Classrooms, Entrepreneurs And Qassatat – Lovin Malta Joins Roberta Metsola For A Day In Gozo
 
 - Link: https://lovinmalta.com/news/watch-classrooms-entrepreneurs-and-qassatat-lovin-malta-joins-roberta-metsola-for-a-day-in-gozo/
@@ -2081,310 +2371,6 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### From Malta To Cyprus: Studio 18 To Send Three Young People To Join International Climate Action Bootcamp
-
-- Link: https://lovinmalta.com/culture/from-malta-to-cyprus-studio-18-to-send-three-young-people-to-join-international-climate-action-bootcamp/
-- Published: Sun, 06 Dec 2026 07:45:19 +0000
-- Status: full text (HTTP 200, ~6537 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-From Malta To Cyprus: Studio 18 To Send Three Young People To Join International Climate Action Bootcamp
-
-By Ally Stivala
-
-December 6, 2026 at 8:45 am
-
-Press Release
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-When we think of climate action, creativity and culture might not be the first things that come to mind. But a new European project bringing together Malta, Cyprus and Greece is looking to change that.
-
-CoRES: Creativity, Resilience, Environment, Sustainability, is a European cooperation project exploring how culture and creativity can contribute to climate awareness, sustainable practices and long-term environmental resilience, with Studio 18 leading the Maltese team.
-
-And as part of the initiative, three young people from Malta will be heading to Cyprus in June 2027 for a week-long international bootcamp.
-
-Bringing together creative professionals, sustainability specialists and young people, CoRES aims to answer an increasingly important question: what role can culture play in building a fairer and more sustainable future?
-
-With the motto “Awareness leads to change”, the project aims to bridge the gap between the creative and cultural sector, environmental scientists and policymakers, encouraging conversations that can lead to meaningful change.
-
-Despite its potential to influence public attitudes and inspire action, the creative and cultural sector remains underrepresented in conversations surrounding the climate crisis.
-
-CoRES hopes to change that through research, workshops, international exchanges and discussions with policymakers, equipping creatives with the knowledge and tools to incorporate more sustainable practices into their work.
-
-The project brings together three organisations from across Europe:
-
-Studio 18 (Malta) – a learning organisation that uses creativity to support young people, arts education and personal and professional development.
-
-AKTI Project and Research Centre (Cyprus) – an organisation specialising in environmental research, innovation and sustainability.
-
-RUNONART (Greece) – an artist-driven non-profit initiative supporting contemporary art, interdisciplinary collaboration and local artistic communities.
-
-Together, the partners will organise community workshops, encouraging cultural and creative practitioners to explore practical ways of addressing environmental challenges within their organisations, communities and everyday work.
-
-One of the highlights for Malta will be the international bootcamp taking place in Cyprus in June 2027.
-
-Three local young participants will join others from across Europe for a week of collaborative learning, developing practical skills and exploring how creativity can contribute to a greener and more resilient cultural sector.
-
-Beyond environmental sustainability, CoRES also champions public participation, gender equality and diversity, with the wider ambition of building an international network of empowered creative practitioners who can contribute to climate-related decision-making.
-
-Because tackling the climate crisis isn’t just about science and policy, there’s room for creative thinking, too.
-
-CoRES is co-funded by the European Education and Culture Executive Agency (EACEA) of the European Commission under the Culture strand of Creative Europe 2021–2027, and the Deputy Ministry of Culture in Cyprus.
-
-Share this with a creative
-
-READ NEXT: Watch: Hollywood Director Randy Zisk On His Career, Storytelling And Malta
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Email
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-McLaren F1 Designer And Award-Winning Senna Filmmaker Are Coming To Malta
-
-Malta’s Film Crews To Move To New 10+1-Hour Working Day In 2027
-
-Watch: From Mince Pies To Christmas Logs - Maypole Has Your Festive Treats Sorted
-
-Watch: AFM Shares Footage Of Controlled Explosions At Siġġiewi Fireworks Factory
-
-Paws For A Cause: Charity Dog Walk To Help Expand School In Africa
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Email
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Watch: Hollywood Director Randy Zisk On His Career, Storytelling And Malta
-
-'Mount Carmel Prepared Me For Working With Artists': Attendees Confirm Culture Minister's Remarks
-
-Over 500 People Sign Open Letter Demanding Culture Minister's Resignation Over Controversial Comments On Creatives
-
-Guest Post: The Dangerous Business Of Being Creative
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
 ## Times of Malta
 
 ### Momentum backs calls for justice reform after Chantelle Chetcuti murder case
@@ -2545,7 +2531,7 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 - Link: https://timesofmalta.com/article/actions-speak-louder-words-a2.1138010
 - Published: 2026-12-06T08:42:00+01:00
-- Status: full text (HTTP 200, ~6191 chars)
+- Status: full text (HTTP 200, ~6275 chars)
 
 Skip to content
 
@@ -2610,6 +2596,10 @@ Subscribe
 PREVIOUS
 
 Today's front pages - December 6, 2026
+
+NEXT
+
+Momentum backs calls for justice reform after Chantelle Chetcuti murder case
 
 Sign up to our newsletters
 

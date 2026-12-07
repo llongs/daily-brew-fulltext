@@ -30,7 +30,13 @@ Google News feeds: the 24h window they already carry). Articles seen
 before are skipped, so a daily run only adds what is new, and a missed
 day is caught up by the next run. A per-source circuit breaker of 100
 new articles guards against a runaway feed; it is far above realistic
-daily volume and is recorded in the document when it binds.
+daily volume and is recorded in the document when it binds. Each run
+also carries forward today's earlier articles: the output document for
+a UTC day always holds everything fetched that day, so a rerun or a
+late scheduled run never drops articles (this was missing at first --
+on 2026-12-07 a rerun overwrote the day's 144-article document with
+only its own 9 new articles, and the merged document had to be
+restored by hand).
 
 Output: fulltext/YYYY-MM-DD.md (UTC date) plus fulltext/latest.md, a copy
 of the same content -- one merged Markdown document for the later
@@ -145,6 +151,84 @@ def load_seen_urls(out_dir: str) -> set:
         except OSError:
             continue
     return seen
+
+
+def parse_existing_doc(path: str) -> dict:
+    """Articles already in today's dated document, by source name.
+
+    Lets a rerun (or a late scheduled run) carry forward what an earlier
+    run today already fetched, so the day's document always holds
+    everything fetched that day instead of only the latest run's delta.
+    Parses the same block format render_document writes; a chunk that
+    lacks a `- Link:` line is a continuation of the previous article's
+    text, not a new article.
+    """
+    carried: dict = {}
+    if not os.path.isfile(path):
+        return carried
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    sections = re.split(r'(?m)^## ', text)
+    for section in sections[1:]:
+        lines = section.split('\n')
+        name = lines[0].strip()
+        body = '\n'.join(lines[1:])
+        chunks = re.split(r'(?m)^### ', body)
+        articles: list[dict] = []
+        current = None
+        for chunk in chunks[1:]:
+            if re.search(r'(?m)^- Link: ', chunk):
+                if current is not None:
+                    articles.append(current)
+                current = chunk
+            elif current is not None:
+                current += '### ' + chunk
+        if current is not None:
+            articles.append(current)
+        parsed = []
+        for block in articles:
+            title = block.split('\n', 1)[0].strip()
+            link_m = re.search(r'(?m)^- Link: (.+)$', block)
+            if not link_m:
+                continue
+            date_m = re.search(r'(?m)^- Published: (.+)$', block)
+            status_m = re.search(r'(?m)^- Status: (.+)$', block)
+            art = {
+                "title": title,
+                "link": link_m.group(1).strip(),
+                "pubDate": date_m.group(1).strip() if date_m else "",
+                "status": None,
+                "text": "",
+                "ok": False,
+                "error": None,
+            }
+            if status_m:
+                status = status_m.group(1)
+                http_m = re.search(r'HTTP (\d+)', status)
+                if status.startswith("full text"):
+                    art["ok"] = True
+                    art["status"] = int(http_m.group(1)) if http_m else None
+                    # Text is everything after the Status line.
+                    after = block[status_m.end():].strip('\n')
+                    art["text"] = after.strip('\n')
+                elif status.startswith("title-only"):
+                    art["title_only"] = True
+                    if http_m:
+                        art["status"] = int(http_m.group(1))
+                    else:
+                        art["error"] = re.sub(
+                            r'^article fetch ', '',
+                            status[status.find('(') + 1:status.rfind(')')],
+                        )
+                else:  # fetch failed
+                    if http_m:
+                        art["status"] = int(http_m.group(1))
+                    else:
+                        art["error"] = status[status.find('(') + 1:status.rfind(')')]
+            parsed.append(art)
+        if parsed:
+            carried[name] = parsed
+    return carried
 
 
 def parse_feed_items(xml: str) -> list[dict]:
@@ -447,14 +531,25 @@ def render_document(now: datetime, results: list[dict]) -> str:
         "circuit breaker 100 new articles per source)."
     )
     counts = []
+    carried_total = 0
+    new_total = 0
     for r in results:
-        part = f"{r['name']}: {len(r['articles'])} new"
+        total = len(r["articles"])
+        new = r.get("new_count", total)
+        carried_total += total - new
+        new_total += new
+        part = f"{r['name']}: {total} total ({new} new this run)"
         if r.get("skipped_seen"):
             part += f", {r['skipped_seen']} already seen"
         if r.get("skipped_old"):
             part += f", {r['skipped_old']} older than 48h"
         counts.append(part)
     lines.append("Counts: " + "; ".join(counts) + ".")
+    if carried_total:
+        lines.append(
+            f"Carried forward: {carried_total} articles from the earlier "
+            f"run today; {new_total} new this run."
+        )
     lines.append("")
 
     for result in results:
@@ -507,6 +602,14 @@ def main() -> None:
     seen = load_seen_urls(out_dir)
     print(f"Seen URLs from previous documents: {len(seen)}")
 
+    # Carry forward what an earlier run today already fetched, so the
+    # day's document keeps growing instead of being replaced by a delta.
+    dated_path = os.path.join(out_dir, now.strftime("%Y-%m-%d") + ".md")
+    carried = parse_existing_doc(dated_path)
+    if carried:
+        print(f"Carried forward from earlier run today: "
+              f"{sum(len(v) for v in carried.values())} articles")
+
     results: list[dict] = []
 
     for name, feed_url in NATIVE_FEEDS.items():
@@ -520,9 +623,18 @@ def main() -> None:
                                         INDEPENDENT_GNEWS, expect_fulltext=False,
                                         seen=seen))
 
+    # Prepend carried articles (older) to each source's new articles.
+    for result in results:
+        new_articles = result["articles"]
+        old_articles = carried.get(result["name"], [])
+        old_links = {norm_url(a["link"]) for a in old_articles}
+        fresh = [a for a in new_articles
+                 if norm_url(a["link"]) not in old_links]
+        result["articles"] = old_articles + fresh
+        result["new_count"] = len(fresh)
+
     doc = render_document(now, results)
 
-    dated_path = os.path.join(out_dir, now.strftime("%Y-%m-%d") + ".md")
     latest_path = os.path.join(out_dir, "latest.md")
     with open(dated_path, "w", encoding="utf-8") as f:
         f.write(doc)

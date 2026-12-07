@@ -1,19 +1,16 @@
 # Malta full-text digest — 2026-12-07
 
-Run: 2026-12-07 04:39 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-07 04:56 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, TVM, The Shift, Lovin Malta, Times of Malta
 Title-only: MaltaToday, Independent
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
 Mode: incremental -- this run fetched every article not seen in previous fulltext/*.md documents (Times: lastmod within 48h; circuit breaker 100 new articles per source).
-
-
-Counts: Newsbook: 6; TVM: 8; The Shift: 4; Lovin Malta: 6; Times of Malta: 52; MaltaToday: 6; Independent: 71. Total: 153 articles.
-Note: merged from the 04:35 and 04:39 runs today; the 04:39 rerun recovered The Shift.
+Counts: Newsbook: 6 total (0 new this run), 10 already seen; TVM: 8 total (0 new this run), 10 already seen; The Shift: 4 total (0 new this run), 10 already seen; Lovin Malta: 6 total (0 new this run), 12 already seen; Times of Malta: 52 total (0 new this run), 64 already seen, 54 older than 48h; MaltaToday: 6 total (0 new this run), 11 already seen; Independent: 75 total (4 new this run), 72 already seen.
+Carried forward: 153 articles from the earlier run today; 4 new this run.
 
 ## Newsbook
-
 
 ### Archbishop urges faithful to see Christ in those around them
 
@@ -1524,7 +1521,6 @@ Repubblika announces Civic Constitutional Convention programme
 December 6, 2026
 
 ## TVM
-
 
 ### No injuries after an explosion in Swatar
 
@@ -3179,8 +3175,6 @@ Served from: tvmnews.mt @ 2026-12-05 22:25:00 by W3 Total Cache
 -->
 
 ## The Shift
-
-
 
 ### Actions do speak louder than words, Nigel Vella
 
@@ -4837,7 +4831,6 @@ wpDiscuz
 Insert
 
 ## Lovin Malta
-
 
 ### Free Christmas Concert In Valletta To Bring Festive Cheer For A Good Cause
 
@@ -6614,7 +6607,6 @@ Visit us on TikTok
 Copyright © 2026 Lovin Malta
 
 ## Times of Malta
-
 
 ### Israel's Eisenkot says he can unseat Netanyahu after down-to-wire talks
 
@@ -14632,6 +14624,7 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ## MaltaToday
 
+_Note: no usable articles in feed_
 
 ### Election 2026 - MaltaToday
 
@@ -14670,7 +14663,6 @@ Copyright © 2026 Times of Malta. All rights reserved.
 - Status: title-only (article fetch CBMi decode failed)
 
 ## Independent
-
 
 ### Two injured in separate traffic incidents - The Malta Independent Online
 
@@ -15073,6 +15065,7 @@ Copyright © 2026 Times of Malta. All rights reserved.
 - Link: https://www.independent.com.mt/archive/sports-others?pg=930
 - Published: Wed, 07 Aug 2019 00:33:18 GMT
 - Status: title-only (article fetch HTTP 403)
+
 ### Our Mediterranean, our story: Children's experiences and shared aspirations - The Malta Independent Online
 
 - Link: https://www.independent.com.mt/articles/2026-12-06/newspaper-lifestyleculture/Our-Mediterranean-our-story-Children-s-experiences-and-shared-aspirations-6736295205
@@ -15095,4 +15088,28 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 - Link: https://www.independent.com.mt/archive/newspaper-opinions?pg=1055
 - Published: Thu, 08 Aug 2019 18:52:01 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### World News - The Malta Independent Online
+
+- Link: https://www.independent.com.mt/archive/world-news?pg=297
+- Published: Tue, 06 Aug 2019 11:03:49 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### News - The Malta Independent Online
+
+- Link: https://www.independent.com.mt/archive/local-news?pg=10035
+- Published: Tue, 06 Aug 2019 13:28:25 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### News - The Malta Independent Online
+
+- Link: https://www.independent.com.mt/archive/local-news?pg=2007
+- Published: Tue, 06 Aug 2019 14:00:52 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### News - The Malta Independent Online
+
+- Link: https://www.independent.com.mt/archive/local-news?pg=11406
+- Published: Mon, 19 Aug 2019 04:20:23 GMT
 - Status: title-only (article fetch HTTP 403)

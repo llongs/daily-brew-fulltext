@@ -10,7 +10,9 @@ Mode: incremental -- this run fetched every article not seen in previous fulltex
 
 
 Counts: Newsbook: 6; TVM: 8; The Shift: 4; Lovin Malta: 6; Times of Malta: 52; MaltaToday: 6; Independent: 71. Total: 153 articles.
-Note: merged from the 04:35 and 04:39 runs today; the 04:39 rerun recovered The Shift.## Newsbook
+Note: merged from the 04:35 and 04:39 runs today; the 04:39 rerun recovered The Shift.
+
+## Newsbook
 
 
 ### Archbishop urges faithful to see Christ in those around them

@@ -55,6 +55,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 from urllib.parse import urljoin, urlparse
 
@@ -314,12 +315,24 @@ def fetch_article(session: requests.Session, link: str) -> dict:
         }
 
 
+def get_with_429_retry(session: requests.Session, url: str):
+    """GET a feed, backing off on HTTP 429 (Google News rate-limits the
+    runner's shared egress IP; a transient 429 must not zero a source)."""
+    resp = session.get(url, headers=UA, timeout=FEED_TIMEOUT)
+    for wait in (30, 60):
+        if resp.status_code != 429:
+            break
+        time.sleep(wait)
+        resp = session.get(url, headers=UA, timeout=FEED_TIMEOUT)
+    return resp
+
+
 def collect_native_feed(session: requests.Session, name: str, feed_url: str,
                         seen: set) -> dict:
     """One native-feed source: feed -> every item not seen before -> fetch."""
     result = {"name": name, "articles": [], "error": None, "skipped_seen": 0}
     try:
-        resp = session.get(feed_url, headers=UA, timeout=FEED_TIMEOUT)
+        resp = get_with_429_retry(session, feed_url)
         resp.raise_for_status()
         items = parse_feed_items(resp.text)
         if not items:
@@ -448,7 +461,7 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
     """
     result = {"name": name, "articles": [], "error": None, "skipped_seen": 0}
     try:
-        resp = session.get(feed_url, headers=UA, timeout=FEED_TIMEOUT)
+        resp = get_with_429_retry(session, feed_url)
         resp.raise_for_status()
         items = parse_feed_items(resp.text)
         if not items:

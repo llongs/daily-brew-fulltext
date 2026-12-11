@@ -1,6 +1,6 @@
 # Malta full-text digest — 2026-12-11
 
-Run: 2026-12-11 08:15 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-11 08:22 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, Times of Malta
 Title-only: MaltaToday, Independent
@@ -8,8 +8,8 @@ Failed this run: TVM
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
 Mode: incremental -- this run fetched every article not seen in previous fulltext/*.md documents (Times: lastmod within 48h; circuit breaker 100 new articles per source).
-Counts: Newsbook: 1 total (1 new this run), 9 already seen; TVM: 0 total (0 new this run); The Shift: 0 total (0 new this run), 10 already seen; Lovin Malta: 0 total (0 new this run), 12 already seen; Times of Malta: 15 total (14 new this run), 104 already seen; MaltaToday: 2 total (1 new this run), 9 already seen; Independent: 11 total (6 new this run), 25 already seen.
-Carried forward: 7 articles from the earlier run today; 22 new this run.
+Counts: Newsbook: 1 total (0 new this run), 10 already seen; TVM: 0 total (0 new this run); The Shift: 0 total (0 new this run), 10 already seen; Lovin Malta: 0 total (0 new this run), 12 already seen; Times of Malta: 15 total (0 new this run), 118 already seen; MaltaToday: 2 total (0 new this run), 10 already seen; Independent: 14 total (3 new this run), 28 already seen.
+Carried forward: 29 articles from the earlier run today; 3 new this run.
 
 ## Newsbook
 
@@ -2497,6 +2497,8 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ## MaltaToday
 
+_Note: no usable articles in feed_
+
 ### Clifton Grima stops short of committing to independent review of media bill - MaltaToday
 
 - Link: https://www.maltatoday.com.mt/news/xtra/146269/clifton_grima_stops_short_of_committing_to_independent_review_of_media_bill
@@ -2575,4 +2577,22 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 - Link: https://www.independent.com.mt/articles/2026-12-11/blogs-opinions/Blame-it-on-the-planes-6736295407
 - Published: Fri, 11 Dec 2026 06:06:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Local - The Malta Independent Online
+
+- Link: https://www.independent.com.mt/local/articles/2004-09-04/local-news/articles/2026-12-09/local-news/KM-Malta-Airlines-launches-direct-flights-to-Cairo-Egypt-in-March-2027-6736295343
+- Published: Thu, 10 Dec 2026 16:37:36 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### The people behind the institution - The Malta Independent Online
+
+- Link: https://www.independent.com.mt/articles/2026-12-11/blogs-opinions/The-people-behind-the-institution-6736295408
+- Published: Fri, 11 Dec 2026 06:02:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### News - The Malta Independent Online
+
+- Link: https://www.independent.com.mt/archive/local-news/?pg=16220
+- Published: Thu, 09 Nov 2023 10:20:21 GMT
 - Status: title-only (article fetch HTTP 403)

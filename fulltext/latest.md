@@ -1,6 +1,6 @@
 # Malta full-text digest — 2026-12-11
 
-Run: 2026-12-11 08:22 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-11 08:36 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, Times of Malta
 Title-only: MaltaToday, Independent
@@ -8,8 +8,8 @@ Failed this run: TVM
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
 Mode: incremental -- this run fetched every article not seen in previous fulltext/*.md documents (Times: lastmod within 48h; circuit breaker 100 new articles per source).
-Counts: Newsbook: 1 total (0 new this run), 10 already seen; TVM: 0 total (0 new this run); The Shift: 0 total (0 new this run), 10 already seen; Lovin Malta: 0 total (0 new this run), 12 already seen; Times of Malta: 15 total (0 new this run), 118 already seen; MaltaToday: 2 total (0 new this run), 10 already seen; Independent: 14 total (3 new this run), 28 already seen.
-Carried forward: 29 articles from the earlier run today; 3 new this run.
+Counts: Newsbook: 1 total (0 new this run), 10 already seen; The Shift: 0 total (0 new this run), 10 already seen; Lovin Malta: 0 total (0 new this run), 12 already seen; Times of Malta: 16 total (1 new this run), 118 already seen; TVM: 0 total (0 new this run); MaltaToday: 2 total (0 new this run), 10 already seen; Independent: 16 total (2 new this run), 30 already seen.
+Carried forward: 32 articles from the earlier run today; 3 new this run.
 
 ## Newsbook
 
@@ -240,10 +240,6 @@ December 9, 2026
 Experts enter Siġġiewi fireworks factory a week after explosion
 
 December 9, 2026
-
-## TVM
-
-_Source failed: feed returned HTTP 200 but no items_
 
 ## The Shift
 
@@ -2495,6 +2491,142 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
+### Man jailed three years, nine months for string of thefts in 2023
+
+- Link: https://timesofmalta.com/article/man-jailed-three-years-nine-months-string-thefts-2023.1138418
+- Published: 2026-12-11T09:15:00+01:00
+- Status: full text (HTTP 200, ~4085 chars)
+
+Skip to content
+
+Man jailed three years, nine months for string of thefts in 2023
+
+Magistrate says sentencing must take into account victims and society
+
+National
+
+Court
+
+Crime
+
+Valletta
+
+Sliema
+
+11 December 2026
+
+|
+
+Clara Farrugia
+
+| Comments:
+
+3 min read
+
+File photo: Times of Malta
+
+A 21-year-old man has been sentenced to three years and nine months in prison after admitting to a series of thefts in Valletta, Sliema and Cospicua over three days in December 2023.
+
+Redent Azzopardi was charged with a series of aggravated thefts, attempted aggravated theft, causing fear of violence, unlawful detention, carrying a bladed instrument without a police licence or permit, and breaching bail conditions. Between December 5 and 7, 2023, he targeted several commercial establishments, specifically Saint John Boutique Hotel and Palais Le Brun in Valletta, S&M and AM Hostel in Sliema, Myokonos and Casa Marie Teresa, as well as an attempted theft at the Plaza Hotel in Sliema.
+
+Azzopardi had initially pleaded not guilty when the charges were first brought against him in December 2023. He maintained his denial when further charges were presented in January 2024.
+
+However, during a sitting on November 5, 2026, he changed his plea and admitted to all the charges. Magistrate Nadine Sant Lia noted that the admission was made voluntarily and in the presence of his defence lawyer, after he had been warned about its legal consequences and given sufficient time to reconsider his position.
+
+The court said there was no reason to doubt the admission and consequently found him guilty of all the charges. However, the timing of the admission was also considered when determining the punishment.
+
+Magistrate Sant Lia noted that Azzopardi had not admitted the offences at the earliest opportunity, but only at an advanced stage of proceedings, after the prosecution had already presented numerous witnesses.
+
+The court also stressed that an accused person should not be penalised simply for exercising the right to contest criminal charges.
+
+During the sentencing submissions, the prosecution informed the court that an informal agreement had been reached on a punishment of three years and nine months in prison, together with a fine of €116.47.
+
+The defence fully agreed with the proposed punishment.
+
+The prosecution also requested payment of expert-related expenses and asked the court to confiscate an amount from the accused's bail deposit. It did not insist on him being arrested again for breaching bail conditions.
+
+Although the court was not bound by the punishment proposed by the parties, it considered the suggested sentence to be within the parameters of the law. In determining the punishment, Magistrate Sant Lia emphasised that sentencing must take into account not only the offender but also the victims and society. The court ruled that an effective prison sentence was necessary given the seriousness of the offences and the fact that they formed part of a series of criminal acts.
+
+It sentenced Azzopardi to three years and nine months in prison, fined him €116.47 and imposed a three-year drug treatment order. He was also ordered to pay €3,113.96 in expert fees within two years, while €300 from his bail deposit was confiscated.
+
+The prosecution was led by Attorney General lawyer Joseph Camilleri Azarov, assisted by Superintendent Daryl Borg, while Azzopardi was assisted by legal aid lawyer Alexia Vassallo.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Robert and Lydia Abela to exchange festive greetings with public on December 22
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+## TVM
+
+_Source failed: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:tvmnews.mt+when:24h&hl=en-US&gl=US&ceid=US:en_
+
 ## MaltaToday
 
 _Note: no usable articles in feed_
@@ -2596,3 +2728,15 @@ _Note: no usable articles in feed_
 - Link: https://www.independent.com.mt/archive/local-news/?pg=16220
 - Published: Thu, 09 Nov 2023 10:20:21 GMT
 - Status: title-only (article fetch HTTP 403)
+
+### Local - The Malta Independent Online
+
+- Link: https://www.independent.com.mt/local/articles/2004-06-05/local-news/articles/2016-07-13/local-news/Pullicino-Orlando-calls-on-government-and-ISPs-to-put-an-end-to-annoyance-blogs-6736160937
+- Published: Thu, 10 Dec 2026 14:39:25 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### ‘Only a strong Kids Act can protect minors from negative effects of social media’ – Agius Saliba - The Malta Independent Online
+
+- Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZkd0VWMxeHFPakVfaGtoM05jWEFZWFI2cGRaSE9GZlRzMVBLWDI0Y3dNM1EzRmRzT09PcnlFeFNkTkpXV096QWd1b1lhU1JJczBLQ2V2b0FqS1pCY3dDVTUxYkRtUXQxNlFqZVJWZnU0QVVRZ0hwRmFmeEhzRGdCdy1waHhYSDVNYTJwVzlFTzYtN1RSZ09sYTdlaU5nVV9HR2NYc0UzVElFOEUwUXllSU8zcm5NdlZXZHA1SFVMQkR3WnRmY2d5Sk5MTGo4RXBlWWZrZ2V5UW9CTEwzdWlsWURuVjNjSzByeFZxOHNhblBYSTR0X3RBbA?oc=5
+- Published: Thu, 10 Dec 2026 09:42:00 GMT
+- Status: title-only (article fetch CBMi decode failed)

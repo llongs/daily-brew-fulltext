@@ -74,8 +74,9 @@ MAX_NEW_PER_SOURCE = 100
 NATIVE_FEEDS = {
     "Newsbook": "https://newsbook.com.mt/en/category/news/feed/",
     # 2026-12-11: category feed froze at 2026-12-08 09:39 (same 10 seen items
-    # every run); /en/feed/ returned 200 with no items, trying the main feed.
-    "TVM": "https://tvmnews.mt/feed/",
+    # every run). Site-wide /en/feed/ and /feed/ both return 200 with no
+    # items (tested on runner); back on the category feed pending a fix.
+    "TVM": "https://tvmnews.mt/en/ahbarijiet_category/local/feed/",
     "The Shift": "https://theshiftnews.com/feed/",
     "Lovin Malta": "https://lovinmalta.com/feed/",
 }

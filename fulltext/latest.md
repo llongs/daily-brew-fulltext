@@ -1,15 +1,14 @@
 # Malta full-text digest — 2026-12-11
 
-Run: 2026-12-11 08:36 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-11 08:44 UTC (GitHub-hosted ubuntu-latest runner)
 
-Full text: Newsbook, Times of Malta
+Full text: Newsbook, Lovin Malta, Times of Malta, TVM
 Title-only: MaltaToday, Independent
-Failed this run: TVM
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
 Mode: incremental -- this run fetched every article not seen in previous fulltext/*.md documents (Times: lastmod within 48h; circuit breaker 100 new articles per source).
-Counts: Newsbook: 1 total (0 new this run), 10 already seen; The Shift: 0 total (0 new this run), 10 already seen; Lovin Malta: 0 total (0 new this run), 12 already seen; Times of Malta: 16 total (1 new this run), 118 already seen; TVM: 0 total (0 new this run); MaltaToday: 2 total (0 new this run), 10 already seen; Independent: 16 total (2 new this run), 30 already seen.
-Carried forward: 32 articles from the earlier run today; 3 new this run.
+Counts: Newsbook: 1 total (0 new this run), 10 already seen; The Shift: 0 total (0 new this run), 10 already seen; Lovin Malta: 2 total (2 new this run), 10 already seen; Times of Malta: 16 total (0 new this run), 119 already seen; TVM: 22 total (22 new this run); MaltaToday: 2 total (0 new this run), 10 already seen; Independent: 17 total (1 new this run), 30 already seen.
+Carried forward: 35 articles from the earlier run today; 25 new this run.
 
 ## Newsbook
 
@@ -244,6 +243,592 @@ December 9, 2026
 ## The Shift
 
 ## Lovin Malta
+
+### Over 120 Volunteers To Deliver Christmas Meals To People In Need Across Malta
+
+- Link: https://lovinmalta.com/news/local/over-120-volunteers-to-deliver-christmas-meals-to-people-in-need-across-malta/
+- Published: Fri, 11 Dec 2026 08:41:22 +0000
+- Status: full text (HTTP 200, ~5162 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+Over 120 Volunteers To Deliver Christmas Meals To People In Need Across Malta
+
+By Gabriel Falzon
+
+December 11, 2026 at 9:41 am
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+The Archdiocese of Malta is making sure Christmas Day is a little brighter for those in need and people experiencing loneliness by delivering festive meals straight to their homes.
+
+The heartwarming initiative brings together Il-Kċina ta’ Marta and over 120 volunteers from various parishes across Malta.
+
+On Christmas morning, volunteers will collect meals from Id-Dar tal-Kleru in Fleur-de-Lys before heading out to deliver them to individuals and families referred to the service by pastoral operators and social professionals.
+
+But the initiative is about much more than just providing a warm meal.
+
+It’s also about reminding people who might be struggling or spending Christmas alone that they are remembered, valued and cared for, particularly during a time of year that can be difficult for many.
+
+The Archdiocese also thanked the volunteers, donors and supporters whose generosity continues to make initiatives like this possible.
+
+Know someone who could benefit from a Christmas lunch delivered to their doorstep?
+
+Members of the public are being encouraged to refer individuals or families through their local parish priest or pastoral operators.
+
+Professionals seeking further information about the referral process can email [email protected] , send an SMS or WhatsApp message to 79587783, or call 25906512.
+
+More information is available at vols.mt .
+
+Because no one should feel forgotten at Christmas.
+
+Share to raise awareness for this
+
+READ NEXT: Watch: Malta International Airport Donates Over €35,000 To Three Children’s Charities This Christmas
+
+Gabriel Falzon
+
+Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Company
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+Watch: Malta International Airport Donates Over €35,000 To Three Children’s Charities This Christmas
+
+From The Sahara To The Souks: Discover Morocco With ROCS Travel
+
+Traffic Chaos Hits Central Malta As Heavy Congestion Builds Around Gżira And Msida
+
+Around 190 Flights A Day Expected In Malta During Busy Christmas Travel Period
+
+FM Theatre Productions’ Much-loved Rock ’n’ Roll Panto Returns To Gozo This Christmas
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Phone
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+Watch: Malta International Airport Donates Over €35,000 To Three Children’s Charities This Christmas
+
+Traffic Chaos Hits Central Malta As Heavy Congestion Builds Around Gżira And Msida
+
+Around 190 Flights A Day Expected In Malta During Busy Christmas Travel Period
+
+FM Theatre Productions’ Much-loved Rock ’n’ Roll Panto Returns To Gozo This Christmas
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
+### Watch: Malta International Airport Donates Over €35,000 To Three Children’s Charities This Christmas
+
+- Link: https://lovinmalta.com/news/local/watch-malta-international-airport-donates-over-e35000-to-three-childrens-charities-this-christmas/
+- Published: Fri, 11 Dec 2026 08:41:21 +0000
+- Status: full text (HTTP 200, ~5250 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+Watch: Malta International Airport Donates Over €35,000 To Three Children’s Charities This Christmas
+
+By Gabriel Falzon
+
+December 11, 2026 at 9:41 am
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+Malta International Airport is spreading some Christmas cheer this festive season, donating over €35,000 to three local charities supporting children and families in need.
+
+As part of a new festive initiative, airport employees were given the opportunity to nominate and vote for charitable organisations close to their hearts, with Angela House, Fondazzjoni Sebħ and Puttinu Cares ultimately being selected.
+
+And each donation is making a difference in its own way.
+
+At Angela House, which is run by the Ursuline Sisters, the airport’s contribution will fund another year of extracurricular activities for children living at the residential home, including drama, dance and sports classes.
+
+Meanwhile, residents at Fondazzjoni Sebħ will have something special waiting for them under the Christmas tree this year.
+
+View this post on Instagram
+
+A post shared by Lovin Malta (@lovinmalta)
+
+The airport donated personalised Christmas gifts based on the wishes of each resident at the foundation, which supports children and women who have experienced violence.
+
+The initiative is also extending beyond Malta’s shores, with Puttinu Cares receiving entertainment equipment for its new apartment complex in Central London.
+
+The equipment will give patients travelling abroad for medical treatment and their families an opportunity to unwind and enjoy some moments of comfort during an otherwise challenging time.
+
+From making Christmas wishes come true to funding activities that children can enjoy throughout the year, the initiative is a heartwarming reminder of what the festive season is all about.
+
+READ NEXT: Traffic Chaos Hits Central Malta As Heavy Congestion Builds Around Gżira And Msida
+
+Gabriel Falzon
+
+Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+X/Twitter
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+Over 120 Volunteers To Deliver Christmas Meals To People In Need Across Malta
+
+From The Sahara To The Souks: Discover Morocco With ROCS Travel
+
+Traffic Chaos Hits Central Malta As Heavy Congestion Builds Around Gżira And Msida
+
+Around 190 Flights A Day Expected In Malta During Busy Christmas Travel Period
+
+FM Theatre Productions’ Much-loved Rock ’n’ Roll Panto Returns To Gozo This Christmas
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Name
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+Give Back This Christmas With St Jeanne Antide Foundation’s Reverse Advent Calendar
+
+Ħamrun Band Club Collecting Christmas Gifts To Bring Smiles To Children In Hospital
+
+Run, Walk Or Scoot: The Good Mile Is Bringing Families Together For Charity
+
+MSPCA Charity Shops Turn Pink For Breast Cancer Awareness Month
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
@@ -2625,7 +3210,4835 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ## TVM
 
-_Source failed: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:tvmnews.mt+when:24h&hl=en-US&gl=US&ceid=US:en_
+### €26.5 million in advance payments of social benefits this weekend - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/e26-5-million-in-advance-payments-of-social-benefits-this-weekend/
+- Published: Thu, 10 Dec 2026 11:01:34 GMT
+- Status: full text (HTTP 200, ~6517 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs Qasam soċjali
+
+€26.5 million in advance payments of social benefits this weekend
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+€S26.5 million will be paid in advance this weekend, covering social benefits for the first quarter of 2027. The payments will be made to families with children under the age of 16, including families with children with disabilities, foster families, couples and singles with low income.
+
+The biggest portion, close to €19.5 million, will go to 42,700 families who between them have nearly 63,000 children under the age of 16. The benefits have been calculated according to parameters that came into force in 2026, on the basis of the net income of families in 2025, after reduction of tax and social security contributions.
+
+The annual rate of Children’s Allowance, together with child supplement, cvaries between €1,090 and €2,330 for each child. The annual child supplement is €910 when the net family income is below €30,000, and €640 when this is higher than €30,000.
+
+Through these payments, investment in these benefits for children in 2026 will reach close to €83.5 million, with an average of €2,854 for every benefiting family.
+
+Apart from the Children’s Allowance and supplement, 2,900 families with children with physical or intellectual disabilities will receive close to €1.5 million in payments for Children’s Disability Allowance.
+
+Payments will also be made to 155 families fostering children and youths up to age 21. They will receive €6,760 per year for every child in their care.
+
+A new budget measure will come into effect in 2027, giving working foster parents the right to ten days’ additional leave, equivalent to paternity leave. This will allow them to spend more time with children in their care. Payment for this leave will be covered by the Government.
+
+The weekend will also see payment of €5.3 million in supplementary allowance to 19,267 beneficiaries, including couples and singles on low income. The rates vary according to income. The highest is €1,420 for couples and €749 for singles.
+
+Those ages 65 years and over, representing 78% of beneficiaries of this allowance, will also receive a €250 supplement. From 2026, these beneficiaries are automatically eligible for free medicines without the need for a means test.
+
+Minister or Social Policy and the Family Michael Falzon said this investment reflects the Government’s commitment to continue improving the social and economic situation of families and the elderly.
+
+Falzon added that these payments, together with pensions, assistance and other benefits paid throughout the year, as well as tax deductions and stability in energy and fuel prices, help families and the elderly to keep up with the cost of living and give them more peace of mind.
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Films Commissioner: Maltese workers should have the same rights as foreigner
+
+December 5, 2026
+
+Court rejects Andrew Mangion’s appeal to remove “macabre” photos
+
+December 7, 2026
+
+Fined €5,000 for breaching conditions of nine bail decrees
+
+December 9, 2026
+
+Zelensky to U.K.: “Russia hates you”
+
+December 7, 2026
+
+Controlled explosions at the San Nikola Fireworks Factory in Siġġiewi tomorrow morning
+
+December 4, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 21:08:22 by W3 Total Cache
+
+-->
+
+### National programme to measure the height and weight of school students - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/national-programme-to-measure-the-height-and-weight-of-school-students/
+- Published: Thu, 10 Dec 2026 18:07:09 GMT
+- Status: full text (HTTP 200, ~8225 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+National programme to measure the height and weight of school students
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+At Rabat Primary School, Deputy Prime Minister and Minister for Health Dr Ian Borg and Minister for Education and Sport Byron Camilleri launched a national programme to measure students’ height and weight.
+
+The measurements will enable health professionals to calculate body mass index (BMI), monitor children’s growth and identify at an early stage those who may need additional support or specialised care.
+
+The programme will begin in the early years of education and gradually extend to students up to Year 11 in state, Church and independent schools in Malta and Gozo. The measurements will take just a few minutes and will be carried out with the consent of parents or legal guardians, while respecting each student.
+
+The teams will coordinate with school heads and physical education teachers to ensure the measurements are taken without disrupting lessons.
+
+The information collected by the end of the school year in June 2027 will be analysed, with the findings presented in a national research report to provide a clearer picture of how children and young people in Malta are growing.
+
+Deputy Prime Minister Ian Borg said the programme was another step towards fulfilling an electoral pledge to invest in children’s health from an early age, with benefits throughout their lives. He explained that collaboration between the ministries, entities and professionals involved had made the initiative possible.
+
+“I am pleased that, through this work between the two ministries, we will be reaching more children across the country. The information collected will help health professionals identify at an early stage those children who may need to be referred to a specialist. It is crucial that we look after children’s health from an early age and help them develop healthy habits,” Dr Borg said.
+
+Health teams are already preparing nutrition and physical activity programmes, which will be tested through a pilot project before being extended to all students who need them. Depending on each student’s needs, support may involve dietitians, physiotherapists, nutritionists and psychologists.
+
+Community clinics will continue to offer this service during the summer months, allowing students to keep following their plans with the professionals supporting them.
+
+Minister for Education and Sport Byron Camilleri stressed the importance of prioritising students’ health and wellbeing alongside their educational development. In this regard, he highlighted the importance of cooperation between the Ministry for Education and Sport and the Ministry for Health in introducing further initiatives to promote children’s health.
+
+“It is important that our students not only do well in their education, but also lead healthy lives. As the ministry responsible for education and sport, we constantly promote this message. Through this pilot project, in partnership with the Ministry for Health, we are taking another step forward in supporting our children. Their height and weight will not only be measured, but their development will also be monitored over time, so that they can receive the relevant results and guidance. In this way, we are working to help our children lead healthier lives,” Minister Camilleri said.
+
+At the launch, some students explained in their own words how the initiative gives a practical dimension to what they already learn at school about looking after their health. They said that measuring their height and weight helps them better understand how they are growing, and that the healthy habits they develop today will continue to benefit them in the years ahead.
+
+Before the Christmas holidays, students will take a consent form home. Parents and legal guardians are encouraged to sign it and return it to the school so that their children can take part in the programme.
+
+DPM Ian Borg Minister Byron Camilleri
+
+Photos
+
+ODPM/MES
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Students and educators wellbeing among Malta’s education priorities
+
+November 27, 2026
+
+Education Minister denies ordering removal of crucifixes from...
+
+November 22, 2026
+
+Msida’s new public library inaugurated
+
+November 16, 2026
+
+Two mental health medicines to be available free...
+
+October 28, 2026
+
+40 schools take part in SportMalta School Sports...
+
+October 19, 2026
+
+187 new teachers to join Government school classrooms...
+
+September 25, 2026
+
+FURTHER READING
+
+Four persons’ licences suspended over Salini explosion – investigations into Siġġiewi blast ongoing
+
+December 8, 2026
+
+Police are searching for this man in connection with a court case
+
+December 4, 2026
+
+€9 million investment to create a digital replica of the Maltese islands
+
+December 4, 2026
+
+14 year old to appear before Juvenile Court over vehicle damage in Zejtun
+
+December 9, 2026
+
+First graduates with a doctorate from MCAST
+
+December 4, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 21:01:45 by W3 Total Cache
+
+-->
+
+### Farsons announces Chairman’s planned retirement and succession - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/farsons-announces-chairmans-planned-retirement-and-succession/
+- Published: Thu, 10 Dec 2026 10:02:52 GMT
+- Status: full text (HTTP 200, ~6924 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Farsons announces Chairman’s planned retirement and succession
+
+by Gaetano Micallef
+
+December 10, 2026
+
+By Gaetano Micallef
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Simonds Farsons Cisk plc today announced that Mr Louis A. Farrugia has indicated his intention to step down from his role as Chairman of the Company at the conclusion of the Annual General Meeting, scheduled for June 2027.
+
+The Board has appointed Mr David Valenzia as Chairman-designate. He will succeed Mr Farrugia following the Annual General Meeting.
+
+Mr Farrugia joined the Farsons Group in July 1974, at the age of 23, became Managing Director in 1980 and was elected Chairman in July 2011. Over more than five decades, he helped shape the Group and led it through a period of significant change and growth.
+
+His contribution to the Farsons Group has been exceptional, and the Board expresses its sincere appreciation for his decades of distinguished service.
+
+Commenting on his decision, Mr Farrugia stated that he believes that the time is right to hand over the role. “I strongly believe that it is important that my retirement is approached, as with all other succession decisions, in a considered and orderly manner, allowing sufficient time for the appointment of my successor and for an appropriate transition of responsibilities,” he emphasised.
+
+David Valenzia, Chairman-designate, brings extensive professional and business experience, having spent 36 years at PwC Malta, where he served as Territory Senior Partner. He qualified as a Chartered Accountant in London and worked there before becoming a partner at PwC Malta. He has considerable experience in assisting with business development, corporate governance and restructuring as well as advisory matters. He was appointed Non-Executive Director on the Board of Simonds Farsons Cisk plc at the 79th Annual General Meeting held on 24 June 2026.
+
+Commenting on his appointment as Chairman-designate, David Valenzia said, “I am grateful to the Chairman and the Board for their confidence in me. I would also like to recognise the significant contribution Mr Farrugia has made to Farsons throughout his tenure. The company has grown from strength to strength and the legacy he will leave behind is not only truly inspiring but has also been instrumental to its success and development.”
+
+Mr Farrugia will continue to serve as Chairman until the conclusion of the Company’s 80th Annual General Meeting in June 2027. In the meantime, he will work with Mr Valenzia and the Board to ensure a smooth transition.
+
+Farsons
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Gaetano Micallef
+
+Ilu fil-qasam ġurnalistiku għal dawn l-aħħar 25 sena u tinteressah kull ġrajja ta' interess għall-pubbliku kemm mil-lat ta' informazzjoni u anke ta' divertiment.
+
+Related
+
+Farsons Group delivers stable growth and increases interim...
+
+October 1, 2026
+
+Farsons Group appoints Michael Farrugia as Chief Executive...
+
+July 1, 2026
+
+Farsons Group delivers another year of steady growth
+
+May 28, 2026
+
+Coming in Hot. Absolut and Tabasco® launch a...
+
+May 18, 2026
+
+Farsons Foundation supports Majjistral Nature and History Park
+
+April 16, 2026
+
+Monin launches PURE – A flavour-packed, low-calorie concentrate...
+
+June 16, 2025
+
+FURTHER READING
+
+Man accepts to be extradited to Greece to serve a prison sentence
+
+December 8, 2026
+
+EPP nominates Metsola for a third term
+
+December 9, 2026
+
+PN welcomes the replacement of the Nikolaos – Government welcomes Opposition’s statement
+
+December 5, 2026
+
+17 consignments of imported animal products rejected over the past three years
+
+December 9, 2026
+
+Catholic Church and Cospicua mark Immaculate Conception feast
+
+December 8, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 11:04:07 by W3 Total Cache
+
+-->
+
+### Four Heritage Malta employees indicted for fraud - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/four-heritage-malta-employees-indicted-for-fraud/
+- Published: Thu, 10 Dec 2026 11:11:24 GMT
+- Status: full text (HTTP 200, ~5016 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Four Heritage Malta employees indicted for fraud
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Magistrate Kevan Azzopardi concluded there is sufficient evidence for four employees of Heritage Malta to be indicted in connection with alleged fraud to the detriment of Heritage Malta.
+
+The accused are 30-year-old Ryan Bonnici of Żurrieq, 52-year-old Brian Castillo of Marsascala, 53-year-old Tonio Cauchi of Ħal Qormi and 61-year-old Godwin Joseph Zarb of Cospicua.
+
+They are charged with making wrong use of a computer system, tampering with information, fraud and illegal gains to the detriment of Heritage Malta.
+
+The four pleaded not guilty to selling double entrance tickets and retaining the monies accruing from the sales.
+
+The sites were the Prosecution is alleging the crimes took place include Fort St Angelo in Vittoriosa and the National Museum of Archaeology in Valletta.
+
+AG lawyers Marica Ciantar and Michael Aquilina are prosecuting. Lawyers Franco Debono, Marion Camilleri, Arthur Azzopardi, Edward Gatt, Giuseppe Gatt, Joseph Giglio and Mattea Giglio are Defence Counsel.
+
+Four Heritage Malta employees charged in Court with making fraudulent gains to the agency’s detriment
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Pregnant migrant and another with burn injuries brought to Ċirkewwa by AFM
+
+December 8, 2026
+
+PN leader inaugurates bust in memory of Raymond Caruana
+
+December 5, 2026
+
+Ċensu Moran Centre to be closed for maintenance works between 11 and 12 December
+
+December 8, 2026
+
+WATCH: the destruction in the Saint Nicholas Firework Factory in Siġġiewi – the on-site investigation begins
+
+December 9, 2026
+
+EU countries agree to increase restrictions on visas for Russian citizens
+
+December 4, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 12:11:36 by W3 Total Cache
+
+-->
+
+### Foundations of Lunzjata chapel replaced to avoid collapse of building - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/foundations-of-lunzjata-chapel-replaced-to-avoid-collapse-of-building/
+- Published: Thu, 10 Dec 2026 10:31:13 GMT
+- Status: full text (HTTP 200, ~6582 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Foundations of Lunzjata chapel replaced to avoid collapse of building
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+TVMnews visited the Lunzjata chapel, close to the Salib tal-Għolja in Siġġiewi, to take a closer look at restoration works carried out on the chapel.
+
+Architect Ivana Falzon, who worked on the project, explained how a problem with the layer of clay beneath the chapel led to new foundations being laid, and how dismantling of the sacristy brought to light paintings that had been concealed in the walls for years.
+
+This is footage shot by TVMnews during an initial visit to the Lunzjata chapel, before restoration work started in collaboration between the Government and the Church authorities. The chapel close to the Salib tal-Għolja was in danger of collapsing, so much so that a part of the roof had already caved in.
+
+When we started the project three years ago, our main preoccupation was the structural instability of the chapel. The facade was already pushing outwards; there were major fissures in the walls and structural movement on the parvis. Everything pointed to the problem being below ground level, meaning instability of geological strata, particularly a layer of clay on which the church was resting.
+
+Architect Ivana Farrugia, Restoration and Preservation Department
+
+On the advice of the geotechnical consultant commissioned by the Archdiocese, architect Adrian Mifsud, a new foundation system was put in place.
+
+For the non-technical, this includes piles, which are columns going down to a depth of 30 metres, equivalent to ten storeys, and going below the church. There is a system of beams and reinforced concrete.
+
+Architect Ivana Farrugia, Restoration and Preservation Department
+
+For the equipment and machinery to be able to work around the church, the sacristy had to be dismantled completely, and every part of the stonework was documented. When this work was in progress, the team came across the first traces of paintings on the stonework on stone that had been reused.
+
+When we were dismantling the sacristy, the recycled stone walls and floor tiles ( ċangaturi ) yielded traces of frescoes and decorations. When we removed some of the stonework between the end pillar and the altar wall, a first decoration, a wall painting, saw the light of day. We dismantled the floor completely and came across these two paintings on the walls, executed in the fresco technique.
+
+Architect Ivana Farrugia, Restoration and Preservation Department
+
+The position of the chapel on the hill made it visible from the sea, and it enjoyed great devotion from seafarers.
+
+To this day, every Maundy Thursday in the evening, the Salib tal-Għolja attracts numerous pilgrims, who can now enjoy this beautifully restored chapel.
+
+€1.4 million restoration investment of Lunzjata Church in Siġġiewi inaugurated
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Youth killed by shark in Eastern Australia
+
+December 6, 2026
+
+Tourist admits making false report of being assaulted and robbed
+
+December 8, 2026
+
+Enemalta instals 253 feeders across 52 localities in 2026
+
+December 7, 2026
+
+50g Twistees should not be consumed due to unauthorised colouring substances
+
+December 4, 2026
+
+PM to meet with the public and exchange greetings at Castille on 16 December
+
+December 4, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 11:31:38 by W3 Total Cache
+
+-->
+
+### Momentum calls for a publication date for draft building codes - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/momentum-calls-for-a-publication-date-for-draft-building-codes/
+- Published: Thu, 10 Dec 2026 15:14:24 GMT
+- Status: full text (HTTP 200, ~5015 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Momentum calls for a publication date for draft building codes
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+The Momentum Party has called for a date to be set for the publication of the draft National Building and Construction Codes, together with a clear timetable for their implementation.
+
+Following the collapse on Friday of a building undergoing demolition in Paceville, the Party backed the Chamber of Architects’ call for the drafts to be published immediately for public consultation.
+
+According to the Chamber, work on drafting the regulations has been ongoing for 26 years, while the 2021 draft covered four of the 21 regulations.
+
+Momentum spokesperson Dr Alastair Farrugia said that clear standards, qualified professionals and effective inspections are needed to protect residents and workers.
+
+Momentum
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Moment requests urgent revision of security measures
+
+December 5, 2026
+
+Momentum appeals for two permissions not to be...
+
+September 19, 2026
+
+Momentum on expenditure for education
+
+August 25, 2026
+
+Momentum appeals on International Youth Day
+
+August 12, 2026
+
+Momentum requests greater environmental protection
+
+June 5, 2026
+
+Momentum says it is a new political movement...
+
+May 28, 2026
+
+FURTHER READING
+
+Malta withdraws tobacco tax reservation after securing desired assurances
+
+December 9, 2026
+
+PN Leader Alex Borg proposes a maritime authority separate from Transport Malta
+
+December 4, 2026
+
+Enemalta instals 253 feeders across 52 localities in 2026
+
+December 7, 2026
+
+Foundations of Lunzjata chapel replaced to avoid collapse of building
+
+December 10, 2026
+
+Schoolchildren carry statue of St Nicholas – Siġġiewi community prays for Ian Muscat
+
+December 7, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 16:15:06 by W3 Total Cache
+
+-->
+
+### 16 Maltese nativity scenes featured in international exhibition in Rome - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/16-maltese-nativity-scenes-featured-in-international-exhibition-in-rome/
+- Published: Thu, 10 Dec 2026 13:04:25 GMT
+- Status: full text (HTTP 200, ~6786 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+16 Maltese nativity scenes featured in international exhibition in Rome
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Sixteen nativity scenes created by 10 Maltese exhibitors are taking part in an international exhibition at the Basilica of Sant’Andrea della Valle in Rome.
+
+This participation is bringing the talent of Maltese nativity scene makers before an international audience, at an exhibition which welcomed around 750,000 visitors last year.
+
+Minister for Inclusion and Volunteering Julia Farrugia attended the official opening of the exhibition, which this year brings together exhibitors from 23 countries.
+
+Participating countries include Spain, Italy, Switzerland, Slovenia, Brazil, Peru, Mexico, Austria, Germany, Belgium and the United States.
+
+The Ministry for Inclusion and Volunteering supported this initiative in order to assist the work of the Għaqda Ħbieb tal-Presepju and promote Malta’s nativity scene tradition internationally.
+
+Malta’s participation is also supported by extensive work involved in organising the exhibition. Logistics are managed by Maltese organisers, from coordinating the collection of nativity scenes and dioramas from Malta and other countries and arranging their transport to Rome, to preparing printed materials and organising the opening ceremony.
+
+All the installation work is carried out by the Għaqda Ħbieb tal-Presepju, through a group of 10 nativity scene makers who dedicate their time and skills to preparing this international exhibition.
+
+Minister Farrugia praised their commitment and stressed that initiatives such as these demonstrate the ability of Maltese volunteers to deliver high-quality projects beyond our shores.
+
+“Behind every nativity scene are long hours of work, craftsmanship passed down from one generation to the next, and people who give their time to keep this tradition alive. Today, we are seeing this commitment given a platform at international level,” the Minister said.
+
+“As a Government, we want to continue giving voluntary organisations opportunities to grow, share their skills and bring Maltese identity to new audiences. When we invest in volunteering, we are investing in the people who bring our communities together and keep alive the heritage we want to pass on to our children,” she added.
+
+His Excellency Daniel Azzopardi was also present at the opening programme. The programme also included a concert and a Mass celebrated by Cardinal Mario Grech. The exhibition will remain open to the public until 31 January 2027.
+
+Christmas nativity scene Rome
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Programme of Christmas Activities in Castille Square on...
+
+December 9, 2026
+
+Christmas lights switched on in Marsa to brighten...
+
+December 3, 2026
+
+“Is-Siġra tan-Nanna” 25 Christmas activities between November and...
+
+November 6, 2026
+
+“I live in a shelter with my mother...
+
+October 30, 2026
+
+Several flights delayed or cancelled in Rome and...
+
+October 16, 2026
+
+WATCH: Work starts on Christmas cribs
+
+September 27, 2025
+
+FURTHER READING
+
+Man accepts to be extradited to Greece to serve a prison sentence
+
+December 8, 2026
+
+€1.4 million restoration investment of Lunzjata Church in Siġġiewi inaugurated
+
+December 9, 2026
+
+Siġġiewi community came together for prayer vigil following fireworks factory explosion
+
+December 7, 2026
+
+Italy: 50 vehicles involved in traffic accidents, 12 injured
+
+December 4, 2026
+
+16-year old female youth convicted after giving false testimony against father
+
+December 6, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 14:05:09 by W3 Total Cache
+
+-->
+
+### PN proposes legal amendments to strengthen justice and protect journalists - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/pn-proposes-legal-amendments-to-strengthen-justice-and-protect-journalists/
+- Published: Thu, 10 Dec 2026 15:15:30 GMT
+- Status: full text (HTTP 200, ~7266 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+PN proposes legal amendments to strengthen justice and protect journalists
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+At a press conference at the PN headquarters, the Nationalist Party launched a bill containing ten legislative proposals based on the recommendations of the public inquiry into the assassination of Daphne Caruana Galizia.
+
+Opposition Leader Alex Borg said that the bill is intended to strengthen justice, freedom of expression and democracy.
+
+Nationalist Party Leader Alex Borg referred to the motion tabled by the Opposition in Parliament following the verdict against Yorgen Fenech, calling on the Government to implement all the recommendations of the public inquiry. He said that the Labour parliamentary group had voted against the motion, and that the Nationalist Party had therefore prepared an Omnibus Bill following extensive consultation with civil society.
+
+Asked about a similar bill already announced by the Government, Dr Borg said that it includes only some of the inquiry’s recommendations. However, he confirmed that the Nationalist parliamentary group is prepared to vote in favour of it so that progress can begin.
+
+The press conference was also addressed by Shadow Minister for Justice Joe Giglio, who explained that the first two proposals concern amendments to the Constitution to introduce principles that should guide the State, and to clearly define what a caretaker government can do, in a way that does not bind the cabinet that succeeds it.
+
+Six amendments to the Criminal Code are also being proposed. These include the creation of a specific offence for anyone who attempts to obstruct the administration of justice and investigations, as well as another offence covering public officials who refuse or fail to fulfil their duties.
+
+The PN is also proposing that public officials be required to communicate exclusively through official, traceable electronic channels, while the sixth measure proposes a specific offence related to mafia-style criminal association.
+
+“The seventh measure concerns an amendment to the Prevention of Money Laundering Act, and here we are proposing the introduction of what is known as an ‘unexplained wealth order’. This unexplained wealth order has absolutely nothing to do with the freezing orders that already exist, nor does it have anything to do with the attachment orders that are already in place. Those arguing that this law is unnecessary because a mechanism already exists are legally incorrect and completely wrong.”
+
+Joe Giglio, Shadow Minister for Justice
+
+He said that the eighth measure proposes a new offence relating to public authority, establishing direct criminal liability when public office is used for private gain.
+
+The final two proposals concern journalism. One seeks to amend the Constitution to recognise the right to free and independent journalism, protect journalists’ sources and grant them the fundamental right to obtain information. The other proposes an amendment to the Code of Civil Procedure to prevent judgments in cases brought against journalists abroad from being enforced in Malta.
+
+journalists PN
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+PN Leader Alex Borg meets with Ombudsman
+
+December 9, 2026
+
+PN says fewer students are choosing STEM subjects
+
+November 27, 2026
+
+Chayenne Riolo approved as PN Communications Director
+
+November 17, 2026
+
+PN calls a General Council to discuss new...
+
+November 17, 2026
+
+PN: Government is giving a partial picture of...
+
+November 7, 2026
+
+PN says that the Budget did not address...
+
+November 4, 2026
+
+FURTHER READING
+
+Israel: Eisenkot ready to form emergency government
+
+December 7, 2026
+
+Israel kills Hamas military leader Nafiz Sabih
+
+December 6, 2026
+
+Father acquitted of abandoning his 6-year-old daughter in front of grandmother’s home
+
+December 6, 2026
+
+Momentum calls for clarification on investigation into Justyne Caruana case
+
+December 9, 2026
+
+Momentum presents complaint on MTA sponsor
+
+December 7, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 16:16:03 by W3 Total Cache
+
+-->
+
+### Parliament debates Opposition’s Omnibus Bill to strengthen justice and protect journalists - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/parliament-debates-oppositions-omnibus-bill-to-strengthen-justice-and-protect-journalists/
+- Published: Thu, 10 Dec 2026 19:55:50 GMT
+- Status: full text (HTTP 200, ~9065 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Parliament debates Opposition’s Omnibus Bill to strengthen justice and protect journalists
+
+by Anthea Cachia
+
+December 10, 2026
+
+By Anthea Cachia
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Parliament debated the Opposition’s Omnibus Bill aimed at strengthening justice and protecting journalists.
+
+During the debate, Prime Minister Robert Abela argued that many of the proposals were already in place, while Opposition Leader Alex Borg said the Bill would strengthen justice and the protection of journalists.
+
+At the end of the sitting, Government MPs voted against the Bill, with the final vote expected to take place next Monday.
+
+Prime Minister Robert Abela described the Opposition’s Omnibus Bill as a “fiasco” which, in his words, would take the country ten steps backwards.
+
+He argued that many of the proposals were already in place or applied in practice. Referring to the proposal not to introduce laws during an election campaign, he said that Parliament would already have been dissolved during that period. He also accused the Opposition of presenting the Bill to score political points.
+
+Dr Abela described as absurd the proposal for the Government and Opposition to share responsibility for running the country while Parliament is dissolved, arguing that this would effectively mean having two Prime Ministers.
+
+He said this would create a state of confusion. He also described as outrageous the proposal that civil servants could face up to two years in prison for failing to carry out their duties, adding that sanctions for such shortcomings were already in place.
+
+But they are saying that if someone in the civil service, say a Permanent Secretary, is expected to do something and fails to do it. They have failed in their duty, but it is not a criminal offence – they have neither misappropriated money nor stolen anything, but they were supposed to take action and failed to do so. Do you know what they are proposing? That you throw them in a cell for two years and impose a fine. But are you not ashamed to come here and put forward a proposal that would see our civil servants imprisoned? You really should be ashamed!
+
+Prime Minister Robert Abela
+
+Regarding the proposed offence of “mafia-style extortion”, the Prime Minister said it could harm the country and discourage investment. On unexplained wealth, he argued that laws were already in place to address it, and accused the Opposition of inconsistency, saying it criticised the use of artificial intelligence to collect taxes owed.
+
+On the protection of journalists, he said the Government had gone beyond the recommendations of the public inquiry into the assassination of Daphne Caruana Galizia.
+
+Opposition Leader Alex Borg said that if the Omnibus Bill had included a proposal addressing lying in Parliament, every member on the Government side of the House would have been found guilty.
+
+He said the Bill was based on the recommendations made by the three judges who led the public inquiry, which, according to him, the Government had resisted.
+
+He recalled that four months ago, what he described as the country’s largest trial concerning the assassination of Daphne Caruana Galizia had concluded. He maintained that the Opposition had not remained on the sidelines, but had tabled a motion calling for the implementation of the inquiry’s recommendations.
+
+Our decision today is to offer hope. Hope to all the people of Malta and Gozo who are facing injustice, while allowing them to live in peace. We want to assure them that, when they face hardship, they will be offered protection, a safe haven and support. They will receive justice in a timely manner. That is why I am here today, as an Opposition, we wanted to do our part. We took the initiative because we want to deliver what others have failed to do.
+
+Opposition Leader Alex Borg
+
+Dr Borg said the proposal to introduce offences of a “mafia-style” nature was intended to prevent Malta from ever becoming a mafia state. He added that the reforms should also give journalists the protection they need to investigate without fear and hold politicians to account.
+
+The Opposition Leader accused the Government of allowing the justice system to weaken, arguing that mistakes within the Office of the Attorney General were resulting in injustices for victims.
+
+He invited the Prime Minister to continue discussions on the appointment of a new Chief Justice and said he was ready to work with the Government on the reforms to ensure they were not politicised.
+
+Alex Borg Robert Abela
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Anthea Cachia
+
+Anthea hija gradwata fil-ġurnaliżmu u ilha f'dan il-qasam mill-2019. Matul is-snin hija irrapportat fuq diversi temi u avvenimenti. Minkejja dan, għandha għal qalbha l-kronaka, il-politika u l-istejjer umani.
+
+Related
+
+PN Leader Alex Borg meets with Ombudsman
+
+December 9, 2026
+
+The government is exploring new digital health research...
+
+November 13, 2026
+
+PN leader Alex Borg discusses the challenges manufacturers...
+
+November 12, 2026
+
+PN Leader Alex Borg calls for 10-year economic...
+
+November 3, 2026
+
+PN emphasises on long-term planning and certainty in...
+
+October 30, 2026
+
+PN Leader meets with NGO Bdiewa Attivi
+
+October 23, 2026
+
+FURTHER READING
+
+Climate ambition that goes hand in hand with protecting families and business competitiveness
+
+December 4, 2026
+
+55-year-old man remanded in custody, charged with a series of thefts and driving without a licence
+
+December 7, 2026
+
+Woman with visible facial injuries testifies how she was assaulted by her partner
+
+December 8, 2026
+
+Drones equipped with temperature sensors being used to evaluate the situation at Siġġiewi fireworks factory explosion site
+
+December 5, 2026
+
+Chinese chef dies after being attacked by group of youths on New York subway in the US
+
+December 9, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 20:58:53 by W3 Total Cache
+
+-->
+
+### Watch: Robot being used in investigations at Siġġiewi explosion site - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/watch-robot-being-used-in-investigations-at-siggiewi-explosion-site/
+- Published: Thu, 10 Dec 2026 11:31:54 GMT
+- Status: full text (HTTP 200, ~4830 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Watch: Robot being used in investigations at Siġġiewi explosion site
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Work is continuing at the site of the St Nicholas fireworks factory explosion in Siġġiewi, with experts in explosives, forensics, electricity and fire systems trying to establish the circumstances that led to the explosion.
+
+As part of the investigations, evidence collected from security cameras and footage from drones is being analysed.
+
+Because of the nature of the site and the attached risks, a robot is also being used to go into the site before the experts start their work.
+
+On Saturday, the Armed Forces carried out controlled explosions on what was previously the St Nicholas fireworks factory, in coordination with Inquiring Magistrate Joe Mifsud, to make the place safer and allow for continuation of investigations linked to the magisterial inquiry.
+
+View this post on Instagram
+
+Ara wkoll:
+
+Four persons’ licences suspended over Salini explosion – investigations into Siġġiewi blast ongoing
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+New book celebrates life and legacy of artist Mario Baldacchino
+
+December 6, 2026
+
+Climate ambition that goes hand in hand with protecting families and business competitiveness
+
+December 4, 2026
+
+More than 150 teachers receive their professional warrant
+
+December 4, 2026
+
+Swatar explosion: kitchen equipment and a specific gas cylinder collected for analysis
+
+December 4, 2026
+
+Parlament debates reforms to strengthen journalistic freedom and protection
+
+December 9, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 12:32:13 by W3 Total Cache
+
+-->
+
+### Israeli Parliament votes today to appoint new Prime Minister - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/israeli-parliament-votes-today-to-appoint-new-prime-minister/
+- Published: Thu, 10 Dec 2026 11:21:57 GMT
+- Status: full text (HTTP 200, ~4828 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Foreign Affairs International
+
+Israeli Parliament votes today to appoint new Prime Minister
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+The Israeli Parliament will vote today to appoint a new Prime Minister.
+
+The choice is between the incumbent, Benjamin Netanyahu and his rival, Gadi Eisenkot.
+
+The Eisenkot coalition obtained a simple majority in the recent elections.
+
+The coalition has 54 seats of the 120 seats in the country’s Parliament.
+
+Both Arab parties are expected to vote in favour of the coalition or abstain.
+
+The extreme right in Israel have sworn to bring down the new government through protests.
+
+Eisenkot comes from a Moroccan-Jewish migrant family, and served in the Israeli army.
+
+He was given the mandate to form a new Government by the country’s President, Isaac Hertzog.
+
+Netanyahu has been Prime Minister of Israel since 2022.
+
+Isreal’s political future hangs in the balance as Eisenkot claims to have formed new government
+
+Israel: President asks Opposition Leader to form government
+
+Israel votes in first general election since the 2023 Hamas attack
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Two motorcycle driving instructors will be investigated over an accident in Pembroke
+
+December 7, 2026
+
+Parlament debates reforms to strengthen journalistic freedom and protection
+
+December 9, 2026
+
+“Rammed four vehicles during the night in Siġġiewi”
+
+December 9, 2026
+
+Court rejects Andrew Mangion’s appeal to remove “macabre” photos
+
+December 7, 2026
+
+PN leader inaugurates bust in memory of Raymond Caruana
+
+December 5, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 12:22:07 by W3 Total Cache
+
+-->
+
+### Festivals Malta allocates over €3.5 million for 11 festivals in 2027 - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/festivals-malta-allocates-over-e3-5-million-for-11-festivals-in-2027/
+- Published: Thu, 10 Dec 2026 16:55:33 GMT
+- Status: full text (HTTP 200, ~6553 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Festivals Malta allocates over €3.5 million for 11 festivals in 2027
+
+by Maria Christina Mallia
+
+December 10, 2026
+
+By Maria Christina Mallia
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+The investment in Festivals Malta’s programme for next year will exceed €3.5 million. The programme includes 11 festivals taking place between January and November.
+
+Festivals Malta Chief Executive Frans Agius told TVMnews that the agency expects more than 90,000 people to attend its events throughout the year.
+
+The 2027 programme will open in January with the Valletta Baroque Festival, followed by the Malta Carnival in February and the Maltese song festival Mużika Mużika in March.
+
+The Malta International Arts Festival will take place in June, followed by the Malta Jazz Festival and Dance Festival Malta in July. In October, Valletta will host Notte Bianca.
+
+In addition to the 11 festivals, throughout the year the agency will also organise Baroque music concerts by the ViBE Collective and events linked to national festivities.
+
+The amounts are vast, substantial and varied. And that is the beauty of Festivals Malta: it brings together artists from different genres and gives them all the opportunity to showcase Maltese talent, which is immense.
+
+Frans Agius
+
+At the launch of the programme, the agency also reflected on its work in 2026. This year saw the first edition of the Valletta Guitar Festival, while Festgħana was given a new format to encourage the local community to take part in preserving the tradition of għana. Three festivals were also given new artistic direction.
+
+As part of its strategy up to 2031, this year the agency invested in staff training and carried out research into festival audiences. Agius said the agency is also strengthening its links with festivals abroad to share experiences.
+
+Minister for the Arts, Culture and National Heritage Malcolm Paul Agius Galea said it was important for people of all ages and backgrounds to have the opportunity to be part of the country’s cultural life.
+
+He said the aim was not only for people to attend events as spectators, but also to take part themselves. He thanked the Festivals Malta team for its valuable work.
+
+Festivals Malta Malcolm Paul Agius Galea
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Maria Christina Mallia
+
+Maria Christina gradwat bl-Unuri fil-Malti mal-Ingliż. Għandha passjoni kbira għal-lingwi, b'mod speċjali l-Malti. Tħobb titgħallem, tistaqsi, tiddiskuti, taqra u tikteb.
+
+Related
+
+Report on the state of Malta’s cultural heritage...
+
+December 1, 2026
+
+Psychogeriatric ward inaugurated at St. Vincent de Paul
+
+May 1, 2026
+
+3,000 elderly people used the Silver T service...
+
+January 16, 2026
+
+Programme of events by Festivals Malta announced for...
+
+May 5, 2025
+
+30 songs make it to the next phase...
+
+October 16, 2024
+
+Applications for Rock’N Malta 2025 fund open
+
+July 25, 2024
+
+FURTHER READING
+
+“Prison sentence for voluntary murder should be served in full” – Chantelle Chetcuti’s sister
+
+December 6, 2026
+
+First graduates with a doctorate from MCAST
+
+December 4, 2026
+
+Investment in more than 100 areas as Enemalta continues to implement its nine-year plan
+
+December 7, 2026
+
+49 Blue Badge copied this year
+
+December 9, 2026
+
+€26.5 million in advance payments of social benefits this weekend
+
+December 10, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 17:56:17 by W3 Total Cache
+
+-->
+
+### Number of persons in employment between July and September increases by 4.6% to 351,606 - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/number-of-persons-in-employment-between-july-and-september-increases-by-4-6-to-351606/
+- Published: Thu, 10 Dec 2026 11:35:05 GMT
+- Status: full text (HTTP 200, ~4968 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Number of persons in employment between July and September increases by 4.6% to 351,606
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Number of persons in employment between July and September increases by 4.6% when compared to the same quarter last year, to 351,606.
+
+This result comes out from the last Labour Force Survey from the National Statistics Office (NSO).
+
+These numbers show that the basic median monthly salary of employees varies between €3,686 amongst managers to €1,414 amongst elementary workers. Amongst all persons in employment, 39.9% these had tertiary education.
+
+The unemployment rate for the third quarter of the year was at 3% with the main reason for being inactive was retirement or early retirement (43.5%).
+
+NSO statistics
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+37.4% decrease in newly approved residential units in...
+
+November 20, 2026
+
+Maltese residents who went abroad between July and...
+
+November 4, 2026
+
+Unemployment rate stood at 3.4% in September
+
+October 29, 2026
+
+Tax revenue in 2025 rises by €698 million...
+
+October 29, 2026
+
+Household gross income rose by 4.5% in 2025,...
+
+October 23, 2026
+
+Malta’s share of renewable energy rises to 18.8%...
+
+October 21, 2026
+
+FURTHER READING
+
+Four persons’ licences suspended over Salini explosion – investigations into Siġġiewi blast ongoing
+
+December 8, 2026
+
+ADPD criticises Government’s economic model
+
+December 5, 2026
+
+EPP nominates Metsola for a third term
+
+December 9, 2026
+
+Fourth orthopaedic ward at Mater Dei opens with 15 additional beds for fracture patients
+
+December 4, 2026
+
+Saint James Hospital asks for clarification in connection with Auditor General’s report
+
+December 4, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 12:36:24 by W3 Total Cache
+
+-->
+
+### Speaker asks for written replies to questions not asked by MP Adrian Delia - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/speaker-asks-for-written-replies-to-questions-not-asked-by-mp-adrian-delia/
+- Published: Thu, 10 Dec 2026 18:11:20 GMT
+- Status: full text (HTTP 200, ~5044 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Speaker asks for written replies to questions not asked by MP Adrian Delia
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Speaker of the House of Representatives Carmelo Abela requested that the parliamentary questions which were skipped during Wednesday’s sitting be answered in writing and that this be recorded in the minutes of the sitting.
+
+The request for a ruling was made by MP Deborah Schembri after Shadow Minister Adrian Delia failed to begin asking his questions within the time allocated to him.
+
+In his ruling this evening, the Speaker said that Dr Delia and Opposition members had missed the opportunity to ask their questions during Wednesday’s sitting.
+
+He recalled that the Executive has a duty to answer relevant questions, while every MP has a duty to make the best use of the time allocated to them. He also referred to similar cases in the past, when he had requested that questions which were skipped be answered in writing.
+
+Speaker Carmelo Abela
+
+Photos
+
+DOI - Clifton Fenech
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+European Parliament President makes first visit to Speaker...
+
+October 28, 2026
+
+Speaker asks The Maltese Herald to correct report
+
+October 13, 2026
+
+FURTHER READING
+
+Police are searching for this man in connection with a court case
+
+December 4, 2026
+
+Government allocates €2.5 million to ease the cost of animal feed and flour
+
+December 8, 2026
+
+WAY Together project brings Malta and Sicily together to reduce barriers to participation in tourism and recreational activities
+
+December 7, 2026
+
+Working full with the Lands Authority and studying part time at the University
+
+December 9, 2026
+
+BCA advances work on the National Building and Construction Code as part of ongoing reform in the sector
+
+December 8, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 19:12:25 by W3 Total Cache
+
+-->
+
+### MEP Agius Saliba appointed negotiator for European law to protect minors from the effects of social media - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/mep-agius-saliba-appointed-negotiator-for-european-law-to-protect-minors-from-the-effects-of-social-media/
+- Published: Thu, 10 Dec 2026 14:28:18 GMT
+- Status: full text (HTTP 200, ~5336 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Foreign Affairs Technology
+
+MEP Agius Saliba appointed negotiator for European law to protect minors from the effects of social media
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Labour MEP Alex Agius Saliba has been appointed as the S&D Group’s negotiator on the European Children’s Act, paving the way for the European Parliament to work on new rules aimed at protecting minors online from the negative effects social media can have on their development and mental health.
+
+In a statement, the Labour Party said that MEP Agius Saliba will lead negotiations on behalf of the S&D Group in the Committee on Civil Liberties.
+
+The proposed European Children’s Act, known as the ‘EU Kids Act’, proposes a minimum age of 15 for children to access social media platforms. It also includes rules prohibiting features designed to create addictive behaviour among all minors.
+
+MEP Agius Saliba said that only a strong and robust Children’s Act can protect minors from the negative effects of social media, stressing that children must not be allowed to become trapped in an endless cycle of harmful content.
+
+Alex Agius Saliba social media
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Labour Party: PN leak reveals a policy against...
+
+November 20, 2026
+
+€3 charge on Temu: Agius Saliba’s petition to...
+
+November 5, 2026
+
+Agius Saliba questioned by Police over EP contract,...
+
+September 18, 2026
+
+Parents and young people give their views on...
+
+September 18, 2026
+
+MEP Agius Saliba on EP legislation in favour...
+
+March 24, 2026
+
+Public consultation on social media reform continues
+
+January 9, 2026
+
+FURTHER READING
+
+Israel kills Hamas military leader Nafiz Sabih
+
+December 6, 2026
+
+Farsons announces Chairman’s planned retirement and succession
+
+December 10, 2026
+
+Police are searching for this man in connection with a court case
+
+December 4, 2026
+
+Films Commissioner: Maltese workers should have the same rights as foreigner
+
+December 5, 2026
+
+WATCH: the destruction in the Saint Nicholas Firework Factory in Siġġiewi – the on-site investigation begins
+
+December 9, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 15:28:53 by W3 Total Cache
+
+-->
+
+### MEP Daniel Attard Addresses High-Level Tourism Conferences in Athens and Paris - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/mep-daniel-attard-addresses-high-level-tourism-conferences-in-athens-and-paris/
+- Published: Thu, 10 Dec 2026 14:25:51 GMT
+- Status: full text (HTTP 200, ~5311 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Foreign Affairs Tourism
+
+MEP Daniel Attard Addresses High-Level Tourism Conferences in Athens and Paris
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Labour MEP Daniel Attard addressed a high-level conference organised by the European Commission in Athens, where the first European strategy for sustainable tourism was presented.
+
+In a statement, the Labour Party said that during the conference, a historic cooperation agreement was signed between the European Commission and the United Nations World Tourism Organization.
+
+MEP Attard, who led the European Parliament’s work on drawing up this strategy, also addressed a discussion on the future of European tourism.
+
+Dr Attard also took part in the Net Positive Hospitality Global Summit in Paris, organised by the World Sustainable Hospitality Alliance.
+
+At both conferences, Attard stressed the importance of strengthening the competitiveness of the tourism industry while ensuring that the sector’s economic success translates into quality careers, stronger businesses and a better quality of life for local communities.
+
+daniel attard tourism conference
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Daniel Attard calls for transport emergency plans’ preparedness...
+
+November 12, 2026
+
+MEP Daniel Attard says work is progressing on...
+
+February 3, 2026
+
+MEP Daniel Attard says repression in Iran increases...
+
+January 4, 2026
+
+MEP Daniel Attard says it is good news...
+
+May 24, 2025
+
+MEP Daniel Attard addresses the European Regional Airline...
+
+March 28, 2025
+
+MEP Daniel Attard addresses largest global tourism event
+
+March 6, 2025
+
+FURTHER READING
+
+31 architects awarded warrants to begin their professional careers
+
+December 5, 2026
+
+Motorcyclist suffers grievous injuries in Xemxija accident
+
+December 4, 2026
+
+“Malta in 22nd place globally in human development as a result of a progressive economic model”
+
+December 6, 2026
+
+Inclusion and unity at the heart of Christmas celebrations at Helen Keller School
+
+December 7, 2026
+
+EPP nominates Metsola for a third term
+
+December 9, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 15:26:22 by W3 Total Cache
+
+-->
+
+### Around 190 flights a day expected between 26 December and the start of 2027 - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/around-190-flights-a-day-expected-between-26-december-and-the-start-of-2027/
+- Published: Thu, 10 Dec 2026 14:00:35 GMT
+- Status: full text (HTTP 200, ~6583 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs Tourism
+
+Around 190 flights a day expected between 26 December and the start of 2027
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Minister for Sustainable Mobility Chris Bonett visited the facilities of Malta Air Traffic Services (MATS), where he met employees and air traffic controllers to discuss the work and coordination required during the Christmas festive period and the beginning of the new year.
+
+During the visit, the Minister was briefed on how MATS is preparing and coordinating its operations to cope with the volume of flights expected during this period, which remains one of the busiest times for the aviation sector during the winter months.
+
+In fact, between 26 December and the beginning of the new year, the number of flights is expected to reach around 190 a day, with the most popular destinations being the United Kingdom, Italy and Poland.
+
+During the meeting, employees explained to the Minister how air traffic coordination and continuous flight monitoring are carried out, as well as the work required to ensure that operations continue safely and efficiently, particularly during periods of increased passenger traffic.
+
+Minister Bonett emphasised the importance of MATS’s role in keeping Malta connected to the rest of the world while maintaining the highest safety standards in Maltese airspace.
+
+“For a country like Malta, air connectivity is essential throughout the year, but even more so during periods such as Christmas, when many families travel to spend these days with their loved ones. Behind every flight is the work of professionals who ensure that all this movement takes place safely and efficiently. As a Government, we will continue to support the work of MATS and invest in the services needed to strengthen our country’s connectivity,” Minister Bonett said.
+
+He stressed that the work carried out by MATS is fundamental not only to the day-to-day operations of aviation, but also to Malta’s economy, tourism and international connectivity.
+
+He concluded the visit by thanking all MATS employees for their professionalism and dedication, particularly those who will be working during the festive period to ensure the continuity of this essential service.
+
+chris bonett flights Tourism
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Jamaica’s Tourism Minister proposes international tourism resilience centre...
+
+November 27, 2026
+
+Bomb threats disrupt several flights across Europe
+
+November 6, 2026
+
+Malta-registered private yachts to benefit from special licence...
+
+October 31, 2026
+
+European Commissioner for Sustainable Transport and Tourism visits...
+
+October 9, 2026
+
+More than half a million tourists visited Malta...
+
+October 2, 2026
+
+Collaboration agreement formalised with the Global Sustainable Hospitality...
+
+July 27, 2026
+
+FURTHER READING
+
+Parliamentary session on activism against gender-based violence
+
+December 4, 2026
+
+Two leopards sent to a zoo in Germany
+
+December 9, 2026
+
+Three-year probation sentence after admitting to two counts of theft in Swieqi
+
+December 4, 2026
+
+Drones equipped with temperature sensors being used to evaluate the situation at Siġġiewi fireworks factory explosion site
+
+December 5, 2026
+
+Man found asleep in driver’s seat, with car engine running, not guilty of driving under the influence
+
+December 6, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 15:01:11 by W3 Total Cache
+
+-->
+
+### Lilu King jailed for two years for assaulting man in Tas-Sliema - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/lilu-king-jailed-for-two-years-for-assaulting-man-in-tas-sliema/
+- Published: Thu, 10 Dec 2026 10:39:20 GMT
+- Status: full text (HTTP 200, ~4705 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Lilu King jailed for two years for assaulting man in Tas-Sliema
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Mohamed Ali Ahmed Elmushraty, known as Lilu King, has been jailed for two years after being found guilty of assaulting a man in Tas-Sliema.
+
+The case goes back to 30 April 2023 at about 10.00 p.m., with 35-year-old Elmushraty also being found guilty of breaching bail conditions going back to 2019.
+
+Magistrate Ann Marie Thake also ordered his re-arrest and the payment of €9,500 linked to the same bail conditions, as well as €679 in Court fees.
+
+Inspector Shamus Woods prosecuted, and lawyers Marion Camilleri and Herman Mula were Defence Counsel.
+
+Man testifies he received four or five blows from Lilu King in Sliema
+
+Lilu King opens a constitutional case to avoid deportation from Malta
+
+Libyan government requests extradition of Lilu King from Malta
+
+Lilu King loses refugee status
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+“Right now is the peak season for Baby Jesus figures” – Christmas Baby Jesus restorations in full swing
+
+December 7, 2026
+
+PN Leader Alex Borg meets with Ombudsman
+
+December 9, 2026
+
+Fined €5,000 for breaching conditions of nine bail decrees
+
+December 9, 2026
+
+“Better for us, parents and patients” – paediatrician comments on changes to the yellow card
+
+December 9, 2026
+
+Motorcyclist suffers grievous injuries following traffic accident in Marsascala
+
+December 6, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 15:21:17 by W3 Total Cache
+
+-->
+
+### Jailed for 15 years after being caught with eight kg of cocaine at airport - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/jailed-for-15-years-after-being-caught-with-eight-kg-of-cocaine-at-airport/
+- Published: Thu, 10 Dec 2026 08:50:41 GMT
+- Status: full text (HTTP 200, ~5522 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Jailed for 15 years after being caught with eight kg of cocaine at airport
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+A woman who brought drugs into Malta on several occasions was jailed for 15 years and six months and was also fined €20,000 after being apprehended at the airport with eight kg of cocaine.
+
+Aitana Fabienne Lucas Amaya, who holds a Spanish passport, was charged on three counts: association with intent to traffic cocaine, importation of cocaine and possession of cocaine.
+
+The woman had to undergo trial by jury before Judge Consuelo Scerri Herrera. However, Prosecution and Defence agreed that if the accused filed an admission plea, she would be sentenced as per the agreement.
+
+The case goes back to 13 September 2020, when Anti-Drug Squad officers were informed by Customs officers at the airport that two women had been stopped after cocaine had been found in the false bottom of a suitcase.
+
+It resulted from investigations that the accused had brought drugs into Malta on several occasions. However, this time around, she was training another woman, Marta Chanelys Liranzo Duval, to do the work.
+
+The plan was concocted between the accused and a certain El Gordo in Spain, with the accused having to go to a hotel or apartment in Buġibba and wait for a phone call from the same El Gordo, who had to inform her about a person detailed to pick her up and to whom she had to consign the drug.
+
+The accused was to be paid between €2,000 and €3,000 per kg for this work, and the next day had to again meet the person who had to hand over a case with the money.
+
+Apart from the 15-year sentence and the €20,000 fine, Amaya was also ordered to pay €554 to cover Court experts’ fees.
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Eurobarometer: More than 6 in 10 Maltese people are optimistic about the country’s future
+
+December 9, 2026
+
+Malta withdraws tobacco tax reservation after securing desired assurances
+
+December 9, 2026
+
+Fined €5,000 for breaching conditions of nine bail decrees
+
+December 9, 2026
+
+Children spread Christmas joy to the elderly and vulnerable
+
+December 6, 2026
+
+BCA advances work on the National Building and Construction Code as part of ongoing reform in the sector
+
+December 8, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 09:50:53 by W3 Total Cache
+
+-->
+
+### Local Councils to coordinate the collection of gifts from residents for Rigal bi Mħabba - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/local-councils-to-coordinate-the-collection-of-gifts-from-residents-for-rigal-bi-mhabba/
+- Published: Thu, 10 Dec 2026 15:19:08 GMT
+- Status: full text (HTTP 200, ~8050 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Local Councils to coordinate the collection of gifts from residents for Rigal bi Mħabba
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+Local councils will play an important role in the seventh edition of the Rigal bi Mħabba initiative by coordinating the collection of gifts from residents in their respective localities, helping more children experience the joy of Christmas.
+
+This was announced by the Prime Minister’s wife, Dr Lydia Abela, together with Minister for Local Government and Public Works Alison Zerafa Civelli, during a visit to Żebbuġ, where the participation of local councils in the initiative was discussed. The initiative aims to ensure that every child in Malta and Gozo receives a Christmas gift.
+
+Dr Abela said that over the years, Rigal bi Mħabba has become a national tradition that brings the Maltese and Gozitan people together behind one common goal: to bring a smile to the faces of our children.
+
+She emphasised the importance of local councils’ participation, explaining that their close ties with residents are helping the initiative reach more people while continuing to foster the values of solidarity within our communities.
+
+She thanked local councils for their commitment and collaboration over the years, saying that through this collective effort, they can continue to ensure that every child, regardless of their circumstances, has the opportunity to experience the joy and magic of Christmas.
+
+Minister Zerafa Civelli said that local councils are important partners in ensuring that initiatives of this kind reach more people, while further strengthening the bonds between residents and their communities.
+
+“Through this collaboration, we are giving local councils the opportunity to play an active part in a national initiative that places children at its centre. We want to continue strengthening a culture of solidarity and a spirit of unity in our localities, because it is through working together that we can bring this gesture of love to more homes,” the Minister said.
+
+She thanked all the local councils that will be contributing, as well as the residents who will be joining the initiative through an act of generosity towards other children.
+
+Meanwhile, Żebbuġ Mayor Steven Zammit Lupi welcomed the involvement of local councils in the initiative and stressed the importance of communities coming together to convey a message of solidarity and generosity, particularly towards children who need this gesture most at this time of year.
+
+The Rigal bi Mħabba initiative, now being held for the seventh consecutive year, has become a national tradition that brings the Maltese and Gozitan people together in a spirit of solidarity, generosity and love.
+
+Its aim is to ensure that children from different backgrounds have the opportunity to experience the joy of Christmas through a gift given with love. The collected gifts are distributed to children facing different challenges in their lives.
+
+Meanwhile, as part of the Christmas celebrations in the locality, the Żebbuġ Local Council has prepared a varied programme of activities entitled Milied Żebbuġi.
+
+The programme includes a three-day Christmas Village, musical performances, dance shows, a live nativity scene, a comic theatrical production in Maltese, parties for children and older people, as well as various other activities for the whole family.
+
+These also include initiatives encouraging community participation and appreciation of the natural environment, such as Passi fil-Wied in Wied Qirda and Christmas Dog Bonding at the new dog park.
+
+The programme, which also involves local organisations, schools, artists and volunteers, aims to further strengthen the sense of belonging and unity within the community while creating enjoyable experiences for people of all ages.
+
+Christmas Lydia Abela rigal bi mħabba
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+16 Maltese nativity scenes featured in international exhibition...
+
+December 10, 2026
+
+Programme of Christmas Activities in Castille Square on...
+
+December 9, 2026
+
+Christmas lights switched on in Marsa to brighten...
+
+December 3, 2026
+
+“Is-Siġra tan-Nanna” 25 Christmas activities between November and...
+
+November 6, 2026
+
+“I live in a shelter with my mother...
+
+October 30, 2026
+
+Dr Lydia Abela says therapy and wellbeing should...
+
+May 24, 2026
+
+FURTHER READING
+
+Pregnant migrant and another with burn injuries brought to Ċirkewwa by AFM
+
+December 8, 2026
+
+Siġġiewi community came together for prayer vigil following fireworks factory explosion
+
+December 7, 2026
+
+PN Leader Alex Borg meets with Ombudsman
+
+December 9, 2026
+
+The Christmas Gathering at Ġnien il-Ġibjun in Żurrieq
+
+December 6, 2026
+
+Jailed for 15 years after being caught with eight kg of cocaine at airport
+
+December 10, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 16:20:24 by W3 Total Cache
+
+-->
+
+### Architect who stole vases and clock from Presidential Palace in Valletta jailed for eight years - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/architect-who-stole-vases-and-clock-from-presidential-palace-in-valletta-jailed-for-eight-years/
+- Published: Thu, 10 Dec 2026 09:44:19 GMT
+- Status: full text (HTTP 200, ~7952 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Architect who stole vases and clock from Presidential Palace in Valletta jailed for eight years
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+A 54-year-old Serbian architect, a resident of Iklin, was jailed for eight years after being found guilty of the theft of two vases and a clock from the Presidential Palace in Valletta.
+
+Ljubica Zivkovic was charged with the theft, on 4 April 2024 and in the preceding days, of three cases and a clock from the Palace, illegal possession of cultural items, breaching a Court sentence and failing to abide by Court-imposed conditions.
+
+The Police started to investigate after a report was received at Valletta Police Station on 5 April 2024 to the effect that various items had been stolen from the Presidential Palace.
+
+Heritage Malta officials told the Police that three vases had been stolen – a 17th-century vase valued at €5,000, an 18th-century vase valued at €3,500 and a 20th-century vase valued at €3,350, as well as an 18th-century clock valued at €5,000.
+
+The Police checked CCTV footage from the Palace as well as photos posted by tourists who had visited the Palace. One of the photos showed the stolen items were still in place.
+
+With this information in hand, the Police narrowed the time of the theft, and further analysis of the footage showed that on 22 March, the accused was seen going into the room with the vases on several occasions.
+
+The accused was also seen with a bag which appeared to contain something light in weight, and then exiting with a jacket over the bag indicating that it contained a weighty object.
+
+On 26 March, the accused was seen on footage entering the same room with what seemed a light bag, and coming out with the same bag which appeared to be heavier.
+
+She was also seen to be holding the bag behind her while speaking with a security officer, and as the Police became suspicious that she was hiding it from the officer, they interrogated her, which revealed that she worked as an architect at the Palace.
+
+During interrogation, the accused denied being involved in the theft. However, she was arraigned in Court, Magistrate Nadine Sant Lia presiding, and Heritage Malta staff and Police officers gave evidence.
+
+The accused chose to testify and mentioned a man she said was buying items, saying she used to borrow money from him at high rates of interest.
+
+The accused said her drug habit led her to a point where she ended up without funds, and this man gave her a list of items he wanted. When he did not have these items, she would steal them and hand them over.
+
+The accused added that when the man found out she worked at the Palace, he suggested that there were various items of value in the cellar, including books and antique documents.
+
+The accused denied she had stolen the items, saying the bag she carried contained tools she used, and a box for her food.
+
+The man implicated in the case also testified, confirming he had taken to him three of the stolen items, two vases and a clock, for which he had paid her €1,100.
+
+The Prosecution said the evidence showed that the accused had stolen the items, with Defence Counsel saying the man was not credible and implicated the accused to conceal his illegal activities.
+
+After hearing the evidence, Magistrate Ssant Lia found the accused guilty of the thefts of two vases and a clock, but not guilty of stealing the third vase, which was never recovered.
+
+In sentencing, the Magistrate considered that the Prosecution had asked for an eight-year effective jail term, both because of the value of the objects and because the crime was committed when the accused was on probation and under a treatment order.
+
+The Court also concluded that the woman abused the position of trust she enjoyed with her employers, and the crime harmed the country’s cultural heritage.
+
+Apart from the eight-year effective jail term, the Magistrate also issued a three-year treatment order for Zivkovic to address her drug problem, and ordered her to pay €11,660 within two years, to cover Court experts’ fees.
+
+“We were running around like crazy looking for the stolen vases and clock” – Palace Curator before the items were recovered
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Transport between Malta and Gozo: PL calls for ETS exemption to be maintained
+
+December 9, 2026
+
+Malta launches first Wellbeing Observatory at fourth National Wellbeing Conference
+
+December 9, 2026
+
+Israeli Parliament votes today to appoint new Prime Minister
+
+December 10, 2026
+
+49 Blue Badge copied this year
+
+December 9, 2026
+
+Man sentenced to a suspended prison term and fined €3,000 after attempting to travel using a fake passport
+
+December 5, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 15:24:35 by W3 Total Cache
+
+-->
+
+### 20-year-old man charged with raping 15-year-old girl with autism - TVMnews.mt
+
+- Link: https://tvmnews.mt/en/news/20-year-old-man-charged-with-raping-15-year-old-girl-with-autism/
+- Published: Thu, 10 Dec 2026 17:47:28 GMT
+- Status: full text (HTTP 200, ~5471 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+20-year-old man charged with raping 15-year-old girl with autism
+
+by TVM Newsroom
+
+December 10, 2026
+
+December 10, 2026
+
+Aqra bil-
+
+Malti
+
+A 20-year-old man from Fgura has been remanded in custody after being charged with raping a 15-year-old girl with autism.
+
+In addition to rape, Yan Cassar was also charged with corrupting a minor and engaging in sexual activity with an underage girl.
+
+The prosecution explained that the accused and the alleged victim met on Snapchat and developed a friendship which led to them meeting in person. He then took her to his grandparents’ garage, where the alleged sexual acts took place.
+
+The prosecution added that the girl had agreed to do what he told her because she was afraid of him. Although she asked him to stop because she was in pain, he ignored her.
+
+The prosecution also said it had spoken to the girl’s mother, who explained that her daughter finds it difficult to say no because she has autism.
+
+Although he pleaded not guilty to the charges brought against him and requested bail, Magistrate Dr Monica Vella rejected his request.
+
+The prosecution was led by lawyer Miriayah Borg from the Office of the Attorney General and Inspectors Dorianne Tabone and Ryan Vella, while lawyer Dustin Camilleri appeared for the accused.
+
+abuse minor
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Man remanded in custody over alleged sexual abuse...
+
+November 13, 2026
+
+Three-year probation for man who engaged in sexual...
+
+September 23, 2026
+
+Man remanded in custody after being charged with...
+
+June 27, 2026
+
+New patterns of abuse by employers against their...
+
+August 23, 2025
+
+Testimony of two nuns charged with child abuse...
+
+January 28, 2025
+
+Young man charged with punching and stabbing elderly...
+
+January 21, 2025
+
+FURTHER READING
+
+KM Malta Airlines announces direct flights to Egypt from next March
+
+December 9, 2026
+
+Momentum calls for clarification on investigation into Justyne Caruana case
+
+December 9, 2026
+
+Around 190 flights a day expected between 26 December and the start of 2027
+
+December 10, 2026
+
+Israel kills Hamas military leader Nafiz Sabih
+
+December 6, 2026
+
+Ethiopian athlete Gesese found dead at home – husband is the main suspect
+
+December 8, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-10 21:04:53 by W3 Total Cache
+
+-->
 
 ## MaltaToday
 
@@ -2740,3 +8153,9 @@ _Note: no usable articles in feed_
 - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZkd0VWMxeHFPakVfaGtoM05jWEFZWFI2cGRaSE9GZlRzMVBLWDI0Y3dNM1EzRmRzT09PcnlFeFNkTkpXV096QWd1b1lhU1JJczBLQ2V2b0FqS1pCY3dDVTUxYkRtUXQxNlFqZVJWZnU0QVVRZ0hwRmFmeEhzRGdCdy1waHhYSDVNYTJwVzlFTzYtN1RSZ09sYTdlaU5nVV9HR2NYc0UzVElFOEUwUXllSU8zcm5NdlZXZHA1SFVMQkR3WnRmY2d5Sk5MTGo4RXBlWWZrZ2V5UW9CTEwzdWlsWURuVjNjSzByeFZxOHNhblBYSTR0X3RBbA?oc=5
 - Published: Thu, 10 Dec 2026 09:42:00 GMT
 - Status: title-only (article fetch CBMi decode failed)
+
+### Spreading the joy at Christmas: Malta International Airport supports three children's charities - The Malta Independent Online
+
+- Link: https://www.independent.com.mt/articles/2026-12-11/local-news/Spreading-the-joy-at-Christmas-Malta-International-Airport-supports-three-children-s-charities-6736295410
+- Published: Fri, 11 Dec 2026 08:39:00 GMT
+- Status: title-only (article fetch HTTP 403)

@@ -9,7 +9,12 @@ and by the v2-v6 test runs (Dec 2-3, 2026) it is based on.
 
 Sources (proven by the test runs):
 - Full text, via native RSS feeds, ALL new items each run:
-  Newsbook, TVM, The Shift, Lovin Malta.
+  Newsbook, The Shift, Lovin Malta.
+- Full text, via Google News RSS + CBMi decode (TVM): its native
+  category feed froze at 2026-12-08 09:39 (same 10 seen items every
+  run) and the site-wide feeds return 200 with no items (both tested
+  on the runner 2026-12-11). tvmnews.mt does not block the runner, so
+  decoded article URLs fetch full text like a native source.
 - Full text, via sitemap index -> sitemap_latest.xml (Times of Malta):
   ALL new /article/ URLs with lastmod in the last 48 hours. The Times
   Google News RSS only returns the section/listing page now, so it cannot
@@ -73,10 +78,6 @@ MAX_NEW_PER_SOURCE = 100
 # Native RSS feeds: direct publisher links, full text fetchable.
 NATIVE_FEEDS = {
     "Newsbook": "https://newsbook.com.mt/en/category/news/feed/",
-    # 2026-12-11: category feed froze at 2026-12-08 09:39 (same 10 seen items
-    # every run). Site-wide /en/feed/ and /feed/ both return 200 with no
-    # items (tested on runner); back on the category feed pending a fix.
-    "TVM": "https://tvmnews.mt/en/ahbarijiet_category/local/feed/",
     "The Shift": "https://theshiftnews.com/feed/",
     "Lovin Malta": "https://lovinmalta.com/feed/",
 }
@@ -93,6 +94,13 @@ MALTATODAY_GNEWS = (
 INDEPENDENT_GNEWS = (
     "https://news.google.com/rss/search"
     "?q=site:independent.com.mt+when:24h"
+)
+# TVM (2026-12-11): native category feed froze at 2026-12-08 09:39 and the
+# site-wide feeds return 200 with no items, so TVM goes through Google
+# News + decode with full-text fetch (tvmnews.mt does not block the runner).
+TVM_GNEWS = (
+    "https://news.google.com/rss/search"
+    "?q=site:tvmnews.mt+when:24h"
 )
 
 
@@ -619,6 +627,9 @@ def main() -> None:
         results.append(collect_native_feed(session, name, feed_url, seen))
 
     results.append(collect_times_sitemap(session, seen, now))
+    results.append(collect_gnews_source(session, "TVM",
+                                        TVM_GNEWS, expect_fulltext=True,
+                                        seen=seen))
     results.append(collect_gnews_source(session, "MaltaToday",
                                         MALTATODAY_GNEWS, expect_fulltext=False,
                                         seen=seen))

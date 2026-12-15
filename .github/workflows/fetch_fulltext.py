@@ -1,7 +1,9 @@
 """Production Malta full-text collector for the Daily Brew project.
 
-Runs on a GitHub-hosted runner (see .github/workflows/fulltext-fetch.yml)
-at 04:30 UTC, before the 05:00 UTC briefing run. The runner CAN fetch
+Runs on a GitHub-hosted runner (see .github/workflows/fulltext-fetch.yml),
+triggered externally only (workflow_dispatch via token at 04:35 UTC,
+before the 05:00 UTC briefing run; no GitHub schedule since
+2026-12-15). The runner CAN fetch
 article pages directly for most Malta outlets; the local cloud host cannot
 (its egress proxy refuses the CONNECT tunnel), so do not expect a local
 dry-run of the fetching to work -- this script is verified by code review
@@ -26,31 +28,37 @@ Sources (proven by the test runs):
   article URLs, so the document records title + decoded direct URL and
   one fetch attempt (status recorded); full text is not expected.
 
-Mode (changed 2026-12-06, user decision: fetch ALL incrementally, not
-just 2 per source): each run first reads every previous
-fulltext/*.md document in the checkout and builds the set of article
-URLs already fetched. It then fetches every NEW article the feeds
-expose (native feeds: all items; Times sitemap: lastmod within 48h;
-Google News feeds: the 24h window they already carry). Articles seen
-before are skipped, so a daily run only adds what is new, and a missed
-day is caught up by the next run. A per-source circuit breaker of 100
-new articles guards against a runaway feed; it is far above realistic
-daily volume and is recorded in the document when it binds. Each run
-also carries forward today's earlier articles: the output document for
-a UTC day always holds everything fetched that day, so a rerun or a
-late scheduled run never drops articles (this was missing at first --
-on 2026-12-07 a rerun overwrote the day's 144-article document with
-only its own 9 new articles, and the merged document had to be
-restored by hand).
+Mode (2026-12-06 user decision: fetch ALL incrementally, not just 2 per
+source; 2026-12-15 user decisions: third-party trigger only, no
+per-source count limit, incrementing article IDs with a consumer
+watermark): each run first builds the set of article URLs already
+fetched, from every previous fulltext/*.md document and every
+store/*.jsonl record in the checkout. It then fetches every NEW
+article the feeds expose (native feeds: all items; Times sitemap:
+lastmod within 48h; Google News feeds: 2-day window). There is no
+per-source count cap. Articles seen before are skipped, so a run only
+adds what is new, and a missed day is caught up by the next run within
+feed depth. Each run also carries forward today's earlier articles in
+the Markdown document, so a rerun never drops articles (missing at
+first -- on 2026-12-07 a rerun overwrote the day's 144-article
+document with only its own 9 new articles, and the merged document
+had to be restored by hand).
 
-Output: fulltext/YYYY-MM-DD.md (UTC date) plus fulltext/latest.md, a copy
-of the same content -- one merged Markdown document for the later
-summarization step. A source failing never fails the whole run: each
-source is wrapped in try/except and the failure is recorded in the
-document and in the stdout summary.
+Output: (1) store/YYYY-MM-DD.jsonl -- one JSON record per newly
+collected article, each with a monotonically increasing unique ID
+(counter persisted in store/counter.txt, manifest in
+store/manifest.json). The briefing consumer keeps a local watermark
+of the largest ID it has already summarized and reads every record
+with a larger ID, so nothing is summarized twice and nothing
+collected is missed. (2) fulltext/YYYY-MM-DD.md plus
+fulltext/latest.md, the merged human-readable Markdown document. A
+source failing never fails the whole run: each source is wrapped in
+try/except and the failure is recorded in the document and in the
+stdout summary.
 """
 
 import html as html_lib
+import json
 import os
 import re
 import subprocess
@@ -70,11 +78,11 @@ FEED_TIMEOUT = 30
 ARTICLE_TIMEOUT = 30
 FULLTEXT_MIN_CHARS = 2000
 MAX_ARTICLE_CHARS = 20000  # safety valve; real articles run ~4,000-7,500
-# Incremental mode: fetch every article not seen in previous docs.
+# Incremental mode: fetch every article not seen in previous docs/store.
 # Times sitemap entries older than this are skipped (the sitemap is deep;
-# the seen-set is the primary filter). Circuit breaker per source.
+# the seen-set is the primary filter). No per-source count cap
+# (2026-12-15 user decision).
 TIMES_MAX_AGE_HOURS = 48
-MAX_NEW_PER_SOURCE = 100
 
 # Native RSS feeds: direct publisher links, full text fetchable.
 NATIVE_FEEDS = {
@@ -87,21 +95,22 @@ NATIVE_FEEDS = {
 # page for this site now -- diagnostic v7, 2026-12-03).
 TIMES_SITEMAP_INDEX = "https://timesofmalta.com/sitemap.xml"
 
-# Google News RSS (24h window) for sources without a usable native feed.
+# Google News RSS (2-day window; widened 2026-12-15 for once-daily
+# collection) for sources without a usable native feed.
 MALTATODAY_GNEWS = (
     "https://news.google.com/rss/search"
-    "?q=site:maltatoday.com.mt/news+when:24h"
+    "?q=site:maltatoday.com.mt/news+when:2d"
 )
 INDEPENDENT_GNEWS = (
     "https://news.google.com/rss/search"
-    "?q=site:independent.com.mt+when:24h"
+    "?q=site:independent.com.mt+when:2d"
 )
 # TVM (2026-12-11): native category feed froze at 2026-12-08 09:39 and the
 # site-wide feeds return 200 with no items, so TVM goes through Google
 # News + decode with full-text fetch (tvmnews.mt does not block the runner).
 TVM_GNEWS = (
     "https://news.google.com/rss/search"
-    "?q=site:tvmnews.mt+when:24h"
+    "?q=site:tvmnews.mt+when:2d"
 )
 
 
@@ -141,28 +150,79 @@ def norm_url(url: str) -> str:
     return url.strip().rstrip("/")
 
 
-def load_seen_urls(out_dir: str) -> set:
-    """URLs already fetched, from every previous fulltext/*.md document.
+def load_seen_urls(out_dir: str, store_dir: str) -> set:
+    """URLs already fetched, from previous documents and store records.
 
-    The documents record one `- Link: <url>` line per article, so the
-    seen-set is just those lines, normalized. Includes latest.md, which
-    duplicates the most recent dated document.
+    Markdown documents record one `- Link: <url>` line per article;
+    store JSONL records carry a "link" field. Includes latest.md,
+    which duplicates the most recent dated document.
     """
     seen: set = set()
-    if not os.path.isdir(out_dir):
-        return seen
-    for name in sorted(os.listdir(out_dir)):
-        if not name.endswith(".md"):
-            continue
-        try:
-            with open(os.path.join(out_dir, name), encoding="utf-8") as f:
-                for line in f:
-                    line = line.strip()
-                    if line.startswith("- Link: "):
-                        seen.add(norm_url(line[len("- Link: "):]))
-        except OSError:
-            continue
+    if os.path.isdir(out_dir):
+        for name in sorted(os.listdir(out_dir)):
+            if not name.endswith(".md"):
+                continue
+            try:
+                with open(os.path.join(out_dir, name), encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if line.startswith("- Link: "):
+                            seen.add(norm_url(line[len("- Link: "):]))
+            except OSError:
+                continue
+    if os.path.isdir(store_dir):
+        for name in sorted(os.listdir(store_dir)):
+            if not name.endswith(".jsonl"):
+                continue
+            try:
+                with open(os.path.join(store_dir, name), encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        try:
+                            rec = json.loads(line)
+                        except ValueError:
+                            continue
+                        if rec.get("link"):
+                            seen.add(norm_url(rec["link"]))
+            except OSError:
+                continue
     return seen
+
+
+def load_counter(store_dir: str) -> int:
+    """Largest article ID issued so far (0 if none).
+
+    store/counter.txt is authoritative; if it is missing or unreadable,
+    fall back to scanning the store JSONL files for the max ID.
+    """
+    counter_path = os.path.join(store_dir, "counter.txt")
+    try:
+        with open(counter_path, encoding="utf-8") as f:
+            return int(f.read().strip())
+    except (OSError, ValueError):
+        pass
+    max_id = 0
+    if os.path.isdir(store_dir):
+        for name in sorted(os.listdir(store_dir)):
+            if not name.endswith(".jsonl"):
+                continue
+            try:
+                with open(os.path.join(store_dir, name), encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        try:
+                            rec = json.loads(line)
+                        except ValueError:
+                            continue
+                        if isinstance(rec.get("id"), int):
+                            max_id = max(max_id, rec["id"])
+            except OSError:
+                continue
+    return max_id
 
 
 def parse_existing_doc(path: str) -> dict:
@@ -205,10 +265,12 @@ def parse_existing_doc(path: str) -> dict:
                 continue
             date_m = re.search(r'(?m)^- Published: (.+)$', block)
             status_m = re.search(r'(?m)^- Status: (.+)$', block)
+            id_m = re.search(r'(?m)^- ID: (\d+)$', block)
             art = {
                 "title": title,
                 "link": link_m.group(1).strip(),
                 "pubDate": date_m.group(1).strip() if date_m else "",
+                "id": int(id_m.group(1)) if id_m else None,
                 "status": None,
                 "text": "",
                 "ok": False,
@@ -344,12 +406,6 @@ def collect_native_feed(session: requests.Session, name: str, feed_url: str,
             if key in seen or key in added:
                 result["skipped_seen"] += 1
                 continue
-            if len(result["articles"]) >= MAX_NEW_PER_SOURCE:
-                result["error"] = (
-                    f"circuit breaker: more than {MAX_NEW_PER_SOURCE} new "
-                    "articles, kept the newest"
-                )
-                break
             added.add(key)
             art = fetch_article(session, item["link"])
             result["articles"].append({**item, **art})
@@ -432,12 +488,6 @@ def collect_times_sitemap(session: requests.Session, seen: set,
                         continue
                 except ValueError:
                     pass
-            if len(result["articles"]) >= MAX_NEW_PER_SOURCE:
-                result["error"] = (
-                    f"circuit breaker: more than {MAX_NEW_PER_SOURCE} new "
-                    "articles, kept the newest"
-                )
-                break
             added.add(key)
             art = fetch_article(session, item["link"])
             result["articles"].append({**item, **art})
@@ -484,12 +534,6 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
             if key in seen or key in added:
                 result["skipped_seen"] += 1
                 continue
-            if len(result["articles"]) >= MAX_NEW_PER_SOURCE:
-                result["error"] = (
-                    f"circuit breaker: more than {MAX_NEW_PER_SOURCE} new "
-                    "articles, kept the newest"
-                )
-                break
             added.add(key)
             if decoded:
                 fetched = fetch_article(session, decoded)
@@ -551,8 +595,10 @@ def render_document(now: datetime, results: list[dict]) -> str:
     )
     lines.append(
         "Mode: incremental -- this run fetched every article not seen in "
-        "previous fulltext/*.md documents (Times: lastmod within 48h; "
-        "circuit breaker 100 new articles per source)."
+        "previous fulltext/*.md documents or store/*.jsonl records "
+        "(Times: lastmod within 48h; Google News: 2-day window; no "
+        "per-source count cap). New articles carry incrementing IDs; "
+        "see store/manifest.json."
     )
     counts = []
     carried_total = 0
@@ -589,6 +635,8 @@ def render_document(now: datetime, results: list[dict]) -> str:
         for art in result["articles"]:
             lines.append(f"### {art['title']}")
             lines.append("")
+            if art.get("id") is not None:
+                lines.append(f"- ID: {art['id']}")
             lines.append(f"- Link: {art['link']}")
             if art.get("pubDate"):
                 lines.append(f"- Published: {art['pubDate']}")
@@ -622,9 +670,13 @@ def main() -> None:
 
     repo_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     out_dir = os.path.join(repo_root, "fulltext")
+    store_dir = os.path.join(repo_root, "store")
     os.makedirs(out_dir, exist_ok=True)
-    seen = load_seen_urls(out_dir)
-    print(f"Seen URLs from previous documents: {len(seen)}")
+    os.makedirs(store_dir, exist_ok=True)
+    seen = load_seen_urls(out_dir, store_dir)
+    print(f"Seen URLs from previous documents/store: {len(seen)}")
+    counter = load_counter(store_dir)
+    print(f"Largest article ID issued so far: {counter}")
 
     # Carry forward what an earlier run today already fetched, so the
     # day's document keeps growing instead of being replaced by a delta.
@@ -651,14 +703,63 @@ def main() -> None:
                                         seen=seen))
 
     # Prepend carried articles (older) to each source's new articles.
+    # Fresh articles get the next incrementing IDs and are appended to
+    # today's store file; carried articles keep the IDs they were
+    # issued when first collected and are not re-recorded.
+    store_records: list[dict] = []
     for result in results:
         new_articles = result["articles"]
         old_articles = carried.get(result["name"], [])
         old_links = {norm_url(a["link"]) for a in old_articles}
         fresh = [a for a in new_articles
                  if norm_url(a["link"]) not in old_links]
+        for art in fresh:
+            counter += 1
+            art["id"] = counter
+            if art.get("ok"):
+                status = "fulltext"
+            elif art.get("title_only"):
+                status = "title-only"
+            else:
+                status = "failed"
+            store_records.append({
+                "id": counter,
+                "source": result["name"],
+                "title": art["title"],
+                "link": art["link"],
+                "published": art.get("pubDate", ""),
+                "status": status,
+                "text": art.get("text", "") if status == "fulltext" else "",
+            })
         result["articles"] = old_articles + fresh
         result["new_count"] = len(fresh)
+
+    # Append new records to today's store file; persist counter and
+    # manifest so the briefing consumer can find records past its
+    # watermark without scanning every file.
+    store_path = os.path.join(store_dir, now.strftime("%Y-%m-%d") + ".jsonl")
+    if store_records:
+        with open(store_path, "a", encoding="utf-8") as f:
+            for rec in store_records:
+                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    with open(os.path.join(store_dir, "counter.txt"), "w",
+              encoding="utf-8") as f:
+        f.write(f"{counter}\n")
+    manifest = {
+        "max_id": counter,
+        "updated_utc": now.strftime("%Y-%m-%d %H:%M UTC"),
+        "last_run_new": len(store_records),
+        "files": sorted(
+            name for name in os.listdir(store_dir)
+            if name.endswith(".jsonl")
+        ),
+    }
+    with open(os.path.join(store_dir, "manifest.json"), "w",
+              encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"Store: {len(store_records)} new records appended to "
+          f"{store_path}; max ID now {counter}")
 
     doc = render_document(now, results)
 

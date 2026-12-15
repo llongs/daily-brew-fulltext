@@ -17,6 +17,12 @@ name: Daily Brew Collection
 on:
   workflow_dispatch:
 
+# Serialize runs: overlapping dispatches queue instead of racing on
+# store counter / git push. Never cancel a run in progress.
+concurrency:
+  group: daily-brew-collection
+  cancel-in-progress: false
+
 permissions:
   contents: write
 

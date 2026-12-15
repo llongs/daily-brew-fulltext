@@ -1,13 +1,18 @@
-name: Malta Full-Text Fetch
+name: Daily Brew Collection
 
-# Production collector for the Daily Brew briefing: fetches full article
-# text for Malta outlets that the runner can reach directly, and records
-# title + direct link for the two Cloudflare-blocked ones (MaltaToday,
-# Independent).
-# Third-party trigger only (2026-12-15 user decision): no GitHub
-# schedule. The token watchdog dispatches this workflow at 04:35 UTC,
-# before the 05:00 UTC briefing run. New articles get incrementing IDs
-# in store/*.jsonl; the briefing consumes records past its watermark.
+# Production collection for the Daily Brew briefing, one repo, one
+# trigger (2026-12-15 user decisions: single-function repo, third-party
+# trigger only, no GitHub schedule, no per-source count cap):
+#   1. Malta full-text fetch (.github/workflows/fetch_fulltext.py):
+#      full article text for outlets the runner can reach, title + link
+#      for the Cloudflare-blocked ones (MaltaToday, Independent). New
+#      articles get incrementing IDs in store/*.jsonl; the briefing
+#      consumes records past its local watermark.
+#   2. RSS collection (collect.py): structured articles per feeds.json
+#      into data/YYYY-MM-DD.json for the briefing to dedupe/summarize.
+# The token watchdog dispatches this workflow at 04:35 UTC, before the
+# 05:00 UTC briefing run. Each collector runs even if the other fails,
+# and the commit step always runs, so partial success still lands.
 
 on:
   workflow_dispatch:
@@ -16,7 +21,7 @@ permissions:
   contents: write
 
 jobs:
-  fetch-fulltext:
+  collect-all:
     runs-on: ubuntu-latest
 
     steps:
@@ -32,19 +37,25 @@ jobs:
       run: |
         python -m pip install --upgrade pip
         pip install requests googlenewsdecoder
+        pip install -r requirements.txt
 
     - name: Fetch Malta full texts
       run: python .github/workflows/fetch_fulltext.py
 
-    - name: Commit and push full-text digest
+    - name: Collect RSS articles
+      if: always()
+      run: python collect.py
+
+    - name: Commit and push collection output
+      if: always()
       run: |
         git config --global user.name 'github-actions[bot]'
         git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-        git add fulltext/ store/
+        git add fulltext/ store/ data/
         if ! git diff --staged --quiet; then
-          git commit -m "chore(fulltext): Malta full-text digest for $(date -u +'%Y-%m-%d')"
+          git commit -m "chore(collect): Daily Brew collection for $(date -u +'%Y-%m-%d')"
           git pull --rebase origin main
           git push origin main
         else
-          echo "No full-text files to commit."
+          echo "No collection files to commit."
         fi

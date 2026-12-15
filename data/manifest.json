@@ -1,0 +1,18 @@
+{
+  "files": {
+    "2026-12-15.json": {
+      "categories": {
+        "China Important News": 55,
+        "International Important News": 343,
+        "Malta Local News": 91,
+        "Malta Local Opinions": 4,
+        "Taiwan Representative Office News": 0
+      },
+      "date": "2026-12-15",
+      "generated_at": "2026-12-15T15:07:30.739663+01:00",
+      "total": 493
+    }
+  },
+  "latest": "2026-12-15.json",
+  "updated_at": "2026-12-15T15:07:30.739663+01:00"
+}

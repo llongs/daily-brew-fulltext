@@ -1,14 +1,14 @@
 # Malta full-text digest — 2026-12-15
 
-Run: 2026-12-15 13:33 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-15 14:01 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, The Shift, Lovin Malta, Times of Malta, TVM
 Title-only: MaltaToday, Independent
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
 Mode: incremental -- this run fetched every article not seen in previous fulltext/*.md documents or store/*.jsonl records (Times: lastmod within 48h; Google News: 2-day window; no per-source count cap). New articles carry incrementing IDs; see store/manifest.json.
-Counts: Newsbook: 9 total (0 new this run), 10 already seen; The Shift: 3 total (0 new this run), 10 already seen; Lovin Malta: 13 total (1 new this run), 11 already seen; Times of Malta: 33 total (2 new this run), 134 already seen, 1 older than 48h; TVM: 10 total (1 new this run), 41 already seen; MaltaToday: 11 total (1 new this run), 25 already seen; Independent: 78 total (11 new this run), 89 already seen.
-Carried forward: 141 articles from the earlier run today; 16 new this run.
+Counts: Newsbook: 9 total (0 new this run), 10 already seen; The Shift: 3 total (0 new this run), 10 already seen; Lovin Malta: 13 total (0 new this run), 12 already seen; Times of Malta: 36 total (3 new this run), 136 already seen, 1 older than 48h; TVM: 10 total (0 new this run), 39 already seen; MaltaToday: 12 total (1 new this run), 24 already seen; Independent: 82 total (4 new this run), 96 already seen.
+Carried forward: 157 articles from the earlier run today; 8 new this run.
 
 ## Newsbook
 
@@ -12392,7 +12392,308 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
+### Over 3,100 married women to receive a pension for the first time
+
+- ID: 131
+- Link: https://timesofmalta.com/article/3100-married-women-receive-pension-first-time.1138622
+- Published: 2026-12-15T14:44:00+01:00
+- Status: full text (HTTP 200, ~3457 chars)
+
+Skip to content
+
+Over 3,100 married women to receive a pension for the first time
+
+Scheme allowing spouses to transfer surplus social security contributions to begin in early 2027
+
+National
+
+Pensions
+
+Gender
+
+15 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+2 min read
+
+Social Policy Minister Michael Falzon (second from left) announcing the start of the measure. Photo: DOI/Pierre Sammut
+
+More than 3,100 married women will start receiving a pension for the first time next year, the Social Policy Ministry said on Tuesday, under a measure allowing spouses to transfer surplus social security contributions to one another.
+
+Minister Michael Falzon said that the Department of Social Security has started notifying eligible beneficiaries of the scheme, with payments to be processed in the first three months of 2027.
+
+The measure, announced in October's budget speech, will see 3,164 people qualify for a pension for the first time. All but one of the beneficiaries are women.
+
+A further 3,811 people, all but three of whom are women, will either qualify for an annual contributory bonus for the first time or receive a higher bonus than they currently do.
+
+Falzon said some beneficiaries would see their annual income increase by €5,000.
+
+To qualify, both spouses must have reached retirement age and the spouse transferring contributions must have retired with an average of at least 50 weekly social security contributions a year.
+
+Those born before 1962 must have paid more than 35 years’ worth of contributions, while those born in 1962 or later must have paid more than 40 years’ worth. Only contributions exceeding those thresholds can be transferred, up to a maximum of five years’ worth, equivalent to 260 weekly contributions.
+
+Those who reach the minimum threshold of 10 years’ worth of contributions as a result of the transfer will qualify for a pension.
+
+Those who still fall short of that threshold will qualify for an annual contributory bonus or an increase in their existing bonus.
+
+In 2027, annual payments to the latter group will range between €933 and €1,383, representing an increase in annual income of between €383 and €633.
+
+Eligible beneficiaries will receive letters detailing the number of contributions paid, how many will be transferred and the pension or bonus they will be entitled to.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Three evacuated after fire at Paola home
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Three evacuated after fire at Paola home
+
+- ID: 132
+- Link: https://timesofmalta.com/article/three-evacuated-fire-paola-home.1138621
+- Published: 2026-12-15T14:43:00+01:00
+- Status: fetch failed (HTTP 200)
+
+### Tribunal puts Malta’s first crematorium on hold pending appeal
+
+- ID: 133
+- Link: https://timesofmalta.com/article/siggiewi-crematorium-planning-appeal-eprt.1138620
+- Published: 2026-12-15T14:32:00+01:00
+- Status: full text (HTTP 200, ~3869 chars)
+
+Skip to content
+
+Tribunal puts Malta’s first crematorium on hold pending appeal
+
+Siġġiewi local council welcomes decision by EPRT
+
+National
+
+Siġġiewi
+
+Planning Authority
+
+15 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+2 min read
+
+An urn used for cremation. The Siġġiewi facility seeks to have room for more than 2,500 of them. Photo: Shutterstock
+
+Plans to develop Malta’s first crematorium in Siġġiewi must be put on hold until a third-party appeal against it is decided, a tribunal ruled on Tuesday.
+
+The applicant, funeral director Mario Tonna, obtained planning permission to develop an 11,615-square-metre site in ODZ land next to Siġġiewi’s Ta’ Brija cemetery earlier this year . If developed, the site will serve as Malta’s first crematorium and include a chapel, mortuary and space for 2,480 urns.
+
+Objectors to the plan say the crematorium plan is in breach of Siġġiewi’s local plan and will add a commercial and industrial development to an area classed as being an Area of Ecological Importance within a valley system.
+
+They subsequently filed an appeal against the Planning Authority’s decision to approve the project, and also filed a legal application seeking to have works on the project suspended until that appeal is decided.
+
+On Tuesday, the EPRT upheld that request to provisionally suspend the project, pending the outcome of the appeal.
+
+The decision by the Environment and Planning Review Tribunal comes one day after MPs unanimously approved a new law that effectively requires appeals against planning permits to be concluded before projects can begin.
+
+Siġġiewi’s local council, which is among those objecting to the crematorium, said it was encouraged by the decision.
+
+“This is a crucial first step in safeguarding our locality, our agricultural land, and the quality of life of our residents while the appeal process takes its course,” the council said in a statement. “The Council has maintained from the very beginning that a development of this nature and scale is entirely unsuitable for our community and its surrounding environment.”
+
+It pledged to continue battling against the project and thanked residents, NGOs and other stakeholders backing it in doing that.
+
+Malta legalised cremation for existing cemeteries in 2019 and passed a law allowing standalone crematoria in 2022.
+
+Despite that, not a single crematorium has ever been constructed.
+
+A Planning Authority policy document regulating such structures was signed off in 2024 . It would be a further two years before the first crematorium project application – that of Siggiewi – received the go-ahead. A separate application for a crematorium near the Addolorata Cemetery in Paola is still under consideration.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Two bidders vie for new Mater Dei electricity distribution centre
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
 ## TVM
+
+_Note: no usable articles in feed_
 
 ### MCCAA issues public warning over three toys posing choking risks - TVMnews.mt
 
@@ -14535,6 +14836,13 @@ Served from: tvmnews.mt @ 2026-12-15 09:09:40 by W3 Total Cache
 - Published: Tue, 15 Dec 2026 11:27:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
+### European Parliament approves new agreement on packaging waste rules - MaltaToday
+
+- ID: 134
+- Link: https://www.maltatoday.com.mt/news/europe/146358/european_parliament_approves_new_agreement_on_packaging_waste_rules
+- Published: Tue, 15 Dec 2026 13:33:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
 ## Independent
 
 ### GWU backs President’s concerns over foreign worker budget measures - The Malta Independent Online
@@ -15058,4 +15366,32 @@ Served from: tvmnews.mt @ 2026-12-15 09:09:40 by W3 Total Cache
 - ID: 130
 - Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCdFUtTTMwLTRyUHlzVi1XUVh5RVpWSHdFV08zdE1fa1ZDcTRkNzd5WFVfa1VGLVlxM3ZMZnpJSUI4bnVBUjVWQXR3ZXpKYW1wTC0xVGpDY0MzRGdSR0xjaVhXaElaVlBO?oc=5
 - Published: Tue, 06 Aug 2019 11:42:20 GMT
+- Status: title-only (article fetch CBMi decode failed)
+
+### Christmas in the Park returns for its sixth edition at Salina National Park - The Malta Independent Online
+
+- ID: 135
+- Link: https://www.independent.com.mt/articles/2026-12-15/local/Christmas-in-the-Park-returns-for-its-sixth-edition-at-Salina-National-Park-6736295510
+- Published: Tue, 15 Dec 2026 11:08:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Three residents evacuated safely following early morning house fire in Paola - The Malta Independent Online
+
+- ID: 136
+- Link: https://www.independent.com.mt/articles/2026-12-15/local-news/Three-residents-evacuated-safely-following-early-morning-house-fire-in-Paola-6736295516
+- Published: Tue, 15 Dec 2026 13:55:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### NAO flags unproven justification for €6 million Ħal Far drag strip direct order - The Malta Independent Online
+
+- ID: 137
+- Link: https://www.independent.com.mt/articles/2026-12-15/local-news/NAO-flags-unproven-justification-for-6-million-Hal-Far-drag-strip-direct-order-6736295515
+- Published: Tue, 15 Dec 2026 13:31:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### News - The Malta Independent Online
+
+- ID: 138
+- Link: https://news.google.com/rss/articles/CBMiakFVX3lxTE1WSDFTcVNTYmZRZDRGbzJuNmFHbXE3NlpqQl92bXotUWxuSjZWRUF5aHBjX3FINWdzVGg2cjd2VUZiM0haZ1ptcmFwTWhEa0M3YTlZTFNRSTBtb1NPS3MzMUIwM3FHY3lsS1E?oc=5
+- Published: Sun, 18 Aug 2019 13:03:34 GMT
 - Status: title-only (article fetch CBMi decode failed)

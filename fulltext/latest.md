@@ -1,14 +1,14 @@
 # Malta full-text digest — 2026-12-15
 
-Run: 2026-12-15 13:06 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-15 13:33 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, The Shift, Lovin Malta, Times of Malta, TVM
 Title-only: MaltaToday, Independent
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
 Mode: incremental -- this run fetched every article not seen in previous fulltext/*.md documents or store/*.jsonl records (Times: lastmod within 48h; Google News: 2-day window; no per-source count cap). New articles carry incrementing IDs; see store/manifest.json.
-Counts: Newsbook: 9 total (9 new this run), 1 already seen; The Shift: 3 total (3 new this run), 7 already seen; Lovin Malta: 12 total (12 new this run); Times of Malta: 31 total (31 new this run), 103 already seen, 1 older than 48h; TVM: 9 total (6 new this run), 33 already seen; MaltaToday: 10 total (9 new this run), 17 already seen; Independent: 67 total (44 new this run), 56 already seen.
-Carried forward: 27 articles from the earlier run today; 114 new this run.
+Counts: Newsbook: 9 total (0 new this run), 10 already seen; The Shift: 3 total (0 new this run), 10 already seen; Lovin Malta: 13 total (1 new this run), 11 already seen; Times of Malta: 33 total (2 new this run), 134 already seen, 1 older than 48h; TVM: 10 total (1 new this run), 41 already seen; MaltaToday: 11 total (1 new this run), 25 already seen; Independent: 78 total (11 new this run), 89 already seen.
+Carried forward: 141 articles from the earlier run today; 16 new this run.
 
 ## Newsbook
 
@@ -7024,6 +7024,293 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
+### Three Residents Safely Evacuated After Early Morning Fire In Paola
+
+- ID: 115
+- Link: https://lovinmalta.com/news/local/three-residents-safely-evacuated-after-early-morning-fire-in-paola/
+- Published: Tue, 15 Dec 2026 13:32:04 +0000
+- Status: full text (HTTP 200, ~4365 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+Three Residents Safely Evacuated After Early Morning Fire In Paola
+
+By Gabriel Falzon
+
+December 15, 2026 at 2:32 pm
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+Three residents were safely evacuated from a residence in Paola after a fire broke out in the early hours of this morning.
+
+Civil Protection Department (CPD) firefighters from Fire Station 4 rushed to the scene shortly before 2am following reports of a residential fire.
+
+Upon arrival, firefighters safely evacuated the three residents before successfully extinguishing the blaze.
+
+Firefighters then carried out ventilation procedures to clear the property of smoke.
+
+Thankfully, no injuries were reported.
+
+Taking to social media, the CPD thanked all responding entities for their assistance and support throughout the operation.
+
+The cause of the fire has not been disclosed.
+
+Photo credits to @civilprotectionmalta
+
+READ NEXT: European Parliament Approves Simpler Packaging Rules To Ease Burden On Small Businesses
+
+Gabriel Falzon
+
+Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Instagram
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+European Parliament Approves Simpler Packaging Rules To Ease Burden On Small Businesses
+
+European Parliament Approves Tougher Laws To Combat Child Sexual Abuse
+
+Watch: Purina Malta Donates 58,000 Meals To 21 Animal Sanctuaries And Shelters
+
+Christmas In The Park Returns To Salina With Festive Activities For The Whole Family
+
+One In Three Maltese Businesses Now Using AI As Malta Overtakes EU Average
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Facebook
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+European Parliament Approves Simpler Packaging Rules To Ease Burden On Small Businesses
+
+European Parliament Approves Tougher Laws To Combat Child Sexual Abuse
+
+Christmas In The Park Returns To Salina With Festive Activities For The Whole Family
+
+One In Three Maltese Businesses Now Using AI As Malta Overtakes EU Average
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
 ## Times of Malta
 
 ### Fine arts on display before Dar tal-Providenza auction
@@ -11823,6 +12110,288 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
+### Two bidders vie for new Mater Dei electricity distribution centre
+
+- ID: 116
+- Link: https://timesofmalta.com/article/two-bidders-submit-offers-new-mater-dei-distribution-centre.1138619
+- Published: 2026-12-15T14:31:00+01:00
+- Status: full text (HTTP 200, ~3536 chars)
+
+Skip to content
+
+Two bidders vie for new Mater Dei electricity distribution centre
+
+FMS and Enemalta had jointly announced plans to build a new distribution centre for Malta’s main general hospital in October.
+
+National
+
+Energy
+
+Health
+
+15 December 2026
+
+|
+
+Daniel Ellul
+
+| Comments:
+
+2 min read
+
+FMS and Enemalta had jointly announced plans to build a new distribution centre for Malta’s main general hospital in October. Photo: Times of Malta
+
+Two bidders have submitted four offers for a new electricity distribution centre to feed Mater Dei Hospital.
+
+In total the Foundation for Medical Services received four offers from the two bidders.
+
+BBCE Projects Ltd, submitted two offers worth €67.7 million each while APG JV submitted one bid for €52.1 million, and another for €53.9 million.
+
+In a statement, FMS and Enemalta said the evaluation process will begin shortly.
+
+“We are working closely with Enemalta plc and Mater Dei Hospital to deliver this crucial infrastructure project, which will strengthen the hospital’s security of supply and provide the additional capacity needed for the continued expansion of services to its patients,” the statement said.
+
+Who are the bidders?
+
+BBCE Projects Ltd is a consortium involving Bonnici Brothers and CE Holdings Limited, which is a company owned by Mario Brincat, Mark Camilleri and Darren Alfred Vassallo La Rosa. CE Holdings is also a shareholder in Care Rise Ltd, which won the bid to design an elderly home in Msida.
+
+APG JV is a joint venture led by AG installations and including Polidano Group. AG installations is an Qormi-based electrical works business operated by Andrei Grech.
+
+What is the project?
+
+FMS and Enemalta had jointly announced plans to build a new distribution centre for Malta’s main general hospital in October .
+
+The distribution centre will be built on the hospital grounds, and will reinforce existing energy infrastructure that is almost 20 years old.
+
+Itwill also consolidate the Hospital’s connection to the national grid, with two additional 33kV cables from Enemalta’s 132kV distribution centre in Kappara.
+
+The project will also upgrade the Hospital’s standby power infrastructure, increase redundancy, and ensure continuity of service.
+
+The new energy infrastructure comes among hospital expansion plans including doubling the size of the emergency ward and a new acute psychiatric treatment ward.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Fine arts on display before Dar tal-Providenza auction
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Barefoot and handcuffed man yells for ambulance in court
+
+- ID: 117
+- Link: https://timesofmalta.com/article/barefoot-handcuffed-man-screams-ambulance-pleading-guilty.1138617
+- Published: 2026-12-15T13:32:00+01:00
+- Status: full text (HTTP 200, ~3277 chars)
+
+Skip to content
+
+Barefoot and handcuffed man yells for ambulance in court
+
+Man admits to breaching bail and threatening an inspector after a magistrate calms him down
+
+National
+
+Crime
+
+Court
+
+Buġibba
+
+15 December 2026
+
+|
+
+Emma Borg
+
+| Comments:
+
+2 min read
+
+The 29-year-old appeared in court with handcuffs around his swollen arms and without shoes as he repeatedly pleaded for medical assistance. Photo: Matthew Mirabelli
+
+A 29-year-old man from Buġibba appeared in court barefoot and in handcuffs on Tuesday and pleaded guilty to breaching his bail conditions and to a charge of insulting, threatening or offending a police inspector.
+
+Magistrate Nadine Sant Lia interrupted another sitting after the man shouted for an ambulance in the courthouse corridor. When in court, he held up his swollen arms to show her his handcuffs and said he was in pain and needed medical attention.
+
+The magistrate told him that if he wanted the handcuffs removed, he would have to follow the court’s orders. She offered him a glass of water, which he accepted, and after the situation died down, the hearing went ahead as scheduled.
+
+Police said the man had failed to sign his bail book, meet his probation officer or attend a November 12 hearing before Magistrate Gabriella Vella, who had granted him bail in October.
+
+The man told the court that neither the probation officer nor the psychiatrist it had ordered him to be assigned had been provided. He said this had left him unable to meet his obligations.
+
+Police arrested him in Birkirkara on December 12. He was seen trying to harm himself in the police lock-up and was moved between the lock-up, Mater Dei Hospital and Mount Carmel Hospital. One day later, he allegedly tried to assault Inspector Clayton Abela at Mater Dei.
+
+After consulting his lawyer, Rachel Tua, several times on how to plead, he eventually pleaded guilty, his blackened feet visibly trembling during his admission.
+
+As the court discussed where he should be held, he told the magistrate he had pain in his kidneys and said he had at one point been tied to a bed.
+
+“Look at what state I am in, like a dog, no wonder I feel insane," he said as he pointed to his swollen arms.
+
+The magistrate decided that the best course of action would be to send the man to prison, where he could receive medical assistance, undergo a forensic assessment and speak to a probation officer before any further steps were taken to determine the most appropriate place for his detention.
+
+Inspector Clayton Abela prosecuted. Lawyer Rachel Tua appeared for the accused.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Infrastructure Malta awarded €6m Ħal Far track project without signed contract
+
+NEXT
+
+Fine arts on display before Dar tal-Providenza auction
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
 ## TVM
 
 ### MCCAA issues public warning over three toys posing choking risks - TVMnews.mt
@@ -13669,6 +14238,225 @@ Served from: tvmnews.mt @ 2026-12-15 09:42:05 by W3 Total Cache
 
 -->
 
+### Foreign workers embrace the Maltese language - TVMnews.mt
+
+- ID: 118
+- Link: https://tvmnews.mt/en/news/foreign-workers-embrace-the-maltese-language/
+- Published: Tue, 15 Dec 2026 08:08:26 GMT
+- Status: full text (HTTP 200, ~6721 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Foreign workers embrace the Maltese language
+
+by Michela Spiteri
+
+December 15, 2026
+
+December 15, 2026
+
+Aqra bil-
+
+Malti
+
+The book Kliemna: Essential Maltese Vocabulary , published by the University of Malta’s Department of Maltese, has been launched to support those learning Maltese as a foreign language.
+
+TVMnews spoke to several foreign workers living in Malta who have successfully learned the language.
+
+“Why are you learning Maltese? I’m a nurse and I work at the hospital. We have patients who don’t speak English, and I enjoy speaking to them in Maltese. I believe that when you live in another country, you should learn its language.”
+
+Laura Figliolia, Student learning Maltese
+
+Italian archaeologist Francesco Fontanelli, who works with Heritage Malta, said he decided to study Maltese to improve his language skills. He admitted that one of the biggest challenges for him is mastering the accent.
+
+“For example, when you say ‘ejja’, you understand more about what it means. You do not just learn grammar, but also the meaning behind words. The accent is difficult because there are certain sounds in Maltese that do not exist in Italian. So, even if I listen to them over and over again, I still find it difficult to pronounce them.”
+
+Francesco Fontanelli, Maltese Language Student
+
+Richard Baltrusch, a German engineer living in Malta, admitted that learning Maltese has not been easy. However, he persevered and can now speak the language at a basic level.
+
+“Culture is very important, and I have Gozitan friends in Gozo. They speak Maltese, and I wanted to be able to speak it too.”
+
+Richard Baltrusch, Maltese Language Student
+
+Ayrton-Didier Brincat, a linguist and researcher within the University of Malta’s Department of Maltese, has been teaching the language for the past 20 years.
+
+“Maltese language students are no longer exclusively Maltese. They now come from different backgrounds, both linguistically and culturally.”
+
+Ayrton-Didier Brincat, Linguist and Researcher
+
+These experiences were highlighted during the launch of Kliemna: Essential Maltese Vocabulary , a book published by the University of Malta’s Department of Maltese and designed for people learning Maltese as a foreign language.
+
+Professor Michael Spagnol, a lecturer at the Department of Maltese, explained that the publication is the first in a series based on the Common European Framework of Reference for Languages (CEFR).
+
+“It is a resource that brings together vocabulary and words organised according to the different CEFR levels. There are six levels, from A1 to C2. We are launching the series with Kliemna , a collection of words that belong to everyone, including the hundreds of foreigners who choose to learn Maltese every year.”
+
+Professor Michael Spagnol, Lecturer and Researcher
+
+He added that a considerable number of students are also following online courses from abroad in specialised areas of the Maltese language, including Maltese for healthcare and Maltese for business, among others.
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Labour Party commemorates 52nd anniversary of the Republic of Malta
+
+December 12, 2026
+
+€20,000 pilot programme to empower people with disabilities
+
+December 14, 2026
+
+Prof. Albert Farrugia – from Haemophilia patient to Blood Bank director
+
+December 14, 2026
+
+14 year old to appear before Juvenile Court over vehicle damage in Zejtun
+
+December 9, 2026
+
+Two leopards sent to a zoo in Germany
+
+December 9, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-15 09:09:40 by W3 Total Cache
+
+-->
+
 ## MaltaToday
 
 ### Jonathan Ferris cleared of Egrant perjury charge after six-year court battle - MaltaToday
@@ -13738,6 +14526,13 @@ Served from: tvmnews.mt @ 2026-12-15 09:42:05 by W3 Total Cache
 - ID: 70
 - Link: https://www.maltatoday.com.mt/news/court_and_police/146347/sixyear_prison_sentence_upheld_over_importation_of_one_kilogram_of_cannabis
 - Published: Tue, 15 Dec 2026 09:24:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Court finds no breach of landowners’ rights under new agricultural lease law - MaltaToday
+
+- ID: 119
+- Link: https://www.maltatoday.com.mt/news/court_and_police/146353/court_finds_no_breach_of_landowners_rights_under_new_agricultural_lease_law
+- Published: Tue, 15 Dec 2026 11:27:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ## Independent
@@ -14187,3 +14982,80 @@ Served from: tvmnews.mt @ 2026-12-15 09:42:05 by W3 Total Cache
 - Link: https://www.independent.com.mt/archive/local-news?pg=6293
 - Published: Tue, 06 Aug 2019 11:43:25 GMT
 - Status: title-only (article fetch HTTP 403)
+
+### Business - The Malta Independent Online
+
+- ID: 120
+- Link: https://www.independent.com.mt/business/articles/2023-03-13/business-news/articles/2005-11-20/business-news/MaltaNET-and-DataStream-now-under-one-roof-84061
+- Published: Mon, 14 Dec 2026 16:12:50 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Local - The Malta Independent Online
+
+- ID: 121
+- Link: https://www.independent.com.mt/local/articles/2015-12-12/local-news/articles/2026-12-10/local-news/Festa-ta-Generozita-in-aid-of-Dar-tal-Providenza-on-1-January-2027-6736295393
+- Published: Mon, 14 Dec 2026 16:05:53 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Malta cannot address its growing challenges through five-year political plans – UĦM CEO - The Malta Independent Online
+
+- ID: 122
+- Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMmtYcmhGbFRYeU5LS3Y5eGtkSkZKNllIY2lVU3Z3eURHNHRWOHZaXzF5OUk3ckZtcjJ5M3dFcXdoUS11RU9SZlR4TmktOHBORmg2eWNfNUFJX3E4UEU1UHprWEVyTm1VMUloVkVPV28wbzliT25vV3ZWRmpTa3JaZUtxQnh0d0p5bWFUYks4UlF5WlFIaTI2MFoyb3FQQU5ydHpGdDBJNjU4X3ozaGdjRGMyZ3Bvd1RuMGE3YW0zMnpCa3VTRmFYQzBzQUJHVVpFYlpRUU1uZnduRS1meVRqQXE5TTRXOHE5?oc=5
+- Published: Mon, 14 Dec 2026 07:58:00 GMT
+- Status: title-only (article fetch CBMi decode failed)
+
+### Commissioner for Education’s probe triggers reforms in National Sport School admissions process - The Malta Independent Online
+
+- ID: 123
+- Link: https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMW9TaHlZbS1mWnZaSnJXT3Y1V01BdWUyaUN4TldBNjJBVnRTTEhubmQyV0hmQ0hwaUNrR0ZsME1nNi1RVmNudERlaXY3QW4yMWJ5dE5kSFcyNlBRdVJIZzVsSmV4by1ZZkVIbWNRV0pOZVZXTFlkekxYRkNtTnZRWlN3TTM3T25STWRlU0VyWG9CQ05mUGJJVkdDczN2OEhlTFl3N0tfS1hmWXczY0g1MWNReGZjRkZHcjlsWVFtcldZcUN4d3l6WGlCVkFfSkVEWWJ4d0pTVjVNMGJpMmdUM2hLc1BMN2FvUExCOXNHTmpxeUJKamJrTC01NGg?oc=5
+- Published: Tue, 15 Dec 2026 10:23:00 GMT
+- Status: title-only (article fetch CBMi decode failed)
+
+### Newspaper - The Malta Independent Online
+
+- ID: 124
+- Link: https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wTl9GNU5abFlONUtLZ29pM3VfZ1lRWWc2TjdPUnd0ODQ3MTJ4SUZ1ZkI3UXFqelRDZWRBTUZLaGVpNzdBOHlwRGVlNVJhODlDSmhCU1h3RGw?oc=5
+- Published: Wed, 05 Sep 2018 00:20:07 GMT
+- Status: title-only (article fetch CBMi decode failed)
+
+### News - The Malta Independent Online
+
+- ID: 125
+- Link: https://www.independent.com.mt/archive/local-news?pg=5605
+- Published: Thu, 08 Aug 2019 21:01:55 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### News - The Malta Independent Online
+
+- ID: 126
+- Link: https://www.independent.com.mt/archive/local-news/cookie-declaration?pg=16711
+- Published: Sat, 11 Jan 2025 07:41:57 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Leader - The Malta Independent Online
+
+- ID: 127
+- Link: https://www.independent.com.mt/archive/newspaper-leader?pg=381
+- Published: Sun, 18 Aug 2019 13:39:59 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### News - The Malta Independent Online
+
+- ID: 128
+- Link: https://www.independent.com.mt/archive/local-news?pg=10741
+- Published: Sat, 24 Aug 2019 00:07:18 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### News - The Malta Independent Online
+
+- ID: 129
+- Link: https://www.independent.com.mt/archive/local-news?pg=2385
+- Published: Wed, 14 Aug 2019 11:51:52 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### News - The Malta Independent Online
+
+- ID: 130
+- Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCdFUtTTMwLTRyUHlzVi1XUVh5RVpWSHdFV08zdE1fa1ZDcTRkNzd5WFVfa1VGLVlxM3ZMZnpJSUI4bnVBUjVWQXR3ZXpKYW1wTC0xVGpDY0MzRGdSR0xjaVhXaElaVlBO?oc=5
+- Published: Tue, 06 Aug 2019 11:42:20 GMT
+- Status: title-only (article fetch CBMi decode failed)

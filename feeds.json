@@ -1,0 +1,47 @@
+{
+    "Taiwan Representative Office News": [
+        "https://www.roc-taiwan.org/it/category/%e9%a7%90%e5%9c%b0%e6%96%b0%e8%81%9e/feed/",
+        "https://www.roc-taiwan.org/it/category/%e9%a7%90%e9%a4%a8%e6%b4%bb%e5%8b%95/feed/",
+        "https://news.google.com/rss/search?q=site:mofa.gov.tw+when:2d",
+        "https://feeds.feedburner.com/cnaFirstNews"
+    ],
+    "China Important News": [
+        "https://plink.anyfeeder.com/qstheory",
+        "https://news.google.com/rss/search?q=site:gov.cn+when:24h",
+        "https://news.google.com/rss/search?q=site:xinhuanet.com+when:24h",
+        "https://www.scmp.com/rss/91/feed"
+    ],
+    "International Important News": [
+        "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+        "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "https://www.aljazeera.com/xml/rss/all.xml",
+        "https://www.politico.eu/feed/",
+        "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+        "https://news.google.com/rss/search?q=site:reuters.com+when:24h",
+        "https://news.google.com/rss/search?q=site:apnews.com+when:24h",
+        "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss",
+        "https://www.euronews.com/rss"
+    ],
+    "Malta Local News": [
+        "https://news.google.com/rss/search?q=site:gov.mt/en/Government/DOI+when:7d",
+        "https://news.google.com/rss/search?q=site:maltatoday.com.mt/news+when:24h",
+        "https://news.google.com/rss/search?q=site:timesofmalta.com/news/national+when:24h",
+        "https://www.maltatoday.com.mt/news/national",
+        "https://www.independent.com.mt/newsfeed",
+        "https://tvmnews.mt/en/ahbarijiet_category/local/feed/",
+        "https://theshiftnews.com/feed/",
+        "https://newsbook.com.mt/en/category/news/feed/",
+        "https://lovinmalta.com/feed/",
+        "https://news.google.com/rss/search?q=site:newsbook.com.mt+when:24h",
+        "https://news.google.com/rss/search?q=site:tvmnews.mt+when:24h",
+        "https://news.google.com/rss/search?q=site:theshiftnews.com+when:24h",
+        "https://news.google.com/rss/search?q=site:lovinmalta.com+when:24h"
+    ],
+    "Malta Local Opinions": [
+        "https://news.google.com/rss/search?q=site:maltatoday.com.mt/comment+when:2d",
+        "https://www.maltatoday.com.mt/comment",
+        "https://news.google.com/rss/search?q=site:timesofmalta.com/news/opinion",
+        "https://news.google.com/rss/search?q=site:independent.com.mt/debate",
+        "https://lovinmalta.com/opinion/feed/"
+    ]
+}

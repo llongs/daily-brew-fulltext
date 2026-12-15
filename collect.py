@@ -45,13 +45,9 @@ def main() -> str:
             logger.warning(f"No feeds configured for {category_name}")
             all_articles[category_name] = []
             continue
-        if "International" in category_name:
-            max_items = 50
-        elif "Opinions" in category_name:
-            max_items = 10
-        else:
-            max_items = 20
-        articles = fetch_rss_data(feeds, max_items=max_items)
+        # No per-category / per-feed count cap (2026-12-15 user decision):
+        # max_items=None means fetch everything the feed exposes.
+        articles = fetch_rss_data(feeds, max_items=None)
         logger.info(f"Found {len(articles)} articles for {category_name}.")
         # 只保留总结需要的字段
         cleaned = [
@@ -70,13 +66,55 @@ def main() -> str:
     payload = {
         "date": today,
         "generated_at": datetime.now(MALTA_TZ).isoformat(),
-        "source_repo": "llongs/daily-brew-collect@main",
+        "source_repo": "llongs/daily-brew-fulltext@main",
         "categories": all_articles,
     }
     out_path = os.path.join(DATA_DIR, f"{today}.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
     logger.info(f"Saved {total} articles to {out_path}")
+
+    # Persistent index for later reuse: data/manifest.json catalogues
+    # every daily file ever collected (files are never pruned). Entries
+    # for older files are backfilled from disk if missing.
+    manifest_path = os.path.join(DATA_DIR, "manifest.json")
+    manifest: dict = {"files": {}}
+    if os.path.exists(manifest_path):
+        try:
+            with open(manifest_path, encoding="utf-8") as f:
+                manifest = json.load(f)
+            manifest.setdefault("files", {})
+        except (OSError, ValueError):
+            manifest = {"files": {}}
+    for name in sorted(os.listdir(DATA_DIR)):
+        if not (name.endswith(".json") and name != "manifest.json"):
+            continue
+        if name in manifest["files"]:
+            continue
+        try:
+            with open(os.path.join(DATA_DIR, name), encoding="utf-8") as f:
+                old = json.load(f)
+            cats = old.get("categories", {})
+            manifest["files"][name] = {
+                "date": old.get("date", name[:-5]),
+                "generated_at": old.get("generated_at", ""),
+                "total": sum(len(v) for v in cats.values()),
+                "categories": {k: len(v) for k, v in cats.items()},
+            }
+        except (OSError, ValueError):
+            continue
+    manifest["files"][f"{today}.json"] = {
+        "date": today,
+        "generated_at": payload["generated_at"],
+        "total": total,
+        "categories": {k: len(v) for k, v in all_articles.items()},
+    }
+    manifest["latest"] = f"{today}.json"
+    manifest["updated_at"] = payload["generated_at"]
+    with open(manifest_path, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=2, sort_keys=True)
+    logger.info(f"Updated {manifest_path} ({len(manifest['files'])} files)")
+
     print(out_path)
     return out_path
 

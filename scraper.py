@@ -419,7 +419,10 @@ def fetch_full_article_content(url):
 def fetch_web_articles(url: str, max_items: int = 10) -> list[dict]:
     """
     Scrapes articles from supported websites (Times of Malta, Malta Today, Independent).
+    max_items=None means no cap (2026-12-15 user decision).
     """
+    if max_items is None:
+        max_items = 10 ** 9
     logger.info(f"Scraping web page: {url}")
     articles = []
     

@@ -1,15 +1,18 @@
 # Malta full-text digest — 2026-12-18
 
-Run: 2026-12-18 04:35 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-18 07:51 UTC (GitHub-hosted ubuntu-latest runner)
 
 Full text: Newsbook, The Shift, Lovin Malta, Times of Malta, TVM
-Title-only: MaltaToday, Independent
+Title-only: MaltaToday, MaltaToday Comment, Independent
 
-Title-only means the article page could not be fetched from the runner (MaltaToday and Independent return Cloudflare 403); the title and direct link are recorded instead.
+Title-only means the article page could not be fetched from the runner (MaltaToday and Independent have returned Cloudflare 403 since 2026-11-07); the title and direct link are recorded instead. A successful fetch is kept as full text.
 Mode: incremental -- this run fetched every article not seen in previous fulltext/*.md documents or store/*.jsonl records (Times: lastmod within 48h; Google News: 2-day window; no per-source count cap). New articles carry incrementing IDs; see store/manifest.json.
-Counts: Newsbook: 10 total (10 new this run); The Shift: 5 total (5 new this run), 5 already seen; Lovin Malta: 12 total (12 new this run); Times of Malta: 53 total (53 new this run), 83 already seen; TVM: 18 total (18 new this run), 36 already seen; MaltaToday: 17 total (17 new this run), 8 already seen; Independent: 31 total (31 new this run), 30 already seen.
+Counts: Newsbook: 10 total (0 new this run); The Shift: 5 total (0 new this run); Lovin Malta: 12 total (0 new this run), 12 already seen; Times of Malta: 65 total (12 new this run), 87 already seen; TVM: 18 total (0 new this run), 50 already seen; MaltaToday: 17 total (0 new this run), 24 already seen; MaltaToday Comment: 3 total (3 new this run); Independent: 39 total (8 new this run), 51 already seen.
+Carried forward: 146 articles from the earlier run today; 23 new this run.
 
 ## Newsbook
+
+_Note: HTTPSConnectionPool(host='newsbook.com.mt', port=443): Max retries exceeded with url: /en/category/news/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='newsbook.com.mt', port=443) at 0x7f5b93067d10>, 'Connection to newsbook.com.mt timed out. (connect timeout=30)'))_
 
 ### PN demands financial plan for newly announced ‘Malta in Motion’ agency
 
@@ -2476,6 +2479,8 @@ Today’s Mass and Rosary
 December 17, 2026
 
 ## The Shift
+
+_Note: feed returned HTTP 200 but no items_
 
 ### Melita’s bid for Epic lands with watchdog nine years after first merger bid collapsed
 
@@ -15879,7 +15884,1835 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
+### December 18: The front page of Times of Malta 10, 25 and 50 years ago
+
+- ID: 486
+- Link: https://timesofmalta.com/article/december-18-front-page-times-malta-10-25-50-years-ago.1138150
+- Published: 2026-12-18T08:01:00+01:00
+- Status: fetch failed (HTTP 200)
+
+### From Ta’ Pinu to the world
+
+- ID: 487
+- Link: https://timesofmalta.com/article/ta-pinu-world.1138748
+- Published: 2026-12-18T07:30:00+01:00
+- Status: full text (HTTP 200, ~3276 chars)
+
+Skip to content
+
+From Ta’ Pinu to the world
+
+Gozitan priest brings pastoral experience home
+
+Community
+
+Gozo
+
+Religion
+
+Events
+
+18 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+2 min read
+
+Fr Dominic Sultana discussing his ministry work with Charles Spiteri coffee in Victoria.
+
+Many people remember Fr Dominic Sultana at Ta’ Pinu national shrine and through his programme on Radju Marija. His ministry today has taken him far beyond the Maltese Islands, serving communities in Canada, the US, Ireland, New Zealand and Malaysia. Through retreats and parish missions, he helps people deepen their relationship with God, learn to listen to one another and bring faith into everyday life.
+
+Yet, the connection with Ta’ Pinu remains central to his story.
+
+“At Ta’ Pinu, I spent many hours hearing confessions and accompanying people spiritually,” Fr Dominic says. “Those encounters helped me understand how much it matters to be heard, and how faith touches the real questions people carry.”
+
+Ordained in 2005, Fr Dominic belongs to the Gozo Diocese. He holds a doctorate in spiritual theology from the Teresianum in Rome and has also served as parish priest of Għasri. His work brings together study and pastoral experience. Through a retreat themed ‘Made for More’ and a seminar entitled ‘Christlike Listening’, participants learn to make space for prayer, reflect on their identity in Christ and consider God’s calling.
+
+“My hope is that people leave with something they can put into practice,” Fr Dominic says. “That might mean a deeper relationship with God, a clearer sense of purpose, or a different way of listening to someone at home.”
+
+Although settings and cultures change, the work centres on familiar human concerns: relationships, belonging, faith and the search for meaning.
+
+Fr Dominic will be bringing this experience home, leading two ‘Made for More’ retreats at Manresa Retreat House in Victoria; one in Maltese from January 15 to 17, and another in English from January 22 to 24. More information is available at www.godmediation.world.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Thailand swelters in 'El Niño-linked' warm winter
+
+NEXT
+
+December 18: The front page of Times of Malta 10, 25 and 50 years ago
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Thailand swelters in 'El Niño-linked' warm winter
+
+- ID: 488
+- Link: https://timesofmalta.com/article/thailand-swelters-el-ninolinked-warm-winter.1138762
+- Published: 2026-12-18T07:20:00+01:00
+- Status: full text (HTTP 200, ~4118 chars)
+
+Skip to content
+
+Thailand swelters in 'El Niño-linked' warm winter
+
+Daytime temperatures reached 35 to 36 degrees Celsius, compared to the usual 33 to 34
+
+World
+
+Thailand
+
+Climate change
+
+Environment
+
+18 December 2026
+
+|
+
+AFP
+
+| Comments:
+
+2 min read
+
+Guests eat breakfast on a hotel balcony. Thailand is sweltering through an unusually warm winter, according to a government meteorologist, who said a powerful El Nino was partly to blame. Photo: AFP
+
+Thailand is sweltering through an unusually warm winter, according to a government meteorologist, who said a powerful El Niño was partly to blame.
+
+"Normally, we get several cold spells -- a winter worthy of its name," Somkuan Tonjan of the Thai Meteorological Department told AFP in an interview on Thursday.
+
+"But this year, it's cold for just one day, and the next day it's hot again."
+
+He said daytime temperatures reached 35 to 36 degrees Celsius, compared to the usual 33 to 34.
+
+The heat was felt during Wednesday's royal cremation in Bangkok, when authorities handed out sun umbrellas and set up hundreds of fans to cool crowds of mourners who gathered to bid farewell to the late Queen Mother Sirikit.
+
+Earlier this week, city officials also urged residents to work from home amid high levels of PM2.5, cancer-causing microparticles.
+
+Somkuan said unusually weak winds have trapped pollutants "like a blanket" over the capital.
+
+Thailand officially entered winter in November, kicking off a traditionally cooler period that coincides with the country's peak tourist season.
+
+But Somkuan said a very strong El Niño has weakened the northeast monsoon and limited the influx of cold air from China.
+
+"Although it is currently winter, it is a winter occurring amidst a very strong El Niño phenomenon," he said.
+
+El Nino is a natural climate pattern that develops every two to seven years, driving major changes in weather that add to the long-term warming caused by human activities.
+
+The World Meteorological Organisation says the current El Niño is the strongest since modern records began in 1950.
+
+Thailand's mountainous north has remained relatively cool, Somkuan said, and lower temperatures are expected next week across the nation, lasting into the New Year.
+
+But he noted all but one month so far this year have recorded above-average temperatures in Thailand - and said 2027 also promised to be a scorcher.
+
+Temperatures next summer could reach as high as 44C in northern and upper northeastern Thailand. And while April is normally the hottest month, the heat may extend to May.
+
+Beyond the immediate effects of El Niño, Somkuan said he is concerned about rising temperatures and increasingly unpredictable weather caused by climate change.
+
+"We probably won't return to the cold weather we used to have. Temperatures are only going up," he said.
+
+He called for greater preparedness, adding: "The question is how we adapt."
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+How Afghan women are resisting the medical school ban
+
+NEXT
+
+December 18: The front page of Times of Malta 10, 25 and 50 years ago
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### How Afghan women are resisting the medical school ban
+
+- ID: 489
+- Link: https://timesofmalta.com/article/afghan-women-resisting-medical-school-ban.1138761
+- Published: 2026-12-18T07:05:00+01:00
+- Status: full text (HTTP 200, ~7195 chars)
+
+Skip to content
+
+How Afghan women are resisting the medical school ban
+
+The Taliban government threw women out of universities, then in 2024 expanded that ban to medical institutes
+
+World
+
+Health
+
+Afghanistan
+
+Gender
+
+Human rights
+
+18 December 2026
+
+|
+
+AFP
+
+| Comments:
+
+4 min read
+
+This photograph taken on October 13, 2021 shows Afghan female students pursuing to be midwives, attending a class at the Community Midwifery Education School in Maidan Shar, in Afghanistan's Wardak province. Photo: AFP
+
+Cut off from qualifying as doctors, nurses, midwives and more, Afghan women have turned to clandestine learning or sought to escape their country, an AFP investigation found.
+
+The Taliban government threw women out of universities, then in 2024 expanded that ban to medical institutes.
+
+With the impact of those measures hitting healthcare nationwide, more than 20 medics, speaking to AFP on condition of anonymity, said they have shifted to secretive studies or wanted to leave their homeland.
+
+This photograph taken on October 13, 2021 shows Afghan female students pursuing to be midwives, attending a class at the Community Midwifery Education School in Maidan Shar. Photo: AFP
+
+AFP found just one case of women studying inside Afghanistan to the same standard men may expect.
+
+Staff at one organisation spent three months preparing an in-house course for physiotherapists, hiring external doctors to help them run a two-year programme.
+
+"To get hold of the curriculum itself was not easy, so we went through the male students" who were still at university, said Asia, a trainer at the organisation.
+
+Sana, a physiotherapist in her 20s, said the programme had far surpassed her segregated university, where the dwindling number of women teachers had lacked subject knowledge.
+
+"We asked what sensory and motor nerves were and they answered, 'God knows'," said Sana, who, along with all interviewees, was given a pseudonym for security reasons.
+
+The closed-door classes have enabled the women to become physiotherapists, but without a government-stamped qualification they cannot work outside their organisation.
+
+Other training programmes offered to hospital staff are usually limited in scope, AFP found, covering topics such as infections or medicines, and last a few days at best.
+
+Travelling for such opportunities can also be impossible for women, who are bound by morality police rules that stop them from going long distances without a male relative.
+
+Nida, an outpatient doctor in her 40s, said she missed out on a 10-day programme in another city because she's widowed and has no one to chaperone her.
+
+"We feel that women's presence is not valuable in this society," she said.
+
+Afghan female students gather outside the Omid Institute of Health Sciences in Kabul on December 3, 2024. Photo: AFP
+
+'Wasted potential'
+
+Afghan volunteers have established Woman Online University, which has multiple health-related degrees including medicine and nursing.
+
+Their students secretly undergo practical training in multiple provinces, university staff told AFP, due to unofficial arrangements with hospitals.
+
+Deeba, a midwife in her fifth semester of the university's psychology degree, said following the course was hard because of chronic electricity and internet issues.
+
+"The online system might be better abroad, in the world outside Afghanistan," she said.
+
+Khatera, a hospital translator who studied medicine for four years, was able to transfer some of her credits last year and get an online scholarship at the US-based University of the People.
+
+But most of her 35 classmates were out of work or had stopped studying completely despite getting top grades at medical school.
+
+"There's just so much wasted potential," she said.
+
+Seeking an exit herself, Khatera applied to more than 30 universities across Europe and North America, but failed to get a scholarship.
+
+Costs, visas and the male guardian rule were all cited as nearly insurmountable obstacles to leaving Afghanistan, but women are finding ways out.
+
+They have reached countries including Oman, Bangladesh, the United States and Germany, changing careers or resuming their education.
+
+Saba, who graduated in dentistry but missed the qualifying exam, said some of her classmates found a husband in order to emigrate.
+
+"Using marriage as an excuse, they go and fulfil their dreams of education," said Saba, in her late 20s, who distributes medicines at a hospital.
+
+Afghan burqa-clad women wait in a queue to receive free iftar meal during the Islamic holy fasting month of Ramadan, on the outskirts of Kabul on March 12, 2025. File photo: AFP
+
+'Massive impact'
+
+More than five years after the Taliban authorities took power and with no newly qualified women entering Afghanistan's healthcare system, medics still working are reaching their limits.
+
+Asked about the lack of women medics, health ministry spokesman Sharafat Zaman said "we are not facing challenges stemming from a shortage of female personnel".
+
+But Nasreen, who was a fifth-year medical student and now works in health promotion, said she is so tired of the worsening conditions that she wants to leave.
+
+Neelab, a paediatric nurse, has become anxious and doesn't want to spend another day in Afghanistan.
+
+While the younger medics want to emigrate to study and reach their career goals, the older ones spoke about the teenage girls who are banned from school.
+
+After working as a doctor for nearly 20 years, Nida wants to follow her surgeon sister who has already fled abroad with her family.
+
+"Depriving women of work and education doesn't only affect them individually, but it has a massive impact on the family and the whole of society."
+
+Farida, an anaesthetist who returned to Afghanistan years ago after living as a refugee in Pakistan, started crying when asked about her own daughters.
+
+Medics "want to go somewhere, not for themselves, for the future of their children", she said, describing the situation as a "disaster".
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+St Dominic’s Priory in Rabat organising Christmas fundraising event
+
+NEXT
+
+Thailand swelters in 'El Niño-linked' warm winter
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### St Dominic’s Priory in Rabat organising Christmas fundraising event
+
+- ID: 490
+- Link: https://timesofmalta.com/article/st-dominic-priory-rabat-organising-christmas-fundraising-event.1138733
+- Published: 2026-12-18T07:00:00+01:00
+- Status: full text (HTTP 200, ~2665 chars)
+
+Skip to content
+
+St Dominic’s Priory in Rabat organising Christmas fundraising event
+
+Proceeds will go towards restoration of recently collapsed cloister roof
+
+Community
+
+Christmas
+
+Concert
+
+Rabat
+
+Charity
+
+18 December 2026
+
+|
+
+Press Release
+
+| Comments:
+
+1 min read
+
+St Dominic’s Priory, Rabat. Photo: Facebook
+
+A four-day festive Christmas market and community fundraiser is taking place until Sunday at St Dominic’s Priory in Rabat, in collaboration with the Rabat local council.
+
+All proceeds from the event will go towards the restoration of the priory, as part of its cloister roof recently collapsed following heavy rainfall. The damage follows serious problems caused by Storm Harry in January, which had already severely damaged the historic roof. The estimated cost of repairing the roof alone is around €600,000.
+
+Highlights across the weekend include a market and crib exhibition and performances by Connie Francis Zerafa, Raquela Dalli Gonzi, Daniel Muscat Caruana, Ta’ Mlit Choir, Shawn Ciantar, Sisters’ Choir, Ceci & Krissy, and a Christmas concert by the St Paul Choral Society (Sunday at 7pm). There will also be daily children’s activities (with the Children’s Ministry Malta), a bouncy castle, donkey rides on Saturday and Sunday, Rabat Scouts display, raffles, and photo opportunities with Father Christmas.
+
+Christmas at the Priory kicked off yesterday and continues today from 4.30 to 9pm and tomorrow and on Sunday from 10am to 10pm.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Congress passes ban on US imports of Chinese autos
+
+NEXT
+
+How Afghan women are resisting the medical school ban
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Congress passes ban on US imports of Chinese autos
+
+- ID: 491
+- Link: https://timesofmalta.com/article/congress-passes-ban-us-imports-chinese-autos.1138760
+- Published: 2026-12-18T06:45:00+01:00
+- Status: full text (HTTP 200, ~4537 chars)
+
+Skip to content
+
+Congress passes ban on US imports of Chinese autos
+
+Washington wants to send a message to Beijing as congressional panels probe the scandal surrounding Nvidia and the diversion of semiconductor chips to China
+
+World
+
+USA
+
+Automotive
+
+China
+
+18 December 2026
+
+|
+
+AFP
+
+| Comments:
+
+2 min read
+
+The bill now awaits President Donald Trump's signature amid overwhelming bipartisan support. File photo: AFP
+
+The US House of Representatives gave final approval Thursday to legislation that would ban imports of Chinese automobiles, clearing the bill for President Donald Trump's signature amid overwhelming bipartisan support.
+
+The "Connected Vehicle Security Act of 2026," which has drawn strident criticism from Beijing, bans for at least 15 years the importation, manufacture and sale of vehicles linked to China and also prohibits Chinese-linked vehicle technologies.
+
+Backers of the legislation argued that American companies faced impossible odds in competing against Chinese automakers due to government subsidies from Beijing.
+
+The legislation, criticised by some environmentalists, was also propelled by widespread appetite in Washington to send a message to Beijing as congressional panels probe the scandal surrounding Nvidia and the diversion of semiconductor chips to China.
+
+Autos imported from China are already essentially banned from sale in the United States due to punishing US tariffs. But lawmakers from Michigan and other states with a heavy auto industry presence described any potential arrival of Chinese autos as an existential threat.
+
+"This is a historic day for America's autoworkers and the future of our domestic auto industry," said US congresswoman Debbie Dingell, a Democrat from Michigan.
+
+"We have taken a critical step toward ensuring the next generation of vehicles is built here in America by American workers," she added.
+
+"We have the best auto manufacturers in the world, and America's auto workers can compete with anyone on the global stage if we have a level playing field."
+
+China opposition
+
+China's foreign ministry said before the legislation passed in the House that authorities would "closely follow the developments and take measures to resolutely safeguard the legitimate and lawful rights and interests of Chinese enterprises".
+
+"China urges the United States to abide by market economy principles" and stop "politicising or weaponising trade issues", spokesman Guo Jiakun said at a news conference on Thursday.
+
+The legislation had passed the House last week but hit a speed bump in the Senate, where it was initially blocked by Kentucky Republican Rand Paul.
+
+Paul dropped his opposition, saying on X that "after fighting my changes and trying to get me to back down, the bill authors finally gave in at the last minute and were forced to scrap their Big Labour language."
+
+Republican Senator Bernie Moreno of Ohio said at a news conference that the bill was modified to increase the size of the stake Chinese entities could hold in US assets to qualify for an exemption.
+
+The bill means that automakers can hold no more than 20 per cent by January 1, 2030, up five per cent from the original level.
+
+The shift helps insulate Mercedes-Benz, in which Chinese interests currently hold almost a 20 per cent stake.
+
+Moreno called the modification an "immaterial change."
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Announcements – December 18, 2026
+
+NEXT
+
+St Dominic’s Priory in Rabat organising Christmas fundraising event
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Announcements – December 18, 2026
+
+- ID: 492
+- Link: https://timesofmalta.com/article/announcements-december-18-2026.1138747
+- Published: 2026-12-18T06:30:00+01:00
+- Status: full text (HTTP 200, ~6421 chars)
+
+Skip to content
+
+Announcements – December 18, 2026
+
+Today’s social and personal listings
+
+Community
+
+Social and personal
+
+Obituaries
+
+18 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+4 min read
+
+Photo: Times of Malta
+
+Obituaries
+
+CRISTIANO. On December 15, at Casa Antonia, Balzan, LOUIS, widower of Yvonne, née Naudi, passed away peacefully, surrounded by his loved ones and comforted by the rites of Holy Church. A beloved husband, father and grandfather, he is deeply mourned by his daughter Sandra and her partner Anton Spiteri, his son Josef, his grandsons Matthias and Andrea, his brother Joe, widower of Myra, née Diacono, his sisters Vivienne, widow of Philip Cassar and Yvonne, widow of Aldo Millo, his brothers-in-law Silvio and his wife Nathalie, Tonio, his sisters-in-law Liliana, Therese and Mary Naudi, all respective families, other relatives and numerous friends. The funeral cortège leaves Casa Antonia tomorrow, Saturday, December 19, at 11.30am, for the Immaculate Heart of Mary Mother of the Church parish, Tal-Ibraġ, where Mass præsente cadavere will be said at 12 noon followed by interment at Santa Maria Addolorata Cemetery. “Like his Maker he went around doing good throughout all his life”. Lord, grant him eternal rest. Special thanks go to Ms Corinne Scicluna Ward and all the staff of Casa Antonia who looked after him with so much care and dedication.
+
+DOUGALL. On December 16, HENRIETTE, of Sliema, director of ITC Ltd, Blata l-Bajda, aged 73, passed away peacefully comforted by the rites of Holy Church. She will always be loved by her husband John, her children Ilona and her husband Isaac, Lara and her husband David, Kristina and her husband Jean Paul, Matthew and his wife Naomi, her grandchildren Noah, Gianmatteo, Henry, Zachary and Nikolai, her brother Mario and her sisters Marcelle and Jacqueline, Jean, widow of her brother Joseph, her brother-in-law Ralph, all their families, other relatives and friends. The funeral cortège leaves Mater Dei Hospital tomorrow, Saturday, December 19, for Jesus of Nazareth parish church, Sliema, where Mass to celebrate her life will be said at 10am, followed by interment in the family grave at Santa Maria Addolorata Cemetery. Lord, grant her eternal rest.
+
+In Memoriam
+
+AGIUS CONDACHI. Fond and loving memories of our dearest MABEL, today the first anniversary of her demise. Lovingly remembered and very deeply missed by her children Ray, Irene, Celine and their respective families. Lord, grant her eternal rest.
+
+DE GAETANO. In loving memory of our dearest father GEORGE, today being the 15th anniversary of his passing to eternal life. He is fondly remembered by his children Joanna and her husband Alfred, Roger and his wife Gillian, Edward and Daniela. He is also lovingly remembered by his grandchildren.
+
+LEONE-GANADO. In loving memory of JOSETTE on her 17th anniversary. Fondly remembered and greatly missed by her husband Philip and Shirley, her children Alexia and Julian, Philip A, Chiara and Kristina, her grandchildren Lucia, Alex and Pippa and her mother Violet Depares. Masses for the repose of her soul will be celebrated today at St John of the Cross parish church, Ta’ Xbiex. Lord, grant her eternal rest.
+
+PACE – Captain OLIVER PACE. Lovingly and gratefully remembered on the 40th anniversary of his death. Forever in our thoughts and prayers. Fondly remembered by his daughters Joanne, Sandra, Victoria and Jenny and husband Robert, his son Michael, his four grandchildren and other relatives. Mass for the repose of his soul will be celebrated this evening at 6.30 at the Carmelite church, Balluta. Eternal rest grant unto him, O Lord.
+
+SANT FOURNIER. Remembering with love our wonderful sister DOLLY, every day and especially today, the 19th anniversary of her demise. Forever in our thoughts and prayers. Peter and Diana, Stephanie and Albert, Raphael and Pippa and their families.
+
+TOLEDO – MALOU. Treasured and unfading memories of a most beloved mother, today the 15th anniversary of her demise. So deeply loved, so sadly missed. Peter and Diana, Stephanie and Albert, Raphael and Pippa, grandchildren and great-grandchildren.
+
+Those we love don’t go away.
+
+They walk beside us every day.
+
+In ever loving memory of ANNE ZAMMIT DIMECH today the 15th anniversary of her demise. Very dearly remembered by her son John, her in-laws Anthony Zarb-Dimech, his wife Petronela and their daughter Alexia Sara, other relatives and friends. Mass for the repose of her soul will be said on Monday, December 21, at 6.30pm, at Balluta parish church. Lord, grant her eternal rest.
+
+In loving memory of JOHN GAMBINA on the first anniversary of his passing. Beloved husband, father and grandfather. Deeply missed by his wife Mariella, his children Juan, Francesca and Michaela, his grandchildren Hannah, Samarah, Rebekah, Pippa and Gianni, his brother and sister, relatives and friends. A Mass for the repose of his soul will be said on Friday, December 18 at 6.30pm at Jesus of Nazareth Church, Sliema. May he rest in eternal peace.
+
+To book an obituary or an In Memoriam notice from Monday to Friday – during office hours (8am-4pm) – e-mail [email protected] . On Saturday and Sunday, all day, and Monday to Friday after office hours, e-mail [email protected] .
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Letters to the editor - December 18, 2026
+
+NEXT
+
+Before darkness falls
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Letters to the editor - December 18, 2026
+
+- ID: 493
+- Link: https://timesofmalta.com/article/letters-editor-december-18-2026.1138715
+- Published: 2026-12-18T06:30:00+01:00
+- Status: full text (HTTP 200, ~4558 chars)
+
+Skip to content
+
+Letters to the editor - December 18, 2026
+
+Today's letters by Times of Malta readers
+
+Opinion
+
+18 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+3 min read
+
+Image: Times of Malta
+
+St Philip Band foundation
+
+Philip Balzan of Żebbuġ writes:
+
+Henry Camilleri’s letter ‘ Żebbuġ band foundation ’ (November 27) begs some clarifications.
+
+He started off by declaring that the president of Malta had been asked to patronise a concert at the Manoel Theatre by St Philip Band Club on November 29, “marking what the club presents as 175 years since its foundation in 1851”. Wrong assertion, which goes to show how well he checks his facts and the level of prejudice in his writing.
+
+The occasion was the annual concert marking the feast of St Cecilia organised by the national Association of Malta Band Clubs. St Philip Band was this year’s guest band, which, luckily, coincided with the 175th anniversary of its foundation.
+
+He provided copies of two insertions from the April 1889 issues of the newspaper Malta. The first, carried on April 11, gave details of the musical programme that was to be executed by La Società Filarmonica San Filippo directed by G. Borg. The second, carried a few days later, on April 23, referred to the musical programme executed on April 14 by La Società Filarmonica del Casino S. Filippo.
+
+It is obvious that the second insertion clarified an important detail. At that time in Żebbuġ there was a Filarmonica San Filippo as well as the Casino S. Filippo but one did not belong to the other, as Camilleri wrongly asserts.
+
+So, if the Casino S. Filippo did not belong to La Società Filarmonica San Filippo to whom did it belong?
+
+Image 1
+
+Image 2
+
+The two insertions (above) leave no doubt as to the answer to that question. The one on the left comes from page 257 of the Guida Generale of 1893 and that on the right from page 276 of the same publication of 1899.
+
+These are clear and leave no room for interpretation as do other arguments made in the article by Camilleri. In his book (The Founding of De Rohan Band in 1860 and of St Philip Band in 1889), published earlier this year, Camilleri concluded that the band which held its very first musical programme in public (as stated in the insertion of April 23, 1889 in Malta cited earlier, was St Philip Band. Wrong. In fact, the second insertion in Malta makes it clear that the band in question actually was united with the Casino San Filippo.
+
+Camilleri conveniently latched on to the name of the band in the first insertion to declare 1889 as the start of Filarmonica S Filippo. In fact, combining all the above extracts it turns out that 1889 was actually the start of the band he claims begun in 1860. The writers he quoted (Ciappara and Castagna) never mentioned the name of the band they said was established in 1860.
+
+Letter of thanks by Zebbug archpriest
+
+There is ample evidence that St Philip Band existed well before 1889. It even had its own administrative society – a break with the normal practice of the time, which helped it to survive and prosper. Other previous bands which depended on one person for their organisation died out when the individual called it a day.
+
+This 1864 letter by Żebbuġ archpriest Francesco Borg proves the existence of the society of Banda San Filippo. This was in recognition of for its help in collecting funds for the silver statue of St Philip in prior years.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Announcements – December 18, 2026
+
+NEXT
+
+Before darkness falls
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Wanted: men and women of character
+
+- ID: 494
+- Link: https://timesofmalta.com/article/wanted-men-women-character.1138682
+- Published: 2026-12-18T06:30:00+01:00
+- Status: full text (HTTP 200, ~6167 chars)
+
+Skip to content
+
+Wanted: men and women of character
+
+Polarisation often has its roots entrenched in convictions to which we cling tenaciously, writes Fr Alfred Micallef
+
+Opinion
+
+Comment
+
+18 December 2026
+
+|
+
+Fr Alfred Micallef
+
+| Comments:
+
+4 min read
+
+Polarisation has become the order of the day in Malta. File photo: Times of Malta
+
+On Pope Leo XIV’s flight back to Rome following his visit to Argentina and other Latin American countries, an Argentine journalist told him that, before his visit, there had been considerable political polarisation in Argentina, with practically everyone talking about it. “After your visit,” she continued, “today in Argentina, the only thing people are talking about is you… What advice could you offer Argentina in the aftermath of your visit?”
+
+“More and more, I think,” Pope Leo replied, “we’re all realising how we’ve allowed ourselves to be carried away by algorithms and a polarisation that isn’t accidental – that, in many situations, has been intentionally provoked.”
+
+Unfortunately, in our country, polarisation has become the order of the day. It extends from parish festas to the highest levels of society and political life.
+
+There is little need to demonstrate that nothing good comes out of polarisation.
+
+As long as one side insists that something is “white” while the other maintains that it is “black”, no meaningful progress is possible.
+
+The greatest casualty of this attitude is the common good. When the common good is neglected, everyone loses.
+
+Polarisation often has its roots entrenched in convictions to which we cling tenaciously.
+
+We are seldom aware that, at times, our reluctance to allow these convictions to be challenged stems from an inner doubt about their validity.
+
+I believe that, in Malta, ideological differences are no longer the principal issue in political life.
+
+The various political parties have, more or less, moved towards the centre ground. We must therefore look elsewhere to understand the roots of our political polarisation.
+
+One possible explanation is the strong emotional attachment many Maltese people have to their political party. They support it in much the same way as they support their favourite football team. Whether their party is actually serving the best interests of the country becomes secondary. As in football, winning is what matters. The victory of one’s own team takes precedence over everything else.
+
+One might have expected education to have helped people move beyond this mentality. Unfortunately, this has not happened.
+
+For many, allegiance to a political party is not a choice made through rational reflection but one driven by immediate self-interest and by emotion. The affective dimension of our personality often proves to be more powerful than the intellect.
+
+Politicians appeal to people’s emotions rather than to their minds - Fr Alfred Micallef
+
+Sadly, many politicians understand this well and know how to exploit it. They appeal to people’s emotions rather than to their minds. In doing so, they find polarisation a useful political instrument. When the common good is not their primary concern, they use whatever means that can help them win the game.
+
+Pope Francis introduced the Church to the synodal way of thinking. ‘Synod’ comes from the Greek for ‘walking together’. This idea of walking together is a first step towards overcoming the tendency to stand in opposition to one another.
+
+Truth is rarely found entirely on one side. There is often an element of truth in both positions. By allowing our own proposals to be challenged and listening attentively to the arguments of others, we may arrive at a solution that brings together and improves upon the best elements of both.
+
+This requires genuine listening: listening not merely to prepare a rebuttal but to understand and appreciate the other person’s point of view. This approach is valuable whenever a group of people come together to seek the best possible solution to a problem.
+
+Such an approach demands courage: the courage to allow our own ideas to be challenged. It requires humility: the humility to acknowledge that there may be something worthwhile in what the other person is proposing. Above all, it requires participants to set aside their personal interests and ambitions and pursue the common good as their sole objective.
+
+Of course, this is a tall order. It is an attitude that can be expected only of men and women of character. It does not mean that the two sides must necessarily reach an agreement every time a decision has to be made.
+
+What it does mean is that they must be willing to listen to the other person’s proposal and consider whether their own position could be improved, enriched or perfected by it.
+
+They must approach a discussion with an open mind.
+
+This is the attitude expected of anyone who genuinely wishes to serve the country. And it is an attitude that, unfortunately, only men and women of character can sustain.
+
+Fr Alfred Micallef is a member of the Society of Jesus.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Announcements – December 18, 2026
+
+NEXT
+
+Before darkness falls
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Before darkness falls
+
+- ID: 495
+- Link: https://timesofmalta.com/article/darkness-falls.1138681
+- Published: 2026-12-18T06:30:00+01:00
+- Status: full text (HTTP 200, ~8454 chars)
+
+Skip to content
+
+Before darkness falls
+
+Real security stems from stable neighbours, reliable trade and open diplomacy, writes Evarist Bartolo
+
+Opinion
+
+Comment
+
+Council of Europe
+
+War
+
+18 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+5 min read
+
+European Commission president Ursula von der Leyen, centre, at the G20 Leaders’ Summit in Miami. On the left are Egyptian President Abdel Fattah El-Sisi and Russian Foreign Minister Sergey Lavrov. Photo: AFP
+
+Whenever someone suggests the European Union rethink its global role – pursuing dialogue and relentless diplomacy instead of military posturing and treating the Global South as an equal – they are dismissed at best as a dreamer and at worst as a traitor.
+
+In reality, the opposite is true. Those clinging to a lingering colonial mentality are the real dreamers – betraying the founding dream of a European Union built for peace, justice and prosperity by believing Europe can lecture from a moral pedestal and revive Western supremacy through coercion or military blocs.
+
+Those who speak only of hardening borders, expanding military alliances and preparing for perpetual confrontation are trapped in yesterday’s world. Meanwhile, two figures from post-war Italy – Florence’s visionary mayor Giorgio La Pira and ENI founder Enrico Mattei – remain remarkably modern. At the height of the Cold War, when the planet was divided into two hostile camps, they already understood how to navigate a multipolar world.
+
+They were hard-headed realists who knew lasting security cannot be built on dominating others. Decades after their deaths, their names are still spoken with respect across different continents where people remember who approached them with dignity, as partners rather than vassals.
+
+Europe urgently needs their compass because the ground beneath us has shifted – globally and within our borders. The EU is experiencing a profound geopolitical, economic and technological decline, compounded by a crisis of legitimacy. Across the continent, citizens feel disconnected from governments that neglect their welfare. Instead of investing in healthcare, education and social services, leaders divert scarce funds into war and armaments.
+
+Trust in institutions is eroding as Europe has financialised its economy and de-industrialised, rendering itself uncompetitive through soaring energy costs while pouring billions into its proxy war with Russia in Ukraine instead of serving the common good.
+
+Nowhere is this failure felt more acutely than among young Europeans – taking to the streets across the continent in recent weeks – locked out of stability by skyrocketing housing costs and precarious work. Facing a demographic winter and lagging in AI, Europe no longer possesses the strength to dictate terms to the rest of the world and to govern itself.
+
+Sleepwalking into war
+
+Rather than putting its house in order, EU leadership manufactures enemies in Russia, China and Iran, stoking fear of “barbarians at the gate” so citizens accept surging war spending over welfare and wealth creation. Europe must recover the ambition of a “common European home” – open, peaceful and anchored in dialogue. This requires reclaiming democratic sovereignty and asserting a people’s right to control their economy, resources and choices.
+
+Today, sovereignty faces a dual threat. Externally, EU leaders chose in the 1990s to back NATO expansion – dividing Europe once again instead of building on the cooperative security architecture born in Helsinki in 1975 – while surrendering control over infrastructure and data to foreign Big Tech and AI monopolies.
+
+Engaging Beijing, Moscow, Tehran and the Arab world is intelligent statecraft - Evarist Bartolo
+
+Internally, unchecked centralisation strips member states of democratic agency, risking turning smaller nations like Malta into colonies governed by distant Brussels technocrats. Defending both national democratic agency and European technological and energy sovereignty is the only way to remain free and cooperate globally as equals.
+
+For La Pira, sovereignty served human dignity and peace among peoples. For Mattei, true decolonisation required energy sovereignty; supporting the emancipation of other nations was the surest way to guarantee our own.
+
+This was the essence of the ‘Mattei formula’. When Mattei broke the oil cartel by offering producing nations 75 per cent of profits, he knew plundering breeds resentment, whereas partnering builds reliable allies. His core doctrine was that emerging nations must hold the keys to their own development rather than remaining captive to “energy colonialism” imposed by Western oil oligopolies.
+
+We must apply the Mattei method to today’s green transition. The old extractive model strips critical minerals – lithium, cobalt, rare earths – and solar potential from Africa, leaving environmental degradation while multinationals pocket the wealth. A modern Mattei approach would build refineries, supply chains and research centres directly in Africa, transferring technology and training local engineers. Africa builds its own industrial base; Europe gains trustworthy partners.
+
+This brings us to the Mediterranean, which La Pira famously described in a 1958 letter to Pope Pius XII not as a moat separating Europe from its neighbours but as a shared space of dialogue: “The peoples bordering the Mediterranean have, whether they want it or not, a common destiny.”
+
+For Malta and Europe, looking south with La Pira’s eyes is no longer poetic aspiration; it is survival. Demographic projections show five young Africans for every middle-aged or elderly European within decades – a reality we cannot manage with barbed wire, only through a partnership of equals. Shared development is not sentimental ‘do-goodism’; it is political and economic realism, essential to securing a viable future for our children.
+
+Critics ask whether a strained Europe can afford partnerships instead of rearming against Russia or China. History shows powers in economic and demographic decline hasten their ruin through arms races that drain housing, healthcare, education and welfare. Real security stems from stable neighbours, reliable trade and open diplomacy.
+
+Engaging Beijing, Moscow, Tehran and the Arab world is intelligent statecraft putting European interests first rather than fighting proxy wars.
+
+La Pira and Mattei offer a practical blueprint for an ageing continent learning to live with others, not over them, in a multipolar world it no longer rules – and to govern justly at home.
+
+True sovereignty rests on social justice, democratic accountability and cooperation, not walls or weapons. Military theorist Basil Liddell Hart advised leaders to stay cool, never corner an opponent, allow them to save face and avoid blinding self-righteousness. John F. Kennedy similarly urged nuclear powers to avert confrontations forcing adversaries between humiliating retreat and nuclear war.
+
+As José Saramago warned in Blindness, we see yet refuse to notice the precipice. As Europe edges closer to catastrophe, sleepwalking into war is a choice, not our destiny.
+
+True strength lies in diplomacy. We must open our eyes, choose peace and pull back before darkness falls.
+
+Evarist Bartolo is a former Labour foreign and education minister.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Announcements – December 18, 2026
+
+NEXT
+
+Wanted: men and women of character
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Editorial: The truth about Egrant cannot be selective
+
+- ID: 496
+- Link: https://timesofmalta.com/article/truth-egrant-cannot-selective.1138713
+- Published: 2026-12-18T06:10:00+01:00
+- Status: full text (HTTP 200, ~5327 chars)
+
+Skip to content
+
+Editorial: The truth about Egrant cannot be selective
+
+There is little end in sight to the Egrant mystery
+
+Opinion
+
+Editorial
+
+Court
+
+Government
+
+Panama Papers
+
+18 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+3 min read
+
+The Egrant report
+
+Joseph Muscat is right. We need answers about the secret offshore company Egrant, not untruths. The Egrant waters are already far too muddy.
+
+A former police inspector should have known better than to volunteer testimony about a serious allegation linked to the ex-prime minister’s wife without first establishing the reliability of his recollections.
+
+Jonathan Ferris volunteered to testify about the supposed payment in an inquiry into whether the Panama company was owned by Michelle Muscat.
+
+No one forced him to testify. He went there on his own steam because he felt he had information worth sharing.
+
+That information turned out to be false. The court accepted his explanation that the testimony was based on blurred memories and misrepresented information on Daphne Caruana Galizia’s blog and acquitted him of perjury.
+
+Eight years down the road, with millions of euros spent on at least three magisterial inquiries, the only descriptor we can safely attach to Egrant is that it remains a ‘mystery company’.
+
+The original Egrant inquiry , from 2018, found no evidence that the company belonged to the Muscat family and established that documents purporting to link it to the ex-prime minister’s wife contained falsified signatures.
+
+Establishing who falsified the documents is as legitimate a pursuit as establishing who the company was originally intended for. Neither question should be sacrificed to political convenience.
+
+But some findings from the inquiry raised more questions than answers.
+
+The accountants who set up Egrant were found to have “created” documents to support their claim that ownership of the company never changed hands.
+
+Overarching questions about who the Panama company may have been intended for remained unanswered.
+
+Two other Panama companies opened in parallel with Egrant have been linked to plans to funnel bribes from a power station project championed by Muscat’s government.
+
+The owners of those companies? None other than the ex-prime minister’s right- and left-hand men, Keith Schembri and Konrad Mizzi.
+
+In 2021, another inquiry took a stab at Egrant.
+
+Foreign experts working on the Pilatus Bank probe noted how certain specific allegations about Egrant could not be easily explained.
+
+The experts recommended the police take further investigative steps, such as verifying the existence, or otherwise, of a $1.01m transaction allegedly linked to Egrant.
+
+Following this, Finance Minister Clyde Caruana vowed to parliament that all the necessary resources will be offered to investigators if and when a request to reopen the Egrant inquiry is made.
+
+“Bring it on,” said Muscat about the prospect of a fresh investigation.
+
+Despite the tough talk, the Egrant inquiry was never reopened.
+
+However, investigators involved in a third inquiry, this time into the two Panama companies owned by Schembri and Mizzi, turned a critical eye to the Egrant story.
+
+Describing the two Panama companies as “money-laundering structures,” the investigators wryly observed how it would have made little sense for the third company, Egrant, to have gone unused.
+
+As a result of the inquiry, concluded last year, Schembri and Mizzi were charged with money laundering and corruption. They deny the charges.
+
+Muscat labelled the Egrant verdict acquitting the ex-inspector of perjury as “obscene”, and that “everyone’s day of reckoning will come sooner or later”.
+
+But Ferris’s untruths under oath do not whitewash the key unanswered questions.
+
+Who was Egrant meant for? And why didn’t Muscat bat an eyelid when his two most trusted lieutenants were caught in office with “money-laundering structures” set up in parallel with Egrant?
+
+Last year, the government tightened the rules under which the very types of inquiries that have sought answers to these questions can be launched.
+
+With that, there is little end in sight to the Egrant mystery.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Transport Malta suspension of major cab operator temporarily overturned
+
+NEXT
+
+Before darkness falls
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Transport Malta suspension of major cab operator temporarily overturned
+
+- ID: 497
+- Link: https://timesofmalta.com/article/transport-malta-suspension-major-cab-operator-temporarily-overturned.1138755
+- Published: 2026-12-18T06:00:00+01:00
+- Status: full text (HTTP 200, ~3892 chars)
+
+Skip to content
+
+Transport Malta suspension of major cab operator temporarily overturned
+
+The company was breaching rules requiring operators to have adequate garage space for its fleet
+
+National
+
+Transport
+
+18 December 2026
+
+|
+
+Jacob Borg
+
+| Comments:
+
+2 min read
+
+My Planet has more than 100 cars on ride-hailing platforms such as Bolt and Uber. File photo
+
+Transport Malta’s suspension of a major cab fleet operator has been temporarily lifted by a tribunal pending an appeal.
+
+My Planet Cab Ride Limited, which has more than 100 cars operating on ride-hailing platforms such as Bolt and Uber, had its licence suspended after inspections found that several of its garages did not meet regulatory requirements.
+
+The inspection found the company was breaching rules requiring operators to have adequate garage space for its cab fleet.
+
+My Planet appealed the decision and petitioned the Administrative Review Tribunal to temporarily lift the suspension pending the appeal.
+
+A company representative told the tribunal that the suspension is causing it considerable financial harm.
+
+Transport Malta official Daniela Borg Mizzi testified that inspections had found the company to be in breach of its licensing conditions.
+
+Magistrate Claudio Zammit upheld the company’s request yesterday, ruling that the suspension should be lifted until the merits of the appeal are decided upon. The tribunal stressed that the measure is purely interim and does not prejudice the outcome.
+
+Other major players in the industry, such as WT Global , were suspended for several months earlier this year.
+
+Times of Malta has previously reported how industry sources said that My Planet’s fleet has “exploded” since its formation in January 2025, growing from a few cars to around 150 cars.
+
+The company also took advantage of WT Global’s suspension between May and July this year to take on the company’s drivers, sources said.
+
+According to the Malta Business Registry, My Planet Cab Ride Limited has one shareholder, Harsh Shah.
+
+In a statement last month, the Malta Cab Fleet Operators Association welcomed Transport Malta’s “continued efforts” to regularise the Y-Plate sector and strengthen compliance across the industry. The association pointed out that enforcement action over the past months has sent a “clear message” that regulations should be followed “by all... in a bid to ensure fair competition while maintaining public confidence in the sector”.
+
+It reiterated its commitment to supporting measures that maintain “professionalism, accountability and regulatory compliance throughout the industry”.
+
+My Planet is being represented by lawyer Jacob Magri and Leon Chetcuti.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Two missing at sea as NGO rescues 82 people in central Mediterranean
+
+NEXT
+
+Editorial: The truth about Egrant cannot be selective
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
 ## TVM
+
+_Note: no usable articles in feed_
 
 ### Hospice brings 60 families together to remember loved ones this Christmas - TVMnews.mt
 
@@ -19727,6 +21560,8 @@ Served from: tvmnews.mt @ 2026-12-17 14:22:22 by W3 Total Cache
 
 ## MaltaToday
 
+_Note: no usable articles in feed_
+
 ### Woman charged with harbouring man on the run from police gets bail - MaltaToday
 
 - ID: 438
@@ -19844,6 +21679,29 @@ Served from: tvmnews.mt @ 2026-12-17 14:22:22 by W3 Total Cache
 - ID: 454
 - Link: https://www.maltatoday.com.mt/news/national/146298/confessions_of_a_public_transport_user
 - Published: Thu, 17 Dec 2026 05:00:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+## MaltaToday Comment
+
+### I stand for Malta and its people - MaltaToday
+
+- ID: 498
+- Link: https://www.maltatoday.com.mt/comment/opinions/146308/i_stand_for_malta_and_its_people
+- Published: Thu, 17 Dec 2026 06:00:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### The cost of a two-tier Malta - MaltaToday
+
+- ID: 499
+- Link: https://www.maltatoday.com.mt/comment/opinions/146304/the_cost_of_a_twotier_malta
+- Published: Thu, 17 Dec 2026 05:30:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### NAZA: Israel’s genocide in Gaza, narrated by Israeli military insiders - MaltaToday
+
+- ID: 500
+- Link: https://www.maltatoday.com.mt/comment/opinions/146302/naza_israels_genocide_in_gaza_narrated_by_israeli_military_insiders
+- Published: Fri, 18 Dec 2026 06:00:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ## Independent
@@ -20063,4 +21921,60 @@ Served from: tvmnews.mt @ 2026-12-17 14:22:22 by W3 Total Cache
 - ID: 485
 - Link: https://www.independent.com.mt/articles/2026-12-17/sports-others/The-Royal-Malta-Yacht-Club-becomes-founding-member-of-the-Association-of-Ocean-Racing-Yacht-Clubs-6736295563
 - Published: Thu, 17 Dec 2026 07:55:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### One in ten and counting - The Malta Independent Online
+
+- ID: 501
+- Link: https://www.independent.com.mt/articles/2026-12-18/blogs-opinions/One-in-ten-and-counting-6736295601
+- Published: Fri, 18 Dec 2026 06:38:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### The difference is in the doing - The Malta Independent Online
+
+- ID: 502
+- Link: https://www.independent.com.mt/articles/2026-12-18/blogs-opinions/The-difference-is-in-the-doing-6736295600
+- Published: Fri, 18 Dec 2026 06:34:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Roberta Metsola tours Multigas as company builds on a century of industrial innovation - The Malta Independent Online
+
+- ID: 503
+- Link: https://www.independent.com.mt/articles/2026-12-17/business-news/Roberta-Metsola-tours-Multigas-as-company-builds-on-a-century-of-industrial-innovation-6736295588
+- Published: Thu, 17 Dec 2026 14:22:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Etihad Airways to launch daily flights to Malta in summer 2027 - The Malta Independent Online
+
+- ID: 504
+- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0tZV3kxbEpzbmpCSl9jTG53N3d0NHhKMEZsN0xkX3pmejZXNkRreWZycXVQUzc0MUZPWGd0SW11OC1qTXN3dWdJZDlHR2tmMUlXVjdaUDZadnduaUt3S09MM0hYX1lIVlBGUmdqX0RxMDZrNFlxMmJoRUxTMXVWLWplWE5adjFwMUhhSTFEWldzRkNIcXNMSHFGUzV1N2xFTzRPbnFoQ3RBbHRvNVZlQllobHBDa01sSUVPZnhYVC03d3MxOHJBYTJR?oc=5
+- Published: Wed, 16 Dec 2026 09:05:00 GMT
+- Status: title-only (article fetch CBMi decode failed)
+
+### Real Madrid advance in Copa del Rey, Monaco seal top spot in Conference League - The Malta Independent Online
+
+- ID: 505
+- Link: https://www.independent.com.mt/articles/2026-12-18/football/Real-Madrid-advance-in-Copa-del-Rey-Monaco-seal-top-spot-in-Conference-League-6736295598
+- Published: Fri, 18 Dec 2026 06:32:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Over 98,000 beneficiaries to receive €26.2 million in additional COLA payments this weekend - The Malta Independent Online
+
+- ID: 506
+- Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdEk5ZG40eUxzbnMtUVFGYXNQaFhCQnRhUWtFS2EwYXpXQkJQM2doWllXbkdGTnBjT25ab0JQbWIwcEZNSUVGXzRjOHI3ck9MT0U5UUdWZEkwTW9LNmdDVnJUOEpaZ0Rkak1mOWdyd2V2cmVGNF8zS194WUtSNnhtT18yTEtWRHZkNUY1d0pWNnJlUVV6emtRLUhqR2hDcV9oZ0JPeVFtNHhvZHNTbFdPXzE5ckl4XzBBVXRwMDh1UGpjY0tNazR2bDJCUTh0R214TkVkRVl3TFBTdW5HbWVWUXVXbGRndVk4Q3FxQ0Nxa3EwNXlDRXc?oc=5
+- Published: Thu, 17 Dec 2026 11:20:00 GMT
+- Status: title-only (article fetch CBMi decode failed)
+
+### European Union leaders rally behind Zelenskyy as the US moves closer to Putin - The Malta Independent Online
+
+- ID: 507
+- Link: https://www.independent.com.mt/articles/2026-12-18/world-news/European-Union-leaders-rally-behind-Zelenskyy-as-the-US-moves-closer-to-Putin-6736295597
+- Published: Fri, 18 Dec 2026 06:23:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Warnings - The Malta Independent Online
+
+- ID: 508
+- Link: https://www.independent.com.mt/articles/2026-12-17/blogs-opinions/Warnings-6736295532
+- Published: Thu, 17 Dec 2026 07:00:00 GMT
 - Status: title-only (article fetch HTTP 403)

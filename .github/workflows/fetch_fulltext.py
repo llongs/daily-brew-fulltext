@@ -21,12 +21,17 @@ Sources (proven by the test runs):
   ALL new /article/ URLs with lastmod in the last 48 hours. The Times
   Google News RSS only returns the section/listing page now, so it cannot
   discover articles.
-- Title-only: MaltaToday and Independent. Their whole domains return
-  Cloudflare 403 from the runner (sitemap, section pages and article
-  pages all 403; the Jina Reader proxy also hits the Cloudflare
-  challenge page). Decoding their Google News links works and gives real
-  article URLs, so the document records title + decoded direct URL and
-  one fetch attempt (status recorded); full text is not expected.
+- MaltaToday (news + comment) and Independent, via Google News RSS +
+  CBMi decode. Their whole domains have returned Cloudflare 403 from
+  the runner since 2026-11-07 (before that, direct fetches worked --
+  verified against the old Daily_Brew_Auto pipeline 2026-12-17), so
+  in practice these are title-only: title + decoded direct URL + one
+  fetch attempt with its status recorded. If a fetch ever succeeds
+  with real article text, it is kept as full text (2026-12-18 fix:
+  previously the text was discarded unconditionally, so a lifted
+  block would have gone unnoticed). The MaltaToday /comment route
+  was also restored 2026-12-18; the old pipeline had it and the
+  rewrite had dropped it.
 
 Mode (2026-12-06 user decision: fetch ALL incrementally, not just 2 per
 source; 2026-12-15 user decisions: third-party trigger only, no
@@ -100,6 +105,13 @@ TIMES_SITEMAP_INDEX = "https://timesofmalta.com/sitemap.xml"
 MALTATODAY_GNEWS = (
     "https://news.google.com/rss/search"
     "?q=site:maltatoday.com.mt/news+when:2d"
+)
+# MaltaToday comment/opinion route (restored 2026-12-18; the old
+# Daily_Brew_Auto pipeline had it, the rewrite dropped it, so comment
+# pieces never entered the full-text store).
+MALTATODAY_COMMENT_GNEWS = (
+    "https://news.google.com/rss/search"
+    "?q=site:maltatoday.com.mt/comment+when:2d"
 )
 INDEPENDENT_GNEWS = (
     "https://news.google.com/rss/search"
@@ -503,9 +515,12 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
                          expect_fulltext: bool, seen: set) -> dict:
     """One Google News source: feed -> decode CBMi -> fetch decoded URL.
 
-    expect_fulltext=False (MaltaToday, Independent): the fetch is
-    attempted once and its status recorded, but the article is kept as
-    title-only regardless -- those domains 403 the runner.
+    expect_fulltext=False (MaltaToday, Independent): those domains 403
+    the runner, so the article is normally kept title-only with the
+    fetch status recorded. But if the fetch succeeds with real article
+    text, the full text is kept -- the block lifting must not go
+    unnoticed (2026-12-18 fix; previously ok was forced False and the
+    text discarded even on success).
 
     Incremental: every usable item in the feed not already seen.
     """
@@ -538,9 +553,10 @@ def collect_gnews_source(session: requests.Session, name: str, feed_url: str,
             if decoded:
                 fetched = fetch_article(session, decoded)
                 article.update(fetched)
-                if not expect_fulltext:
-                    # Title-only by design; keep the fetch status for the record.
-                    article["ok"] = False
+                if not expect_fulltext and not article["ok"]:
+                    # Blocked as expected; keep the fetch status for the
+                    # record. A successful fetch (ok=True) stays full
+                    # text even for these sources.
                     article["title_only"] = True
                     article["text"] = ""
             else:
@@ -590,8 +606,9 @@ def render_document(now: datetime, results: list[dict]) -> str:
     lines.append("")
     lines.append(
         "Title-only means the article page could not be fetched from the "
-        "runner (MaltaToday and Independent return Cloudflare 403); the "
-        "title and direct link are recorded instead."
+        "runner (MaltaToday and Independent have returned Cloudflare 403 "
+        "since 2026-11-07); the title and direct link are recorded "
+        "instead. A successful fetch is kept as full text."
     )
     lines.append(
         "Mode: incremental -- this run fetched every article not seen in "
@@ -697,6 +714,13 @@ def main() -> None:
                                         seen=seen))
     results.append(collect_gnews_source(session, "MaltaToday",
                                         MALTATODAY_GNEWS, expect_fulltext=False,
+                                        seen=seen))
+    # Comment pieces can occasionally surface in the news query too;
+    # mark this run's MaltaToday links seen before the comment route.
+    seen.update(norm_url(a["link"]) for a in results[-1]["articles"])
+    results.append(collect_gnews_source(session, "MaltaToday Comment",
+                                        MALTATODAY_COMMENT_GNEWS,
+                                        expect_fulltext=False,
                                         seen=seen))
     results.append(collect_gnews_source(session, "Independent",
                                         INDEPENDENT_GNEWS, expect_fulltext=False,

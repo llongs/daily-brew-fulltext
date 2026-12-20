@@ -1,4035 +1,31 @@
-# Malta full-text digest — 2026-12-19
+# Malta full-text digest — 2026-12-20
 
-Run: 2026-12-19 04:36 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-20 04:36 UTC (GitHub-hosted ubuntu-latest runner)
 
-Full text: Newsbook, The Shift, Lovin Malta, Times of Malta, TVM
+Full text: Lovin Malta, Times of Malta
 Title-only: MaltaToday, Independent
-Failed this run: MaltaToday Comment
+Failed this run: Newsbook, The Shift, MaltaToday Comment
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent have returned Cloudflare 403 since 2026-11-07); the title and direct link are recorded instead. A successful fetch is kept as full text.
 Mode: incremental -- this run fetched every article not seen in previous fulltext/*.md documents or store/*.jsonl records (Times: lastmod within 48h; Google News: 2-day window; no per-source count cap). New articles carry incrementing IDs; see store/manifest.json.
-Counts: Newsbook: 10 total (10 new this run); The Shift: 4 total (4 new this run), 6 already seen; Lovin Malta: 12 total (12 new this run); Times of Malta: 29 total (29 new this run), 99 already seen; TVM: 21 total (21 new this run), 18 already seen; MaltaToday: 12 total (12 new this run), 17 already seen; MaltaToday Comment: 0 total (0 new this run), 3 already seen; Independent: 18 total (18 new this run), 38 already seen.
+Counts: Newsbook: 0 total (0 new this run); The Shift: 0 total (0 new this run); Lovin Malta: 10 total (10 new this run), 2 already seen; Times of Malta: 30 total (30 new this run), 94 already seen; TVM: 20 total (20 new this run), 21 already seen; MaltaToday: 7 total (7 new this run), 12 already seen; MaltaToday Comment: 0 total (0 new this run), 1 already seen; Independent: 21 total (21 new this run), 24 already seen.
 
 ## Newsbook
 
-### 2-year jail term for man who used stolen credit card details to buy electronics
-
-- ID: 509
-- Link: https://newsbook.com.mt/en/2-year-jail-term-for-man-who-used-stolen-credit-card-details-to-buy-electronics/
-- Published: Fri, 18 Dec 2026 17:39:26 +0000
-- Status: full text (HTTP 200, ~4738 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-Court
-
-Local
-
-2-year jail term for man who used stolen credit card details to buy electronics
-
-Alleged accomplice remanded in custody after pleading not guilty
-
-Add as a preferred
-
-source on Google
-
-By
-
-John Paul Cordina -
-
-December 18, 2026 6:39 PM
-
-Photo: Viktoria Nikolla
-
-Read in
-
-Malti .
-
-A 25-year-old man was jailed for two years after admitting to using credit card details taken from various individuals to buy consumer electronics worth thousands of euros, whilst his flatmate was remanded in custody after pleading not guilty.
-
-Dominic Mattias Johan Jonasson, who resides at an apartment in Mercury Towers, was charged together with his 27-year-old flatmate Bo Albin Johannes Linde.
-
-Both men are Swedish nationals, and have been accused of using the credit card details of other Swedes in the fraudulent operation.
-
-The scheme came apart this week, after one of the victims spotted a payment of more than €4,000 made on his card and got in touch with the consumer electronics shop which made the sale. The shop cancelled the payment and called the police.
-
-The investigation ultimately found nine orders worth over €20,000, all made by Jonasson in the space of a week. Jonasson and Linde were ultimately arrested on Wednesday, as they turned up at the shop to collect the items they had bought.
-
-The two faced four charges: obtaining money or property by false pretences, fraudulent gain, receiving stolen property and recidivism. The first two charges are aggravated by the value of the fraudulent gain, and the charges name six Swedish victims along with the shop.
-
-Linde did not request bail as he pleaded not guilty, and was thus remanded in custody.
-
-But Jonasson opted to plead guilty, and while magistrate Caroline Farrugia Frendo considered this early guilty plea as a mitigating factor, she considered an effective jail term as “warranted, to mark the gravity of the criminal conduct.”
-
-Jonasson was thus jailed for two years.
-
-The prosecution also demanded that the accused pay restitution, a request upheld by the magistrate. The request was initially set at €20,240, reflecting the full value of the purchased goods, but was revised downwards to €6,280.50 since a number of orders had never been collected.
-
-Inspector Darryl Farr prosecuted.
-
-Stay updated. Download the free app.
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Suspended sentence for man who fired shotgun to frighten neighbour
-
-John Paul Cordina
-
-MORE ARTICLES
-
-Watch: “Ukraine war must not spread to Mediterranean” – Abela
-
-Damian Micallef December 17, 2026
-
-Prime Minister Robert Abela has warned that extending the Russia-Ukraine conflict into the Mediterranean would pose greater risks to Malta, maritime transport and regional stability.
-
-Transgender youth in Maltese schools: A sociological perspective on inclusion and exclusion
-
-Newsbook Malta December 18, 2026
-
-Malta has made significant progress in recognising the rights of transgender and LGBTIQ+ persons, with some of the strongest legislation in Europe and one of the most progressive policies on transgender inclusion in schools. Yet, from a sociological perspective, an important question remains: does legal recognition necessarily translate into genuine inclusion in the everyday experiences of transgender students?
-
-Man who murdered wife released on parole without their children’s knowledge
-
-John Paul Cordina December 16, 2026
-
-A man who murdered his estranged wife in 2009 has been released on parole after serving a little over half his sentence – without their children ever being informed.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-MORE STORIES
-
-Tuna farming company ordered to pay injured diver €209,624
-
-December 18, 2026
-
-Man cleared of injuring walker, fined €50 for public disturbance
-
-December 17, 2026
-
-Elderly couple accused of usury lose €1,500 over bail breaches
-
-December 17, 2026
-
-### Suspended sentence for man who fired shotgun to frighten neighbour
-
-- ID: 510
-- Link: https://newsbook.com.mt/en/suspended-sentence-for-man-who-fired-shotgun-to-frighten-neighbour/
-- Published: Fri, 18 Dec 2026 17:06:20 +0000
-- Status: full text (HTTP 200, ~4624 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-Court
-
-Local
-
-Suspended sentence for man who fired shotgun to frighten neighbour
-
-Shotgun confiscated, but magistrate refuses to impose firearms ban
-
-Add as a preferred
-
-source on Google
-
-By
-
-John Paul Cordina -
-
-December 18, 2026 6:06 PM
-
-Ritratt: Canva
-
-Read in
-
-Malti .
-
-A 50-year-old man was spared jail after admitting to firing a shotgun in an attempt to intimidate his neighbour, with a magistrate opting to hand down a suspended sentence instead.
-
-The incident which landed Qrendi resident William Buhagiar in court occurred last Wednesday afternoon, in the context of an apparent feud with his neighbour over land.
-
-Buhagiar faced four charges in total: causing his neighbour fear that violence would be used against him, making insults or threats not otherwise provided for in the Criminal Code, breaching the public peace and failing to observe the conditions of his firearms licence.
-
-He chose to admit to all charges on his arraignment, and the prosecution asked the court to confiscate the firearm and to ban him from owning one.
-
-But magistrate Caroline Farrugia Frendo only upheld one of these requests, ordering the seizure of the shotgun used in the commission of the crime.
-
-Though the Arms Act explicitly provides that “the Court may cancel or suspend a licence issued under this act and prohibit a person from holding a licence under this act for a maximum period of five years where such person is found guilty of an offence under this act” – as has happened in this case – the magistrate refused to exercise this power.
-
-Without referring to the powers entrusted to the Court, she highlighted the Arms Act’s specification that the police commissioner may cancel or suspend a licence and abstained from making a decision.
-
-As for the sentence, the magistrate observed that the crimes Buhagiar was convicted of were serious and deserved a serious response.
-
-But in light of his clean criminal record and his admission at the earliest possible opportunity, she opted to sentence him to a one-year jail term suspended for two years.
-
-Buhagiar was also fined €300, and a three-year restraining order was issued in favour of his neighbour.
-
-Inspector Antonello Magri prosecuted. Lawyer Benjamin Valenzia represented Buhagiar, while lawyer Frank Cassar represented his neighbour.
-
-Stay updated. Download the free app.
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article MHRA calls for emergency traffic plan after prolonged Coast Road closure
-
-Next article 2-year jail term for man who used stolen credit card details to buy electronics
-
-John Paul Cordina
-
-MORE ARTICLES
-
-Government ‘lost all control’ on public spending, PN claims
-
-John Paul Cordina December 16, 2026
-
-The Nationalist Party is claiming that the government “has lost all control over how it spends people’s money” in its response to the National Audit Office’s report on the public accounts for 2025.
-
-Trump says Putin wants Ukraine deal, casts doubt on Zelensky
-
-Christine Muscat December 16, 2026
-
-US President Donald Trump has claimed Russian President Vladimir Putin is willing to negotiate an end to the war in Ukraine, while questioning whether Ukrainian President Volodymyr Zelensky is equally interested.
-
-Over 100 swimmers to join Neil Agius for L-Istrina charity swim on Boxing Day
-
-Newsbook Malta December 18, 2026
-
-More than 100 people have signed up to join ultra-endurance swimmer Neil Agius in the pool for his 12-hour Boxing Day swim in aid of L-Istrina.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-MORE STORIES
-
-Man jailed for two years over Birkirkara armed robbery
-
-December 17, 2026
-
-2-year jail term for man who used stolen credit card details...
-
-December 18, 2026
-
-Elderly couple accused of usury lose €1,500 over bail breaches
-
-December 17, 2026
-
-### MHRA calls for emergency traffic plan after prolonged Coast Road closure
-
-- ID: 511
-- Link: https://newsbook.com.mt/en/mhra-calls-for-emergency-traffic-plan-after-prolonged-coast-road-closure/
-- Published: Fri, 18 Dec 2026 16:47:35 +0000
-- Status: full text (HTTP 200, ~5095 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-Local
-
-MHRA calls for emergency traffic plan after prolonged Coast Road closure
-
-Add as a preferred
-
-source on Google
-
-By
-
-John Paul Cordina -
-
-December 18, 2026 5:47 PM
-
-Ritratt ta' Miguela Xuereb mix-xena tal-inċident li seħħ fi Triq il-Kosta waqt li kien għaddej xogħol minn kuntrattur ta’ kumpanija internazzjonali b’rabta mal-interconnector.
-
-Read in
-
-Malti .
-
-The Malta Hotels and Restaurants Association highlighted the traffic disruptions caused by a fatal workplace accident on Thursday as it insisted that traffic management must become “an integral component of Malta’s national emergency preparedness and resilience strategy.”
-
-31-year-old Indian national Praneesh Reddy was killed and his colleague was critically injured during works linked to the installation of the second interconnector early on Thursday morning. The tragedy forced a prolonged closure of the Coast Road, a closure which caused widespread gridlock in Malta.
-
-Coast Road reopens to traffic 17 hours after fatal accident
-
-As it extended its condolences to Reddy’s family, the MHRA highlighted that the incident laid bare a key problem with traffic management.
-
-“If the closure of a single arterial road can cause widespread gridlock, how would Malta respond to a major emergency affecting several strategic routes simultaneously,” it asked. “How would emergency crews be mobilised? How would access to hospitals and critical infrastructure be maintained? How would residents and visitors receive immediate and coordinated instructions to facilitate emergency operations?”
-
-The association insisted that this needed to be addressed by the authorities, urging the government “to further strengthen existing contingency arrangements through intelligent traffic management systems, dedicated emergency corridors, coordinated diversion and evacuation protocols, real-time public communication and regular multi-agency emergency simulations.”
-
-The MHRA said that Malta’s success as a tourist destination was “intrinsically linked to the quality of life, safety and wellbeing of its communities.”
-
-“A country that is better prepared to protect its residents is equally better positioned to welcome and protect its visitors,” it said.
-
-Stay updated. Download the free app.
-
-TAGS
-
-Malta Hotels and Restaurants association
-
-Traffic
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article The BOV Foundation launches publication on ‘Moving with the Wind, Like Waves’
-
-Next article Suspended sentence for man who fired shotgun to frighten neighbour
-
-John Paul Cordina
-
-RELATED ARTICLES MORE FROM AUTHOR
-
-Local
-
-Man in critical condition after being hit by van in Rabat
-
-Local
-
-School trips had no impact on traffic, study finds
-
-Local
-
-Police stop more than 8,000 vehicles in 380 road checks during October
-
-Local
-
-Drivers spent almost 4 days stuck in rush-hour traffic in 2025
-
-Local
-
-No ‘magical solution’ to traffic without reducing cars – ADPD
-
-Local
-
-Chamber demands ‘bold decisions’ to break Malta’s traffic gridlock
-
-MORE ARTICLES
-
-Over 100 swimmers to join Neil Agius for L-Istrina charity swim on Boxing Day
-
-Newsbook Malta December 18, 2026
-
-More than 100 people have signed up to join ultra-endurance swimmer Neil Agius in the pool for his 12-hour Boxing Day swim in aid of L-Istrina.
-
-Tuna farming company ordered to pay injured diver €209,624
-
-John Paul Cordina December 18, 2026
-
-A diver was awarded over €209,000 in compensation after a court held tuna farming company Mare Blu Tuna Farm Ltd uniquely responsible for injuries he suffered in a 2021 workplace incident; injuries which caused a permanent disability.
-
-PN demands financial plan for newly announced ‘Malta in Motion’ agency
-
-Newsbook Malta December 17, 2026
-
-The Nationalist Party has called on the Government to publish a clear financial plan for the newly announced Malta in Motion agency and to clarify whether Cabinet formally approved both its establishment and its funding.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-MORE STORIES
-
-Children’s Dreams Christmas campaign reopens this weekend
-
-December 17, 2026
-
-Tuna farming company ordered to pay injured diver €209,624
-
-December 18, 2026
-
-Repubblika calls for probe into €8.9m Ħal Far motorsport contracts
-
-December 18, 2026
-
-### Gozo Channel operations back to normal amid industrial dispute
-
-- ID: 512
-- Link: https://newsbook.com.mt/en/industrial-action-leaving-gozo-channel-one-vessel-short/
-- Published: Fri, 18 Dec 2026 14:03:23 +0000
-- Status: full text (HTTP 200, ~6120 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-Local
-
-Gozo Channel operations back to normal amid industrial dispute
-
-Updated 08:00 PM
-
-Add as a preferred
-
-source on Google
-
-By
-
-John Paul Cordina -
-
-December 18, 2026 3:03 PM
-
-Ritratt: Laura Galea
-
-Read in
-
-Malti .
-
-Gozo Channel’s operations have been disrupted as the Malta Tug Crew Union has insisted that the officers it represents should not be required to work more than 48 hours a week, with the company left unable to operate its entire fleet.
-
-But the Gozo ministry announced on Friday evening that the situation had returned back to normal, without elaborating on what had changed.
-
-A weekly working hours limit agreed years ago
-
-Details of the dispute were announced by Nationalist Party MP Beppe Galea after the industrial action was announced in markedly incendiary terms by Gozo minister Clint Camilleri and the Ministry of Gozo.
-
-The MTCU, a trade union established in 2020, represents the Gozo Channel officers commonly known as “chiefs.”
-
-And on Friday afternoon, the Gozo Ministry claimed that the MTCU had notified the company that the officers’ section “had unanimously decided to enforce a weekly working hours limit with immediate effect, without prior warning.”
-
-The ministry also highlighted that several officers had reported sick and that their colleagues had declined requests to cover shifts arising from such absences. Camilleri went further in a statement that cast aspersions on the officers calling sick as he linked this to the decision for industrial action.
-
-Perhaps tellingly, neither the ministry nor Camilleri disclosed the exact weekly working hours limit that the MTCU sought, and the union itself has not yet made any public statement.
-
-But Galea – one of seven Gozitan MPs in this legislature – subsequently confirmed that he had spoken to a number of workers and that “I was given a very different version to what has so far been given to the public.”
-
-The MP said that workers were doing 48-hour work weeks – the maximum average weekly hours that a worker can be required to work according to EU law – and that they objected to being required to work overtime over and above these hours to replace their sick colleagues.
-
-He said that this was in line with working conditions that had been agreed upon six years ago but which remained unimplemented.
-
-Galea criticised the government for “slinging mud on the union and on the workers” instead of seeking to seek a solution. While he stressed the importance of the ferry service for Gozitans, he emphasised the important contribution made by the very workers at the heart of the dispute.
-
-He thus urged the government to prioritise dialogue and to seek a solution in the interest of all those affected, including the workers.
-
-Camilleri said that the legal advice received by Gozo Channel indicated that MTCU’s action was legally baseless, while the ministry he leads said that Gozo Channel viewed the situation as “extremely serious” since it provided an essential public service which needed to keep running.
-
-Ministry insists it is open to dialogue
-
-In the press release announcing the resumption of normal operations, the ministry insisted that it and Gozo Channel remained open to dialogue with workers and the union, “with a commitment to keep finding solutions in the interest of the service and all those who depend on it.”
-
-It said that connectivity between Malta and Gozo was essential and non-negotiable.
-
-Stay updated. Download the free app.
-
-TAGS
-
-Beppe Galea
-
-Clint Camilleri
-
-Gozo Channel
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Fish Fridays numbers don’t add up, PN points out
-
-Next article The BOV Foundation launches publication on ‘Moving with the Wind, Like Waves’
-
-John Paul Cordina
-
-RELATED ARTICLES MORE FROM AUTHOR
-
-Local
-
-PN welcomes withdrawal of MV Nikolaos but questions long-term plan
-
-Local
-
-No solar panels at Mġarr Harbour, yet
-
-Local
-
-Free Gozo Channel trips for pedestrians from next year
-
-Local
-
-Passengers left stranded at sea aboard the Gaudos ferry
-
-Local
-
-Malta reopens trapping licences in defiance of EU law
-
-Local
-
-Two new Gozo ferries and fleet upgrade planned in €130 million investment
-
-MORE ARTICLES
-
-The BOV Foundation launches publication on ‘Moving with the Wind, Like Waves’
-
-Newsbook Malta December 18, 2026
-
-‘Moving with the Wind, Like Waves’ was developed and curated by Elyse Tonna, commissioned by the BOV Foundation and presented with the support of Heritage Malta at the Inquisitor’s Palace in Birgu.
-
-New pathway linking Ħaġar Qim and Mnajdra completed
-
-Damian Micallef December 17, 2026
-
-A new 400-metre pathway connecting the prehistoric temples of Ħaġar Qim and Mnajdra has been completed to improve accessibility and visitor safety.
-
-Elderly couple accused of usury lose €1,500 over bail breaches
-
-Damian Micallef December 17, 2026
-
-Lawrence and Emanuela Pace, both aged 73, have forfeited part of their bail guarantees after repeatedly failing to sign at a police station.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-MORE STORIES
-
-Tribunal lifts Transport Malta suspension on My Planet cab fleet
-
-December 17, 2026
-
-Watch: Archbishop visits HopeXchange Medical Centre in Ghana
-
-December 17, 2026
-
-“EU must do more for consumers and small businesses” – Peter...
-
-December 17, 2026
-
-### Fish Fridays numbers don’t add up, PN points out
-
-- ID: 513
-- Link: https://newsbook.com.mt/en/fish-fridays-numbers-dont-add-up-pn-insists/
-- Published: Fri, 18 Dec 2026 13:30:33 +0000
-- Status: full text (HTTP 200, ~5946 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-Local
-
-Fish Fridays numbers don’t add up, PN points out
-
-Add as a preferred
-
-source on Google
-
-By
-
-John Paul Cordina -
-
-December 18, 2026 2:30 PM
-
-Ritratt: Miguela Xuereb
-
-Read in
-
-Malti .
-
-The Nationalist Party questioned how the controversial Fish Fridays initiative – which aimed to provide fish lunches to school children – has actually worked so far, highlighting that the figures published in the Budget 2026 implementation report do not appear to add up.
-
-The initiative had been announced in the 2026 budget last year, with the budget speech suggesting that fish would be regularly distributed in public schools in similar fashion to the manner in which fruit, vegetables and milk are distributed.
-
-That raised some concerns, with ADPD describing the imposition of such a scheme as an “additional, unneeded and uncalled for organisational and logistical headache” and highlighting that the scheme put the interests of third parties over education.
-
-Empower schools to provide their own solutions to their own needs – ADPD
-
-When the scheme was ultimately launched last April, it took the form of a month-long pilot project in four schools: it is unclear whether it was downsized along the way.
-
-Statistics linked to this pilot project are now available the Budget 2026 Implementation Report, but the numbers have been met quizzically by the PN, as a statement by MPs Toni Bezzina and Jerome Caruana Cilia – shadow ministers for fisheries and education respectively – makes clear.
-
-The report lists 73,500 tasting portions under this measure, but a recent parliamentary question by Bezzina to minister Anton Refalo specified that the initiative had reached around 2,300 students.
-
-Put together, these numbers suggest an unrealistic scenario for a month-long pilot project: an average of around 32 portions per student.
-
-And in this context, the MPs insisted that the government must give a clear account of how the project was implemented and what results it actually achieved. They questioned whether the 73,500 portions were actually distributed or merely a target that remained unmet.
-
-They asked the government to confirm how often Fish Fridays were held in each participating school, and how many portions were offered to each student. They also asked for the dates of each Fish Fridays activity, with the statistics for each.
-
-The two MPs also sought clarifications about how the project would be implemented next year, questioning how much funding was allocated, whether the fish supplied will be caught locally by local fisherman and what stage the tendering process has reached. They also asked when the programme would resume and how frequently activities would take place, demanding the publication of a schedule indicating which schools will be reached and when.
-
-“The PN supports the objective of educating children about healthy eating and generating demand for fish caught by local fishermen. At the same time, parents, educators and fishermen deserve to know whether the programme will continue and how the government intends to implement it in 2027,” the two MPs concluded.
-
-Stay updated. Download the free app.
-
-TAGS
-
-Fish Fridays
-
-Nationalist Party
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Four arrested over suspected cocaine trafficking in Xewkija
-
-Next article Gozo Channel operations back to normal amid industrial dispute
-
-John Paul Cordina
-
-RELATED ARTICLES MORE FROM AUTHOR
-
-Local
-
-Government ‘lost all control’ on public spending, PN claims
-
-Local
-
-Malta’s aviation sector losing local talent, PN maintains
-
-Local
-
-PN set to adopt new statute next month
-
-Local
-
-PN backs basic income for artists, Borg declares
-
-Budget 2027
-
-Measures targeting migrant workers drawn up in a ‘panic,’ Borg claims
-
-Budget 2027
-
-Watch: Alex Borg untroubled by 2027 Budget’s anti-TCN measures
-
-MORE ARTICLES
-
-Mumenti raises over €73,000 for Hospice Malta across six editions
-
-Frederick Zammit December 17, 2026
-
-The organisers credited everyone involved in making the production a success, expressing their gratitude to the production team, cast, crew, volunteers, sponsors, suppliers and audiences who filled the theatre on both nights.
-
-Tallinja għal L-istrina turns 10! This Saturday, choose the bus for a good cause.
-
-Frederick Zammit December 18, 2026
-
-Through this initiative, the company will contribute to the Malta Community Chest Fund (MCCF) for every passenger journey made by bus throughout the day, including trips taken by passengers benefiting from free public transport.
-
-Tender issued for air conditioning in classrooms
-
-Christine Muscat December 17, 2026
-
-The Government has issued a call for tenders for the installation of air conditioning systems in school classrooms, as part of a commitment announced in the Budget.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-MORE STORIES
-
-Man identified and questioned by police over assault on taxi driver
-
-December 17, 2026
-
-European Parliament platform taken offline after cyberattack
-
-December 17, 2026
-
-Suspended sentence for man who fired shotgun to frighten neighbour
-
-December 18, 2026
-
-### Four arrested over suspected cocaine trafficking in Xewkija
-
-- ID: 514
-- Link: https://newsbook.com.mt/en/four-arrested-over-suspected-cocaine-trafficking-in-xewkija/
-- Published: Fri, 18 Dec 2026 12:53:59 +0000
-- Status: full text (HTTP 200, ~3649 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-Local
-
-Four arrested over suspected cocaine trafficking in Xewkija
-
-Add as a preferred
-
-source on Google
-
-By
-
-John Paul Cordina -
-
-December 18, 2026 1:53 PM
-
-Ritratt provdut mill-Pulizija
-
-Read in
-
-Malti .
-
-Three men and a woman have been arrested over suspected drug trafficking in a police operation carried out in Gozo on Thursday.
-
-The police acted on a tip-off, which led them to search five Xewkija properties and arrest four Gozitans.
-
-They first stopped a car leaving one of the properties – and its 47-year-old male driver – early in the afternoon and found eight cocaine sachets and a sizeable bag containing cocaine.
-
-They then entered the property, arresting a 38-year-old man and finding another bag of cocaine, scales, plastic sachets, a “considerable amount” of cash and mobile phones. The 38-year-old’s motorcycle was also searched, and more cocaine sachets were found.
-
-The two other individuals – a 46-year-old man and a 48-year-old woman – were arrested from two other residences: the police said that the woman was found to be in possession of an unlicensed firearm.
-
-The quartet are being arraigned at the Gozo Court on Friday afternoon: they are set to be charged with drug trafficking and with membership of an organised crime group.
-
-1 of 5
-
-Ritratt provdut mill-Pulizija
-
-Ritratt provdut mill-Pulizija
-
-Ritratt provdut mill-Pulizija
-
-Ritratt provdut mill-Pulizija
-
-Ritratt provdut mill-Pulizija
-
-Stay updated. Download the free app.
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Gifts that make a difference: 9 ways to spread kindness this Christmas
-
-Next article Fish Fridays numbers don’t add up, PN points out
-
-John Paul Cordina
-
-MORE ARTICLES
-
-NAO finds mounting debts and weak financial controls at Project Green
-
-John Paul Cordina December 16, 2026
-
-The National Audit Office had a damning assessment of Project Green’s financial management, highlighting how the agency had accumulated over €1 million in unpaid taxes amid mounting debts, heavy spending on adverts and budget overruns.
-
-Man who murdered wife released on parole without their children’s knowledge
-
-John Paul Cordina December 16, 2026
-
-A man who murdered his estranged wife in 2009 has been released on parole after serving a little over half his sentence – without their children ever being informed.
-
-L-Istrina bov piggy bank campaign enters its final stage
-
-Newsbook Malta December 16, 2026
-
-President of Malta visits BOV Centre as employees volunteer to count donations
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-MORE STORIES
-
-Coast Road reopens to traffic 17 hours after fatal accident
-
-December 17, 2026
-
-“EU must do more for consumers and small businesses” – Peter...
-
-December 17, 2026
-
-European Parliament platform taken offline after cyberattack
-
-December 17, 2026
-
-### Tuna farming company ordered to pay injured diver €209,624
-
-- ID: 515
-- Link: https://newsbook.com.mt/en/tuna-farm-operator-ordered-to-pay-injured-diver-e209624-in-compensation/
-- Published: Fri, 18 Dec 2026 12:13:55 +0000
-- Status: full text (HTTP 200, ~5546 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-Court
-
-Local
-
-Tuna farming company ordered to pay injured diver €209,624
-
-Mare Blu held solely responsible for injuries suffered in unsafe work conditions
-
-Add as a preferred
-
-source on Google
-
-By
-
-John Paul Cordina -
-
-December 18, 2026 1:13 PM
-
-Ritratt: Kate Estes
-
-Read in
-
-Malti .
-
-A diver was awarded over €209,000 in compensation after a court held tuna farming company Mare Blu Tuna Farm Ltd uniquely responsible for injuries he suffered in a 2021 workplace incident; injuries which caused a permanent disability.
-
-Ryan Camilleri had worked as a diver with Mare Blu for a number of years before suffering injuries on 28 June 2021, when he and his colleagues were working on the transfer of tuna into pens.
-
-Camilleri stressed that this was a particularly strenuous job which required divers to spend hours in the water and which was normally carried out by a team of 15 divers.
-
-But the company required just four divers to carry out the job on the day, because many of its divers were occupied elsewhere, and two of the divers had no experience in the transfer of tuna. In this scenario, the divers were required to work for far more hours than was legally allowed.
-
-Camilleri also maintained that whenever he raised concerns about conditions with his superiors, he was threatened with dismissal.
-
-With this in mind, he did not raise objections when damage to his high pressure hose was addressed by his direct superior with a quick fix which left him unable to gauge how much air was in his cylinder.
-
-Camilleri was ordered to keep diving, and at one point was ordered to free a tuna – a sizeable fish – which was trapped in a net.
-
-He began feeling unwell and ultimately lost consciousness, requiring hospitalisation. Doctors informed him that he would never be able to dive again, and he was certified to have suffered a 25% permanent disability as a result of an arterial gas embolism.
-
-In the court case, the company sought to pin the blame on Camilleri, insisting that he was negligent and that he was responsible for maintaining his equipment.
-
-But its arguments were decisively dismissed by judge Rachel Montebello, who exculpated the diver and pinned 100% of the blame on Mare Blu.
-
-The judge highlighted how Camilleri and his colleagues were being required to work unsafely and under pressure, carrying out work that should have been done by far more people, all while failing to carry out the necessary health and safety controls. Despite the importance of diving to its operations, the company had no strategies for the prevention of diving risks and the protection of its divers’ health and safety.
-
-“Camilleri was injured because he was following the instructions of his superiors on how to carry out the process,” she observed.
-
-The compensation awarded to Camilleri was based on standard formulas, with the plaintiff awarded €746 for medical costs after the incident and €208,878 representing the potential loss of income resulting from the disability he had suffered as a result of his workplace’s negligence.
-
-Mare Blu was thus ordered to pay €209,624, in addition to all legal interest incurred. It was also ordered to bear all legal costs.
-
-Stay updated. Download the free app.
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Tallinja għal L-istrina turns 10! This Saturday, choose the bus for a good cause.
-
-Next article Gifts that make a difference: 9 ways to spread kindness this Christmas
-
-John Paul Cordina
-
-MORE ARTICLES
-
-Watch: “Ukraine war must not spread to Mediterranean” – Abela
-
-Damian Micallef December 17, 2026
-
-Prime Minister Robert Abela has warned that extending the Russia-Ukraine conflict into the Mediterranean would pose greater risks to Malta, maritime transport and regional stability.
-
-Animal activists challenge Montekristo zoo licence in court
-
-Damian Micallef December 17, 2026
-
-Vuċi għall-Annimali has launched legal proceedings against the Director of Animal Welfare, questioning the decision to grant Montekristo a zoo licence despite its owner's previous conviction for animal cruelty.
-
-PN demands financial plan for newly announced ‘Malta in Motion’ agency
-
-Newsbook Malta December 17, 2026
-
-The Nationalist Party has called on the Government to publish a clear financial plan for the newly announced Malta in Motion agency and to clarify whether Cabinet formally approved both its establishment and its funding.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-MORE STORIES
-
-Man jailed for two years over Birkirkara armed robbery
-
-December 17, 2026
-
-2-year jail term for man who used stolen credit card details...
-
-December 18, 2026
-
-Elderly couple accused of usury lose €1,500 over bail breaches
-
-December 17, 2026
-
-### Tallinja għal L-istrina turns 10! This Saturday, choose the bus for a good cause.
-
-- ID: 516
-- Link: https://newsbook.com.mt/en/tallinja-ghal-l-istrina-turns-10-this-saturday-choose-the-bus-for-a-good-cause/
-- Published: Fri, 18 Dec 2026 12:12:41 +0000
-- Status: full text (HTTP 200, ~4884 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-Lifestyle
-
-News
-
-Local
-
-Tallinja għal L-istrina turns 10! This Saturday, choose the bus for a good cause.
-
-Add as a preferred
-
-source on Google
-
-By
-
-Frederick Zammit -
-
-December 18, 2026 1:12 PM
-
-Tal-Linja
-
-Read in
-
-Malti .
-
-Malta Public Transport will once again join forces with the Office of the President to support L-istrina, with the 10th edition of Tallinja għal L-istrina taking place on Saturday, 19 December 2026.
-
-Through this initiative, the company will contribute to the Malta Community Chest Fund (MCCF) for every passenger journey made by bus throughout the day, including trips taken by passengers benefiting from free public transport.
-
-Her Excellency Myriam Spiteri Debono, President of Malta, expressed her appreciation to the management and employees of Malta Public Transport for their continued support of the Malta Community Chest Fund. The President emphasised that over the past ten years, this initiative has brought together the private sector and the community in a spirit of solidarity. She remarked that the beauty of this initiative lies in its simplicity, as by simply taking a bus journey, one is helping the Malta Community Chest Fund to continue providing much-needed assistance to individuals and families, particularly those facing health challenges.
-
-Felipe Cosmen, Chairman of Malta Public Transport, invited the public to take part by making bus travel their preferred choice on the day. “Beyond being an opportunity to choose a more sustainable way of travelling, taking the bus on 19 December is also a simple way to make a positive difference. Every journey will help turn an everyday activity into a contribution towards a cause that supports people and families in need. We are pleased to continue our collaboration with the Office of the President and the MCCF, and encourage everyone to get on board and play their part,” he said.
-
-Since the initiative was first launched in 2016, Malta Public Transport has donated more than €391,000 to the Malta Community Chest Fund, reflecting the company’s continued commitment to supporting the community through its services.
-
-Stay updated. Download the free app.
-
-TAGS
-
-L-Istrina
-
-Tal-Linja
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Energy subsidy letters spark alarm among elderly who mistake savings for hefty bills
-
-Next article Tuna farming company ordered to pay injured diver €209,624
-
-Frederick Zammit
-
-RELATED ARTICLES MORE FROM AUTHOR
-
-Charity
-
-Over €5.7 million raised in annual L-Istrina
-
-Business
-
-President’s visit marks start of BOV Piggy Bank donation counting process
-
-Sponsored Content
-
-Take the Bus on 20 December and contribute to L-istrina’s cause
-
-Local
-
-Eighth edition of Tallinja għal L-Istrina on Saturday
-
-Sponsored Content
-
-L-Istrina BOV piggy bank campaign reaches final stages
-
-Local
-
-2024 edition of l-Istrina BOV Piggy Bank campaign launched
-
-MORE ARTICLES
-
-Mumenti raises over €73,000 for Hospice Malta across six editions
-
-Frederick Zammit December 17, 2026
-
-The organisers credited everyone involved in making the production a success, expressing their gratitude to the production team, cast, crew, volunteers, sponsors, suppliers and audiences who filled the theatre on both nights.
-
-Tender issued for air conditioning in classrooms
-
-Christine Muscat December 17, 2026
-
-The Government has issued a call for tenders for the installation of air conditioning systems in school classrooms, as part of a commitment announced in the Budget.
-
-‘Wounds do not heal just because we agree not to look at them’
-
-John Paul Cordina December 16, 2026
-
-Activists once more gathered in Valletta on Wednesday for their monthly vigil for Daphne Caruana Galizia, an event which recalled other politically-linked killings that have left a black mark on Maltese history.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-MORE STORIES
-
-The BOV Foundation launches publication on ‘Moving with the Wind, Like...
-
-December 18, 2026
-
-Mumenti raises over €73,000 for Hospice Malta across six editions
-
-December 17, 2026
-
-### Energy subsidy letters spark alarm among elderly who mistake savings for hefty bills
-
-- ID: 517
-- Link: https://newsbook.com.mt/en/energy-subsidy-letters-spark-alarm-among-elderly-who-mistake-savings-for-hefty-bills/
-- Published: Fri, 18 Dec 2026 11:38:54 +0000
-- Status: full text (HTTP 200, ~5371 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-Local
-
-Energy subsidy letters spark alarm among elderly who mistake savings for hefty bills
-
-Add as a preferred
-
-source on Google
-
-By
-
-Matthew Xuereb -
-
-December 18, 2026 12:38 PM
-
-A sample letter that is being sent to all households. Photo: info@newsbook.com.mt
-
-Read in
-
-Malti .
-
-Letters being sent out by Automated Revenue Management Services (ARMS) informing households how much they have saved through government energy subsidies since 2021 have triggered widespread confusion and distress, particularly among elderly residents who mistook the prominent figures for sudden, exorbitant utility bills.
-
-Titled “Government Energy Support” ( Appoġġ tal-Gvern għall-Enerġija ), the correspondence displays a large, bold euro amount, running into hundreds or even thousands of euros, in the top-right corner, representing cumulative savings accrued since June 2021. The layout also includes an illustrative sample snippet of a utility bill showing a remittance advice section and a total due.
-
-While several residents acknowledged the value of keeping households informed about state support, social media has been flooded with accounts of people, especially older citizens, panicking upon opening the envelopes.
-
-In a widely shared post, one woman recounted how an elderly client arrived at her workplace in tears holding two such letters, one showing a figure of €2,009, pleading to be told what they meant.
-
-“Even though they had nothing to do with my work, I immediately realised what they were because I had grown tired of reading on Facebook how people got a fright when they received them,” she wrote, adding that she struggled to calm the visibly distressed woman down. “Through thoughtlessness, you are alarming many people for nothing.”
-
-Others echoed similar concerns. Another woman said she “nearly passed out” upon first seeing the figure on her letter, noting that she knew of elderly individuals who genuinely believed they owed the sum printed on the page. “Can you imagine the unnecessary stress and worry this is causing?” she asked.
-
-Beyond the visual presentation, commentators also questioned both the framing of the figures and the cost of the mailing exercise.
-
-One man questioned why ARMS chose to display cumulative savings over a multi-year period rather than an annual breakdown, noting that in the case of an elderly woman living alone whose letter showed €120 saved up to November this year, the support amounted to roughly €11 a month, or less than €3 a week.
-
-Meanwhile, another man pointed out that while informing consumers was positive in principle, sending the update via email or SMS would have saved significant paper, printing, and postage expenses, funds he suggested could instead have been donated to the Malta Community Chest Fund.
-
-Although the letters explicitly state under a section titled “No further action is required” that the subsidy is applied automatically and recipients do not need to take any action, critics argued that the prominent placement of large figures alongside a mock-up of a payment slip made the correspondence easily misread at first glance.
-
-Stay updated. Download the free app.
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Over 100 swimmers to join Neil Agius for L-Istrina charity swim on Boxing Day
-
-Next article Tallinja għal L-istrina turns 10! This Saturday, choose the bus for a good cause.
-
-Matthew Xuereb
-
-Matthew Xuereb huwa l-Editur ta' Newsbook Malta u RTK103
-
-MORE ARTICLES
-
-Tender issued for air conditioning in classrooms
-
-Christine Muscat December 17, 2026
-
-The Government has issued a call for tenders for the installation of air conditioning systems in school classrooms, as part of a commitment announced in the Budget.
-
-Four arrested over suspected cocaine trafficking in Xewkija
-
-John Paul Cordina December 18, 2026
-
-Three men and a woman have been arrested over suspected drug trafficking in a police operation carried out in Gozo on Thursday.
-
-New ADHD medication added to government formulary
-
-Damian Micallef December 17, 2026
-
-Around 500 children and adolescents are expected to benefit from the introduction of guanfacine, with the government investing an estimated €723,247 annually.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
-
-MORE STORIES
-
-PN demands financial plan for newly announced ‘Malta in Motion’ agency
-
-December 17, 2026
-
-European Commission escalates three infringement procedures against Malta
-
-December 17, 2026
-
-Tender issued for air conditioning in classrooms
-
-December 17, 2026
-
-### Over 100 swimmers to join Neil Agius for L-Istrina charity swim on Boxing Day
-
-- ID: 518
-- Link: https://newsbook.com.mt/en/over-100-swimmers-to-join-neil-agius-for-l-istrina-charity-swim-on-boxing-day/
-- Published: Fri, 18 Dec 2026 10:45:39 +0000
-- Status: full text (HTTP 200, ~3659 chars)
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Search
-
-Newsbook
-
-EN
-
-MT
-
-News
-
-Local
-
-International
-
-Daphne’s Murder
-
-Budget 2027
-
-Sport
-
-Int fl-Ewropa
-
-Education
-
-Business
-
-Church
-
-Lifestyle
-
-Pharmacies
-
-Culture
-
-Curiosities
-
-Home & Recipes
-
-Opinion
-
-Blogs
-
-Editorial
-
-Letters to Editor
-
-Newsbook TV
-
-Aqleb għall-Malti 🇲🇹
-
-News
-
-Charity
-
-Over 100 swimmers to join Neil Agius for L-Istrina charity swim on Boxing Day
-
-Add as a preferred
-
-source on Google
-
-By
-
-Newsbook Malta -
-
-December 18, 2026 11:45 AM
-
-More than 100 people have signed up to join ultra-endurance swimmer Neil Agius in the pool for his 12-hour Boxing Day swim in aid of L-Istrina.
-
-With ten days still to go, swimmers have already booked 111 places and donated €3,750 between them.
-
-Best known for his record-breaking solo swims at sea, Agius will swim laps at Neptunes Pool in Balluta from 9am to 9pm on Saturday 26th December. A different group of swimmers will join him each hour.
-
-“Twelve hours is a long time to be swimming up and down a pool. I could really use some familiar faces along the way,” Agius wrote in an email to supporters this week.
-
-“If you’re comfortable in a swimming pool, even if you haven’t swum a length in years, I’d love to have you in the water alongside me.”
-
-Ngħumu Flimkien għal L-Istrina will take place during the annual telethon to raise funds for the Malta Community Chest Fund, which supports families facing serious illness and other hardships.
-
-“Becoming a dad this year has made me think a lot about the kind of community I want my daughter to grow up in. One where we look out for each other and lend a hand whenever we can,” Agius added.
-
-There’s no minimum distance and no need to swim for the full hour. Swimmers can go at their own pace, take breaks and finish whenever they like.
-
-To swim with Neil, visit neilagius.com/listrina , choose a donation of €25, €50 or €100 and select your two preferred one-hour slots. The organisers will confirm your swimming time separately.
-
-The event is supported by GO, Trident Trust, and Colours of Malta.
-
-Stay updated. Download the free app.
-
-Share this story
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Previous article Transgender youth in Maltese schools: A sociological perspective on inclusion and exclusion
-
-Next article Energy subsidy letters spark alarm among elderly who mistake savings for hefty bills
-
-Newsbook Malta
-
-MORE ARTICLES
-
-Watch: Archbishop visits HopeXchange Medical Centre in Ghana
-
-Damian Micallef December 17, 2026
-
-Archbishop Charles Scicluna visited the HopeXchange Medical Centre in Ghana ahead of the inauguration of a new facility dedicated to maternal and child healthcare.
-
-Dismantling of Birżebbuġa’s Shell tanks underway
-
-Damian Micallef December 17, 2026
-
-Fuel storage tanks that have stood in Birżebbuġa for more than a century are being dismantled, five years after the facility ceased operations.
-
-Motorcyclist critical after overturning in Attard
-
-John Paul Cordina December 16, 2026
-
-A 33-year-old man sustained critical injuries when he lost control of his motorcycle and overturned on Wednesday afternoon.
-
-Your Story
-
-We would like to hear your story. SUBMIT A STORY
-
-Advertising
-
-Advertising Rate Card.
-
-ADVERTISE WITH US
-
-Language
-
-You are reading Newsbook in English. NEWSBOOK BIL-MALTI
-
-Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
-
-Submit a Story
-
-About Us
-
-Policies
-
-Terms and Conditions
-
-Vacancies
-
-© 2024 - Beacon Media Group • Developed by iSupport™
+_Source failed: HTTPSConnectionPool(host='newsbook.com.mt', port=443): Max retries exceeded with url: /en/category/news/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='newsbook.com.mt', port=443) at 0x7f4a9e255090>, 'Connection to newsbook.com.mt timed out. (connect timeout=30)'))_
 
 ## The Shift
 
-### Hili Finance launches €60 million bond as guarantor’s profits fall 64%
-
-- ID: 519
-- Link: https://theshiftnews.com/2026/12/18/hili-finance-launches-e60-million-bond-as-guarantors-profits-fall-64/
-- Published: Fri, 18 Dec 2026 17:46:56 +0000
-- Status: full text (HTTP 200, ~6087 chars)
-
-Skip to content
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Search for:
-
-/
-
-Donate
-
-Search for:
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Home / News / Article
-
-Hili Finance launches €60 million bond as guarantor’s profits fall 64%
-
-News
-
-Image: Melo Hili
-
-Share
-
-Facebook
-
-Linkedin
-
-Twitter
-
-The Shift Team
-
--
-
-18. December. 2026
-
-Hili Finance has launched a €60 million bond paying 5% a year after pre-tax profit at its guarantor, Hili Ventures, fell 64% to €6.2 million in the first half of 2026.
-
-The issue will refinance €50 million in bonds due next March.
-
-It is the first under a €110 million bond programme approved by the Malta Financial Services Authority.
-
-Hili Ventures’ pre-tax profit fell from €17.2 million a year earlier even as revenue rose 3% to €556.6 million. Operating expenses grew faster than sales, while a €2.3 million impairment of VAT receivables tied to litigation in Poland also weighed on earnings.
-
-Group net debt, including lease liabilities, rose from €658 million at the end of 2025 to €692 million at the end of June.
-
-Cash and cash equivalents fell from €39.3 million to €10.4 million over the same period, as the group made net repayments of nearly €32 million on bank borrowings.
-
-The refinancing follows a year in which shareholders approved the delisting of Hili Properties and an investment vehicle linked to Hili Ventures increased its BOV stake to just over 5%.
-
-At full subscription, the new bonds will cost Hili Finance €3 million a year in interest, up from €2 million on the issue they replace.
-
-Existing holders of the 4% bonds will have priority to exchange all or part of their holdings at face value, subject to a €3,000 minimum subscription.
-
-The new bonds are unsecured and mature in February 2037.
-
-Sign up to our newsletter Stay in the know
-
-" * " indicates required fields
-
-Email Address *
-
-Consent I agree to the privacy policy
-
-Subscribe
-
-Subscribe
-
-Login
-
-Notify of
-
-new follow-up comments
-
-new replies to my comments
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-0 Comments
-
-Oldest
-
-Newest
-
-Most Voted
-
-News
-
-Auditors find OHSA inspection figures unreliable
-
-The Occupational Health and Safety Authority reported 23,711 inspections to Parliament for... View more
-
-Ivan Camilleri
-
--
-
-18. December. 2026
-
-News
-
-Johann Grech imposes helipad without explanation
-
-A private operator taking over the Malta Film Studios for 65 years... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Gaffarena loses Kirkop warehouses bid as court slams planning tribunal
-
-The Court of Appeal has upheld the refusal of Mark Gaffarena’s Kirkop... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Melita’s bid for Epic lands with watchdog nine years after first merger bid collapsed
-
-Malta’s competition watchdog has invited objections to Melita’s proposed takeover of Epic,... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-Tags
-
-#bonds
-
-#hili finance
-
-Other News
-
-News
-
-Auditors find OHSA inspection figures unreliable
-
-The Occupational Health and Safety Authority reported 23,711 inspections to Parliament for... View more
-
-Ivan Camilleri
-
--
-
-18. December. 2026
-
-News
-
-Johann Grech imposes helipad without explanation
-
-A private operator taking over the Malta Film Studios for 65 years... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Gaffarena loses Kirkop warehouses bid as court slams planning tribunal
-
-The Court of Appeal has upheld the refusal of Mark Gaffarena’s Kirkop... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Melita’s bid for Epic lands with watchdog nine years after first merger bid collapsed
-
-Malta’s competition watchdog has invited objections to Melita’s proposed takeover of Epic,... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Jobsplus taken over by partisan Labour appointees
-
-Two Labour candidates who failed to win a seat in May’s general... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Public Finances – Clyde Caruana tells Parliament one thing, another to Brussels
-
-Finance Minister Clyde Caruana used his Budget 2027 speech to highlight Malta’s... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Promised Blue Lagoon overhaul in limbo
-
-The promised overhaul of Comino’s Blue Lagoon remains in limbo nearly two... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Angelo Gafà tasks man charged with money laundering to conduct police auction
-
-Police Commissioner Angelo Gafà has instructed Obelisk Auctions to hold a public... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Developer ordered to repay €900,000 after defrauding Maltese couple in Bulgarian land deal
-
-The court has ordered developer and property negotiator Norbert Camilleri to repay... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-OHSA insiders reveal ‘fake’ inspection numbers to boost statistics
-
-Malta’s workplace safety regulator, the OHSA, has counted brief construction site checks... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Public put €46.5 million behind Townsquare despite frustration with overdevelopment
-
-Stivala Group, chaired by MDA President Michael Stivala, has completed its €103.5... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Supermarket competition biting as Pavi/Pama hit by lower profits
-
-Profits at mega supermarket chain PAVI and PAMA, part of the PG... View more
-
-Ivan Camilleri
-
--
-
-16. December. 2026
-
-Create positive change with your business
-
-Join our Corporate Democratic Responsibility Program.
-
-Find out more
-
-The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
-
-Menu
-
-Home
-
-News
-
-About us
-
-Donate
-
-Contact us
-
-Advertising Rates
-
-Advertising Policy
-
-Financials
-
-Contact
-
-[email protected]
-
-Follow
-
-X
-
-Instagram
-
-Facebook
-
-Youtube
-
-© 2026.
-
-The Shift News .
-
-All Rights Reserved.
-
-Privacy
-
-Terms
-
-Insert
-
-### Auditors find OHSA inspection figures unreliable
-
-- ID: 520
-- Link: https://theshiftnews.com/2026/12/18/auditors-find-ohsa-inspection-figures-unreliable/
-- Published: Fri, 18 Dec 2026 16:35:21 +0000
-- Status: full text (HTTP 200, ~7235 chars)
-
-Skip to content
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Search for:
-
-/
-
-Donate
-
-Search for:
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Home / News / Article
-
-Auditors find OHSA inspection figures unreliable
-
-News
-
-Image: Josianne Cutajar and Jonathan Attard
-
-Share
-
-Facebook
-
-Linkedin
-
-Twitter
-
-Ivan Camilleri
-
--
-
-18. December. 2026
-
-The Occupational Health and Safety Authority reported 23,711 inspections to Parliament for 2025, but gave auditors two different sets of records, each showing fewer inspections than the authority claimed in its annual report.
-
-The first set of records supplied to the National Audit Office showed 21,456 inspections, a gap of 2,255. OHSA subsequently handed over another set showing 22,932, still 779 short of the total in the annual report tabled in Parliament in April.
-
-The NAO said it received no explanation for why the figure reported to Parliament exceeded both totals.
-
-Its findings, published in the audit of the 2025 public accounts, come as OHSA promotes a sharp increase in inspections as evidence of stronger workplace oversight.
-
-In earlier reporting , OHSA insiders told The Shift that some brief construction site visits were counted as inspections even when staff only checked whether work was taking place and carried out no safety assessment. That reporting concerned figures publicised for 2026. The NAO audit exposes a separate discrepancy in the previous year’s records.
-
-The authority was headed during the period under review by chief executive Josianne Cutajar and fell within Minister Jonathan Attard’s justice and construction reform portfolio.
-
-Cutajar took over in 2023 after running St Vincent de Paul. The Shift obtained her employment contract through a freedom of information request, revealing that it allowed her to continue seeing patients at her private clinic while running the regulator. Attard appointed OHSA deputy chair Adrian Cauchi in 2024. The Shift subsequently reported on Cauchi’s private consultancy , which served businesses potentially subject to the authority’s oversight.
-
-OHSA attributed inconsistencies in its records to the move from manual files to an electronic system in 2025. It said officers now record inspections through that system and that it reconciles its electronic records with its accounts monthly. The audit records no reconciliation of the three inspection totals.
-
-Auditors also found that OHSA reduced 33 compromise fines by a combined €44,930, while its accounts reflected only €10,050 in reductions. Another 77 fines worth €198,700 were unpaid after the 60-day settlement period, and auditors received no evidence that legal proceedings had begun. OHSA said it refers unpaid compromise fines to the police and pursues administrative fines through the tribunal.
-
-The NAO called for regular reconciliation of the authority’s records and prompt action when figures diverge.
-
-Sign up to our newsletter Stay in the know
-
-" * " indicates required fields
-
-Email Address *
-
-Consent I agree to the privacy policy
-
-Subscribe
-
-Subscribe
-
-Login
-
-Notify of
-
-new follow-up comments
-
-new replies to my comments
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-0 Comments
-
-Oldest
-
-Newest
-
-Most Voted
-
-News
-
-Johann Grech imposes helipad without explanation
-
-A private operator taking over the Malta Film Studios for 65 years... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Gaffarena loses Kirkop warehouses bid as court slams planning tribunal
-
-The Court of Appeal has upheld the refusal of Mark Gaffarena’s Kirkop... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Melita’s bid for Epic lands with watchdog nine years after first merger bid collapsed
-
-Malta’s competition watchdog has invited objections to Melita’s proposed takeover of Epic,... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Jobsplus taken over by partisan Labour appointees
-
-Two Labour candidates who failed to win a seat in May’s general... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-Tags
-
-#construction
-
-#industry
-
-#Jonathan Attard
-
-#Josianne Cutajar
-
-#OHSA
-
-Other News
-
-News
-
-Johann Grech imposes helipad without explanation
-
-A private operator taking over the Malta Film Studios for 65 years... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Gaffarena loses Kirkop warehouses bid as court slams planning tribunal
-
-The Court of Appeal has upheld the refusal of Mark Gaffarena’s Kirkop... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Melita’s bid for Epic lands with watchdog nine years after first merger bid collapsed
-
-Malta’s competition watchdog has invited objections to Melita’s proposed takeover of Epic,... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Jobsplus taken over by partisan Labour appointees
-
-Two Labour candidates who failed to win a seat in May’s general... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Public Finances – Clyde Caruana tells Parliament one thing, another to Brussels
-
-Finance Minister Clyde Caruana used his Budget 2027 speech to highlight Malta’s... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Promised Blue Lagoon overhaul in limbo
-
-The promised overhaul of Comino’s Blue Lagoon remains in limbo nearly two... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Angelo Gafà tasks man charged with money laundering to conduct police auction
-
-Police Commissioner Angelo Gafà has instructed Obelisk Auctions to hold a public... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Developer ordered to repay €900,000 after defrauding Maltese couple in Bulgarian land deal
-
-The court has ordered developer and property negotiator Norbert Camilleri to repay... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-OHSA insiders reveal ‘fake’ inspection numbers to boost statistics
-
-Malta’s workplace safety regulator, the OHSA, has counted brief construction site checks... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Public put €46.5 million behind Townsquare despite frustration with overdevelopment
-
-Stivala Group, chaired by MDA President Michael Stivala, has completed its €103.5... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Supermarket competition biting as Pavi/Pama hit by lower profits
-
-Profits at mega supermarket chain PAVI and PAMA, part of the PG... View more
-
-Ivan Camilleri
-
--
-
-16. December. 2026
-
-News
-
-Abela opens rogue developer Ta’ Dirjanu’s hotel amid controversies
-
-A controversial hotel built by Mark Agius, known as Ta’ Dirjanu, one... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-Create positive change with your business
-
-Join our Corporate Democratic Responsibility Program.
-
-Find out more
-
-The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
-
-Menu
-
-Home
-
-News
-
-About us
-
-Donate
-
-Contact us
-
-Advertising Rates
-
-Advertising Policy
-
-Financials
-
-Contact
-
-[email protected]
-
-Follow
-
-X
-
-Instagram
-
-Facebook
-
-Youtube
-
-© 2026.
-
-The Shift News .
-
-All Rights Reserved.
-
-Privacy
-
-Terms
-
-Insert
-
-### Johann Grech imposes helipad without explanation
-
-- ID: 521
-- Link: https://theshiftnews.com/2026/12/18/johann-grech-imposes-helipad-without-explanation/
-- Published: Fri, 18 Dec 2026 11:55:13 +0000
-- Status: full text (HTTP 200, ~7783 chars)
-
-Skip to content
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Search for:
-
-/
-
-Donate
-
-Search for:
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Home / News / Article
-
-Johann Grech imposes helipad without explanation
-
-News
-
-Share
-
-Facebook
-
-Linkedin
-
-Twitter
-
-The Shift Team
-
--
-
-18. December. 2026
-
-A private operator taking over the Malta Film Studios for 65 years will be required to construct Film Commissioner Johann Grech’s unexplained helipad as part of a masterplan bidders are expressly forbidden from changing.
-
-Minutes of a clarification meeting with prospective bidders show that the Malta Film Commission insisted the entire project must be delivered strictly according to its designs.
-
-When operators asked whether they could modify the masterplan or propose different facilities, the Commission told them the design “cannot be changed”.
-
-“The tender document is very clear on the required construction to be built on the area of the Malta Film Studios,” officials said.
-
-The mandatory design includes a helipad added by Grech to a revised planning application filed through architect Robert Sarsero.
-
-As revealed by The Shift, no explanation has been provided for why the studios require a permanent helicopter landing facility, who would use it or how often.
-
-Planning authorities were also unconvinced.
-
-Johann Grech and his imaginary studio
-
-They informed Grech that the helipad required a comprehensive assessment by Transport Malta before his application could proceed.
-
-The application, PA/02474/26, remains pending. Yet the Commission told prospective bidders that the permits were based on the current masterplan and that the successful operator would not be permitted to alter its design.
-
-This means the private concessionaire would be obliged to finance Grech’s helipad even though its planning approval remains unresolved and no operational or commercial justification has been published.
-
-The contradiction is among several exposed in minutes of the September site visit and clarification meeting.
-
-The Commission is offering the entire 92,400-square-metre publicly owned complex through a 65-year build, finance, operate and transfer concession.
-
-The operator must finance construction without government funding or guarantees, pay ground rent from the start, assume the commercial risk and return the site in full operating condition at the end of the concession.
-
-The project includes a “land-sea super stage”, deep- and shallow-water facilities, offices, workshops and production buildings, as well as the helipad.
-
-The Commission valued the concession at €744 million but failed to provide bidders with the assumptions or calculations underpinning that figure when specifically asked.
-
-Instead, operators were told to prepare their own financial models while remaining bound to Grech’s unalterable design.
-
-Grech originally promised three government-built sound stages in 2020. Nothing was constructed, and the project has since expanded into the private commercial operation of almost the entire Film Studios site.
-
-The tender deadline, originally set for 7 December, has now been extended to 25 January 2027.
-
-The Film Commission has still not explained why the helipad is necessary, how much it will cost or why a private investor must build it.
-
-Sign up to our newsletter Stay in the know
-
-" * " indicates required fields
-
-Email Address *
-
-Consent I agree to the privacy policy
-
-Subscribe
-
-Subscribe
-
-Login
-
-Notify of
-
-new follow-up comments
-
-new replies to my comments
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-1 Comment
-
-Oldest
-
-Newest
-
-Most Voted
-
-Guest
-
-M. Grech
-
-1 hour ago
-
-Has the State taken Malta Security Studies of this private helipad before considering granting permission
-
-0
-
-Reply
-
-News
-
-Gaffarena loses Kirkop warehouses bid as court slams planning tribunal
-
-The Court of Appeal has upheld the refusal of Mark Gaffarena’s Kirkop... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Melita’s bid for Epic lands with watchdog nine years after first merger bid collapsed
-
-Malta’s competition watchdog has invited objections to Melita’s proposed takeover of Epic,... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Jobsplus taken over by partisan Labour appointees
-
-Two Labour candidates who failed to win a seat in May’s general... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Public Finances – Clyde Caruana tells Parliament one thing, another to Brussels
-
-Finance Minister Clyde Caruana used his Budget 2027 speech to highlight Malta’s... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-Tags
-
-#cpncession
-
-#film
-
-#johann grech
-
-Other News
-
-News
-
-Gaffarena loses Kirkop warehouses bid as court slams planning tribunal
-
-The Court of Appeal has upheld the refusal of Mark Gaffarena’s Kirkop... View more
-
-The Shift Team
-
--
-
-18. December. 2026
-
-News
-
-Melita’s bid for Epic lands with watchdog nine years after first merger bid collapsed
-
-Malta’s competition watchdog has invited objections to Melita’s proposed takeover of Epic,... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Jobsplus taken over by partisan Labour appointees
-
-Two Labour candidates who failed to win a seat in May’s general... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Public Finances – Clyde Caruana tells Parliament one thing, another to Brussels
-
-Finance Minister Clyde Caruana used his Budget 2027 speech to highlight Malta’s... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Promised Blue Lagoon overhaul in limbo
-
-The promised overhaul of Comino’s Blue Lagoon remains in limbo nearly two... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Angelo Gafà tasks man charged with money laundering to conduct police auction
-
-Police Commissioner Angelo Gafà has instructed Obelisk Auctions to hold a public... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Developer ordered to repay €900,000 after defrauding Maltese couple in Bulgarian land deal
-
-The court has ordered developer and property negotiator Norbert Camilleri to repay... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-OHSA insiders reveal ‘fake’ inspection numbers to boost statistics
-
-Malta’s workplace safety regulator, the OHSA, has counted brief construction site checks... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Public put €46.5 million behind Townsquare despite frustration with overdevelopment
-
-Stivala Group, chaired by MDA President Michael Stivala, has completed its €103.5... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Supermarket competition biting as Pavi/Pama hit by lower profits
-
-Profits at mega supermarket chain PAVI and PAMA, part of the PG... View more
-
-Ivan Camilleri
-
--
-
-16. December. 2026
-
-News
-
-Abela opens rogue developer Ta’ Dirjanu’s hotel amid controversies
-
-A controversial hotel built by Mark Agius, known as Ta’ Dirjanu, one... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Siġġiewi crematorium development frozen
-
-The development of Malta’s first approved crematorium has been frozen after the... View more
-
-The Shift Team
-
--
-
-15. December. 2026
-
-Create positive change with your business
-
-Join our Corporate Democratic Responsibility Program.
-
-Find out more
-
-The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
-
-Menu
-
-Home
-
-News
-
-About us
-
-Donate
-
-Contact us
-
-Advertising Rates
-
-Advertising Policy
-
-Financials
-
-Contact
-
-[email protected]
-
-Follow
-
-X
-
-Instagram
-
-Facebook
-
-Youtube
-
-© 2026.
-
-The Shift News .
-
-All Rights Reserved.
-
-Privacy
-
-Terms
-
-Insert
-
-### Gaffarena loses Kirkop warehouses bid as court slams planning tribunal
-
-- ID: 522
-- Link: https://theshiftnews.com/2026/12/18/gaffarena-loses-kirkop-warehouses-bid-as-court-slams-planning-tribunal/
-- Published: Fri, 18 Dec 2026 09:04:35 +0000
-- Status: full text (HTTP 200, ~7109 chars)
-
-Skip to content
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Search for:
-
-/
-
-Donate
-
-Search for:
-
-News
-
-Comment
-
-2026 Elections
-
-The Murder Trial
-
-Investigations
-
-About us
-
-Contact us
-
-Donate
-
-Home / News / Article
-
-Gaffarena loses Kirkop warehouses bid as court slams planning tribunal
-
-News
-
-Image: Marco Gaffarena and the field in Kirkop he wants to build
-
-Share
-
-Facebook
-
-Linkedin
-
-Twitter
-
-The Shift Team
-
--
-
-18. December. 2026
-
-The Court of Appeal has upheld the refusal of Mark Gaffarena’s Kirkop warehouses, 13 years after he filed the application in 2013.
-
-In its ruling, the court rebuked two government-appointed planning tribunal panels.
-
-One did “absolutely nothing” the court had ordered in 2018 and the other relied on revised plans Gaffarena had filed without authorisation, the Court said.
-
-Mr Justice Mark Simiana found that the panel that reconsidered the case in 2020 had examined none of the Planning Authority’s seven original grounds for refusal. It overturned the refusal and ordered the PA to reconsider only the project’s design and details. Strangely, the Planning Authority did not appeal, making the decision binding and preventing it from reviving three grounds concerning rural land use and whether the development was premature.
-
-The Court found that a different government-appointed panel in 2026 agreed that the PA had correctly excluded revised drawings filed after the case officer’s report, then used those same drawings on appeal to strike out an objection to the slope of the access ramp and its waiting area.
-
-Judge Simiana restored that ground and dismissed Gaffarena’s appeal.
-
-The 2013 application proposed basement warehouses on Triq il-Madonna tad-Dawl in Kirkop, with parking, offices and landscaping above.
-
-Gaffarena had been trying to develop the field since 2004 through earlier applications. However, the PA repeatedly rejected industrial proposals for the site, including a batching plant, because the local plan reserves the land for agriculture.
-
-As reported by The Shift, the Planning Board signalled in 2025 that it was prepared to approve the project subject to changes.
-
-Gaffarena’s architect, PN election candidate Giorgio Schembri, had cut the number of warehouses from 33 to 15.
-
-Later, the PA refused the application again.
-
-Gaffarena, known for his transgressions with the law, was at the centre of the 2015 Old Mint Street property scandal , when the Labour government compensated him with cash and public land for part-ownership of a Valletta palazzo.
-
-He had acquired a share in the building weeks earlier for a fraction of the price. The land transferred to him included sites in Żebbuġ, at White Rocks and in Ta’ Kandja.
-
-In 2021, the Court of Appeal upheld a 2018 judgment declaring the deal null and void.
-
-Sign up to our newsletter Stay in the know
-
-" * " indicates required fields
-
-Email Address *
-
-Consent I agree to the privacy policy
-
-Subscribe
-
-Subscribe
-
-Login
-
-Notify of
-
-new follow-up comments
-
-new replies to my comments
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-Label
-
-{}
-
-[+]
-
-Name*
-
-Email*
-
-Website
-
-0 Comments
-
-Oldest
-
-Newest
-
-Most Voted
-
-News
-
-Melita’s bid for Epic lands with watchdog nine years after first merger bid collapsed
-
-Malta’s competition watchdog has invited objections to Melita’s proposed takeover of Epic,... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Jobsplus taken over by partisan Labour appointees
-
-Two Labour candidates who failed to win a seat in May’s general... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Public Finances – Clyde Caruana tells Parliament one thing, another to Brussels
-
-Finance Minister Clyde Caruana used his Budget 2027 speech to highlight Malta’s... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Promised Blue Lagoon overhaul in limbo
-
-The promised overhaul of Comino’s Blue Lagoon remains in limbo nearly two... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-Tags
-
-#court
-
-#gaffarena
-
-#Giorgio Schembri
-
-#kirkop
-
-#Old Mint Street
-
-#simiana
-
-#warehouses
-
-Other News
-
-News
-
-Melita’s bid for Epic lands with watchdog nine years after first merger bid collapsed
-
-Malta’s competition watchdog has invited objections to Melita’s proposed takeover of Epic,... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Jobsplus taken over by partisan Labour appointees
-
-Two Labour candidates who failed to win a seat in May’s general... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Public Finances – Clyde Caruana tells Parliament one thing, another to Brussels
-
-Finance Minister Clyde Caruana used his Budget 2027 speech to highlight Malta’s... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Promised Blue Lagoon overhaul in limbo
-
-The promised overhaul of Comino’s Blue Lagoon remains in limbo nearly two... View more
-
-Ivan Camilleri
-
--
-
-17. December. 2026
-
-News
-
-Angelo Gafà tasks man charged with money laundering to conduct police auction
-
-Police Commissioner Angelo Gafà has instructed Obelisk Auctions to hold a public... View more
-
-The Shift Team
-
--
-
-17. December. 2026
-
-News
-
-Developer ordered to repay €900,000 after defrauding Maltese couple in Bulgarian land deal
-
-The court has ordered developer and property negotiator Norbert Camilleri to repay... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-OHSA insiders reveal ‘fake’ inspection numbers to boost statistics
-
-Malta’s workplace safety regulator, the OHSA, has counted brief construction site checks... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Public put €46.5 million behind Townsquare despite frustration with overdevelopment
-
-Stivala Group, chaired by MDA President Michael Stivala, has completed its €103.5... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Supermarket competition biting as Pavi/Pama hit by lower profits
-
-Profits at mega supermarket chain PAVI and PAMA, part of the PG... View more
-
-Ivan Camilleri
-
--
-
-16. December. 2026
-
-News
-
-Abela opens rogue developer Ta’ Dirjanu’s hotel amid controversies
-
-A controversial hotel built by Mark Agius, known as Ta’ Dirjanu, one... View more
-
-The Shift Team
-
--
-
-16. December. 2026
-
-News
-
-Siġġiewi crematorium development frozen
-
-The development of Malta’s first approved crematorium has been frozen after the... View more
-
-The Shift Team
-
--
-
-15. December. 2026
-
-News
-
-Miriam Dalli in new €200,000 energy subsidy propaganda drive
-
-A new round of government propaganda is landing in residents’ letterboxes as... View more
-
-The Shift Team
-
--
-
-15. December. 2026
-
-Create positive change with your business
-
-Join our Corporate Democratic Responsibility Program.
-
-Find out more
-
-The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
-
-Menu
-
-Home
-
-News
-
-About us
-
-Donate
-
-Contact us
-
-Advertising Rates
-
-Advertising Policy
-
-Financials
-
-Contact
-
-[email protected]
-
-Follow
-
-X
-
-Instagram
-
-Facebook
-
-Youtube
-
-© 2026.
-
-The Shift News .
-
-All Rights Reserved.
-
-Privacy
-
-Terms
-
-Insert
+_Source failed: feed returned HTTP 200 but no items_
 
 ## Lovin Malta
 
-### Gozo Channel To Operate Without Fixed Schedule Following Industrial Action Ahead Of Christmas
+### Julian Calabrese Brings Gozo’s Evolving Landscapes To Life In New Naxxar Exhibition
 
-- ID: 523
-- Link: https://lovinmalta.com/news/gozo-channel-to-operate-without-fixed-schedule-following-industrial-action-ahead-of-christmas/
-- Published: Fri, 18 Dec 2026 15:16:48 +0000
-- Status: full text (HTTP 200, ~5415 chars)
+- ID: 615
+- Link: https://lovinmalta.com/news/local/julian-calabrese-brings-gozos-evolving-landscapes-to-life-in-new-naxxar-exhibition/
+- Published: Sat, 19 Dec 2026 16:00:29 +0000
+- Status: full text (HTTP 200, ~7290 chars)
 
 د . إ AED SR ر . س
 
@@ -4143,11 +139,11 @@ or try...
 
 Inspire Me
 
-Gozo Channel To Operate Without Fixed Schedule Following Industrial Action Ahead Of Christmas
+Julian Calabrese Brings Gozo’s Evolving Landscapes To Life In New Naxxar Exhibition
 
-By Riana Xerri
+By Gabriel Falzon
 
-December 18, 2026 at 4:16 pm
+December 19, 2026 at 5:00 pm
 
 Share:
 
@@ -4163,43 +159,67 @@ Share this restaurant by email
 
 -->
 
-Gozo Channel ferries will be operating without a fixed schedule following industrial action by some of the company’s officers, just days before Christmas.
+Art, design and sustainability are coming together in Naxxar through a new exhibition by painter Julian Calabrese in collaboration with GL Reclamations Warehouse.
 
-From today, the ferries will operate a shuttle service between Ċirkewwa and Mġarr, departing once loading is complete and the vessels are ready to sail.
+Titled LANDSCAPE / EVOLVING, the exhibition officially opened on Friday 11th December, bringing together original paintings and collectable furniture carefully restored by the warehouse’s skilled craftspeople.
 
-Gozo Minister Clint Camilleri confirmed that a number of Gozo Channel officers, commonly known as the ‘chiefs’, had unanimously decided through the Malta Tug Crew Union to limit their weekly working hours with immediate effect and without prior notice.
+The collaboration explores a shared appreciation for transformation, preservation and the beauty of giving existing materials a new lease of life.
 
-Camilleri also said that several officers had reported sick, while others were refusing to cover vacant shifts.
+At the heart of the exhibition is Calabrese’s deeply personal connection to the Maltese rural landscape, particularly Gozo, which has shaped both his identity and artistic expression.
 
-The situation has placed serious pressure on the company’s operations, with Gozo Channel confirming that one of its vessels will be unable to operate due to a shortage of available officers.
+Through expressive brushwork, contrasting textures, warped structures and playful colours, Calabrese explores the relationship between people and an ever-changing landscape.
 
-Passengers have already experienced significant delays, with two travellers telling Lovin Malta that they had waited two-and-a-half hours to board a ferry on Thursday evening.
+“For me, it’s both a place and a feeling. Gozo was home before I was born,” Calabrese said.
 
-“The rights of workers must be respected, but so must the right of the Gozitan people to have an essential service that works,” Camilleri said in a Facebook post.
+“The island speaks to me. In a profound way, the paintings help me respond to that.”
 
-The minister also claimed that, according to advice received by the company, the officers’ decision had no legal basis.
+The inspiration behind the exhibition began taking shape following the COVID-19 pandemic, when a renewed appreciation for everyday experiences prompted Calabrese to reflect on the world around him.
 
-The disruption comes during one of Gozo Channel’s busiest periods of the year, as thousands prepare to travel between the islands for the Christmas festivities.
+One particularly memorable sunset at Xwejni Bay in Gozo became a defining moment in his artistic journey.
 
-Gozo Channel said it was doing everything possible to maintain connectivity between Malta and Gozo and minimise inconvenience to passengers.
+“I remember a particular sunset at Xwejni Bay in Gozo, sitting outside with friends again after such a long time. I took that experience to the canvas, not so much to capture the scene itself, but to hold on to the feeling of freedom, gratitude and joy,” he recalled.
 
-Meanwhile, Camilleri pledged that the government would work to restore normal services as soon as possible.
+The exhibition also reflects on the changing face of Malta’s rural landscape and the sense of loss that can accompany progress.
 
-Have your travel plans been affected by the Gozo Channel disruption? Let us know.
+“Progress brings change, but it can also create a sense of loss. I feel that transformation deeply, and LANDSCAPE / EVOLVING speaks to it,” Calabrese explained.
 
-READ NEXT: Take The Bus This Saturday And Help Raise Funds For L-istrina
+“For me, evolving is about the experience of loss manifesting into something new.”
 
-Riana Xerri
+This appreciation for transformation made GL Reclamations Warehouse a fitting partner for the exhibition.
 
-Riana is an American-Gozitan content creator and nurse. When she's not working, she's jetting off to see her favourite artists live in concert, capturing the magic of each experience.
+Specialising in mid-century furniture and wood reclamation, the Naxxar-based warehouse focuses on restoring quality materials and preserving the character and history behind each piece.
 
-You can follow her adventures on Instagram @rianaxerri
+Calabrese said he was drawn to the team’s commitment to craftsmanship, sustainable design and rehabilitating existing materials.
+
+A multidisciplinary visual artist, Calabrese’s creative background spans conceptual design, illustration, film design and photography.
+
+Having studied in Bournemouth and Milan, he moved to Malta with his family in 1993 and participated in his first shared exhibition in Floriana in 1996.
+
+While his career took him across several creative disciplines, the years following the pandemic encouraged him to dedicate more time to painting.
+
+“This chapter feels less like a return and more like finally giving painting the time, focus and place in my life it has always deserved,” he said.
+
+Calabrese also hopes the exhibition will encourage visitors to experience original artwork in person, appreciating the colours, textures and brushwork that cannot always be captured through a screen.
+
+“There’s nothing quite like standing in front of an original painting,” he said.
+
+LANDSCAPE / EVOLVING will remain open at GL Reclamations Warehouse in Naxxar until 11th January 2027.
+
+Those interested in arranging a viewing can contact +356 9905 1880 or +356 7900 6666, or email [email protected] .
+
+Share with someone who would love to check out this exhibition!
+
+READ NEXT: Therese Storace Celebrates The Beauty Of The Human Form In New Ta’ Qali Exhibition
+
+Gabriel Falzon
+
+Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Instagram
+URL
 
 This field is for validation purposes and should be left unchanged.
 
@@ -4227,15 +247,1155 @@ Share this restaurant by email
 
 Latest
 
-This Christmas, Agree On A Family Code Word
+Therese Storace Celebrates The Beauty Of The Human Form In New Ta’ Qali Exhibition
 
-From Aviation To Hospitality: Here Are Seven Job Openings Worth Checking Out This Week
+Archbishop Charles Scicluna Appointed To Vatican’s Dicastery For Legislative Texts
 
-Take The Bus This Saturday And Help Raise Funds For L-istrina
+Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
 
-Big Rivalries, Potential Upsets And Cup Magic In This Weekend’s Meridianbet FA Trophy
+From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story
+
+Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Name
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+Kenneth Zammit Tabona Celebrates Malta’s Timeless Beauty In New Mdina Exhibition
+
+New Heritage Malta Exhibition Reveals The Alien-Like Abilities Of Local Wildlife
+
+Malta-Based Artist To Showcase Malta’s History Through The Four Seasons In International Exhibition
+
+'People Are Doing Exactly What She Represents': Sculptor Behind Valletta Nativity Crib On 'Selfie Woman'
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
+### Therese Storace Celebrates The Beauty Of The Human Form In New Ta’ Qali Exhibition
+
+- ID: 616
+- Link: https://lovinmalta.com/news/local/therese-storace-celebrates-the-beauty-of-the-human-form-in-new-ta-qali-exhibition/
+- Published: Sat, 19 Dec 2026 14:00:21 +0000
+- Status: full text (HTTP 200, ~5333 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+Therese Storace Celebrates The Beauty Of The Human Form In New Ta’ Qali Exhibition
+
+By Gabriel Falzon
+
+December 19, 2026 at 3:00 pm
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+Maltese artist Therese Storace is celebrating the beauty and diversity of the human form through her latest exhibition at Gemelli Art Gallery in Ta’ Qali.
+
+Titled Line of Beauty, the exhibition officially opened on Thursday 3rd December and brings together a collection of recent drawings, paintings and ceramic sculptures.
+
+Through her work, Storace explores the many forms beauty can take, from the fierce and unconventional to the soft and delicate, capturing the movement, energy and vitality of human life.
+
+Working across a variety of mediums, including pencil, charcoal, oils and ceramics, Storace’s artistic approach is bold and expressive, characterised by a strong sense of movement, colour and stylisation.
+
+The exhibition reflects her ongoing fascination with the human figure, challenging conventional perceptions of beauty while celebrating its many different expressions.
+
+Storace studied fine art under several established Maltese artists, including Esprit Barthet, Harry Alden and Anton Calleja, as well as at the Art Academy in London.
+
+Having participated in numerous solo and collective exhibitions throughout her artistic career, Storace continues to explore the beauty of the human form through her work at her studio in Balzan.
+
+Those looking to experience her latest collection in person still have a few days to do so before the exhibition comes to a close.
+
+Line of Beauty will remain on display at Gemelli Art Gallery in Ta’ Qali until Wednesday 23rd December.
+
+The gallery is open from Monday to Friday between 7am and 2pm, and on Saturdays between 10am and noon.
+
+Share with someone who would love to check out this exhibition!
+
+READ NEXT: Archbishop Charles Scicluna Appointed To Vatican’s Dicastery For Legislative Texts
+
+Gabriel Falzon
+
+Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Facebook
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+Archbishop Charles Scicluna Appointed To Vatican’s Dicastery For Legislative Texts
+
+Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
+
+From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story
+
+Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
+
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Name
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
 
 Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
+
+Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
+
+6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
+
+Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
+### Archbishop Charles Scicluna Appointed To Vatican’s Dicastery For Legislative Texts
+
+- ID: 617
+- Link: https://lovinmalta.com/news/archbishop-charles-scicluna-appointed-to-vaticans-dicastery-for-legislative-texts/
+- Published: Sat, 19 Dec 2026 11:51:23 +0000
+- Status: full text (HTTP 200, ~4607 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+Archbishop Charles Scicluna Appointed To Vatican’s Dicastery For Legislative Texts
+
+By Charlene Galea
+
+December 19, 2026 at 12:51 pm
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+Pope Leo XIV has appointed Malta’s Archbishop Charles Scicluna as a member of the Vatican’s Dicastery for Legislative Texts.
+
+The Dicastery, headed by Archbishop Anthony Randazzo, is responsible for interpreting the laws of the Catholic Church and ensuring their correct application worldwide.
+
+Reacting to his appointment, Archbishop Scicluna expressed his gratitude to the Pope for the opportunity to continue serving the Church.
+
+“I am grateful to the Holy Father for the opportunity to continue serving the universal Church in a field closely associated with my ministry,” he said.
+
+Scicluna will retain his existing role as Adjunct Secretary of the Vatican’s Dicastery for the Doctrine of the Faith (DDF), as well as his position as President of the College of Recourses.
+
+The latter is an appeals body within the DDF responsible for examining appeals against administrative decisions concerning some of the most serious offences under Church law, including the sexual abuse of minors by members of the clergy.
+
+READ NEXT: Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
+
+Charlene Galea
+
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+URL
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
+
+From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story
+
+Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
+
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
+
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Company
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
+
+From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story
+
+Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
+
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
+### Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
+
+- ID: 618
+- Link: https://lovinmalta.com/news/something-fishy-pn-questions-73500-fish-portions-for-just-2300-students/
+- Published: Sat, 19 Dec 2026 11:35:15 +0000
+- Status: full text (HTTP 200, ~5778 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
+
+By Charlene Galea
+
+December 19, 2026 at 12:35 pm
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+The Nationalist Party (PN) is calling on the government to clarify the results of its Fish Fridays initiative in Maltese and Gozitan schools, questioning whether the figures published reflect the actual number of fish portions distributed.
+
+Announced as part of Budget 2026, the initiative aims to give children in state schools the opportunity to taste fresh fish, learn about healthy eating and discover Malta’s fishing industry.
+
+However, the PN highlighted a discrepancy between figures published in the government’s Budget 2026 Implementation Report and information provided in Parliament.
+
+While the implementation report listed 73,500 tasting portions under the measure’s impact, Agriculture and Fisheries Minister Anton Refalo revealed in response to a parliamentary question submitted by PN MP Toni Bezzina that around 2,300 students across four schools had benefited from the initiative.
+
+The PN pointed out that if all 73,500 portions were distributed among those 2,300 students, this would amount to approximately 32 portions per student.
+
+The party is therefore asking whether the figure represents a target or the actual number of portions distributed, how frequently the activities took place and how many portions each student received.
+
+The PN also questioned whether any activities took place after May and whether the programme was discontinued following its pilot phase.
+
+Looking ahead to 2027, the party is calling for clarification on:
+
+How much funding has been allocated to the initiative
+
+Whether the fish supplied will be caught by local fishermen
+
+What stage the tender process has reached
+
+When the programme will resume and how frequently activities will take place
+
+Which schools across Malta and Gozo will participate
+
+In a joint statement, Shadow Minister for Agriculture, Fisheries and Food Supply Toni Bezzina and Shadow Minister for Education Jerome Caruana Cilia reaffirmed the PN’s support for educating children about healthy eating and supporting local fishermen.
+
+However, they stressed that parents, educators and fishermen deserve clarity on the initiative’s results and how the government intends to implement the programme in 2027.
+
+READ NEXT: Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
+
+Charlene Galea
+
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Phone
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story
+
+Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
+
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
+
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
+
+Six Teams To Face Off In Boxing Day Football Tournament In Aid Of L-istrina
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Email
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story
+
+Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
+
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
+
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
+### From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story | Lovin Malta
+
+- ID: 619
+- Link: https://lovinmalta.com/news/news-human-interest/from-donating-to-l-istrina-to-needing-its-support-this-is-cheyennes-story/
+- Published: Sat, 19 Dec 2026 10:40:32 +0000
+- Status: full text (HTTP 200, ~5124 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story
+
+By Charlene Galea
+
+December 19, 2026 at 11:40 am
+
+Sponsored
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+At just 29 years old, Cheyenne has already faced cancer twice, but today, she is back to doing the things she loves most.
+
+A full-time graphic designer with a passion for travelling and teaching dance to children, Cheyenne’s life was turned upside down when she received her cancer diagnosis.
+
+After undergoing surgery following her first diagnosis, Cheyenne had to face further treatment when cancer was detected again, this time in her lung.
+
+View this post on Instagram
+
+A post shared by Lovin Malta (@lovinmalta)
+
+Throughout her journey, her family and the Malta Community Chest Fund became two of her greatest sources of support.
+
+Beyond financial assistance, the Fund offered Cheyenne and her mother emotional support during one of the most difficult chapters of their lives.
+
+“We always watched L-istrina and made our donation, never thinking that one day we’d need that help ourselves,” she recalled.
+
+Today, Cheyenne is doing well, working, travelling, teaching dance and pursuing her dreams once again.
+
+Her story is a powerful reminder of why L-istrina matters and how the generosity of the Maltese and Gozitan public can make a real difference in someone’s life.
+
+This 26th December, L-istrina returns from 11.00am to 11.00pm at BLAST Arena Studios Malta, at the MFCC Grounds in Ta’ Qali.
+
+Every donation, no matter how big or small, can help more people like Cheyenne return to the lives they love and continue pursuing their dreams.
+
+READ NEXT: Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
+
+Charlene Galea
+
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
+
+Sponsored By
+
+L-istrina
+
+Visit L-istrina
+
+L-istrina on Facebook
+
+L-istrina on Instagram
 
 Lovin Roundup
 
@@ -4255,6 +1415,48 @@ Kindly check your inbox after sign-up to confirm subscription.
 
 Submit
 
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+Archbishop Charles Scicluna Appointed To Vatican’s Dicastery For Legislative Texts
+
+Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
+
+Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
+
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
+
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+X/Twitter
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
 Comments
 
 Share this
@@ -4273,13 +1475,13 @@ You may also love
 
 View All
 
-Take The Bus This Saturday And Help Raise Funds For L-istrina
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
 
-Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
+Watch: Together, We Can Make A Difference: L-istrina Returns On 26th December
 
-Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
+Call It What It Is: Stalking
 
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
+From Battling Addiction To Running 30 Marathons In 30 Days: Daniel Trupp’s Incredible Journey In Malta
 
 __NO_LOCALE_go_to_homepage__
 
@@ -4321,12 +1523,12 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### This Christmas, Agree On A Family Code Word
+### Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections | Lovin Malta
 
-- ID: 524
-- Link: https://lovinmalta.com/christmas/this-christmas-agree-on-a-family-code-word/
-- Published: Fri, 18 Dec 2026 14:58:13 +0000
-- Status: full text (HTTP 200, ~8370 chars)
+- ID: 620
+- Link: https://lovinmalta.com/news/driver-found-over-eight-times-the-legal-alcohol-limit-during-naxxar-police-inspections/
+- Published: Sat, 19 Dec 2026 09:32:34 +0000
+- Status: full text (HTTP 200, ~5295 chars)
 
 د . إ AED SR ر . س
 
@@ -4440,13 +1642,11 @@ or try...
 
 Inspire Me
 
-This Christmas, Agree On A Family Code Word
+Driver Found Over Eight Times The Legal Alcohol Limit During Naxxar Police Inspections
 
-By Lovin Malta
+By Charlene Galea
 
-December 18, 2026 at 3:58 pm
-
-Sponsored
+December 19, 2026 at 10:32 am
 
 Share:
 
@@ -4462,79 +1662,39 @@ Share this restaurant by email
 
 -->
 
-The phone rings on a quiet evening, and it sounds like your son. There has been an accident, he’s in trouble, and he needs money right now. Before you’ve had a moment to think, you’re already opening the app to send it.
+A driver was found to be more than eight times over the legal alcohol limit during a night of roadside inspections carried out by police in Naxxar, TVMNews has reported.
 
-That is the whole trick: you get no time to think. Sometimes the voice has been cloned with artificial intelligence from a short clip online, and the Malta Communications Authority warns that scammers using AI can now talk to you in fluent Maltese. Sometimes it is simply a stranger crying into the phone. In a moment of panic, it is very hard to tell the difference.
+Around 30 vehicles were stopped during the operation, with three breathalyser tests conducted and two drivers found to be over the legal alcohol limit.
 
-Soon many of us will sit down with parents, grandparents and teenagers at one table. Christmas lunch is a good moment to agree on a few simple rules for 2027, and on one word that only your family knows. To make that easier, the Papaya Ltd team, a Maltese-licensed payments company, went through what European and Maltese authorities advise, and turned it into a short plan you can talk through between courses.
+A drug test was also carried out, which returned a negative result.
 
-More common than we think
+Police Superintendent Nicholas Vella told TVMNews that one driver registered an alcohol reading of 187 micrograms, compared to the prescribed limit of 22 micrograms for ordinary passenger car drivers.
 
-This year the EU Agency for Fundamental Rights asked more than 26,000 people across the EU about online fraud. One in four had fallen victim at some point in their lives. Among them, a quarter had dealt with a scammer pretending to be a member of their family.
+Vella explained that drivers found exceeding the legal limit are informed that they will face charges in court and are prevented from continuing to drive.
 
-Most of us assume it happens to someone else. Yet when the Office of the Arbiter for Financial Services surveyed people in Malta in 2025, those most likely to have fallen victim were aged 36 to 45, with higher incomes and plenty of time online. In other words, quite a few of the people who will be carving the turkey. Scammers run the same script every day. You hear it for the first time, usually late and tired.
+Fourteen police officers from four different units participated in the operation, alongside two police dogs, Mia and Robbie, who assisted with vehicle searches.
 
-What these scams look like
+Officers also inspected vehicles for roadworthiness, faulty lights, worn tyres, seat belt compliance and valid licences and insurance.
 
-The emergency call. A familiar voice in tears, an accident or an arrest, and money needed immediately.
+Apart from the two alcohol-related cases, charges are also set to be brought against a driver found without a driving licence or insurance, while another case involved a vehicle without a valid licence or insurance.
 
-The message from a familiar name. A WhatsApp or text from a contact you know, or from a “new number”, asking for help with a payment.
+A total of 12 citations were also issued, six of which were related to vehicle lights that did not comply with regulations.
 
-The official-sounding call. Someone claiming to be from your bank, the police or another authority.
+Police are carrying out daily roadside inspections across different localities throughout December as part of efforts to improve road safety during the festive season.
 
-Four rules for the table:
+Those heading out to celebrate are being urged to plan their journey home in advance and refrain from driving after consuming alcohol or drugs.
 
-Hang up and call back. If anyone asks for money by phone or message, end the conversation and call them on the number saved in your contacts, never one the caller gives you. The number on your screen can be faked. Your daughter’s saved number will ring on her phone.
+READ NEXT: Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
 
-Rushing and odd payments mean stop. “Right now” is the phrase a scam can’t do without. So is an unusual way to pay: a transfer to an unknown account, crypto, gift cards.
+Charlene Galea
 
-Codes stay private. Nobody in the family gives out a PIN, a password or a one-time code from a text message, even to someone who says they’re from the bank or the police. Legitimate companies never ask for them.
-
-Nobody is laughed at for checking. A grandmother who hangs up on her grandson to call him back has done exactly the right thing. Say so out loud.
-
-The family code word
-
-It sounds like a spy film, but it is official advice. A factsheet on scams from the EU’s three financial supervisory authorities, whose Maltese edition carries the logo of the Malta Financial Services Authority, recommends agreeing with your family on a “safe word” for exactly this situation: a familiar voice, an urgent request for money.
-
-If a call feels off, you ask: “What’s the word?” Your real son knows it. A scammer doesn’t.
-
-Pick something nobody could look up. Not a birthday, a pet or a street name. A family in-joke works well, like the Christmas someone set the turkey on fire.
-
-Share it with the adults and older teenagers. Little ones can wait: a five-year-old will tell the whole class by Monday.
-
-Keep it off screens. Agree on it in person and never type it into a chat. If a request comes by message, don’t ask for the word there. Call.
-
-No word, no money. And ask for it rather than hint at it. “Just tell me the word so I know it’s you” is exactly what a scammer would say.
-
-Sometime in January, try a test run. Call your mum and ask for the word. If she laughs and says it, you’re set.
-
-If money has already gone
-
-If it happens to someone in your family anyway, start by telling them it isn’t their fault. They thought someone they love was in danger and tried to help. Then move quickly: stop any further payments and block the card in the app, contact the bank or payment provider through its official app or website, and change passwords if any were shared.
-
-Report it, too. ScamAlert.mt, run by the MFSA, the Malta Police Force and the Arbiter, explains the steps. The Police Cyber Crime Unit is on 2294 2231, and the Victim Support Agency’s free line is 116 006. Then warn the rest of the family.
-
-Before the plates are cleared
-
-None of this costs anything. It won’t stop every scam, but it gives your family a few calm seconds at the moment a scammer is counting on panic.
-
-Have the conversation while everyone is together and a little too full. It’s a small present, and one you’ll hope never to use.
-
-READ NEXT: Christmas Market In Rabat To Support €600,000 Restoration Of Historic Priory’s Roof
-
-Sponsored By
-
-Papaya
-
-Visit Papaya
-
-Papaya on Facebook
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Instagram
+URL
 
 This field is for validation purposes and should be left unchanged.
 
@@ -4562,15 +1722,15 @@ Share this restaurant by email
 
 Latest
 
-From Aviation To Hospitality: Here Are Seven Job Openings Worth Checking Out This Week
+Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
 
-Take The Bus This Saturday And Help Raise Funds For L-istrina
+From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story
 
-Big Rivalries, Potential Upsets And Cup Magic In This Weekend’s Meridianbet FA Trophy
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
 
-Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
 
-Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
+Six Teams To Face Off In Boxing Day Football Tournament In Aid Of L-istrina
 
 Lovin Roundup
 
@@ -4608,13 +1768,13 @@ You may also love
 
 View All
 
-Christmas Market In Rabat To Support €600,000 Restoration Of Historic Priory’s Roof
+Something Fishy? PN Questions 73,500 Fish Portions For Just 2,300 Students
 
-Public Invited To Traditional Christmas Eve Celebration At AFM’s Luqa Barracks
+From Donating To L-istrina To Needing Its Support: This Is Cheyenne’s Story
 
-Christmas In The Park Returns To Salina With Festive Activities For The Whole Family
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
 
-Gozo’s Beloved Bethlehem F’Għajnsielem Returns For Its 17th Edition
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
 
 __NO_LOCALE_go_to_homepage__
 
@@ -4656,12 +1816,12 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### From Aviation To Hospitality: Here Are Seven Job Openings Worth Checking Out This Week
+### Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
 
-- ID: 525
-- Link: https://lovinmalta.com/sponsored/from-aviation-to-hospitality-here-are-seven-job-openings-worth-checking-out-this-week/
-- Published: Fri, 18 Dec 2026 14:55:52 +0000
-- Status: full text (HTTP 200, ~6695 chars)
+- ID: 621
+- Link: https://lovinmalta.com/news/news-human-interest/eden-leisure-group-donates-e6000-to-id-dar-tal-providenza-through-staff-contributions/
+- Published: Sat, 19 Dec 2026 07:57:06 +0000
+- Status: full text (HTTP 200, ~4611 chars)
 
 د . إ AED SR ر . س
 
@@ -4775,13 +1935,11 @@ or try...
 
 Inspire Me
 
-From Aviation To Hospitality: Here Are Seven Job Openings Worth Checking Out This Week
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
 
-By Mariam Grima
+By Charlene Galea
 
-December 18, 2026 at 3:55 pm
-
-Sponsored
+December 19, 2026 at 8:57 am
 
 Share:
 
@@ -4795,69 +1953,631 @@ Share this restaurant in Messenger
 
 Share this restaurant by email
 
-Whether you’re looking to take the next step in your career, explore a different industry or find a role that better suits your experience, this week’s vacancies offer plenty to consider.
+-->
 
-From technical positions at Malta International Airport to opportunities in hospitality, finance and fitness, we’ve rounded up seven roles currently available through Keepmeposted that might be worth a closer look.
+A heartwarming act of solidarity has seen Eden Leisure Group donate €6,000 to Id-Dar tal-Providenza, thanks to the generosity of its employees and directors.
 
-1. Electrical Technician – Malta International Airport
+Throughout the year, staff members voluntarily contributed a small portion of their salaries, collectively raising €3,000 for the residential home.
 
-Malta International Airport is looking for an Electrical Technician to maintain its electrical infrastructure and carry out repairs. Applicants should have a valid Wireman’s Licence A and at least three years of experience.
+Eden Leisure Group’s directors then matched the amount raised by employees, bringing the total donation to €6,000.
 
-Find out more and apply here.
+Mgr Martin Micallef, Director of Id-Dar tal-Providenza, thanked the group for its continued financial support.
 
-2. Chef de Partie – DoubleTree by Hilton Malta
+Eden Leisure Group is among several companies across Malta encouraging employees to make small regular contributions towards the home, demonstrating how collective efforts can make a meaningful difference.
 
-DoubleTree by Hilton Malta is seeking a Chef de Partie to join its kitchen team. The role involves overseeing a kitchen section, preparing dishes and maintaining food quality. Previous experience in a similar position is required.
+Id-Dar tal-Providenza is also encouraging other businesses to introduce similar initiatives within their workplaces.
 
-Find out more and apply here.
+Employers interested in joining the scheme can contact [email protected] , while employees wishing to participate are encouraged to speak to their HR managers.
 
-3. Project Coordinator – misco Consulting Limited
+A lovely example of how small acts of generosity can come together to make a bigger impact.
 
-misco Consulting Limited is recruiting a Project Coordinator to oversee site operations, coordinate workers and suppliers, and monitor project progress. Candidates should have relevant site management experience and strong organisational skills.
+READ NEXT: Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
 
-Find out more and apply here.
+Charlene Galea
 
-4. Mechanical Technician – Malta International Airport
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
 
-Malta International Airport is also looking for a Mechanical Technician to maintain its mechanical equipment and systems, including air-conditioning and ventilation. Applicants should have an MQF Level 4 qualification in a mechanical field and at least three years of experience.
+Lovin Roundup
 
-Find out more and apply here.
+News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-5. Accounting Manager – International Management Services Limited
+Comments
 
-International Management Services Limited is looking for an Accounting Manager to oversee its finance team, accounting operations and financial reporting. Applicants should have an accountancy qualification and at least three years of relevant experience.
+This field is for validation purposes and should be left unchanged.
 
-Find out more and apply here.
+First Name *
 
-6. Fitness Instructor – Hilton Malta
+Last Name *
 
-Hilton Malta is recruiting a part-time Fitness Instructor for its LivingWell Health Club. The role involves creating training programmes and supporting members with their fitness goals. A recognised Level 3 Fitness Instructor qualification is required.
+Email Address *
 
-Find out more and apply here.
+Kindly check your inbox after sign-up to confirm subscription.
 
-7. Senior Accounts Executive – ST Hotels
+Submit
 
-ST Hotels is seeking a Senior Accounts Executive to support its finance department with daily accounting operations, financial records and reporting. Previous accounting experience and relevant qualifications or studies are required.
+Share:
 
-Find out more and apply here.
+Share this restaurant in Twitter
 
-Looking for more opportunities? These are just some of the vacancies available through Keepmeposted , Malta’s leading vacancy website, which features over 800 new jobs every month.
+Share this restaurant in Facebook
 
-Whether you’re actively searching for a new position or simply keeping an eye on what’s out there, head over to Keepmeposted to explore more opportunities and find a role that matches your experience and ambitions.
+Share this restaurant in WhatsApp
 
-Tag someone you know is interested
+Share this restaurant in Messenger
 
-READ NEXT: Big Rivalries, Potential Upsets And Cup Magic In This Weekend’s Meridianbet FA Trophy
+Share this restaurant by email
 
-Sponsored By
+Latest
 
-Keepmeposted - Find Jobs in Malta
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
 
-Visit Keepmeposted - Find Jobs in Malta
+Six Teams To Face Off In Boxing Day Football Tournament In Aid Of L-istrina
 
-Keepmeposted - Find Jobs in Malta on Facebook
+Gozo Channel Resumes Normal Service Following Industrial Action
 
-Keepmeposted - Find Jobs in Malta on Instagram
+Gozo Channel To Operate Without Fixed Schedule Following Industrial Action Ahead Of Christmas
+
+This Christmas, Agree On A Family Code Word
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+URL
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+Watch: Together, We Can Make A Difference: L-istrina Returns On 26th December
+
+Call It What It Is: Stalking
+
+From Battling Addiction To Running 30 Marathons In 30 Days: Daniel Trupp’s Incredible Journey In Malta
+
+Gozo Charity Music Night To Raise Funds For Puttinu Cares
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
+### Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade | Lovin Malta
+
+- ID: 622
+- Link: https://lovinmalta.com/news/over-31000-people-have-registered-as-organ-donors-in-malta-over-the-past-decade/
+- Published: Sat, 19 Dec 2026 07:47:05 +0000
+- Status: full text (HTTP 200, ~5339 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
+
+By Charlene Galea
+
+December 19, 2026 at 8:47 am
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+More than 31,000 people have registered their intention to donate their organs after death since Malta’s National Organ Donor Register was established ten years ago.
+
+The figures were announced by Minister for Youth, Wellbeing and the Implementation of the Electoral Programme Omar Farrugia during an event marking the register’s tenth anniversary.
+
+View this post on Instagram
+
+A post shared by Lovin Malta (@lovinmalta)
+
+Over the past two and a half years alone, more than 2,400 additional people have signed up to become organ donors following awareness campaigns highlighting the importance of organ donation.
+
+Since the register was established, an estimated 260 lives have been saved through organ donations from deceased individuals registered in the system.
+
+A single organ donor can potentially save up to eight lives.
+
+Organs that can be donated include the kidneys, lungs, liver, heart, pancreas and small intestine, alongside various tissues that can help improve patients’ quality of life.
+
+Farrugia described organ donation as an extraordinary act of generosity, encouraging more people to consider registering and raising awareness about the difference they could make.
+
+“Everyone has the ability to make a difference in someone else’s life; you can save someone else’s life, and that is the purpose of this Register,” he said.
+
+President of the Transplant Support Group Josette Parnis explained that the anniversary event also featured testimonies from transplant recipients whose quality of life has improved thanks to organ donation.
+
+The occasion also celebrated individuals newly registering as organ donors.
+
+The ministry is set to launch a collaborative awareness campaign in the coming days to encourage more people to understand the importance of organ donation.
+
+One decision could give someone else a second chance at life.
+
+READ NEXT: Six Teams To Face Off In Boxing Day Football Tournament In Aid Of L-istrina
+
+Charlene Galea
+
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+URL
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+Six Teams To Face Off In Boxing Day Football Tournament In Aid Of L-istrina
+
+Gozo Channel Resumes Normal Service Following Industrial Action
+
+Gozo Channel To Operate Without Fixed Schedule Following Industrial Action Ahead Of Christmas
+
+This Christmas, Agree On A Family Code Word
+
+From Aviation To Hospitality: Here Are Seven Job Openings Worth Checking Out This Week
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Comments
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+Malta’s Public Health Experts Call For Tobacco To Become Less Affordable
+
+Nine People Died By Suicide In Malta In September And October 2026
+
+Over 30,000 People In Malta Are Now Registered Organ Donors
+
+Aged 16 to 21? Get 8 Months Of FREE Gym Access This Black Friday
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
+### Six Teams To Face Off In Boxing Day Football Tournament In Aid Of L-istrina
+
+- ID: 623
+- Link: https://lovinmalta.com/news/six-teams-to-face-off-in-boxing-day-football-tournament-in-aid-of-l-istrina/
+- Published: Sat, 19 Dec 2026 07:35:47 +0000
+- Status: full text (HTTP 200, ~5115 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+Six Teams To Face Off In Boxing Day Football Tournament In Aid Of L-istrina
+
+By Charlene Galea
+
+December 19, 2026 at 8:35 am
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+Football, friendly competition and a good cause will come together this Boxing Day as six teams take to the pitch in aid of L-Istrina.
+
+Organised by the Malta Sports Journalists Association, the annual Boxing Day Football Tournament will take place on Saturday, 26th December, at the Centenary Stadium in Ta’ Qali, starting at 9.00am.
+
+View this post on Instagram
+
+A post shared by Lovin Malta (@lovinmalta)
+
+Held under the patronage of President Myriam Spiteri Debono, the tournament will bring together representatives from different sectors of Maltese society to raise funds for the Malta Community Chest Fund Foundation.
+
+This year’s six participating teams are:
+
+Team GħĠS: Sports journalists and former sports journalists
+
+Team Unity: Refugees and representatives from the Football Social Responsibility Department
+
+Team MT: Well-known Maltese personalities
+
+Team Malta FA: Malta Football Association employees and officials
+
+Team Malta Referees: Football referees
+
+Team MPs: Members of the Maltese Parliament
+
+President Myriam Spiteri Debono is expected to attend towards the end of the tournament, which is set to conclude at around noon with the presentation of the shield and trophy to the winning team.
+
+While there will undoubtedly be some friendly rivalry on the pitch, all six teams will be playing towards the same goal: helping those in need.
+
+Admission is completely free, with members of the public encouraged to attend, cheer on the players and contribute donations in aid of L-Istrina.
+
+What better way to spend Boxing Day than supporting a good cause?
+
+READ NEXT: Gozo Channel Resumes Normal Service Following Industrial Action
+
+Charlene Galea
+
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
 
 Lovin Roundup
 
@@ -4891,21 +2611,21 @@ Share this restaurant by email
 
 Latest
 
-Take The Bus This Saturday And Help Raise Funds For L-istrina
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
 
-Big Rivalries, Potential Upsets And Cup Magic In This Weekend’s Meridianbet FA Trophy
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
 
-Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
+Gozo Channel Resumes Normal Service Following Industrial Action
 
-Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
+Gozo Channel To Operate Without Fixed Schedule Following Industrial Action Ahead Of Christmas
 
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
+This Christmas, Agree On A Family Code Word
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-URL
+Comments
 
 This field is for validation purposes and should be left unchanged.
 
@@ -4937,13 +2657,13 @@ You may also love
 
 View All
 
-Big Rivalries, Potential Upsets And Cup Magic In This Weekend’s Meridianbet FA Trophy
+Eden Leisure Group Donates €6,000 To Id-Dar Tal-Providenza Through Staff Contributions
 
-Could Malta Become Europe's Medtech Meeting Point?
+Over 31,000 People Have Registered As Organ Donors In Malta Over The Past Decade
 
-Lidl Malta Spreads Christmas Cheer With Festive Hampers For Five Local Charities
+Gozo Channel Resumes Normal Service Following Industrial Action
 
-Your Christmas Shopping Could Get You Two Free Flights: Here's How With ROCS Travel
+Gozo Channel To Operate Without Fixed Schedule Following Industrial Action Ahead Of Christmas
 
 __NO_LOCALE_go_to_homepage__
 
@@ -4985,12 +2705,12 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### Take The Bus This Saturday And Help Raise Funds For L-istrina
+### Gozo Channel Resumes Normal Service Following Industrial Action | Lovin Malta
 
-- ID: 526
-- Link: https://lovinmalta.com/news/take-the-bus-this-saturday-and-help-raise-funds-for-l-istrina/
-- Published: Fri, 18 Dec 2026 14:11:39 +0000
-- Status: full text (HTTP 200, ~5192 chars)
+- ID: 624
+- Link: https://lovinmalta.com/news/gozo-channel-resumes-normal-service-following-industrial-action/
+- Published: Sat, 19 Dec 2026 07:16:38 +0000
+- Status: full text (HTTP 200, ~5062 chars)
 
 د . إ AED SR ر . س
 
@@ -5104,11 +2824,11 @@ or try...
 
 Inspire Me
 
-Take The Bus This Saturday And Help Raise Funds For L-istrina
+Gozo Channel Resumes Normal Service Following Industrial Action
 
-By Riana Xerri
+By Charlene Galea
 
-December 18, 2026 at 3:11 pm
+December 19, 2026 at 8:16 am
 
 Share:
 
@@ -5124,643 +2844,33 @@ Share this restaurant by email
 
 -->
 
-Something as simple as taking the bus this Saturday could help make a difference in the lives of people in need!
+Gozo Channel has resumed its normal scheduled service following industrial action that left passengers facing lengthy delays on Thursday and Friday.
 
-Malta Public Transport is once again teaming up with the Office of the President to support L-istrina, with the 10th edition of Tallinja għal L-istrina taking place on Saturday 19th December.
+In a statement issued on Friday evening, the Ministry for Gozo confirmed that the company had successfully restored normal operations.
 
-For every passenger journey made by bus throughout the day, Malta Public Transport will make a contribution to the Malta Community Chest Fund (MCCF), including journeys made by passengers benefiting from free public transport.
+The disruption began on Thursday evening after several Gozo Channel officers limited their weekly working hours, leaving some passengers waiting for more than two hours at Ċirkewwa.
 
-Since the initiative was launched in 2016, Malta Public Transport has donated more than €391,000 to the MCCF.
+Gozo Minister Clint Camilleri said the decision had been taken with immediate effect and without prior notice, placing significant pressure on the company’s operations.
 
-President Myriam Spiteri Debono expressed her appreciation for the company’s continued support, highlighting how the initiative has brought together the private sector and the community in a spirit of solidarity over the past decade.
+However, PN MP Beppe Galea gave a different account of the situation, saying officers were working their full 48-hour week but were no longer working overtime to cover colleagues who were off sick.
 
-She also emphasised the simplicity of the initiative, which allows passengers to help individuals and families facing health challenges simply by taking the bus.
+Galea also claimed that working conditions agreed upon almost six years ago had yet to be implemented.
 
-Malta Public Transport Chairman Felipe Cosmen encouraged the public to choose bus travel on the day, highlighting both its environmental and charitable benefits.
+The disruption came just days before Christmas, one of Gozo Channel’s busiest periods of the year.
 
-“Every journey will help turn an everyday activity into a contribution towards a cause that supports people and families in need,” he said.
+The Ministry for Gozo thanked passengers, employees and the Gozitan community for their patience and understanding throughout the disruption.
 
-So, whether you’re heading out to finish your Christmas shopping, meeting friends or running errands, why not leave the car at home this Saturday?
+The ministry and Gozo Channel also reaffirmed their willingness to continue discussions with employees and the union to find solutions that benefit both workers and passengers.
 
-Get on board and make every journey count!
+“Connectivity between Malta and Gozo is essential and non-negotiable,” the ministry stated.
 
-READ NEXT: Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
+Ferry services are now operating according to the normal schedule.
 
-Riana Xerri
+READ NEXT: Gozo Channel To Operate Without Fixed Schedule Following Industrial Action Ahead Of Christmas
 
-Riana is an American-Gozitan content creator and nurse. When she's not working, she's jetting off to see her favourite artists live in concert, capturing the magic of each experience.
+Charlene Galea
 
-You can follow her adventures on Instagram @rianaxerri
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Comments
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Big Rivalries, Potential Upsets And Cup Magic In This Weekend’s Meridianbet FA Trophy
-
-Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
-
-Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
-
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
-
-6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
-
-Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
-
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
-
-6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Big Rivalries, Potential Upsets And Cup Magic In This Weekend’s Meridianbet FA Trophy
-
-- ID: 527
-- Link: https://lovinmalta.com/sponsored/big-rivalries-potential-upsets-and-cup-magic-in-this-weekends-meridianbet-fa-trophy/
-- Published: Fri, 18 Dec 2026 12:55:10 +0000
-- Status: full text (HTTP 200, ~6325 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Big Rivalries, Potential Upsets And Cup Magic In This Weekend’s Meridianbet FA Trophy
-
-By Kim Vucinovic Cutajar
-
-December 18, 2026 at 1:55 pm
-
-Sponsored
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Sixteen matches. Thirty-two teams. No second chances.
-
-One of Maltese football’s most unpredictable competitions returns this weekend (18th–20th December), as the Meridianbet FA Trophy enters the Round of 32, with Malta’s top-flight clubs joining the action across Malta and Gozo.
-
-Valletta vs Birkirkara Is The One Everyone’s Talking About
-
-It doesn’t get much bigger than this. All eyes will be on Ta’ Qali on Saturday afternoon as defending champions Valletta take on fierce rivals Birkirkara in the standout fixture of the round. Valletta knocked Birkirkara out in last season’s semi-final before going on to lift their 15th FA Trophy, adding another chapter to one of Maltese football’s biggest rivalries. This time, one of these two historic clubs won’t even make it to the Round of 16.
-
-Could Gozo Deliver Another Cup Shock?
-
-Everyone loves an underdog story, and Gozo has already provided one this season. Xagħra United stunned Naxxar Lions with a thrilling 4–3 victory in the Preliminary Round and will now face Vittoriosa Stars at the Gozo Stadium on Sunday. Qala Saints will also be looking to make their mark when they take on Tarxien Rainbows later that day. Meanwhile, S.K. Victoria Wanderers , who scored seven goals in the Preliminary Round, open the weekend’s action against last season’s finalists Gżira United.
-
-Could another Gozitan side steal the headlines this weekend?
-
-Malta’s Football Heavyweights Have No Room For Error
-
-Ħamrun Spartans, Floriana, Hibernians and Sliema Wanderers will all be looking to avoid an early cup exit as they begin their campaigns. But reputations count for little in knockout football. With a place in the final on 23rd May and a potential ticket to European football at stake, every match matters.
-
-Who Will Write The Next Chapter Of Cup History?
-
-The beauty of the Meridianbet FA Trophy is that anything can happen. For smaller clubs, it’s an opportunity to make history. For the favourites, it’s another step towards silverware and for supporters, it’s a weekend packed with local football, drama and unpredictable results.
-
-Will the favourites deliver or are we about to witness another memorable cup upset?
-
-Follow The Cup Action With Meridianbet
-
-As the official title sponsor of the FA Trophy, Meridianbet is proud to support Maltese football and one of the country’s most historic sporting competitions. Eligible customers aged 18 and over can explore pre-match and live betting markets across the Round of 32, alongside Meridianbet’s Bet Boost feature.
-
-New eligible customers can also claim a €50 Welcome Bonus , consisting of €20 in Sports bonuses and €30 in Casino bonuses, with no deposit required. Terms and conditions apply.
-
-Meridianbet is licensed by the Malta Gaming Authority (MGA/B2C/134/2007).
-
-For help visit www.rgf.org.mt
-
-18+ | Terms & Conditions apply.
-
-Odds are subject to change.
-
-Play Responsibly
-
-READ NEXT: Could Malta Become Europe's Medtech Meeting Point?
-
-Sponsored By
-
-Meridianbet
-
-Visit Meridianbet
-
-Meridianbet on Facebook
-
-Meridianbet on Instagram
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-URL
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
-
-Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
-
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
-
-6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
-
-Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Could Malta Become Europe's Medtech Meeting Point?
-
-Lidl Malta Spreads Christmas Cheer With Festive Hampers For Five Local Charities
-
-Your Christmas Shopping Could Get You Two Free Flights: Here's How With ROCS Travel
-
-Watch: Together, We Can Make A Difference: L-istrina Returns On 26th December
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
-
-- ID: 528
-- Link: https://lovinmalta.com/news/local/four-arrested-as-police-seize-suspected-cocaine-cash-and-unlicensed-firearm-in-gozo-drug-bust/
-- Published: Fri, 18 Dec 2026 12:48:19 +0000
-- Status: full text (HTTP 200, ~5135 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Four Arrested As Police Seize Suspected Cocaine, Cash And Unlicensed Firearm In Gozo Drug Bust
-
-By Dylan Attard
-
-December 18, 2026 at 1:48 pm
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-Four Gozitans have been arrested following a police operation targeting an alleged organised drug trafficking ring in Gozo.
-
-The operation, carried out on Thursday, involved searches across five properties in Xewkija and led to the arrest of three men and a woman, as well as the seizure of suspected cocaine ready for trafficking, an unlicensed firearm and jewellery, among other items.
-
-Early in the afternoon, police stopped a vehicle driven by a 47-year-old man after he was seen leaving a property suspected of being used to sell drugs.
-
-A search uncovered eight packets of suspected cocaine on the man, while a sizeable bag containing the same suspected substance was found inside his vehicle.
-
-Meanwhile, officers entered the property and arrested another man, aged 38.
-
-Police seized a sizeable bag of suspected cocaine, weighing scales, small plastic bags intended for packaging and selling drugs, a considerable amount of cash and mobile phones.
-
-Further packets of suspected cocaine were discovered in the man’s motorcycle.
-
-Two other individuals, a 46-year-old man and a 48-year-old woman, were arrested at two separate residences allegedly linked to drug sales.
-
-An unlicensed firearm was also found in the woman’s possession.
-
-All four remain in police custody and are expected to appear before Magistrate Jean Paul Grech at the Gozo Court at around 2pm today.
-
-They are expected to face charges related to drug trafficking and forming part of an organised criminal group.
-
-READ NEXT: Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
-
-Dylan Attard
-
-Dylan Attard is a Social Media Executive at Lovin Malta and a proud Gozitan with a passion for digital media, content creation, and social trends. Outside of work, you’ll usually find him at the gym, watching series or doomscrolling.
+Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
 
 Lovin Roundup
 
@@ -5794,21 +2904,21 @@ Share this restaurant by email
 
 Latest
 
-Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
+Gozo Channel To Operate Without Fixed Schedule Following Industrial Action Ahead Of Christmas
 
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
+This Christmas, Agree On A Family Code Word
 
-6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
+From Aviation To Hospitality: Here Are Seven Job Openings Worth Checking Out This Week
 
-Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
+Take The Bus This Saturday And Help Raise Funds For L-istrina
 
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
+Big Rivalries, Potential Upsets And Cup Magic In This Weekend’s Meridianbet FA Trophy
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-URL
+Email
 
 This field is for validation purposes and should be left unchanged.
 
@@ -5840,1781 +2950,13 @@ You may also love
 
 View All
 
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
+Watch: Gozo’s Kerċem Primary School Unveils Major €3.2 Million Transformation
 
-6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
+Gozo Channel’s Nikolaos Set To Be Replaced By Italian Ferry In €7.66 Million Deal
 
-Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
+‘Dwejra Is Under Threat Once Again’: Wirt Għawdex Objects To Proposed Restaurant In Gozo
 
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
-
-- ID: 529
-- Link: https://lovinmalta.com/news/watch-fgura-festa-commission-granted-land-to-have-storage-space-for-festa-decorations/
-- Published: Fri, 18 Dec 2026 12:42:54 +0000
-- Status: full text (HTTP 200, ~4729 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Watch: Fgura Festa Commission Granted Land To have Storage Space For Festa Decorations
-
-By Charlene Galea
-
-December 18, 2026 at 1:42 pm
-
-Press Release
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-The Fgura External Festa Commission has been granted three plots of public land on a 50-year temporary emphyteutical concession to build garages for the storage of festa decorations.
-
-Housing and Lands Minister Owen Bonnici presided over the signing of the agreement, through which the Lands Authority granted the commission three plots of land in Triq Mahatma Gandhi, Fgura, covering a combined area of approximately 85 square metres.
-
-View this post on Instagram
-
-A post shared by Lovin Malta (@lovinmalta)
-
-The land will be used to construct three garages, providing the commission with dedicated space to store its traditional festa decorations.
-
-Bonnici said the agreement forms part of the government’s continued support for voluntary organisations that play an important role in local communities.
-
-He added that the commission is an integral part of Fgura’s traditions and local identity, and that the agreement will help it continue its work and strengthen its activities for the benefit of the community.
-
-The agreement was signed by Christian Brincat on behalf of the Fgura External Festa Commission and Lands Authority CEO Robert Vella.
-
-READ NEXT: Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
-
-Charlene Galea
-
-Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
-
-6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
-
-Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
-
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-A First Look Inside The Traitors Malta Palace
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Instagram
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
-
-6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
-
-Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
-
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
-
-- ID: 530
-- Link: https://lovinmalta.com/lifestyle/charities/over-100-swimmers-sign-up-to-join-neil-agius-for-12-hour-boxing-day-swim/
-- Published: Fri, 18 Dec 2026 11:09:16 +0000
-- Status: full text (HTTP 200, ~5093 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Over 100 Swimmers Sign Up To Join Neil Agius For 12-Hour Boxing Day Swim
-
-By Dylan Attard
-
-December 18, 2026 at 12:09 pm
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-More than 100 people have already signed up to join Maltese ultra-endurance swimmer Neil Agius for his 12-hour Boxing Day swim in aid of L-Istrina.
-
-Swimmers have booked 111 places and collectively donated €3,750 ahead of the fundraising event.
-
-Best known for his record-breaking solo swims at sea, Agius will be swimming laps at Neptunes Pool in Balluta from 9am to 9pm on Saturday 26th December, with a different group of swimmers joining him every hour.
-
-“Twelve hours is a long time to be swimming up and down a pool. I could really use some familiar faces along the way,” Agius told supporters.
-
-The initiative, titled Ngħumu Flimkien għal L-Istrina, will coincide with the annual fundraising telethon in support of the Malta Community Chest Fund.
-
-Having become a father this year, Agius said the experience has made him reflect on the kind of community he wants his daughter to grow up in.
-
-“One where we look out for each other and lend a hand whenever we can,” he said.
-
-Participants do not need to be experienced swimmers, cover a minimum distance or even remain in the pool for the entire hour. Everyone is welcome to swim at their own pace and take breaks whenever needed.
-
-Those interested in joining Agius can register at neilagius.com/listrina , choose a donation of €25, €50 or €100 and select their two preferred swimming slots.
-
-The event is supported by GO, Trident Trust and Colours of Malta.
-
-Will you be joining Neil in the pool this Boxing Day?
-
-READ NEXT: 6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
-
-Dylan Attard
-
-Dylan Attard is a Social Media Executive at Lovin Malta and a proud Gozitan with a passion for digital media, content creation, and social trends. Outside of work, you’ll usually find him at the gym, watching series or doomscrolling.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-URL
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
-
-Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
-
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-A First Look Inside The Traitors Malta Palace
-
-Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-URL
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Malta Donates Over Nine Tonnes Of Winter Clothing To Nestlé’s Annual Collection Drive
-
-Watch: Aurelio Belli's Wife Heartbreaking Story Is A Reminder Of Why Every L-Istrina Donation Matters
-
-Dar Tal-Providenza Calls On Malta To Come Together For New Year’s Day Fundraiser
-
-Tarxien Youth Centre Appeals For Donations To Support Children And Young People In Need
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### 6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
-
-- ID: 531
-- Link: https://lovinmalta.com/news/local/6000km-from-malta-climate-walker-appeals-for-help-as-freezing-winter-sets-in/
-- Published: Fri, 18 Dec 2026 10:15:57 +0000
-- Status: full text (HTTP 200, ~5394 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In
-
-By Dylan Attard
-
-December 18, 2026 at 11:15 am
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-Jaydip Lakhankiya, better known as The Climate Walker , is appealing to the Maltese community for support as freezing winter conditions make his 12,000km journey from Malta to India increasingly difficult.
-
-Marking his 300th day on the road, Lakhankiya has already walked over 6,000km, crossed 14 countries, organised more than 40 clean-ups and collected 292 bags of rubbish.
-
-He embarked on his journey from Malta on 21st February, aiming to raise awareness about climate change while travelling through 20 countries over approximately 18 months.
-
-Throughout his journey, he has proudly carried both the Maltese and Indian flags, sharing Malta’s story with people he meets along the way.
-
-Of the 300 nights since his departure, Lakhankiya has spent 277 sleeping in tents, abandoned places or with locals, spending just 23 nights in hotels or hostels to minimise expenses.
-
-However, sub-zero temperatures, heavy rain, strong winds and occasional snowfall have made camping increasingly challenging.
-
-“Some mornings, even my tent and water bottle are frozen,” he said.
-
-For the next three to four months, Lakhankiya says he needs basic accommodation costing around €20 to €25 per night to continue his mission.
-
-“Malta gave this historic journey its beginning, and I am sure the Maltese community will stand behind this mission when it is needed most.”
-
-Those wishing to support his journey can contribute via Revolut on +356 99498547, through his 4fund campaign or GoFundMe page .
-
-“Any contribution, no matter how small, will help me continue walking, sharing the story of Malta and this journey, raising environmental awareness, organising cleanups, and bringing positive change wherever I go.”
-
-Let’s help Jaydip keep walking.
-
-READ NEXT: Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
-
-Dylan Attard
-
-Dylan Attard is a Social Media Executive at Lovin Malta and a proud Gozitan with a passion for digital media, content creation, and social trends. Outside of work, you’ll usually find him at the gym, watching series or doomscrolling.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Facebook
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
-
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-A First Look Inside The Traitors Malta Palace
-
-Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Ian Muscat Stable And Showing Positive Signs Of Recovery Following Siġġiewi Fireworks Explosion
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-LinkedIn
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
-
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Ian Muscat Stable And Showing Positive Signs Of Recovery Following Siġġiewi Fireworks Explosion
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
-
-- ID: 532
-- Link: https://lovinmalta.com/news/local/over-100-cabs-given-green-light-to-return-to-maltas-roads-following-tribunal-ruling/
-- Published: Fri, 18 Dec 2026 09:45:48 +0000
-- Status: full text (HTTP 200, ~5307 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Over 100 Cabs Given Green Light To Return To Malta’s Roads Following Tribunal Ruling
-
-By Gabriel Falzon
-
-December 18, 2026 at 10:45 am
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-A cab company operating more than 100 vehicles across Bolt, Uber and eCabs has been given the green light to resume operations after its licence was suspended by Transport Malta.
-
-The Administrative Review Tribunal has ordered the transport regulator to temporarily lift the suspension of My Planet Cab Ride Limited’s operating licence, allowing the company to continue operating pending its appeal as reported by Newsbook Malta .
-
-The company had filed an appeal after Transport Malta suspended its licence over alleged breaches relating to public service vehicle garages.
-
-My Planet argued that its licence had been suspended before the deadline of a compliance exercise had expired.
-
-Magistrate Claudio Zammit upheld the company’s request during a sitting on Thursday, noting that the evidence presented so far remained limited.
-
-My Planet representative Keshav Naresh Kumar told the tribunal that the suspension was causing the company “considerable financial harm”.
-
-Meanwhile, a Transport Malta representative said inspections at premises identified by the company as its garages revealed that they were not being used for their intended purpose.
-
-The authority maintained that the company was not complying with its licence conditions when the suspension was issued.
-
-However, the tribunal stressed that its decision to temporarily lift the suspension did not amount to a ruling in favour of either party.
-
-A final decision on the case will be taken once both sides have presented further evidence.
-
-In the meantime, My Planet will be allowed to continue operating its fleet of more than 100 cabs.
-
-READ NEXT: Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-Gabriel Falzon
-
-Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Facebook
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-A First Look Inside The Traitors Malta Palace
-
-Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Ian Muscat Stable And Showing Positive Signs Of Recovery Following Siġġiewi Fireworks Explosion
-
-Heads Up, Drivers! Major Road Closures Across Malta This Sunday Due To Two Races
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-LinkedIn
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Ian Muscat Stable And Showing Positive Signs Of Recovery Following Siġġiewi Fireworks Explosion
-
-Heads Up, Drivers! Major Road Closures Across Malta This Sunday Due To Two Races
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-- ID: 533
-- Link: https://lovinmalta.com/news/local/over-300-sailors-descend-on-mellieha-bay-for-record-breaking-international-championship/
-- Published: Fri, 18 Dec 2026 09:30:03 +0000
-- Status: full text (HTTP 200, ~5924 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Over 300 Sailors Descend On Mellieħa Bay For Record-Breaking International Championship
-
-By Gabriel Falzon
-
-December 18, 2026 at 10:30 am
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-Mellieħa Bay welcomed over 300 sailors on Thursday as the 26th edition of the MAPFRE Euromed International Championship officially got underway, marking a record number of entries for the international regatta.
-
-Organised by the Malta Young Sailors Club, the championship brings together sailors competing across the Optimist and ILCA classes.
-
-However, the opening day proved somewhat challenging, with unpredictable southerly winds making life difficult for race officials and preventing the full racing schedule from being completed.
-
-Only the ILCA 7 fleet managed to complete two races, while the ILCA 4, ILCA 6 and Optimist fleets completed one race each.
-
-Despite the tricky conditions, Maltese sailors made their mark on the opening day, with Luca Scicluna securing third place in the ILCA 4 class, while Thomas Parry and Lucy Podesta claimed second and third place respectively in the Optimist Beginners category.
-
-Montenegro’s Ilija Marković took the early lead in the ILCA 7 class, while Germany’s Christoph Wurm topped the ILCA 6 standings and Great Britain’s Bear (Arthur) Baker led the ILCA 4 category.
-
-Italy’s Giorgia Rossi won the opening race in the Optimist Senior/Cadet fleet, while France’s Edgar Albarian took the lead in the Beginners category.
-
-All results remain provisional.
-
-This year’s championship carries particular significance for Malta, serving as a dress rehearsal for the 2027 Commonwealth Youth Games, which will see sailing feature in the international sporting event for the very first time.
-
-Sports Minister Byron Camilleri also visited the race venue to witness the scale of the event first-hand.
-
-“Welcoming more than 300 sailors to Mellieħa Bay for the 26th edition of the Euromed is a proud moment for our club and for sailing in Malta,” Malta Young Sailors Club Commodore Christian Bajada said.
-
-“Today the wind tested our race management team, but that is exactly the kind of experience that will matter in 2027, when Malta hosts sailing at the Commonwealth Youth Games for the very first time.”
-
-With stronger winds forecast over the coming days, organisers are hopeful that sailors will be able to catch up on the missed races and complete the full championship schedule.
-
-Racing resumes today, Friday 18th December.
-
-Good luck to all the sailors representing Malta!
-
-READ NEXT: A First Look Inside The Traitors Malta Palace
-
-Gabriel Falzon
-
-Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-A First Look Inside The Traitors Malta Palace
-
-Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Ian Muscat Stable And Showing Positive Signs Of Recovery Following Siġġiewi Fireworks Explosion
-
-Heads Up, Drivers! Major Road Closures Across Malta This Sunday Due To Two Races
-
-Could Malta Become Europe's Medtech Meeting Point?
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Ian Muscat Stable And Showing Positive Signs Of Recovery Following Siġġiewi Fireworks Explosion
-
-Heads Up, Drivers! Major Road Closures Across Malta This Sunday Due To Two Races
-
-Alex Borg Highlights Rehabilitation As Key To Building A Safer Society
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### A First Look Inside The Traitors Malta Palace
-
-- ID: 534
-- Link: https://lovinmalta.com/news/a-first-look-inside-the-traitors-malta-palace/
-- Published: Fri, 18 Dec 2026 09:17:47 +0000
-- Status: full text (HTTP 200, ~5173 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-A First Look Inside The Traitors Malta Palace
-
-By Riana Xerri
-
-December 18, 2026 at 10:17 am
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-The countdown to The Traitors Malta is officially on, and we’ve just been given a first glimpse inside the palace where all the drama is set to unfold!
-
-Ahead of its highly anticipated premiere on TVM in January 2027, The Traitors Malta has shared a series of photos teasing the setting for the upcoming reality show.
-
-From a couch where contestants could find themselves discussing their suspicions to a dining table and carefully arranged plates, the sneak peek offers a glimpse into the surroundings where alliances could be formed, secrets exchanged and betrayals uncovered.
-
-And while everything might look inviting for now, the atmosphere could quickly change once the game begins.
-
-View this post on Instagram
-
-A post shared by Lovin Malta (@lovinmalta)
-
-One of the world’s biggest reality TV formats, The Traitors brings together a group of contestants in a psychological game built around trust, deception and strategy.
-
-Hidden among the contestants are the Traitors, who secretly work against the rest of the group, while the Faithful must figure out who they are before it’s too late.
-
-The international show has gained a huge following thanks to its suspense, unexpected twists and unpredictable gameplay, and now local audiences will get to experience a Maltese edition for the first time.
-
-An All3Media format produced locally by greatt company limited, The Traitors Malta is set to make its TVM debut in January 2027.
-
-Until then, this first look inside the palace is giving us a little taste of what’s to come.
-
-Would you rather enter the palace as a Traitor or a Faithful?
-
-READ NEXT: Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Riana Xerri
-
-Riana is an American-Gozitan content creator and nurse. When she's not working, she's jetting off to see her favourite artists live in concert, capturing the magic of each experience.
-
-You can follow her adventures on Instagram @rianaxerri
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Ian Muscat Stable And Showing Positive Signs Of Recovery Following Siġġiewi Fireworks Explosion
-
-Heads Up, Drivers! Major Road Closures Across Malta This Sunday Due To Two Races
-
-Could Malta Become Europe's Medtech Meeting Point?
-
-Alex Borg Highlights Rehabilitation As Key To Building A Safer Society
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Facebook
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Woman Granted Bail After Allegedly Harbouring Suspect In San Ġwann Elderly Woman Robbery
-
-Ian Muscat Stable And Showing Positive Signs Of Recovery Following Siġġiewi Fireworks Explosion
-
-Heads Up, Drivers! Major Road Closures Across Malta This Sunday Due To Two Races
-
-Could Malta Become Europe's Medtech Meeting Point?
+Gozo Charity Music Night To Raise Funds For Puttinu Cares
 
 __NO_LOCALE_go_to_homepage__
 
@@ -7658,680 +3000,30 @@ Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
-### Ukraine's ambassador to the UK resigns
+### US believes Russia was behind Serbia explosives factory blast: NY Times
 
-- ID: 535
-- Link: https://timesofmalta.com/article/ukraine-ambassador-uk-resigns.1138815
-- Published: 2026-12-18T20:42:00+01:00
-- Status: full text (HTTP 200, ~3136 chars)
+- ID: 625
+- Link: https://timesofmalta.com/article/us-believes-russia-behind-serbia-explosives-factory-blast-ny-times.1138854
+- Published: 2026-12-19T20:30:00+01:00
+- Status: full text (HTTP 200, ~3527 chars)
 
 Skip to content
 
-Ukraine's ambassador to the UK resigns
+US believes Russia was behind Serbia explosives factory blast: NY Times
 
-Valery Zaluzhny was considered a rival to Zelensky
-
-World
-
-Ukraine
-
-UK
-
-Diplomacy
-
-18 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-2 min read
-
-Valery Zalushny previously served as commander-in-chief of the Armed Forces of Ukraine. File photo: Shutterstock
-
-Ukraine's popular former army commander and a widely considered political rival to President Volodymyr Zelensky submitted his resignation as Kyiv's ambassador to the UK, his advisor said Friday.
-
-Valery Zaluzhny -- associated with Kyiv's successful 2022 counter-offensive that pushed back Russian forces -- has served as Ukraine's envoy to Britain since he was ousted from the army in 2024.
-
-He has throughout the war with Russia been considered a rival to Zelensky, with whom he has disagreed over military strategy.
-
-"Valery Zaluzhny has indeed submitted his resignation. He is not making any comments until the President has made a decision," his media adviser Oksana Torop confirmed to AFP.
-
-Zelensky's office said the Ukrainian president had not yet received the resignation.
-
-"The President and Zaluzhny have not been in contact today or in recent days," Zelensky advisor Dmytro Lytvyn said.
-
-A diplomatic source told reporters that Zelensky's office learned about the resignation from the media.
-
-Zaluzhny, 53, is among the most trusted figures in Ukraine.
-
-A recent poll puts Zelensky ahead of Zaluzhny should Ukraine hold an election, but has the former commander coming closely second.
-
-Ukraine imposed martial law when Russian forces invaded in 2022 and the war with Moscow -- which has destroyed vast swathes of the country and killed hundreds of thousands -- makes voting during fighting impossible.
-
-Zelensky has said his country would hold polls should there be a ceasefire with Russia and a peace deal.
-
-Zaluzhny has not discussed his political ambitions publicly, saying earlier this year that the issue should not be discussed until the war ends.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Luigi Mangione jailed for 35 years over killing of US health care boss
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Luigi Mangione jailed for 35 years over killing of US health care boss
-
-- ID: 536
-- Link: https://timesofmalta.com/article/luigi-mangione-faces-sentencing-killing-us-health-care-boss.1138814
-- Published: 2026-12-18T20:02:00+01:00
-- Status: full text (HTTP 200, ~6034 chars)
-
-Skip to content
-
-Luigi Mangione jailed for 35 years over killing of US health care boss
-
-Prosecutors sought life imprisonment as Mangione apologised to victim’s family in during sentence hearing in court
+'Serbian factories have quietly been shipping weapons to European intermediaries for use in Ukraine's fight against Russia'
 
 World
 
 USA
 
-Court
+Media
 
-18 December 2026
+Serbia
 
-|
+Russia
 
-AFP ,
-
-Times Of Malta
-
-| Comments:
-
-4 min read
-
-Luigi Mangione is charged with the shooting of a US health executive in New York. Photo: AFP
-
-Updated 10.28pm
-
-Luigi Mangione has been sentenced to 425 months in jail and five years of supervised release on Friday for the fatal shooting of a US health insurance executive in New York, with prosecutors seeking life in prison for what they called a "targeted assassination."
-
-The 28-year-old, who is also charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of United Healthcare CEO Brian Thompson in 2024.
-
-Addressing the courtroom just before sentencing, Mangione said he was "angry" and thought he could spare others from the ordeal he had endured with his health issues.
-
-“I was angry and just felt that decades of everything, from legislation to protest to film, it just felt like nothing was changing,” Mangionge said. “I wanted to do anything to slow it down.”
-
-Mangione added that he still has beliefs, but said "we can’t have this. This courtroom. A man shot in the street and a family destroyed.”
-
-He apologised to the victim's family and friends: "To have endured what you’ve endured – the loss combined with the legal process and this relentless media – is more than anyone should have to bear.”
-
-In a crime that shook the United States, some Americans sympathized with Mangione as a figurehead against the country's for-profit health care system. But others, including President Donald Trump, called for a heavy punishment.
-
-Ahead of sentencing, Mangione rejected public praise of him as a "hero" and penned a letter of apology to Thompson's family in a bid to get a reduced 25-year jail sentence.
-
-"I am sorry for the terrible thing that I have done to the Thompson family," Mangione wrote. He had previously denied any role in the killing.
-
-Around 50 people were queuing outside the Manhattan courthouse in near-freezing temperatures early Friday in hopes of getting a seat for the highly anticipated hearing.
-
-"It's emotional, it's finally coming to an end," Mangione fan Shelby Syed, 32, told AFP. "I support the person he is. Not the crime."
-
-Surveillance footage captured the shooting on December 4, 2024, showing a masked gunman emerge from the shadows of a Manhattan street and fire at the suited executive.
-
-Five days later, police arrested Mangione at a McDonald's restaurant in Pennsylvania after a staff member recognized his distinctive thick eyebrows from images shared by authorities.
-
-Police found a 3D-printed gun in his backpack, apparently the weapon he used in the shooting.
-
-Federal prosecutors had initially sought the death penalty against Mangione until the judge handling the case, Margaret Garnett, dismissed the charges that would have made him eligible for capital punishment.
-
-' Terrorism '
-
-Mangione's defense has argued that a severe back injury he suffered in a surfing accident fueled his anger at the US health care industry, as he struggled to get appropriate treatment.
-
-His lawyers say that this led him into despair and depression, driving him to target Thompson as a form of retaliation, though Mangione was never a UnitedHealthcare customer.
-
-On shell casings used in the shooting, he wrote "delay," "defend" and "depose" -- a variation of the wording associated with insurance companies' denial of coverage.
-
-Since his arrest, supporters united by the rallying cry "Free Luigi" have raised more than $1.6 million in an online legal fund for his defense.
-
-People Over Profit, a health care advocacy group, organized a rally outside the court Friday and displayed images of people killed or harmed due to apparent insurance denials.
-
-Meanwhile, prosecutors have said in court filings that Mangione's apparent ideological motive makes his offense "more akin to a crime of terrorism than the other types of murders prosecuted in this court."
-
-They wrote that a life sentence would "reaffirm for a watching nation the fundamental principle that no personal grievance, nor any desire to use violence as a vehicle for broadcasting one's message, can justify taking a human life in our country."
-
-Based on federal sentencing guidelines, the US Probation Office has calculated an advisory range of 24 to 30 years in prison for Mangione.
-
-Mangione is also due to stand trial for murder in New York state court in February, where he faces a possible life sentence.
-
-Defendants in the United States can be tried at both the state and federal level for the same crime although charges tend to differ, as they do in Mangione's case.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Developer ordered to repay Gozitan widow €900,000 over Bulgarian land fraud
-
-NEXT
-
-Ukraine's ambassador to the UK resigns
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Developer ordered to repay Gozitan widow €900,000 over Bulgarian land fraud
-
-- ID: 537
-- Link: https://timesofmalta.com/article/developer-ordered-repay-gozitan-widow-900000-bulgarian-land-fraud.1138809
-- Published: 2026-12-18T17:16:00+01:00
-- Status: full text (HTTP 200, ~6756 chars)
-
-Skip to content
-
-Developer ordered to repay Gozitan widow €900,000 over Bulgarian land fraud
-
-A Gozitan couple thought they were buying land to develop. Instead they were tricked into buying a 'potato farm'
-
-National
-
-Court
-
-Bulgaria
-
-18 December 2026
-
-|
-
-Giulia Magri
-
-| Comments:
-
-4 min read
-
-The court found Norbert Camilleri to be the mastermind behind the fraudulent scheme. File photo: Matthew Mirabelli
-
-A court has ordered developer Norbert Camilleri to repay a Gozitan widow over €900,000 after finding that he defrauded her and her late husband over the purchase of two plots of land in Bulgaria nearly 20 years ago.
-
-The court dismissed the civil claims against property agents Steve Carter and Spiridione Vella, finding insufficient evidence that either had knowingly participated in the fraud.
-
-In 2007, Joseph and Josianne Curmi came across an advert for the sale of a property in Mosta. The couple wanted to invest money Joseph had recently inherited. Estate agent Spiridione Vella encouraged the couple to invest in land in Belashitsa, near Plovdiv, in Bulgaria, and introduced them to Camilleri and Carter at the offices of Rightlands, owned by Camilleri.
-
-The couple were told the land would be divided into plots and developed into villas and potentially a hotel, and that their investment could triple. They initially agreed to buy a 4,500-square-metre plot of land for €247,500 and later invested in a second plot, spending a total of €335,610, excluding additional expenses.
-
-According to Joseph Curmi's testimony during earlier criminal proceedings, the couple had been assured that the necessary permits were in place to develop the land. In January 2008, the couple paid Carter a deposit of €30,750. By June, they had paid him more than €337,000, with several payments made in cash at his request, according to Josianne Curmi.
-
-Carter acknowledged receiving payments from Curmi but said he had done so at Camilleri’s request because Rightlands did not have a bank account. He said he had transferred €98,000 to the Bulgarian seller on the same day he received the money.
-
-The couple received two contracts signed before a Bulgarian notary in September and October 2008, which recorded the purchase of the two plots for a combined price of €114,000.
-
-The couple questioned the discrepancy and were told further documents would be provided to explain. The documents never arrived.
-
-"That day we realised we were being defrauded"
-
-In August 2010, Curmi returned to Bulgaria with Camilleri. However, Joseph Curmi was shown a different plot of land different from the one he had seen in 2008, which was situated in the middle of the countryside with no buildings nearby.
-
-“That day we realised that we had been defrauded," Josianne Curmi previously testified.
-
-Later on, Bulgarian property agents informed the couple that the land had no prospect of securing a development permit. In earlier criminal proceedings, Joseph Curmi had told the court he was informed that the land could only be used as a “potato field”.
-
-According to Josianne’s testimony, Camilleri boasted that he was “studying to become a fraudster and no one could do anything to him”.
-
-In June 2012, the couple’s lawyer sent a letter to Rightlands demanding repayment of €229,110 and later filed a police report against Rightlands, Camilleri and Carter.
-
-Presiding over the First Hall of the Civil Court, Mr Justice Henri Mizzi noted that Camilleri controlled Rightlands’ business dealings in Bulgaria and had ultimately orchestrated the deception.
-
-“All the evidence indicates that there was deceit, and that the deceit was orchestrated by Mr Camilleri,” the judge said.
-
-The court held Camilleri solely liable for the fraud and ordered him to repay €362,533.38, plus 8% annual interest on each payment from the date it was made. The amount would be estimated at €903,000 excluding legal costs.
-
-The couple’s Bulgarian company still owns the two plots.
-
-What about Carter and Vella?
-
-The case was first reported in 2018 , when Carter, the former Shoreline promoter, was charged with defrauding the Gozitan couple. Following the charges, his Shoreline partners had cut all ties with him.
-
-It resulted that Carter and Vella had left RE/MAX to join Camilleri.
-
-According to Carter’s testimony, he said he became suspicious of Camilleri and believed he was not “not working correctly” and instructed Bulgarian lawyers to research him.
-
-He explained that, as a property agent trusted by many, he became an “obstacle” to Camilleri, who wanted to get rid of him as "soon as possible". Their relationship deteriorated, with Carter claiming that Camilleri began withholding information from him and keeping him away from the sellers.
-
-According to Carter, Camilleri treated all Rightlands transactions as “one kitty”, with the “numbers and balances in his hands”.
-
-Eventually, Carter withdrew from the business in August 2008. He returned an agreed balance of €99,750 to the couple, who subsequently passed the money on to Camilleri to proceed with the purchase.
-
-The judge found that Carter handled clients' money carelessly and said he would often keep his money and that of clients together. It also noted that he stored €81,800 in cash at home.
-
-However, the court found that he had returned the money to the Gozitan couple.
-
-“Someone who takes another person’s money by deceit does not normally return it,” he said.
-
-The court concluded that Carter’s conduct might have been negligent, but that does not amount to fraud.
-
-Criminal charges over the same case for Carter are still pending.
-
-As for Vella, the court noted that he had invested his own money in the same project and encountered similar problems. His conduct was consistent with that of someone who had also been deceived.
-
-“A person who knows that a project is fraudulent does not invest his money in it,” the court said, concluding that it had not been established that Vella had taken the couple’s money by fraud.
-
-Joseph Curmi died in July 2024, while the civil case was ongoing.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-EU emissions rules must not put European ports at a disadvantage – Fearne
-
-NEXT
-
-Luigi Mangione jailed for 35 years over killing of US health care boss
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### EU emissions rules must not put European ports at a disadvantage – Fearne
-
-- ID: 538
-- Link: https://timesofmalta.com/article/eu-emissions-rules-put-european-ports-disadvantage-fearne.1138808
-- Published: 2026-12-18T16:48:00+01:00
-- Status: full text (HTTP 200, ~3812 chars)
-
-Skip to content
-
-EU emissions rules must not put European ports at a disadvantage – Fearne
-
-Foreign minister warns shipping operations and investment could shift to non-EU ports
-
-National
-
-Trade
-
-Maritime
-
-18 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-2 min read
-
-Foreign Minister Chris Fearne addressing the Trade Promotion Europe General Assembly being held in Malta. Photo: DOI
-
-The implementation of the Emissions Trading System (ETS) must not put European ports and businesses at a competitive disadvantage compared with those outside the European Union, the Foreign Minister said on Friday.
-
-Speaking at the Trade Promotion Europe General Assembly being held in Malta, Chris Fearne explained how the current ETS framework was creating a competitive imbalance between European ports and those outside the European Union.
-
-Earlier this month, the European Parliament’s Environment, Climate Change and Food Safety (ENVI) Committee backed a proposed revision of the ETS by 54 votes to 31, with two abstentions.
-
-The committee backed an exemption for islands which could see ETS charges on goods shipped to and from Malta halved for seven years.
-
-Shipping companies using European ports are subject to emissions-related costs that do not necessarily apply in the same way when they use competing ports outside the EU, Fearne pointed out.
-
-He stressed that for an island country like Malta, which relies primarily on maritime connectivity for the import and export of goods, this could have serious repercussions for business competitiveness, investment, employment and the cost of living.
-
-The minister also warned of the risk of maritime operations and investment shifting from European ports to those outside the EU without resulting in an actual reduction in emissions. In this context, he referred to Malta’s proposals to address these imbalances, including strengthening measures covering competing ports in the vicinity of the European Union.
-
-In light of ongoing negotiations on the revision of the ETS, Fearne encouraged Trade Promotion Europe’s member organisations to use their collective resources, expertise and influence to convey this message to European institutions and promote a fairer regulatory framework that safeguards the interests of European businesses.
-
-He reiterated that the European Union’s environmental objectives must go hand in hand with economic competitiveness and that decarbonisation should not be achieved at the expense of European trade.
-
-The meeting brought together representatives of European trade promotion organisations.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-UK PM details plan to reduce House of Lords by 'at least half'
-
-NEXT
-
-Developer ordered to repay Gozitan widow €900,000 over Bulgarian land fraud
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### UK PM details plan to reduce House of Lords by 'at least half'
-
-- ID: 539
-- Link: https://timesofmalta.com/article/uk-pm-details-plan-reduce-house-lords-at-least-half.1138807
-- Published: 2026-12-18T16:23:00+01:00
-- Status: full text (HTTP 200, ~5005 chars)
-
-Skip to content
-
-UK PM details plan to reduce House of Lords by 'at least half'
-
-Andy Burnham warns the country should not be 'a museum state'
-
-World
-
-UK
-
-Parliament
-
-Politics
-
-18 December 2026
+19 December 2026
 
 |
 
@@ -8339,55 +3031,35 @@ AFP
 
 | Comments:
 
-3 min read
+2 min read
 
-UK Prime Minister Andy Burnham said his government aims to replace the centuries-old House of Lords with a Senate representing UK nations and regions voted for by the public. File photo: AFP
+A woman stands in front of her mother's damaged home in Baric, some 30 kilometres southwest of Belgrade, on December 17, 2026, five days after massive explosions at the nearby explosives factory that caused extensive damage across the town. Photo:AFP
 
-British Prime Minister Andy Burnham has further outlined how he plans to reform the centuries-old upper house of parliament through "indirect election" and slashing numbers, warning Friday the country should not be a "museum state".
+US intelligence believes that Russia's military spy agency, known as the GRU, was responsible for last weekend's blast at an explosives factory in Serbia that killed 16 people, The New York Times reported Saturday.
 
-It follows the UK leader announcing Thursday in his newly unveiled 10-year "reset" plan that he intended to scrap the chamber in its current form and replace it with a "senate of the nations and regions".
+The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30 kilometres southwest of Belgrade, and injured more than 1,800 people.
 
-Burnham said in an interview with BBC television broadcast Friday that the overhaul would reduce the number of members in the 800-strong chamber by over half.
+The Times report cited anonymous American officials and an allied intelligence officer with knowledge of the investigation.
 
-It would also see the current system of most members being appointed by outgoing prime ministers replaced with one based on the share of votes each party gains at the next election.
+Serbian authorities have not announced a cause of the blast.
 
-"I am proposing the system of indirect election," he said.
+The prosecutor's office on Thursday said it was opening an investigation alongside the military and police and that it was seizing closed-circuit TV footage.
 
-"What I'm proposing is something of a halfway house between a fully elected Lords. This is about comprising the Lords from votes cast at the general election," he said in the comments broadcast Friday.
+Serbia is undergoing a political transition following the defeat of former president Aleksandar Vucic's nationalist party by a student-led movement in an October snap parliamentary election.
 
-Burnham added he envisaged a "list system" with the parties putting forward selected people for a modernised chamber.
+If the explosions are proven to be Russian sabotage, it would amount to an assault on one of Moscow's traditional European allies.
 
-And he said he would like to go further towards a fully elected chamber in the future, describing his current plan as "the correct first step".
+Serbian factories have quietly been shipping weapons to European intermediaries for use in Ukraine's fight against Russia, the Times said.
 
-Critics of the plans have highlighted the expertise Lords members, many of them eminent in their fields, bring to the role of scrutinising legislation.
+The CIA and the Office of the Director of National Intelligence did not immediately respond to requests for confirmation or comment.
 
-But Burnham said the parliamentary system should not be frozen in aspic.
+Pva Iskra, which means "First Spark," is a state-controlled explosives manufacturer.
 
-Members of the Lords, known as peers, sit on red leather benches and wear ermine-trimmed scarlet robes on ceremonial occasions.
+Company director Stanoje Biocanin said the explosion happened in a building "where explosives are dried using an automated process that should be absolutely safe."
 
-Rare royal intervention
+Some 48 people have been rescued from the rubble of the blast, the interior ministry said Friday.
 
-"Britain can't be a museum state where, you know, we look at the pageantry more than the kind of modern need to get people’s trust in politics," he added, speaking to BBC radio on Friday.
-
-The proposed reform, which could set up a lengthy battle in parliament, triggered a rare intervention from Buckingham Palace.
-
-"The palace is now discussing with government further details about the practicalities of what is proposed," a palace spokesperson told AFP on Thursday.
-
-In particular "how the existing strengths of the upper chamber, including in terms of experience and legislative scrutiny, will be safeguarded", the spokesperson added.
-
-Burnham responded in his television interview by saying he would "work closely with the palace, as I always do and take their concerns on board".
-
-Kemi Badenoch, leader of the main opposition Conservative Party has called Burnham's proposals "half-baked" while Liberal Democrat spokeswoman Lisa Smart said the palace was "right to be baffled".
-
-Burnham's plan comes after he was parachuted into 10 Downing Street as prime minister in July to replace the unpopular Keir Starmer only two years after he won a landslide general election victory.
-
-The Labour Party has long sought to reform the House of Lords, which is the world's largest upper house.
-
-In 1999, former prime minister Tony Blair drastically reduced the number of aristocrats in the chamber who inherited their seats and were able to pass them down through family lines.
-
-The next election is not due until August 2029, with Burnham again ruling out calling a snap election.
-
-"I ruled it out for 2027... 2027 is a year of delivery," he added.
+The fire at the factory was finally extinguished on Wednesday, and rescue teams are continuing to search destroyed homes and the factory's wreckage, it said.
 
 Sign up to our free newsletters
 
@@ -8397,11 +3069,7 @@ Subscribe
 
 PREVIOUS
 
-Organ donations save 260 lives in a decade as 31,000 sign up to register
-
-NEXT
-
-EU emissions rules must not put European ports at a disadvantage – Fearne
+Spain's rail operator hit by cyberattack
 
 Checking your account…
 
@@ -8485,56 +3153,58 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Organ donations save 260 lives in a decade as 31,000 sign up to register
+### Spain's rail operator hit by cyberattack
 
-- ID: 540
-- Link: https://timesofmalta.com/article/organ-donations-save-260-lives-decade-31000-sign-register.1138806
-- Published: 2026-12-18T16:17:00+01:00
-- Status: full text (HTTP 200, ~3499 chars)
+- ID: 626
+- Link: https://timesofmalta.com/article/spain-rail-operator-hit-cyberattack.1138853
+- Published: 2026-12-19T18:45:00+01:00
+- Status: full text (HTTP 200, ~3395 chars)
 
 Skip to content
 
-Organ donations save 260 lives in a decade as 31,000 sign up to register
+Spain's rail operator hit by cyberattack
 
-New awareness campaign to encourage more people to become organ donors
+European companies and governments are in a state of heightened vigilance
 
-National
+World
 
-Health
+Cybercrime
 
-18 December 2026
+Transport
+
+Spain
+
+19 December 2026
 
 |
 
-Times Of Malta
+AFP
 
 | Comments:
 
 2 min read
 
-Every organ donor can save six lives. File photo: Shutterstock
+Spain's state-owned railway company, Renfe, announced on December 19, 2026, that it had been targeted by a cyberattack that compromised some customer information, amid a recent wave of similar attacks on other organizations. Photo: AFP
 
-Around 260 people have been saved since the national organ donor register was established as 31,000 people signed up as organ donors over the past ten years.
+Spain's state rail operator Renfe said Saturday it had been hit by a cyberattack that exposed customers' personal data, adding to an expanding list of such attacks targeting companies in Europe and elsewhere.
 
-Speaking at an event marking the 10 th anniversary of the National Organ Donor Register, Wellbeing Minister Omar Farrugia the number of people registering their wish to donate their organs after death has increased by more than 2,400 over the past two and a half years.
+Renfe did not say how many customers were affected by the "cybersecurity incident", which was detected on December 14 and which likely started three days prior.
 
-A person who donates their organs after death can potentially save the lives of up to eight other people as several organs and tissues can be donated, provided they are in a suitable condition for transplantation. These include the kidneys, lungs, liver, heart, pancreas and small intestine, as well as tissues such as eye corneas, cartilage, ligaments and heart valves.
+In a statement, the company said that online intruders had gained access to personal data such as email addresses and telephone numbers, as well as passwords for its loyalty programme.
 
-Farrugia noted that organ donation is an “extraordinary act of generosity” towards people who are fighting for their lives or hoping to improve their quality of life.
+It said that credit card information and numbers of government-issued identity documents had not been compromised.
 
-He also highlighted the need for greater awareness about the importance of the register.
+Renfe advised customers to change their passwords and to be vigilant for any unusual activity on their accounts.
 
-““Everyone has the ability to make a difference in someone else’s life; you can save someone else’s life, and that is the purpose of this Register,” Farrugia said.
+The Spanish subsidiary of the Dutch-based parcel delivery company GLS also said on Saturday that it had suffered a cyberattack that exposed personal data of "some" people sending and receiving items.
 
-The event heard testimonies from people who benefited from the Register and received transplants, allowing them to enjoy a better quality of life today.
+The information included names, addresses, emails and phone numbers, it said in a statement, which did not say how many of its customers had been affected.
 
-In the coming days the ministry will be launching a collaborative awareness campaign to further promote understanding of organ donation.
+Companies and government agencies in Spain and elsewhere in Europe - and further afield - have been targeted by a growing number of cyberattacks in recent months.
 
-Last month, Malta saw its first organ donation under the new Donation after Circulatory Death (DCD) model which befitted six patients.
+In recent days, a Spanish payment platform, Redsys, was hit with details from as many as 500,000 bank cards - both Spanish and foreign ones - "potentially compromised", the company said.
 
-Until recently, Maltese law only allowed organ retrieval after "brain death", when all brain function has irreversibly ceased. DCD allows retrieval after the heart and lungs have permanently stopped.
-
-Last August, Health Minister Ian Borg joined the organ donors register as he urged other to do the same.
+European companies and governments are in a state of heightened vigilance, wary of cyberattacks from groups affiliated with Russia and Iran, and also from the growing threat of malicious breaches assisted by artificial intelligence.
 
 Sign up to our free newsletters
 
@@ -8544,11 +3214,11 @@ Subscribe
 
 PREVIOUS
 
-PN questions how 73,500 fish portions were served to 2,300 students
+Girl, 11, hit by bus in Sliema
 
 NEXT
 
-UK PM details plan to reduce House of Lords by 'at least half'
+US believes Russia was behind Serbia explosives factory blast: NY Times
 
 Checking your account…
 
@@ -8632,193 +3302,55 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### PN questions how 73,500 fish portions were served to 2,300 students
+### Girl, 11, hit by bus in Sliema
 
-- ID: 541
-- Link: https://timesofmalta.com/article/pn-questions-73500-fish-portions-served-2300-students.1138805
-- Published: 2026-12-18T15:57:00+01:00
-- Status: full text (HTTP 200, ~3720 chars)
+- ID: 627
+- Link: https://timesofmalta.com/article/girl-11-hit-bus-sliema.1138851
+- Published: 2026-12-19T18:20:00+01:00
+- Status: fetch failed (HTTP 200)
+
+### Parked Ryanair plane hit by smugglers' balloons in Lithuania
+
+- ID: 628
+- Link: https://timesofmalta.com/article/parked-ryanair-plane-hit-smugglers-balloons-lithuania.1138852
+- Published: 2026-12-19T17:35:00+01:00
+- Status: full text (HTTP 200, ~2530 chars)
 
 Skip to content
 
-PN questions how 73,500 fish portions were served to 2,300 students
+Parked Ryanair plane hit by smugglers' balloons in Lithuania
 
-Opposition calls for transparency over Fish Fridays initiative and clarity on its future
-
-National
-
-Education
-
-Health
-
-Food and drink
-
-Fishing
-
-18 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-2 min read
-
-The PN calculated that on average around 32 tasting portions of fish were served per student as part of the Fish Fridays initiative in State schools. File photo: Shutterstock
-
-The Nationalist Party has urged the government to provide an account of the results of Fish Fridays in schools after 73,500 tasting portions were distributed to 2,300 students.
-
-The Fish Fridays initiative was announced in Budget 2026 to give children in State schools the opportunity to taste fresh fish and learn about the Maltese fishing industry.
-
-A month-long pilot project kicked off in April in four primary schools, touring a different state school each week in Marsaxlokk, Għaxaq, Msida, and San Ġwann. The pilot project was the first step towards rolling out the project nationwide.
-
-Agriculture Minister Anton Refalo last month told parliament that a tender was being prepared for the programme to continue.
-
-The PN noted that the portions served in the four schools amounted to an average of around 32 portions per student, as they questioned whether the initiative was held only once or on multiple occasions, and how many portions of fish each student tasted.
-
-“The Government must publish the dates of the activities and, for each activity, specify how many students attended, how many portions of fish each student tasted and how many portions were distributed,” the PN said.
-
-The Opposition called on the government to clarify how much funding was allocated for the initiative, whether the fish supplied will be caught locally by local fishermen, what stage the tender process had reached, when the programme will resume and how frequently the activities will take place.
-
-They also called on the government to publish a schedule indicating which schools in Malta and Gozo will be reached and when.
-
-“The Nationalist Party supports the objective of educating children about healthy eating and generating demand for fish caught by local fishermen. At the same time, parents, educators and fishermen deserve to know whether the programme will continue and how the Government intends to implement it in 2027,” the shadow minister for fisheries Toni Bezzina said in a statement on Friday.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Qrendi gardener avoids jail after firing his gun to frighten his neighbour
-
-NEXT
-
-Organ donations save 260 lives in a decade as 31,000 sign up to register
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
+The aircraft suffered no damage
 
 World
 
-Opinion
+Aviation
 
-Fact-check
+Lithuania
 
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Qrendi gardener avoids jail after firing his gun to frighten his neighbour
-
-- ID: 542
-- Link: https://timesofmalta.com/article/gardener-admits-shooting-gun-air-frighten-neighbour.1138804
-- Published: 2026-12-18T15:25:00+01:00
-- Status: full text (HTTP 200, ~2004 chars)
-
-Skip to content
-
-Qrendi gardener avoids jail after firing his gun to frighten his neighbour
-
-Argument erupted following a long-standing disagreement over a plot of land
-
-National
-
-Court
-
-18 December 2026
+19 December 2026
 
 |
 
-Giulia Magri
+AFP
 
 | Comments:
 
 1 min read
 
-The accused was handed a suspended sentence after he pleaded guilty to all charges. File photo: Times of Malta
+File photo of Ryanair airplane: Matthew Mirabelli
 
-A gardener was handed a suspended sentence after admitting to shooting in the air to frighten his neighbour in Qrendi.
+A Ryanair plane parked at an airport in Lithuania was struck early Saturday by balloons carrying two crates of smuggled goods that had been launched from Belarus, authorities said.
 
-William Buhagiar, 49, was charged with causing his neigubour to fear violence would be used against him, insulting and threatening his neighbour and disturbing public peace. He was also charged with breaking the rule of his gun licence.
+The aircraft suffered no damage, and the crates - holding 3,000 packets of contraband cigarettes - fell to the tarmac, said the head of Lithuania's public security service General Viktoras Grabauskas, public broadcaster LRT reported.
 
-Buhagiar and his neighbour had a long-standing disagreement about a plot of land. An argument erupted outside their homes when the gardener took out his Beretta shotgun and fired it in the air.
+The Ryanair plane had been parked overnight at the airport in Kaunas, central southern Lithuania, when the incident occurred at 2:10 am (0010 GMT), Grabauskas said.
 
-The accused pleaded guilty to the charges. The court sentenced him to a one-year prison sentence, suspended for two years. He was also fined €300 and ordered to stay away from his neighbours. His shotgun was also confiscated.
+The official said a dozen balloons carrying contraband had been detected in Lithuanian airspace between Friday night and Saturday morning.
 
-Inspector Antonello Magri prosecuted. Lawyer Benjamin Valenzia appeared for the accused, and lawyer Frank Cassar appeared for the neighbour.
+Their arrival forced the closure of Kaunas airport's operations for an hour, and a plane arriving from Sweden had to circle before being allowed to land.
+
+Balloons are commonly used by Belarus-based smugglers to transport contraband. They frequently disrupt Lithuanian air traffic and have caused suspended operations at times at the main airport in Vilnius.
 
 Sign up to our free newsletters
 
@@ -8828,11 +3360,31 @@ Subscribe
 
 PREVIOUS
 
-Gozo Channel resumes normal scheduled service following industrial action
+Busy St Paul's Bay carriageway closed to traffic after motorcycles crash
 
 NEXT
 
-PN questions how 73,500 fish portions were served to 2,300 students
+Girl, 11, hit by bus in Sliema
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
 
 Sign up to our newsletters
 
@@ -8896,104 +3448,103 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Gozo Channel resumes normal scheduled service following industrial action
+### Busy St Paul's Bay carriageway closed to traffic after motorcycles crash
 
-- ID: 543
-- Link: https://timesofmalta.com/article/gozo-ferry-crew-go-strike-leaving-long-queues-cirkewwa-thursday-night.1138800
-- Published: 2026-12-18T15:18:00+01:00
-- Status: full text (HTTP 200, ~6411 chars)
+- ID: 629
+- Link: https://timesofmalta.com/article/busy-st-paul-bay-carriageway-closed-traffic-motorcycles-crash.1138850
+- Published: 2026-12-19T16:50:00+01:00
+- Status: fetch failed (HTTP 200)
+
+### Ukrainian sports minister slams IOC for being 'not on side of justice'
+
+- ID: 630
+- Link: https://timesofmalta.com/article/ukrainian-sports-minister-slams-ioc-not-side-justice.1138844
+- Published: 2026-12-19T16:30:00+01:00
+- Status: full text (HTTP 200, ~6229 chars)
 
 Skip to content
 
-Gozo Channel resumes normal scheduled service following industrial action
+Ukrainian sports minister slams IOC for being 'not on side of justice'
 
-Some passengers say they waited over two hours as minister says officers capped weekly hours without notice
+Although EU barred Russian athletes or teams from competing under their national flag, individuals can participate as neutrals
 
-National
+World
 
-Gozo Channel
+Court
 
-Christmas
+Ukraine
 
-Gozo
+Ukraine invasion
 
-18 December 2026
+Russia
+
+19 December 2026
 
 |
 
-Mark Laurence Zammit
+AFP
 
 | Comments:
 
 4 min read
 
-The strikes comes just as the company heads into one of its busiest periods of the year. Photo: Shutterstock
+Photo by the Ukrainian Emergency Service on December 18 showing Ukrainian rescuers working to extinguish a fire at the Church of the Intercession of the Theotokos in the Khortytsia National Reserve following an air strike in Zaporizhzhia. Photo: AFP
 
-Updated 9.11pm
+The International Olympic Committee has shown it is "not on the side of justice" by warning European Commission president Ursula von der Leyen about government interference in sport while "ignoring Russia's killing of Ukrainians", the Ukrainian sports minister told AFP on Saturday.
 
-Gozo Channel has resumed its normal scheduled service on Friday evening after several Gozo Channel officers stopped working on Thursday evening as part of work to rule directives, leaving some passengers stuck in long queues at Ċirkewwa for well over two hours.
+In the latest round of sanctions imposed on Russia due to its invasion and nearly five-year-old military offensive in Ukraine, the European Union this week barred Russian athletes or teams from competing under their national flag in its member states, although individuals can participate as neutrals.
 
-In an update on Friday evening, the Gozo Ministry and Gozo Channel said they "remain open to dialogue with employees and the union, with a commitment to continuing to find solutions in the interests of the service and all those who depend on it".
+The move followed a harder line taken by some governments, including Finland and the Czech Republic, in barring any Russian athlete from even entering the country.
 
-"Connectivity between Malta and Gozo is essential and non-negotiable. We will continue working to ensure that the Gozitan people have the service they deserve and on which they depend every day," a ministry statement said.
+IOC president Kirsty Coventry revealed this week that in a letter to Von der Leyen in early December she had expressed her "deep concern" that the EU was "setting a dangerous precedent regarding government interference in sports".
 
-Earlier on Friday, Gozo Minister Clint Camilleri confirmed that some of the company's officers, known as the 'chiefs', decided to limit their weekly working hours with immediate effect and without notice.
+The IOC lifted its own sanctions on Russia in early July although it is yet to announce whether Russian athletes will be able to compete under their own flag at the 2028 Olympics in Los Angeles.
 
-One vessel might not be able to sail as a result, he said, and this was happening almost on the eve of the Christmas festivities.
+Ukrainian Sports Minister Matviy Bidnyi dismissed the stance of Coventry and the IOC that it is wrong to single out one war.
 
-The strikes comes just as the company heads into one of its busiest periods of the year.
+"I do not agree with treating every war the same and refusing to name the aggressor," Bidnyi told AFP.
 
-Stranded for two hours
+"When one country invades another, breaks international law, and uses its sports system to back its army, like CSKA or federations run by people close to the Kremlin, and holds events in occupied territories, calling it just another conflict is unacceptable," he added.
 
-Two passengers who were queuing to catch the ferry late on Thursday told Times of Malta about long delays.
+Ukraine frequently expresses anger at the CSKA Moscow sports club because it is affiliated with the Russian defence ministry.
 
-One said they were stranded at Ċirkewwa for two hours. The other said it took two and a half hours to get on a ferry back home. But both said there were other motorists, who were luckier than them, who managed to get on after about an hour's wait.
+Bidnyi added: "The fact that there are more conflicts in the world today does not justify lowering standards.
 
-Efforts to reach the Malta Tug Crew Union (MTCU), which represents the officers who went on strike, have so far been unsuccessful.
+"On the contrary, impunity only breeds more wars. By writing to Ursula von der Leyen while ignoring Russia's killing of Ukrainians, the IOC made its own position clear. It is not on the side of justice."
 
-In a Facebook post on Friday afternoon, Minister Camilleri said he was informed overnight and on Friday morning of the decision, which he said was taken unanimously and without prior notice.
+Bidnyi, who has been in his post since September 2023, said he was appalled by what he sees as the IOC's double standards.
 
-A number of officers also reported sick, he said, while others are refusing to cover the shifts of those who are absent. This, he said, is putting serious pressure on the company's operations.
+While Coventry defended Russian athletes' right to compete under their flag, "there has been no similar public appeal to the Russian authorities demanding they stop killing Ukrainian athletes and destroying our stadiums," he said.
 
-"The rights of workers must be respected," Camilleri wrote. "But so must the right of the Gozitan people to have an essential service that works."
+The minister said more than 800 Ukrainian athletes and coaches had been killed in the war and nearly 1,000 sports facilities across the country have been destroyed or damaged.
 
-Camilleri said that, according to the advice given to Gozo Channel, the officers' decision has no legal basis.
+He said he would welcome a visit by Coventry to Ukraine to see the situation for herself.
 
-He said the consequences should not fall on fellow company workers, passengers, workers, students, patients, businesses and Gozitan families.
+"She found the time to write a letter to Brussels defending Russian athletes -- we hope she will find the time to come to Kyiv and see what Russia is doing to ours."
 
-Gozo Channel is following the situation closely and reserves all its rights, the minister added.
+'No substitute for talks'
 
-Ferries operating a shuttle service
+While many observers understand Bidnyi's anger, those who have worked within the IOC know what it is like to be on the flip side of the coin.
 
-Despite the disruption, the company will do everything possible to keep the service between Malta and Gozo running, he said, and from Friday the company ferries are running on a shuttle service between Ċirkewwa and Mġarr.
+Michael Payne, a former head of marketing at the organisation during legendary president Juan Antonio Samaranch's tenure, told AFP "it was arguable whether von der Leyen even saw the letter".
 
-The Christmas period is always very busy for the company, as thousands of Maltese residents cross over to the sister island for the holidays and Gozitans who live in Malta ferry back home to their extended families.
+"The only way that this matter can be dealt with is by direct face-to-face meetings between the IOC president and the political establishment," he said.
 
-Queues of cars waiting for the ferry at Ċirkewwa have previously stretched back for kilometres around the holiday period.
+"Not just one meeting, but repeated meetings explaining the principle of what the Olympic Movement is trying to achieve.
 
-Camilleri said the government would not shy away from its responsibility to protect the interests of Gozitans. It would do what was needed to reduce the inconvenience and restore normal service as soon as possible.
+"That was how Samaranch managed to finally bury the threat of sporting boycotts."
 
-"Connectivity between the two islands is essential and we will keep working to protect it," he said.
+His fellow former IOC marketing executive Terrence Burns told AFP two principles should be deployed: precedent and parity.
 
-'A very different version' of events - PN MP
+Burns said the precedent was Russians competing as neutral athletes -- "nobody loved it, but it worked to a greater or lesser degree".
 
-Gozo MP Beppe Galea, who said he had spoken to the workers, gave a "very different" version of events in a Facebook post on Friday afternoon.
+"I don't see why it can't serve again as common ground for discussion instead of a red line," he added.
 
-He said the officers are working their full 48 hours a week as required by law, but are no longer doing overtime to replace colleagues who are off sick.
+The American said while the principle was sound that athletes should not pay for the policies of their governments, it had to be seen to be fair.
 
-This is happening in the context of working conditions that were agreed almost six years ago but have still not been implemented, he said.
+"When the IOC speaks up for one group of athletes, it must be seen speaking just as firmly for the other," he said.
 
-Galea said it was "ironic" that those responsible for finding a solution had chosen mudslinging instead of sitting around the table with workers.
-
-"The problem is not solved by blaming the worker simply because what they told you does not sit well with you," he said.
-
-"The workers deserve to have what was agreed with them respected."
-
-He appealed to the minister to prioritise dialogue and find a solution as soon as possible.
-
-The Shadow Minister for Gozo, Frank Anthony Tabone, said the government must ensure the provision of the essential Gozo Channel service "rather than shift responsibility onto the workers".
-
-The PN called on the government to immediately bring together all the parties concerned to find a solution that respects both workers’ rights and passengers’ needs.
+"Otherwise even a sound principle may appear selective. I think President Coventry's intentions are genuine, I really do, but intentions and perceptions are two different things in her job."
 
 Sign up to our free newsletters
 
@@ -9003,11 +3554,11 @@ Subscribe
 
 PREVIOUS
 
-Truck brings down part of Swieqi home garden wall
+Are you missing this pigeon?
 
 NEXT
 
-Qrendi gardener avoids jail after firing his gun to frighten his neighbour
+Busy St Paul's Bay carriageway closed to traffic after motorcycles crash
 
 Checking your account…
 
@@ -9091,186 +3642,42 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Truck brings down part of Swieqi home garden wall
-
-- ID: 544
-- Link: https://timesofmalta.com/article/truck-brings-part-swieqi-home-boundary-wall.1138793
-- Published: 2026-12-18T15:06:00+01:00
-- Status: full text (HTTP 200, ~3502 chars)
-
-Skip to content
-
-Truck brings down part of Swieqi home garden wall
-
-Mayor says calls to widen narrow road have gone unanswered
-
-National
-
-Swieqi
-
-Construction
-
-18 December 2026
-
-|
-
-Emma Brownrigg Fenech
-
-| Comments:
-
-2 min read
-
-Large blocks of limestone strewn across Triq il-Ġmiel in Madliena after a truck brought down part of a property's boundary wall Photo: Noel Muscat
-
-A garden wall partially collapsed after a truck hit it in Madliena, Swieqi, on Thursday morning, renewing concerns over heavy vehicles using a narrow residential road.
-
-The incident left a large gaping hole in the garden wall as blocks of limestone were strewn across the street, blocking much of Triq il-Ġmiel in Madliena, Swieqi. The incident was reported to the police.
-
-The street is the only access road for a construction site where 79 villas are currently being built.
-
-Swieqi mayor Noel Muscat told Times of Malta Triq il-Ġmiel was "too narrow" to accommodate the heavy vehicles constantly passing through it.
-
-"Before it was a tranquil residential area where peace and quiet were disturbed by the chirping of birds," Muscat said.
-
-"We can't keep getting ignored," he added.
-
-He noted that his hands were tied as residents continued to voice their frustration while the council's pleas continue to be unanswered.
-
-Muscat said he had sent at least five emails to Infrastructure Minister Jonathan Attard and Infrastructure Malta CEO Steve Ellul since the council met the pair in October.
-
-During that meeting, the council presented a detailed report outlining issues related to the locality, including the need to widen Triq il-Ġmiel.
-
-Muscat acknowledged that the road was already earmarked for widening and that the land needed to carry out the works belonged to the government.
-
-This was not the first time a truck slammed into a wall in Swieqi. Musact recalled that during summer, another truck had brought down a rubble wall along the same road, leaving residents unable to access their homes until the debris was removed.
-
-“Residents blame the local council for not assisting them sufficiently when the reality is that we are being ignored,” Muscat said.
-
-Muscat said the council felt it was being treated in an “unjust and unfair way," questioning whether this was intentional.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Do babies know how to sleep? Or do we need to teach them?
-
-NEXT
-
-Gozo Channel resumes normal scheduled service following industrial action
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Do babies know how to sleep? Or do we need to teach them?
-
-- ID: 545
-- Link: https://timesofmalta.com/article/babies-know-sleep-need-teach-them.1138799
-- Published: 2026-12-18T14:54:00+01:00
+### Are you missing this pigeon?
+
+- ID: 631
+- Link: https://timesofmalta.com/article/missing-pigeonhttpscivilmrcceu.1138843
+- Published: 2026-12-19T15:45:00+01:00
 - Status: fetch failed (HTTP 200)
 
-### Every bus journey on Saturday will help raise funds for L-Istrina
+### St Paul Choral Society brings Christmas carols to Rabat
 
-- ID: 546
-- Link: https://timesofmalta.com/article/every-bus-journey-saturday-help-raise-funds-listrina.1138798
-- Published: 2026-12-18T14:43:00+01:00
-- Status: full text (HTTP 200, ~3163 chars)
+- ID: 632
+- Link: https://timesofmalta.com/article/st-paul-choral-society-brings-christmas-carols-rabat.1138841
+- Published: 2026-12-19T14:30:00+01:00
+- Status: fetch failed (HTTP 200)
+
+### Tourist who jumped from balcony onto parked car to be arraigned in court
+
+- ID: 633
+- Link: https://timesofmalta.com/article/man-arrested-st-paul-bay-jumping-balcony-onto-parked-car.1138836
+- Published: 2026-12-19T14:25:00+01:00
+- Status: full text (HTTP 200, ~2240 chars)
 
 Skip to content
 
-Every bus journey on Saturday will help raise funds for L-Istrina
+Tourist who jumped from balcony onto parked car to be arraigned in court
 
-Over the past 10 years, Tallinja għal L-istrina has raised €391,000 for the Malta Community Chest Fund
+The man was in a drunken state
 
 National
 
-Charity
+Crime
 
-President of Malta
+Police
 
-18 December 2026
+St Paul’s Bay
+
+19 December 2026
 
 |
 
@@ -9278,23 +3685,23 @@ Times Of Malta
 
 | Comments:
 
-2 min read
+1 min read
 
-President of Malta Myriam Spiteri Debono with Malta Public Transport Chairman Felipe Cosmen at the launch of Tallinja għal l-Istrina. Photo: MPT
+Screenshots of footage sent to Times of Malta by a reader.
 
-Every bus journey on Saturday will help raise funds for the Malta Community Chest Fund as part of the tenth edition of Tallinja għal L-istrina.
+Updated 6.15pm
 
-Malta Public Transport said the company will make a contribution to the MCCF for every passenger journey made by bus throughout Saturday, including trips taken by passengers benefiting from free public transport.
+A tourist who jumped from a balcony of an apart-hotel onto a shop's canopy and then a car's roof in St Paul's Bay has been arrested by police officers. He is expected to be arraigned in court over the incident, the Home Affairs Minister confirmed on Saturday.
 
-Over the past 10 years, MPT has donated more than €391,000 to the MCCF through this initiative.
+The officers were called to the scene on Triq Il-Korp Tal-Pijunieri at around 1.05pm after a man, reportedly in a drunken state, was seen jumping from one balcony of the apart-hotel to the other.
 
-MPT chairman Felipe Cosmen urged the public to take part by making bus travel their preferred choice on the day.
+Arrest of man on Triq Il-Korp Tal-Pijunieri. Footage: Times of Malta reader
 
-“Beyond being an opportunity to choose a more sustainable way of travelling, taking the bus on 19 December is also a simple way to make a positive difference. Every journey will help turn an everyday activity into a contribution towards a cause that supports people and families in need. We are pleased to continue our collaboration with the Office of the President and the MCCF, and encourage everyone to get on board and play their part,” he said.
+The 33-year-old man, from Iceland, was staying at the apart-hotel. When he saw the officers, he jumped onto the awning over a shop's front, before jumping onto the roof of a parked car. From there, he landed on the ground, where two officers immediately apprehended him with the help of a third officer who was close by.
 
-President of Malta Myriam Spiteri Debono expressed her appreciation to the MTP management and employees. She pointed out how the initiative has brought together the private sector and the community in a spirit of solidarity.
+Later on Saturday, Home Affairs Minister Glenn Bedingfield said the man was in hospital under police watch. Once he is in a stable condition, he will be arraigned in court over the incident.
 
-She remarked that the beauty of this initiative lies in its simplicity, as by simply taking a bus journey, people would be helping the MCCF to continue providing much needed assistance to individuals and families, particularly those facing health challenges.
+"As I always say, we have no place for this kind of nonsense in our country. We welcome the majority of tourists who come to our country, enjoy themselves and respect public order," the minister said.
 
 Sign up to our free newsletters
 
@@ -9304,11 +3711,124 @@ Subscribe
 
 PREVIOUS
 
-Two charged over €20,000 fraud involving purchases from Klikk
+A Christmas classic: ‘It’s a Wonderful Life’ at 80
 
 NEXT
 
-Do babies know how to sleep? Or do we need to teach them?
+St Paul Choral Society brings Christmas carols to Rabat
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### A Christmas classic: ‘It’s a Wonderful Life’ at 80
+
+- ID: 634
+- Link: https://timesofmalta.com/article/christmas-classic-it-wonderful-life-80.1138840
+- Published: 2026-12-19T14:01:00+01:00
+- Status: full text (HTTP 200, ~2267 chars)
+
+Skip to content
+
+A Christmas classic: ‘It’s a Wonderful Life’ at 80
+
+Widely recognised as the ultimate Christmas film, the 1946 picture reminds us of the value of our lives, writes Will Jeffery. The film is currently showing in local cinemas.
+
+Entertainment
+
+Film
+
+Christmas
+
+19 December 2026
+
+|
+
+Times2
+
+| Comments:
+
+1 min read
+
+James Stewart and Donna Reed in 'It's a Wonderful Life'. Photo: Paramount Movies
+
+After Christmas lunch, my family and I wash down the feast and pudding with a festive film. About 10 years ago, I chose 1946’s It’s a Wonderful Life , which, to my surprise, my family had never seen. My family were initially reluctant, but by the end of the film we were all in tears of joy. I remember one family member exclaiming, “What a movie to celebrate Christmas!”
+
+This December marks the film’s 80th anniversary. It was director Frank Capra and actor James Stewart’s first feature film following their World War II service. Both regarded it as their favourite film.
+
+Read the full story on Times2 .
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Siġġiewi gets 600-metre walking and cycling path, 74 new parking spaces
+
+NEXT
+
+Tourist who jumped from balcony onto parked car to be arraigned in court
 
 Checking your account…
 
@@ -9392,161 +3912,24 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Two charged over €20,000 fraud involving purchases from Klikk
+### Siġġiewi gets 600-metre walking and cycling path, 74 new parking spaces
 
-- ID: 547
-- Link: https://timesofmalta.com/article/two-charged-20000-fraud-involving-purchases-klikk.1138795
-- Published: 2026-12-18T14:28:00+01:00
-- Status: full text (HTTP 200, ~3750 chars)
+- ID: 635
+- Link: https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822
+- Published: 2026-12-19T14:00:00+01:00
+- Status: full text (HTTP 200, ~3260 chars)
 
 Skip to content
 
-Two charged over €20,000 fraud involving purchases from Klikk
+Siġġiewi gets 600-metre walking and cycling path, 74 new parking spaces
 
-One jailed for two years after admitting charges, while the other pleads not guilty
-
-National
-
-Court
-
-18 December 2026
-
-|
-
-Giulia Magri
-
-| Comments:
-
-2 min read
-
-Johan Jonasson made transactions worth over €20,000 ordering AirPods, iPhones and Macbooks from Klikk. File photo: Shutterstock
-
-A Swedish man living in Malta was jailed while another was remanded in custody after they were accused of using card details from Swedish nationals through a scam to buy more than €20,000 worth of electronic goods from Klikk.
-
-Dominic Mattias Johan Jonasson, a 25-year-old software developer and Bo Albin Johannes Linde, a 27-year-old construction worker, both from Stockholm and residing in an apartment in Mercury Towers, were charged with scamming six individuals, fraud, and receiving stolen goods.
-
-They were also charged with recidivism.
-
-The court heard that Klikk informed the police’s major crime unit on Wednesday that it had been contacted by an individual regarding a €4,000 transaction. The person said the transaction was fraudulent and asked the retailer to cancel it.
-
-The retailer noted that between December 10 and 16, a certain Johan Jonasson carried out around nine transactions worth over €20,000. The court heard that the man repeatedly contacted the retailer to collect the orders which included AirPods, iPhones and MacBooks. The two accused were arrested at the outlet on Wednesday when they went to pick up the items.
-
-Times of Malta was informed that the two men were allegedly involved in a similar scam that had been doing the rounds in Sweden.
-
-The scam involved victims receiving a call about a service, such as car hire, that they had never signed up for. When the victims denied having booked the service, the call would be transferred to someone claiming to be from their bank.
-
-The two men would allegedly pretend to help the victims arrange a refund and ask them for their card details, which they would then use to buy items from the electronics retailer.
-
-In November, Swedish media reported on the scam, warning readers to be wary of this type of fraud and against sharing personal or card details over the phone. There are no suggestions that the two accused are involved in the Swedish cases reported by the media.
-
-In court, Jonasson pleaded guilty to all charges, while Linde pleaded not guilty.
-
-Bail was not requested for Linde, who was remanded in custody. As Linde left the courtroom, the two men passed comments to each other and bumped fists.
-
-At first Jonasson was ordered to pay Klikk €20,240, but his lawyer pointed out that not all the items had been delivered to him. After recalculating the amount, the court ordered him to pay the retailer €6,280.50. He was sentenced to two years' imprisonment.
-
-Magistrate Caroline Farrugia Frendo presided over the court. Police Inspector Daryl Farr prosecuted.
-
-Lawyer Silvan Pulis appeared as legal aid for Linde, while lawyer Yanica Barbara Sant appeared as legal aid for Jonasson.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-New publication explores issues in disability studies
-
-NEXT
-
-Every bus journey on Saturday will help raise funds for L-Istrina
-
-Sign up to our newsletters
-
-Get our app
+Some 50 trees and 5,000 shrubs planted along Monsignor Mikiel Azzopardi Street
 
 National
 
-World
+Siġġiewi
 
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### New publication explores issues in disability studies
-
-- ID: 548
-- Link: https://timesofmalta.com/article/new-publication-explores-issues-disability-studies.1138803
-- Published: 2026-12-18T14:17:00+01:00
-- Status: full text (HTTP 200, ~4191 chars)
-
-Skip to content
-
-New publication explores issues in disability studies
-
-The publication is the latest joint initiative between the Department of Disability Studies at the University of Malta and Hila Homes Ltd, a member of CareMalta Group
-
-Community
-
-Health
-
-Disability
-
-Books
-
-18 December 2026
+19 December 2026
 
 |
 
@@ -9556,31 +3939,29 @@ Press Release
 
 2 min read
 
-Roberta Attard, deputy dean of the Faculty for Social Well-being, addressing guests at the publication's launch.
+Part of the embellishment project in Siggiewi. Photo: Infrastructure Ministry
 
-A new publication exploring contemporary issues in disability studies was launched at Domus Zammitello, Valletta, on December 2.
+A 600-metre walking and cycling path has been opened in Siġġiewi as part of a project that has almost quadrupled the number of parking spaces along the route.
 
-The latest joint initiative between the Department of Disability Studies at the University of Malta and Hila Homes Ltd, a member of CareMalta Group, promises to be a valuable resource for academics, practitioners and advocates alike, further bridging the gap between academic research and practical application in the community.
+The revamp of Monsignor Mikiel Azzopardi Street also saw the planting of 50 trees and 5,000 shrubs, as well as the creation of new green spaces.
 
-“At the heart of caregiving is the recognition that every person has their own abilities and potential,” James Sciriha, CEO of CareMalta Group, said.
+The project, carried out by Infrastructure Malta under its Vjal Kulħadd initiative, was inaugurated by Infrastructure Minister Jonathan Attard, IM chief executive Steve Ellul and Siġġiewi mayor Ryan Cachia.
 
-“This publication is another step away from outdated perceptions of disability and towards creating environments where everyone can participate fully. This also has a great ripple effect on the rest of society, one that values inclusion, accessibility and individual choice.”
+The walking and cycling path overlooks the surrounding countryside and includes areas where people can stop and rest.
 
-The publication's cover
+An additional 74 parking spaces have brought the total to 100. New pavements were also built and the entire stretch of road was remodelled and resurfaced.
 
-Contemporary Issues in Disability Studies was edited by Noel Borg and Francesca Muscat from Hila Homes, alongside Vickie Gauci, Amy Camilleri Zahra and Anne-Marie Callus from the Department of Disability Studies, Faculty of Social Well-being, at the University of Malta.
+Infrastructure Minister Jonathan Attard (second from right) during the inauguration. Photo: Infrastructure Ministry
 
-Roberta Attard, deputy dean of the Faculty for Social Well-being, also addressed the attendees at the launch. Besides noting the publication’s potential to inform wider societal change, she said that understanding disability requires perspectives that extend beyond any single academic discipline.
+A reservoir was built and an irrigation system installed to maintain the newly planted vegetation.
 
-“This publication offers an opportunity to bring different fields of knowledge into conversation, grounding the discourse around disability in lived human reality and highlighting the interconnected roles of education, policy, healthcare, social structures and human rights in advancing inclusion.”
+The works also involved replacing underground drinking water and drainage pipes, installing a rainwater collection system and laying new ducts for telecommunications, electricity and irrigation services.
 
-From left, Anne-Marie Callus, Natalie Briffa Farrugia (chair, CareMalta Group), Vickie Gauci, Noel Borg, Amy Camilleri Zahra and Francesca Muscat.
+Speaking at the inauguration, Attard said infrastructure projects should go beyond road improvements to enhance residents’ quality of life.
 
-Amy Camilleri Zahra, head of the Department of Disability Studies, expressed her delight at having had the opportunity to co-edit this book while highlighting the importance of continuing to advance knowledge and understanding within the field of disability studies.
+“Through projects like this, we are giving greater importance to public spaces, the environment, and walking and cycling, while ensuring that our localities are more accessible and enjoyable for everyone,” he said.
 
-She reflected on the need to not only conduct research but also disseminate the findings to inform practice, influence decision-making and bring about meaningful and lasting change.
-
-Contemporary Issues in Disability Studies is available for purchase through Kite Group at www.kitegroup.com.mt.
+Ellul said the project had provided an opportunity to upgrade the area's underground infrastructure while making more efficient use of the available space.
 
 Sign up to our free newsletters
 
@@ -9590,11 +3971,11 @@ Subscribe
 
 PREVIOUS
 
-MHRA urges emergency traffic plan after fatal accident shuts road for 17 hours
+Hugh Laurie takes on ‘psychopath’ role in new series
 
 NEXT
 
-Two charged over €20,000 fraud involving purchases from Klikk
+A Christmas classic: ‘It’s a Wonderful Life’ at 80
 
 Checking your account…
 
@@ -9678,52 +4059,69 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### MHRA urges emergency traffic plan after fatal accident shuts road for 17 hours
+### Hugh Laurie takes on ‘psychopath’ role in new series
 
-- ID: 549
-- Link: https://timesofmalta.com/article/mhra-calls-traffic-management-national-resilience-central-pillar.1138794
-- Published: 2026-12-18T14:00:00+01:00
-- Status: full text (HTTP 200, ~3564 chars)
+- ID: 636
+- Link: https://timesofmalta.com/article/hugh-laurie-takes-psychopath-role-new-series.1138839
+- Published: 2026-12-19T13:55:00+01:00
+- Status: fetch failed (HTTP 200)
+
+### Man who assaulted cab driver to be arraigned by summons, charges issued
+
+- ID: 637
+- Link: https://timesofmalta.com/article/man-assaulted-cab-driver-arraigned-summons-charges-issued.1138829
+- Published: 2026-12-19T13:26:00+01:00
+- Status: full text (HTTP 200, ~3102 chars)
 
 Skip to content
 
-MHRA urges emergency traffic plan after fatal accident shuts road for 17 hours
+Man who assaulted cab driver to be arraigned by summons, charges issued
 
-'Thursday's tragic incident and the subsequent disruption following the closure of the Coast Road highlight the wider implications of traffic congestion'
+Assailant is not under arrest
 
 National
 
-Tourism
-
-Accident
-
-Traffic
-
-18 December 2026
+19 December 2026
 
 |
 
-Times Of Malta
+Giulia Magri
 
 | Comments:
 
 2 min read
 
-The Coast Road in Baħar iċ-Ċagħaq was reopened 17 hours after the fatal accident. File photo: Jonathan Borg
+The incident was captured on dashcam footage.
 
-The Malta Hotels and Restaurants Association on Friday called for greater emphasis on traffic management as an integral component of Malta’s national emergency preparedness and resilience strategy, safeguarding the wellbeing of local communities and visitors alike.
+The man who assaulted a cab driver earlier this week will be arraigned in court by summons, Times of Malta has been informed.
 
-Thursday's tragic incident in which Praneesh Reddy was killed in a workplace accident and the subsequent disruption following the closure of the Coast Road highlight the wider implications of traffic congestion, MHRA said, while extending its deepest condolences to the family of the deceased.
+The assault was caught on the car's dashcam, and the footage was posted to social media on Wednesday afternoon.
 
-The Coast Road in Baħar iċ-Ċagħaq was reopened to traffic late on Thursday, 17 hours after the fatal accident involving the interconnector cable.
+A day later, Home Affairs Minister Glenn Bedingfield said the case is being investigated after the police identified and spoke to the alleged individual.
 
-"If the closure of a single arterial road can cause widespread gridlock, how would Malta respond to a major emergency affecting several strategic routes simultaneously? How would emergency crews be mobilised? How would access to hospitals and critical infrastructure be maintained? How would residents and visitors receive immediate and coordinated instructions to facilitate emergency operations," it asked.
+The attack was captured on dashcam footage.
 
-MHRA urged the government to further strengthen existing contingency arrangements through intelligent traffic management systems, dedicated emergency corridors, coordinated diversion and evacuation protocols, real-time public communication and regular multi-agency emergency simulations.
+Police sources told Times of Malta that charges have been issued, and that the man will be arraigned by summons, and not arraigned under arrest.
 
-"Malta’s success as a tourism destination is intrinsically linked to the quality of life, safety and wellbeing of its communities. A country that is better prepared to protect its residents is equally better positioned to welcome and protect its visitors.
+This means the accused will attend court independently, and will receive a summons specifying the charges and when to attend court. The court will assign a date when the case will take place.
 
-"MHRA remains committed to working closely with the authorities and relevant stakeholders to strengthen Malta’s preparedness and resilience. Effective traffic management improves everyday life. In times of crisis, it saves lives."
+According to sources, the driver's injuries were reported as "insignificant".
+
+According to Malta's Criminal Code, the severity of the victim's injuries can make a difference in whether to arraign someone by summons or under arrest.
+
+An arraignment by summons can take place when the victim's injuries are medically certified as insignificant.
+
+The assault was caught on the car's dashcam, and the footage was posted to social media on Wednesday afternoon. It shows a woman passenger and a male companion, who cannot be seen, growing impatient as the driver struggles to accept the ride request on his mobile app.
+
+The woman, who said they were running late, offered to give the driver directions if he set off immediately, and said the fare was being paid in cash.
+
+The driver explained that he could not start the trip without connecting to the app and that he would otherwise not be paid.
+
+Speaking to Times of Malta the driver said he could not start the trip without connecting to the app and that he would otherwise not be paid.
+
+The man then began slapping him in the face, as the woman screamed at him to stop. Both passengers then hurriedly left the car.
+
+The 29-year-old driver recounted how he felt "very unsafe and scared" when the passengers began shouting at him before hitting him in the face. The incident drew condemnation from several government ministers.
 
 Sign up to our free newsletters
 
@@ -9733,31 +4131,11 @@ Subscribe
 
 PREVIOUS
 
-Central Bank raises growth and inflation forecasts
+Archbishop Scicluna appointed to Vatican’s Dicastery for Legislative Texts
 
 NEXT
 
-New publication explores issues in disability studies
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
+Hugh Laurie takes on ‘psychopath’ role in new series
 
 Sign up to our newsletters
 
@@ -9821,1570 +4199,46 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Central Bank raises growth and inflation forecasts
+### Archbishop Scicluna appointed to Vatican’s Dicastery for Legislative Texts
 
-- ID: 550
-- Link: https://timesofmalta.com/article/central-bank-raises-growth-inflation-forecasts.1138792
-- Published: 2026-12-18T13:54:00+01:00
-- Status: full text (HTTP 200, ~2230 chars)
+- ID: 638
+- Link: https://timesofmalta.com/article/archbishop-scicluna-appointed-vatican-dicastery-legislative-texts.1138827
+- Published: 2026-12-19T12:42:00+01:00
+- Status: full text (HTTP 200, ~2904 chars)
 
 Skip to content
 
-Central Bank raises growth and inflation forecasts
+Archbishop Scicluna appointed to Vatican’s Dicastery for Legislative Texts
 
-Tax cuts and ‘super bonus’ expected to fuel economic growth, while inflation set to accelerate
-
-National
-
-Central Bank
-
-18 December 2026
-
-|
-
-James Cummings
-
-| Comments:
-
-1 min read
-
-The Central Bank warned that Budget 2027 tourism measures and the war in the Middle East could drive up prices. File photo: Matthew Mirabelli.
-
-The Central Bank of Malta has raised its economic growth forecasts for the next three years, with consumer spending expected to drive growth as families benefit from income tax cuts and the promised ‘super bonus’ payment.
-
-But it warned that inflation could also increase.
-
-In its latest economic projections, published Friday, the bank said it expects Malta’s economy to grow by 4.3% this year, up from its previous forecast of 3.8%.
-
-Economic growth is expected to slow to 3.9% next year and in 2028 before picking up slightly to 4% in 2029.
-
-Read the full story at The Business Picture.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Four arrested after guns, cash and cocaine seized in Gozo raids
-
-NEXT
-
-MHRA urges emergency traffic plan after fatal accident shuts road for 17 hours
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Four arrested after guns, cash and cocaine seized in Gozo raids
-
-- ID: 551
-- Link: https://timesofmalta.com/article/four-arrested-drug-bust-gozo.1138789
-- Published: 2026-12-18T13:50:00+01:00
-- Status: full text (HTTP 200, ~2300 chars)
-
-Skip to content
-
-Four arrested after guns, cash and cocaine seized in Gozo raids
-
-They will be charged in court over drug trafficking on Friday
-
-National
-
-Drugs
-
-Court
-
-Crime
-
-Gozo
-
-18 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-1 min read
-
-Photos: Malta Police Force
-
-Four Gozitans were arrested on Thursday during police raids in five residences in Xewkija.
-
-The police said the group - three men and a woman - was arrested as part of an investigation into an organised crime network linked to drug trafficking.
-
-The officers also seized substances believed to be cocaine, which was packed and ready for trafficking, an unlicensed weapon and jewellery, among others.
-
-Photo: Malta Police Force
-
-In a statement, the police said that early on Thursday afternoon, police officers stopped a vehicle whose 47-year-old driver had been seen exiting a property that is allegedly involved in drug trafficking. A search of the man yielded eight sachets of cocaine. They also found a large bag of the same suspected substance in the vehicle.
-
-At the same time, officers descended on the residence that the driver had been spotted exiting and arrested another man, aged 38. There, they found more substance believed to be cocaine, scales, small sachets ready for trafficking, cash and mobile phones. A search of the man's motorcycle yielded more cocaine.
-
-A 46-year-old man and a 48-year-old woman were arrested at two other residences linked to alleged drug trafficking. The woman was found in possession of an unlicensed weapon.
-
-The four are expected to be arraigned on Friday.
-
-Photo: Malta Police Force
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Theranos founder Elizabeth Holmes seeks to overturn fraud verdict
-
-NEXT
-
-Central Bank raises growth and inflation forecasts
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Theranos founder Elizabeth Holmes seeks to overturn fraud verdict
-
-- ID: 552
-- Link: https://timesofmalta.com/article/theranos-founder-elizabeth-holmes-seeks-overturn-fraud-verdict.1138788
-- Published: 2026-12-18T13:36:00+01:00
-- Status: full text (HTTP 200, ~3611 chars)
-
-Skip to content
-
-Theranos founder Elizabeth Holmes seeks to overturn fraud verdict
-
-The disgraced Silicon Valley entrepreneur maintains her innocence
-
-World
-
-USA
-
-18 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-2 min read
-
-Elizabeth Holmes is the focus of hit documentary You Can See Everything. Photo: SHutterstock
-
-Former Theranos CEO Elizabeth Holmes filed a motion Thursday to vacate her sentence after being convicted of four counts of defrauding investors who backed her company's supposedly revolutionary blood-testing technology.
-
-The disgraced Silicon Valley entrepreneur was recently the subject of the hit documentary "You Can See Everything," a three-hour-long film that has offered an intimate look at her life after she was convicted in federal court.
-
-Thursday's filing with the US District Court for the Northern District of California alleges a "recent discovery of critical data that was central to Holmes's defense but that the Government falsely and repeatedly characterized to this Court and to Holmes as unavailable, lost or even destroyed by Theranos."
-
-The filing claims a third-party cloud-based file-sharing platform has preserved "17.9 terabytes of data containing more than 13 million files" that were allegedly "suppressed" by federal prosecutors on the case.
-
-Holmes maintained her innocence in a statement posted to her X account Thursday, saying "I refused to plea to crimes I did not commit."
-
-"Prosecutors told the jury my statements to investors were fraudulent because, they said, the technology never worked. And they told the Court our data was lost or destroyed," the post said.
-
-"I believe to this day our inventions worked and that Theranos preserved its data."
-
-At the end of her social media statement, Holmes said: "Now you can see everything," a reference to the title of the documentary about her.
-
-The film has wowed audiences and outperformed typical documentaries at the box office by providing a deep dive into Holmes's life and marriage.
-
-Thursday's filing said federal prosecutors made false representations of data they suppressed.
-
-"The Government offered testimony about seven failed tests -- even though, during the relevant period, Theranos had conducted eight million tests," the filing alleged.
-
-Holmes was convicted on four felony fraud counts in January 2022, before being sentenced to more than 11 years in prison later that year.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Gozitan councils 'excluded again' from government scheme: PN
-
-NEXT
-
-Four arrested after guns, cash and cocaine seized in Gozo raids
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Gozitan councils 'excluded again' from government scheme: PN
-
-- ID: 553
-- Link: https://timesofmalta.com/article/gozitan-councils-excluded-again-government-scheme-pn.1138785
-- Published: 2026-12-18T13:35:00+01:00
-- Status: full text (HTTP 200, ~3089 chars)
-
-Skip to content
-
-Gozitan councils 'excluded again' from government scheme: PN
-
-Shadow ministers say none of Gozo's councils will benefit from €100k scheme for cat feeders
-
-National
-
-Gozo
-
-Local councils
-
-PN
-
-Animal welfare
-
-18 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-1 min read
-
-PN is claiming Gozo councils were excluded from the circulation of information about the scheme. File photo: Shutterstock/frantic00
-
-The PN on Friday said that Gozitan local councils had, "once again", been excluded from a government scheme. None of Gozo's 15 local councils was going to benefit from the €100,000 scheme assisting around 2,000 people who feed stray cats, the party added in a statement.
-
-"Even more serious is the fact that, on the instructions of the Animal Welfare Department, information about this scheme was to be circulated exclusively among local councils in Malta. Therefore, the exclusion of Gozitan councils from the circulation of information about this scheme was the result of a specific decision," shadow ministers Janice Abela Chetcuti, Frank Anthony Tabone and Bernice Bonello claimed in a statement.
-
-While welcoming every initiative that supported volunteers who dedicated their time and money to animal welfare, the party said this support must also be extended to Gozitan volunteers.
-
-"Regardless of the purpose of the scheme, this is a matter of principle. This is not the first time that Gozitan local councils have been excluded from government schemes. They cannot continue to be treated differently from their Maltese counterparts in the allocation of public funds. The Nationalist Party calls on the government to explain who took this decision, why Gozitan local councils were not afforded the same opportunity, whether they were eligible to apply and whether equivalent funds were allocated to Gozo," they said.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Fgura feast organisers to build garages on public land passed on for 50 years
-
-NEXT
-
-Theranos founder Elizabeth Holmes seeks to overturn fraud verdict
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Fgura feast organisers to build garages on public land passed on for 50 years
-
-- ID: 554
-- Link: https://timesofmalta.com/article/fgura-feast-organisers-build-garages-public-land-passed-50-years.1138781
-- Published: 2026-12-18T13:30:00+01:00
-- Status: full text (HTTP 200, ~2592 chars)
-
-Skip to content
-
-Fgura feast organisers to build garages on public land passed on for 50 years
-
-Lands Authority granted three plots by title of temporary emphyteusis for a period of 50 years
-
-National
-
-Lands Authority
-
-Culture
-
-Fgura
-
-18 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-1 min read
-
-Photo: DOI/Alan Saliba
-
-Lands has granted, by title of temporary emphyteusis for a period of 50 years, three plots of land to the Fgura feast commission, where it can build three garages to store feast decorations.
-
-The plots of land, which will be administered by the Kummissjoni Festa Esterna Fgura, are on Triq Mahatma Gandhi.
-
-“Through this signing, the government continues to strengthen its support towards voluntary organisations that play an important role in the life of our communities. The commission is an integral part of local tradition and identity, and this signing will help it continue working and strengthening its activities for the good of the community,” Lands Minister Owen Bonnici said.
-
-Kummissjoni Festa Esterna Fgura's Christian Brincat said the agreement was an important step for the organisation, which needed the space to build the decorations.
-
-The public property consists of three plots of land which together cover approximately 84.44 square meters.
-
-The agreement was signed by the Chief Executive Officer of the Lands Authority, Robert Vella, and by Brincat.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Spain hit by series of cyberattacks
-
-NEXT
-
-Gozitan councils 'excluded again' from government scheme: PN
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Spain hit by series of cyberattacks
-
-- ID: 555
-- Link: https://timesofmalta.com/article/spain-hit-series-cyberattacks.1138782
-- Published: 2026-12-18T13:20:00+01:00
-- Status: full text (HTTP 200, ~3154 chars)
-
-Skip to content
-
-Spain hit by series of cyberattacks
-
-Those impacted included the payment platform Redsys and the tax authority
-
-World
-
-Crime
-
-Cybercrime
-
-Spain
-
-18 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-2 min read
-
-There is no known link between the attacks. File photo: Shutterstock/PabloLagarto
-
-A series of computer system hacks and cyberattacks has hit Spanish companies and government agencies in recent days, including the payment platform Redsys and the tax authority, officials and media reports said.
-
-There is no known link between the attacks, which the newspaper El Mundo reported Friday had also hit an interior ministry office in charge of information and communications systems for security matters.
-
-The tax authority said the incident involving a "massive number of unauthorised queries" from December 4 to 9 had potentially given hackers access to limited user identity information, but no financial data.
-
-The national organ transplant organisation said it was also the victim of a cyberattack from December 11 to 13, which it said did not affect donations or transplants.
-
-And airports operator Aena said it discovered on December 14 that it had been the victim of "unauthorised access by an external agent and a data leak".
-
-It said there had been no impact on airport operations.
-
-El Mundo said the interior ministry attack had been carried out with the help of a "malicious AI agent", which the newspaper said had also briefly affected the State Digital Administration Agency (AEAD).
-
-The government did not immediately respond to requests for comment.
-
-Redsys meanwhile said it was hit by an attack on November 30, the busy shopping day known as "Cyber Monday", that "potentially" compromised about 500,000 people's bank cards.
-
-A Redsys executive, Sonia Ciordia, said on social media that the attack had been "neutralised" the same day and that no related fraud cases had been detected since.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Archbishop Charles Scicluna inaugurates hospital in Ghana
-
-NEXT
-
-Fgura feast organisers to build garages on public land passed on for 50 years
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Archbishop Charles Scicluna inaugurates hospital in Ghana
-
-- ID: 556
-- Link: https://timesofmalta.com/article/archbishop-charles-scicluna-inaugurates-hospital-ghana.1138774
-- Published: 2026-12-18T13:05:00+01:00
-- Status: full text (HTTP 200, ~4303 chars)
-
-Skip to content
-
-Archbishop Charles Scicluna inaugurates hospital in Ghana
-
-Mother-and-child hospital built largely through donations collected in Malta
+Dicastery is responsible for interpreting the laws of the Catholic Church
 
 National
 
 Church
 
-Charity
-
-18 December 2026
+19 December 2026
 
 |
 
 Times Of Malta
-
-| Comments:
-
-2 min read
-
-Photo of the Archbishop's visit: Archdiocese of Malta
-
-Archbishop Charles Scicluna inaugurated the new HopeXchange Mother-and-Child Hospital in Kumasi, Ghana, during a pastoral visit to the country, as HopeXchange Medical Centre celebrates its tenth anniversary.
-
-The new hospital, which has a capacity of 100 beds, marks a significant development in the healthcare services offered by HopeXchange. The project has its roots in Malta through the ICPE Mission, founded by the Maltese couple Mario and Anna Cappello.
-
-HopeXchange was born during one of Mario's visits to Ghana, when he encountered a young girl suffering in severe pain without access to medical care. This experience inspired him to establish a hospital providing quality healthcare to those most in need.
-
-Photo: Archdiocese of Malta
-
-The hospital was built largely through donations collected in Malta and continues to benefit from the support of the Ghanaian Government and international partners.
-
-Archbishop Scicluna described the occasion as “much more than the opening of a new healthcare facility. It is the fulfilment of a vision sustained by faith, perseverance and the generous commitment of many people. Above all, it is a celebration of human dignity and our shared responsibility to protect and care for life”.
-
-“Evangelisation cannot remain confined to words. It must become visible in concrete acts of love, solidarity and service, especially towards those who are most vulnerable,” he added.
-
-Over the past decade, HopeXchange Medical Centre has developed into a healthcare institution, employing hundreds of professionals and serving close to 80,000 patients annually through its medical facilities and specialised services.
-
-“Behind these figures are thousands of human stories: lives saved, suffering alleviated and families given renewed hope,” the Archbishop said.
-
-“Every mother deserves safe and dignified care, and every child deserves the opportunity to enter this world safely, and to flourish. To care for mothers and children is to protect the most vulnerable and affirm the immeasurable value of every human life,” he added.
-
-Archbishop Scicluna also acknowledged the achievement of establishing and sustaining a healthcare institution of this scale while remaining committed to making quality healthcare accessible to those who cannot afford it. He praised the collaboration between local professionals in Ghana and international partners, highlighting the contribution of committed lay leadership in serving the common good.
-
-Present at the inauguration were the Archbishop of Kumasi, Fr Gabriel Yaw Anokye; Chief of the Asante Kingdom Nana Adu Domfeh Daabour; Malta’s High Commissioner to Ghana, Ronald Micallef; Mario and Anna Cappello, the founders of HopeXchange; as well as members of the Board of Directors and management of HopeXchange.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-'They almost made it': 14 women, children drown as boat hits rocks off Lampedusa
-
-NEXT
-
-Spain hit by series of cyberattacks
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### 'They almost made it': 14 women, children drown as boat hits rocks off Lampedusa
-
-- ID: 557
-- Link: https://timesofmalta.com/article/they-made-it-14-women-children-drown-boat-hits-rocks-off-lampedusa.1138777
-- Published: 2026-12-18T12:50:00+01:00
-- Status: full text (HTTP 200, ~4941 chars)
-
-Skip to content
-
-'They almost made it': 14 women, children drown as boat hits rocks off Lampedusa
-
-'I saw the bodies on the beach... the rough sea must have slammed them against the rocks': Lampedusa's mayor Filippo Mannino
-
-World
-
-Italy
-
-Migration
-
-Children
-
-18 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-3 min read
-
-Firemen patrol around the Sicilian island of Lampedusa during a search for victims after a migrant boat shipwreck, on Friday. Photo: AFP
-
-At least 14 women and children drowned Friday after their rubber dinghy hit rocks as they tried to reach Italy's Lampedusa island in the dark.
-
-The boat capsized "just metres from safety" as the world marks International Migrants Day, said the Save the Children charity. Thirty-two people were rescued.
-
-Guardia Costiera footage of the rescue operation off Lampedusa.
-
-Eight of the dead were women, and six were children, according to Imad Dalil, head of the Red Cross-run migrant detention centre in Lampedusa, which was caring for the survivors.
-
-The black eight-metre-long dinghy hit the rocks near Cala Maluk on the south side of the Mediterranean island shortly after midnight.
-
-"I saw the bodies on the beach," Lampedusa's mayor Filippo Mannino told AFP.
-
-"They had almost made it. The rough sea must have slammed them against the rocks... They would have been battered repeatedly against the rocks," he said.
-
-Thirty-two people survived, and a team was searching for two people believed to be missing, coastguard spokesman Andrea Santini told AFP.
-
-The dinghy set off from Libya with 49 migrants on board. One person fell overboard during the crossing, according to survivors.
-
-The migrants came from Ethiopia, Ghana, Nigeria, Sudan and Somalia, Santini said.
-
-Mannino said he thought the migrants had probably been attracted by lights from a nearby airport and headed that way "in their attempt to get ashore, to reach the coast and climb onto the rocks."
-
-"Many of them don't even know how to swim," he said.
-
-'Intolerable'
-
-The deaths on International Migrants Day were "a tragic coincidence that lays bare the intolerable contradiction between the principles we proclaim and the rights we, in practice, continue to deny", Save the Children's director general Daniela Fatarella said.
-
-"We cannot go on counting victims and those missing at sea without addressing the political responsibility of those who prioritise the defence of borders over the protection of human lives," she said in a statement.
-
-The central Mediterranean crossing is the world's deadliest migration route, according to the International Organisation for Migration (IOM). Pope Leo XIV visited Lampedusa this year to highlight the dangers faced by migrants.
-
-At least 1,186 people have drowned or gone missing so far this year attempting the route, the IOM said. But it added that the true figure may be higher, as shipwrecks and disappearances often go unrecorded.
-
-Red Cross president Rosario Valastro said the deaths were "an intolerable toll paid in the pursuit of peace and security".
-
-Lampedusa is 145 kilometres off the Tunisian coast and has become a magnet for migrants hoping to reach Europe.
-
-The route from North Africa is patrolled by a handful of rescue ships operated by charities that have repeatedly accused European Union governments of not doing enough to help prevent deaths.
-
-The shrinking opportunities for legal pathways into Europe push migrants into unseaworthy vessels, they say.
-
-Prime Minister Giorgia Meloni's hard-right Italian government has tightened measures against arrivals, targeting charity rescue ships, introducing stiffer jail terms for people smugglers and intensifying repatriations of failed asylum seekers.
-
-But experts say Italy's agreements with Tunisia and Libya to have them hold back would-be migrants have actually boosted smuggling networks.
-
-NGOs have reported increasing episodes in recent months of Libya's coastguard shooting at migrant boats in the Mediterranean.
-
-The migrants on the dinghy that shipwrecked Friday paid between 700 euros and 6,000 euros for the journey, based on their country of origin, ANSA news agency said.
-
-The capsize followed a series of boat arrivals on Thursday, with more expected on Friday, Red Cross press officer Alessia Lai said.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Ukraine hits Putin's Crimea bridge with fresh strike
-
-NEXT
-
-Archbishop Charles Scicluna inaugurates hospital in Ghana
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Ukraine hits Putin's Crimea bridge with fresh strike
-
-- ID: 558
-- Link: https://timesofmalta.com/article/ukraine-hits-putin-crimea-bridge-fresh-strike.1138773
-- Published: 2026-12-18T12:05:00+01:00
-- Status: full text (HTTP 200, ~5115 chars)
-
-Skip to content
-
-Ukraine hits Putin's Crimea bridge with fresh strike
-
-The multi-billion-dollar bridge has been targeted several times by Ukraine
-
-World
-
-Ukraine
-
-Russia
-
-War
-
-18 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-3 min read
-
-Ukraine's President Volodymyr Zelensky. Photo: AFP
-
-Ukrainian drones on Friday attacked the bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month caused severe damage and halted road traffic.
-
-The multi-billion-dollar 19-kilometre (12 mile) long bridge is seen as a symbol of President Vladimir Putin's rule over the region that was seized from Ukraine in 2014.
-
-Ukraine has targeted the bridge several times during the war, infuriating the Kremlin and prompting Putin -- who personally opened the bridge in 2018 by driving a truck across it -- to threaten Kyiv with "much more painful" strikes in response.
-
-On Friday, Sergei Aksyonov, the Moscow-appointed head of Crimea, said "the enemy once again attacked the Crimean bridge".
-
-Footage shows the November strike on the bridge. Video: AFP
-
-"Following an overnight attack by Ukrainian drones, train traffic on the railway section of the Crimean Bridge has been temporarily suspended," Russia's transport ministry said.
-
-The extent of the damage was unclear and there was no immediate claim of responsibility by Kyiv.
-
-Vehicle traffic across the road-and-rail-link was suspended following a November attack that collapsed one of the bridge's iconic white arches and severed the road in two.
-
-Elsewhere in occupied Ukraine, three people were killed and eight others wounded on Friday in a "rush hour" attack on a minibus in the city of Lugansk, Leonid Pasechnik, the regional leader installed by Moscow, said on Telegram.
-
-The strikes come as Russia and Ukraine are slated to temporarily halt fighting for the first of three end-of-year holiday ceasefires brokered by the United States.
-
-The temporary truces are set to coincide with Christmas Day on December 25, the Orthodox Christmas in January and the New Year.
-
-Ahead of the ceasefire, the two sides swapped hundreds of prisoners of war this week in line with an accord made during negotiations in Abu Dhabi in November.
-
-The swap will see Kyiv and Moscow exchange 3,404 fighters in total. US envoys, Steve Witkoff and Jared Kushner, who oversaw the exchange in Moscow-allied Belarus on Wednesday, said it would be the "largest" of its kind.
-
-'Not ready'
-
-Officials from Ukraine and Russia met on the sidelines of the exchange to discuss humanitarian efforts, Ukraine said.
-
-But progress towards durable peace have been slim.
-
-Moscow has ramped up its strikes across Ukraine amid temperatures plunging below freezing. Ukraine has in turn repeatedly launched retaliatory strikes on Russia's war infrastructure.
-
-"Russia is not ready for genuine de-escalation or a lasting ceasefire," Ukraine's President Volodymyr Zelensky said on Thursday.
-
-"It is not ready for serious, sustained negotiations before spring. Russia wants to keep the war going, wants to try to break us this winter," he added on X.
-
-Russia's full-scale offensive on Ukraine, approaching the five-year mark, has killed hundreds of thousands and forced millions to flee their homes.
-
-Zelensky regularly calls on Ukraine's Western allies to provide more air defence systems to counter Russian missiles.
-
-He said the United States is deliberately delaying deliveries of Patriot and NASAMS interceptors -- crucial for countering missile strikes -- for several months.
-
-Zelensky has also accused US President Donald Trump of "taking Russia's side", and dismissed as "nonsense" the suggestion that he was reluctant to end the war.
-
-Trump said at the G20 summit he hosted in Miami that he did not believe the Ukrainian president wanted to make a deal to end the conflict, which began with Russia's offensive in 2022.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Sub-zero temperatures make climate activist’s Malta-to-India trip dangerous
-
-NEXT
-
-'They almost made it': 14 women, children drown as boat hits rocks off Lampedusa
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Sub-zero temperatures make climate activist’s Malta-to-India trip dangerous
-
-- ID: 559
-- Link: https://timesofmalta.com/article/activist-walking-malta-india.1138765
-- Published: 2026-12-18T11:55:00+01:00
-- Status: full text (HTTP 200, ~7976 chars)
-
-Skip to content
-
-Sub-zero temperatures make climate activist’s Malta-to-India trip dangerous
-
-Jaydip Lakhankiya, who flies the Malta flag on his trip, has made it through 15 countries
-
-National
-
-World
-
-Climate change
-
-Environment
-
-Long read
-
-18 December 2026
-
-|
-
-Sarah Carabott
-
-| Comments:
-
-5 min read
-
-Jaydip left Malta 300 days ago and has spent most nights in tents. Photos: Jaydip, The Climate Walker
-
-A man attempting the world's longest climate awareness walk from Malta to India has made it through 15 countries and over 40 cleanups in 300 days, but sub-zero temperatures are making his journey increasingly dangerous.
-
-Jaydip Lakhankiya, 25, set off from Valletta in February on a daunting 12,000km trek with just four changes of clothes, a jacket, tent, power bank, headlight, sleeping bag, reflectors and a phone. Of the 300 days covering over 6,000km so far, he spent 277 nights in a tent, abandoned places or with local people, and only 23 nights in hotels or hostels, saving every single euro he could.
-
-But there were times when Lakhankiya, known as The Climate Walker, feared he would not make it through the night, as winter has made camping extremely difficult. Temperatures drop below zero, with heavy rain, strong winds and sometimes snow "freezing" his tent and water bottle.
-
-Photo: Jaydip The Climate Walker
-
-In one instance, at the Greece-Türkiye border, Lakhankiya feared he would develop hypothermia: "I was completely wet... My right and left hands were almost frozen", he told Times of Malta on Friday from his 15th country, Türkiye.
-
-When he failed to find help in the very small town he was in, even after friends from the Red Cross Malta and the Red Cross Greece contacted emergency services, he headed to an abandoned railway station which he had found on Google Maps.
-
-Photo: Jaydip The Climate Walker
-
-"The station was completely broken down, but the good thing was that it still had walls and a roof, which could protect me from the freezing wind and rain. I reached there at around 3am. I covered myself with as many clothes as I could find and got inside my sleeping bag, lying almost like a dead body because even the slightest movement made me feel colder.
-
-"For the next few hours, I stayed inside that abandoned railway station, trying my best to keep myself warm and protect myself from freezing and developing hypothermia. Luckily, I survived." The following day, a friend from Malta managed to put him in touch with a local trekking organisation that helped him cross the border so that he could enter Türkiye safely.
-
-Photo: Jaydip The Climate Walker
-
-'Everything around me was frozen'
-
-A few days later, he reached a town called Kırklareli on his way to Istanbul. After walking all day, he planned on camping at night in temperatures forecast to hover around 7 to 8°C.
-
-"Everything was going perfectly until the weather suddenly changed. Around midnight, the temperature started dropping dramatically. Within perhaps an hour, it went down to around -3 to -4°C. Because of the extreme cold, it became almost impossible to sleep. This continued throughout the night, and I had to spend five to six hours in those conditions before sunrise. Every passing minute became more difficult. I couldn’t even make a campfire because everything was soaked," he said, adding that he put his camping stove on medium heat throughout the night to try keep himself warm.
-
-Photo: Jaydip The Climate Walker
-
-"By sunrise, my tent, trolley, water bottle and almost everything around me were frozen. I quickly packed everything and started walking towards the nearest petrol station, which was about an hour away. When I reached there, I had some hot coffee, spent a few hours resting and even managed to sleep on a chair. The staff understood my situation and kindly allowed me to stay. They also brought me tea twice, which was incredibly kind of them."
-
-Although he felt better and continued walking after some hours, he decided it would be safer to book basic accommodation for the night to seek shelter from a snowstorm.
-
-On Thursday he covered 54 kilometres in 12 hours from Sakarya to the Black Sea coast: "It was around midnight. I was extremely tired, so I immediately set up my tent and went to sleep. I had only been sleeping for two to three hours when suddenly, strong winds started blowing. My tent couldn’t withstand the wind and was almost collapsing. I quickly emptied my trolley and put everything I had inside the tent to give it some extra weight and help it stay in place. Somehow, I managed to survive that night too".
-
-Photo: Jaydip The Climate Walker
-
-'Help me continue walking, sharing the story of Malta'
-
-On Friday, he was offered shelter by a family in the locality, but Lakhankiya knows he can no longer sleep outdoors in extreme winter conditions. That is why he is hoping he will find financial help in the coming three to four months that would help fund simple accommodation costing around €20 to €25 per night.
-
-"Any contribution, no matter how small, will help me continue walking, sharing the story of Malta and this journey, raising environmental awareness , organising cleanups, and bringing positive change wherever I go."
-
-RELATED STORIES
-
-Indian charity walker faces barrage of racist and hateful comments
-
-Along the way, Lakhankiya documents his rubbish collections online, where he also posts information about the impacts of climate change. During his time in Malta, he had collected some 800kg of waste in clean-ups across various localities. His mission is expected to last 18 months in all.
-
-Photo: Jaydip The Climate Walker
-
-292 bags of garbage
-
-He has so far collected 292 bags of garbage, participated in over 150 media interviews and programmes, and spread his message to over 48 million people.
-
-But Malta remains close to his heart, and he believes the community will stand behind his mission when it is needed most.
-
-"Malta is where this journey began, and I am proudly representing both Malta and India, carrying both flags wherever I go. Whether I meet people on the road, organise cleanups or speak at schools, colleges or universities, I always share the story of Malta with pride."
-
-Jaydip Lakhankiya is planning on spending 18 months travelling from Malta to his homeland on foot. File photo: Matthew Mirabelli.
-
-Lakhankiya says he speaks for those who cannot: the polar bear with no ice; the elephant whose forest is gone; the farmer watching his crops fail; the mother carrying water across cracked land; the child coughing from smoke-filled air; forests that are burning; rivers that are drying and children who will inherit this world.
-
-People can contribute via Revolut number 00356 9949 8547, on 4fund.com here, or GoFundMe here .
-
-Photo: Jaydip The Climate Walker
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-‘Dunesday’: fans hit theatres for ‘Dune’ and ‘Avengers: Doomsday’
-
-NEXT
-
-Ukraine hits Putin's Crimea bridge with fresh strike
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### ‘Dunesday’: fans hit theatres for ‘Dune’ and ‘Avengers: Doomsday’
-
-- ID: 560
-- Link: https://timesofmalta.com/article/dunesday-fans-hit-theatres-dune-avengers-doomsday.1138771
-- Published: 2026-12-18T11:23:00+01:00
-- Status: full text (HTTP 200, ~2169 chars)
-
-Skip to content
-
-‘Dunesday’: fans hit theatres for ‘Dune’ and ‘Avengers: Doomsday’
-
-The much-awaited ‘Dune: Part Three’ and ‘Avengers: Doomsday’ open in theatres in the US and internationally, including Malta, on Friday
-
-Entertainment
-
-Film
-
-18 December 2026
-
-|
-
-AFP
 
 | Comments:
 
 1 min read
 
-A fan dressed as Doctor Doom at the AMC cinema in Burbank, California, during 'Dunesday', the opening day for the films ‘Dune: Part Three’ and ‘Avengers: Doomsday’. Photo: Apu Gomes/AFP
+Archbishop Charles Scicluna has close links to the Vatican. Photo: Matthew Mirabelli
 
-Happy “Dunesday” to all who celebrate.
+Pope Leo XIV has appointed Archbishop Charles Scicluna a member of the Dicastery for Legislative Texts.
 
-US cinemas are holding round-the-clock screenings for the opening weekend of two of the year’s biggest films, the third instalment of Dune and Avengers: Doomsday .
+The Dicastery, whose Prefect is Archbishop Anthony Randazzo, is responsible for interpreting the laws of the Catholic Church and assisting in their correct application throughout the world.
 
-Both hit theatres in the US [and Malta] on Friday in what some industry watchers are predicting could be the biggest cinematic event of the year, with hundreds of thousands of people flocking to the big screen.
+The Archbishop said: “I am grateful to the Holy Father for the opportunity to continue serving the universal Church in a field closely associated with my ministry.”
 
-Read the full story on Times2.
+Mgr Scicluna remains Adjunct Secretary of the Vatican’s Dicastery for the Doctrine of the Faith (DDF) and President of the College of Recourses, an appeals body within the DDF that examines appeals against administrative decisions concerning some of the most serious offences under Church law, including the sexual abuse of minors by clergy.
+
+Scicluna has longstanding ties with the Vatican, having served as its chief prosecutor of clerical sexual abuse cases between 2002 and 2012. He worked closely with Cardinal Joseph Ratzinger, who later became Pope Benedict XVI, and was subsequently entrusted by Pope Francis with investigating some of the Church’s most high-profile abuse scandals.
+
+In 2018, Francis appointed him adjunct secretary of what is now the Dicastery for the Doctrine of the Faith, a role he took on alongside his duties as Archbishop of Malta.
 
 Sign up to our free newsletters
 
@@ -11394,11 +4248,11 @@ Subscribe
 
 PREVIOUS
 
-UK PM details plan to reduce House of Lords by 'at least half'
+Enemalta plans Valletta power network overhaul after summer blackouts
 
 NEXT
 
-Sub-zero temperatures make climate activist’s Malta-to-India trip dangerous
+Man who assaulted cab driver to be arraigned by summons, charges issued
 
 Checking your account…
 
@@ -11482,28 +4336,328 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### UK PM details plan to reduce House of Lords by 'at least half'
+### Enemalta plans Valletta power network overhaul after summer blackouts
 
-- ID: 561
-- Link: https://timesofmalta.com/article/uk-pm-details-plan-reduce-house-lords-at-least-half.1138768
-- Published: 2026-12-18T10:10:00+01:00
-- Status: full text (HTTP 200, ~3863 chars)
+- ID: 639
+- Link: https://timesofmalta.com/article/valletta-get-new-electricity-cables-improve-power-supply.1138824
+- Published: 2026-12-19T11:57:00+01:00
+- Status: full text (HTTP 200, ~4065 chars)
 
 Skip to content
 
-UK PM details plan to reduce House of Lords by 'at least half'
+Enemalta plans Valletta power network overhaul after summer blackouts
 
-Plan to scrap the Lords was announced as part of Burnham's long-awaited 10-year plan 'to reset' Britain
+New feeder cable and alternative supply routes aimed at preventing widespread power cuts across capital
+
+National
+
+Energy
+
+Valletta
+
+19 December 2026
+
+|
+
+Giulia Magri
+
+| Comments:
+
+2 min read
+
+The beginning of 2027 will see works on new electric cables for Valletta, after a summer of intense power cuts. Photo: Times of Malta file photo
+
+Plans are underway to replace Valletta's old voltage cables in the new year, Enemalta chair Ryan Fava said on Saturday.
+
+The announcement comes after the capital experienced repeated power cuts during the summer, one of which lasted around 30 hours after a cable fault blocked the city’s main power supply. The blackouts in Valletta had temporarily halted the Yorgen Fenech trial and forced the MUZA art museum to remain closed all day.
+
+Speaking on Campus 103.7 on Saturday morning, Fava addressed the series of power cuts the island experienced this summer, explaining how Enemalta anticipates hot summers and an increase in demand year after year.
+
+RELATED STORIES
+
+Hotel guests 'slept on the beach' amid 'nightmare' Valletta power outage
+
+He pointed out how last summer, the island reached a peak of 650 MW, which increased to 741 MW this summer.
+
+"The heatwaves we experienced had a ripple effect and increased the power demand,” he explained.
+
+Turning his attention to Valletta, Fava said discussions are currently ongoing with different entities, such as the local council and business groups, to start work on changing the capital’s cables, with plans to start works in January.
+
+He explained how Valletta’s energy infrastructure is outdated, and every time an issue comes up, Enemalta experts must check each cable to understand where the problem is coming from. He said plans are to place a main feeder cable, which will diversify the system and make it easier to solve any issues in the capital.
+
+Plans are to diversify the channels, to make it easier to solve a problem and also to not impact every customer in the capital. He said he is aware that Valletta is a sensitive area, full of heritage sites.
+
+When asked if some of the cables can be transferred through the underground tunnels, instead of digging up all the roads, Fava said there are plans to use both underground tunnels and roads.
+
+He also mentioned Enemalta is installing a 4.5-kilometre 11 kV cable to strengthen the demand for electricity supply in Gżira and Sliema , providing a direct connection from Manoel Island Distribution Centre, serving central Sliema. He mentioned that works have been postponed due to Black Friday sales and the Christmas period.
+
+He said Enemalta is always trying to find a balance to carry out and complete works but also to reduce challenges individuals might face due to such works.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Malta to host Commonwealth foreign ministers’ meeting in June 2027
+
+NEXT
+
+Archbishop Scicluna appointed to Vatican’s Dicastery for Legislative Texts
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
 
 World
 
-UK
+Opinion
 
-Politics
+Fact-check
 
-Parliament
+Community
 
-18 December 2026
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Malta to host Commonwealth foreign ministers’ meeting in June 2027
+
+- ID: 640
+- Link: https://timesofmalta.com/article/malta-host-commonwealth-foreign-ministers-meeting-june-2027.1138821
+- Published: 2026-12-19T10:40:00+01:00
+- Status: full text (HTTP 200, ~3078 chars)
+
+Skip to content
+
+Malta to host Commonwealth foreign ministers’ meeting in June 2027
+
+First meeting outside London or New York is expected to bring together representatives from all 56 member countries
+
+National
+
+Commonwealth
+
+19 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+1 min read
+
+Malta joined the Commonwealth in 1964 and hosted its heads of government in 2005 and 2015 Photo: Shutterstock
+
+Malta wil host the Commonwealth Foreign Affairs Ministers Meeting (CFAMM) in June 2027.
+
+This will bring together ministers and representatives from the organisation’s 56 member countries.
+
+Foreign and European Affairs Minister Chris Fearne said Malta would be the first country to host it outside its two customary venues.
+
+Chris Fearne announces that Malta will host the Commonwealth foreign ministers’ meeting
+
+“Until now, meetings of Commonwealth foreign ministers have always been held either in London or New York. This coming June, for the first time outside London and New York, the meeting will take place in Malta,” he said.
+
+The Commonwealth is a voluntary association of 56 independent countries, with its members including India, the United Kingdom, Canada, Australia, Africa, the Caribbean amongst others.
+
+In total, the Commonwealth represents around 2.8 billion people.
+
+Malta has been a member of the Commonwealth since it gained independence in 1964 and had previously hosted the Commonwealth Heads of Government Meeting (CHOGM) in both 2005 and 2015.
+
+Fearne said Malta would also chair meetings of the Commonwealth Ministerial Action Group over the next two years.
+
+He described the decision to hold the foreign ministers’ meeting in Malta as a sign of international confidence in the country.
+
+Fearne added that the meeting would offer an opportunity to raise Malta's international profile and strengthen its presence abroad.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+China pulls 'Dune' screenings in reported Dalai Lama furore
+
+NEXT
+
+Enemalta plans Valletta power network overhaul after summer blackouts
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### China pulls 'Dune' screenings in reported Dalai Lama furore
+
+- ID: 641
+- Link: https://timesofmalta.com/article/china-pulls-dune-screenings-reported-dalai-lama-furore.1138819
+- Published: 2026-12-19T10:00:00+01:00
+- Status: full text (HTTP 200, ~4240 chars)
+
+Skip to content
+
+China pulls 'Dune' screenings in reported Dalai Lama furore
+
+The film's costume designer said a costume worn by Chalamet, who plays the protagonist, was inspired by the Dalai Lama
+
+World
+
+China
+
+Entertainment
+
+Film
+
+19 December 2026
 
 |
 
@@ -11513,35 +4667,39 @@ AFP
 
 2 min read
 
-Britain's King Charles III, wearing the Imperial State Crown and the Robe of State, reads the King's Speech from The Sovereign's Throne in the House of Lords chamber, during the State Opening of Parliament, on May 13. Photo: AFP
+A promotional poster for the film "Dune: Part Three" is seen as a man walks past at a shopping centre in Beijing on December 19, 2026. Photo: AFP
 
-British Prime Minister Andy Burnham has outlined how he plans to reform the upper house of Parliament, a day after announcing he intended to scrap it in its current form.
+The Chinese premiere of the new "Dune" movie was cancelled on Saturday, according to the film's official Weibo account, after a reported furore over one of star Timothée Chalamet's costumes being inspired by the Dalai Lama.
 
-The Labour Party leader, in office since July, pledged to replace the House of Lords with a "senate of the nations and regions" on Thursday as part of a 10-year plan to "reset" Britain.
+Beijing views the exiled Tibetan spiritual leader and Buddhist monk as a separatist, condemning any interactions by foreign governments with the 91-year-old Nobel Peace Prize winner.
 
-Burnham told BBC television in an interview broadcast Friday his reforms would make the Lords more accountable and reduce it in size by "at least half".
+The Hollywood Reporter said earlier Beijing regulators had told local movie theatres that a "red line" was crossed over "Dune: Part Three", due for general release in China on December 31.
 
-The second chamber has around 800 members, mostly appointed by outgoing prime ministers.
+The move was prompted by comments from the film's costume designer on a robe worn by Chalamet, who plays protagonist Paul Atreides, the publication cited unidentified sources as saying.
 
-"What I'm proposing is something of a halfway house between a fully elected Lords. This is about comprising the Lords from votes cast at the general election," he told the BBC.
+"It's inspired by a design I saw the Dalai Lama wear, but it was hand-woven in Italy," Jacqueline West told W magazine in an interview published on December 11.
 
-He said he envisaged the adoption of a "list system".
+Chalamet "loved it", West was quoted as saying of the heavy monk-like brown garment.
 
-"Parties would put forward people. I would, in our case, speaking as leader of the Labour Party, I would want to retain many of our Labour lords in that system," he said.
+"He said when he put it on, he just sank like an ascetic in a yoga position on the floor."
 
-"This is a halfway house before a fully elected Lords, carrying forward many of the traditions, the expertise that the Lords offers."
+Statements by several cinemas in Beijing and Shenzhen said advance screenings set for this weekend have been cancelled, but without specifying a reason.
 
-The proposed reform, which could set up a lengthy battle in parliament, triggered a rare intervention from Buckingham Palace.
+The movie's official account on Chinese social media site Weibo said later that the official premiere set for Monday and Tuesday and related screening events had been cancelled.
 
-"The palace is now discussing with government further details about the practicalities of what is proposed," a palace spokesperson told AFP on Thursday.
+The announcement said only that this was due to "changes in event arrangements".
 
-In particular, "how the existing strengths of the Upper Chamber, including in terms of experience and legislative scrutiny, will be safeguarded", the spokesperson added.
+The account had previously said the movie's director Denis Villeneuve had been due to attend the premiere in Beijing.
 
-The plan to scrap the Lords was announced as part of Burnham's long-awaited 10-year plan "to reset" Britain after he was parachuted into 10 Downing Street as prime minister in July to replace the unpopular Keir Starmer.
+However, tickets were still available online for showings after the December 31 official release across China -- where the first two "Dune" movies were big hits.
 
-The Labour Party has sought to reform the House of Lords, which is the world's largest upper house, since the 1960s.
+"Dune: Part Three", the final instalment in Villeneuve's adaptation of Frank Herbert's classic science-fiction books, had its world premiere in Los Angeles on Wednesday.
 
-In 1999, former prime minister Tony Blair drastically reduced the number of aristocrats in the chamber who inherited their seats and were able to pass them down through family lines.
+Film fans flocked to US cinemas on Friday for the opening of the movie, as well as "Avengers: Doomsday," the latest instalment in the sprawling Marvel multiverse.
+
+Critics haven't loved either movie. The New York Times said "Dune: Part Three" "doesn't cohere", while the Los Angeles Times declared "Avengers: Doomsday" to be "a disaster".
+
+Still, audiences seem unbothered. The films are set to rake in a combined $500 million at the box office in North America alone, $400 million for the Marvel superheroes and $100 million for the epic starring Chalamet, according to estimates from The Boxoffice Company.
 
 Sign up to our free newsletters
 
@@ -11551,11 +4709,11 @@ Subscribe
 
 PREVIOUS
 
-Repubblika files police complaint on '€8.9m Ħal Far motorsport direct orders'
+Unique Christmas tree in Għajnsielem
 
 NEXT
 
-‘Dunesday’: fans hit theatres for ‘Dune’ and ‘Avengers: Doomsday’
+Malta to host Commonwealth foreign ministers’ meeting in June 2027
 
 Checking your account…
 
@@ -11639,28 +4797,28 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Repubblika files police complaint on '€8.9m Ħal Far motorsport direct orders'
+### Unique Christmas tree in Għajnsielem
 
-- ID: 562
-- Link: https://timesofmalta.com/article/repubblika-urges-investigation-89m-hal-far-motorsport-direct-orders.1138772
-- Published: 2026-12-18T10:00:00+01:00
-- Status: full text (HTTP 200, ~5062 chars)
+- ID: 642
+- Link: https://timesofmalta.com/article/unique-christmas-tree-ghajnsielem.1138813
+- Published: 2026-12-19T10:00:00+01:00
+- Status: full text (HTTP 200, ~3780 chars)
 
 Skip to content
 
-Repubblika files police complaint on '€8.9m Ħal Far motorsport direct orders'
+Unique Christmas tree in Għajnsielem
 
-Infrastructure Malta awarded €6m Ħal Far track project without a signed contract: NAO
+The structure incorporates approximately 5,000 washers, 400 bolts and 400 nuts and can be dismantled into 360 individual sections
 
-National
+Community
 
-Crime
+Gozo
 
-NAO
+Għajnsielem
 
-Court
+Christmas
 
-18 December 2026
+19 December 2026
 
 |
 
@@ -11668,35 +4826,25 @@ Times Of Malta
 
 | Comments:
 
-3 min read
+2 min read
 
-The national audit office flagged a series of procurement flaws in Infrastructure Malta’s revamp of the Ħal Far race track. Times of Malta file photo
+Għajnsielem Christmas tree has grown to a whopping 20 metres high and eight metres wide, decorated with around 5,000 recycled bottles.. Photos: Charles Spiteri
 
-Repubblika said on Friday it had filed a criminal complaint with the Commissioner of Police requesting an investigation into the award and administration of public contracts for the development of motorsport facilities at Ħal Far.
+The Christmas tree of Għajnsielem is made with thousands of recycled bottles. The bottles are the most visible part of a structure built with iron, steel wire, nuts and bolts. Over the years, the Christmas tree has grown in size, and the display has spread to the streets leading to the square.
 
-The complaint, filed on Repubblika’s behalf by lawyer Jason Azzopardi, is based primarily on the findings of the Auditor General in his report on the public accounts for 2025, presented to parliament on December 14.
+Today, the tree stands over 20 metres high and eight metres wide and features more than 5,000 bottles. If all the iron used in its construction were laid end to end, it would stretch for more than two kilometres.
 
-On Tuesday , Times of Malta reported that, according to an NAO report, Infrastructure Malta awarded a €6 million project to rebuild a drag racing track in Ħal Far without signing a contract or referencing an itemised list of works in its award letter, the auditor general has found. The report examined IM’s spending throughout 2025, finding that the agency had spent more than €52 million, almost a third (30%) of its total budget, on direct orders.
+The structure incorporates approximately 5,000 washers, 400 bolts and 400 nuts and can be dismantled into 360 individual sections. The iron alone weighs around 3.3 tonnes, while the team that built the tree used more than 30kg of welding rods and approximately 100m of steel wire.
 
-On Friday, Repubblika said the serious shortcomings identified by the Auditor General include:
+At the entrance to the square, visitors are welcomed by two braziers and an archway, which was introduced last year.
 
-The award by IM of works with an estimated value of €6 million without a public call for tenders and without documentation substantiating the justification for excluding competition.
+Over the years, the Christmas tree has grown in size, and the display has spread to the streets leading to the square
 
-Failure to observe the standstill period during which the award could have been challenged.
+This year, two smaller Christmas trees have been added to the entrance to the square. Like the main tree, both are made from bottles. Two more chandeliers have been added, one in each of two streets leading to the square. Altogether, these attractions incorporate more than 7,000 bottles.
 
-The absence of a formal contract signed by both parties and substantial discrepancies in the financial estimates for the works.
+This year, games for children have been painted on the ground around the Christmas tree. Activities are being held throughout the weekends, with Santa Claus welcoming children into the room beneath the tree.
 
-Authorisation for works to commence despite the absence of the required performance guarantee and inadequate insurance coverage.
-
-The payment of €59,455 for quality assurance services without evidence that the relevant obligations had been fulfilled. The process to recover these funds was initiated following the Auditor General’s intervention.
-
-Repubblika said it had also asked the police to investigate 11 direct orders relating to the development of the motorsport facilities at Ħal Far, with a combined approved value exceeding €8.9 million, identified in a report published by Who Got What.
-
-"Among other things, it must be established whether these awards concerned genuinely separate procurements or whether a single project was artificially divided to circumvent public procurement procedures. It must also be established whether the prices approved were reasonable and whether the public obtained proper value for money. Repubblika has requested that the investigation establish who actually took the decisions in question, including whether there were instructions or interventions from persons outside Infrastructure Malta, among them political officeholders."
-
-The rule-of-law NGO said that not every breach of public procurement regulations constituted a criminal offence. However, the number and nature of the shortcomings identified in this case warrant an investigation to establish whether there was abuse of public office, misappropriation of public funds or any other criminal offence, it added.
-
-"It is important that the Auditor General’s work does not result merely in recommendations to prevent the same mistakes from being repeated in the future. Where there are reasonable grounds to suspect that criminal offences may have been committed, there is a duty to investigate them and, where sufficient evidence exists, to bring those responsible to justice, regardless of the positions they hold. Public money belongs to us all. Those entrusted with its administration must account for how they spend it."
+Franco Ciangura, who came up with the ideas for the displays, leads the team with the assistance of Joseph Ciantar and a group of volunteers. Ciangura, who was presented with the Ġieħ Għajnsielem award during the inauguration of the tree, said: “These projects are made possible through the continuous support of the Għajnsielem local council, the Gozo Ministry, the Gozo Culture Directorate, VisitMalta and other government entities. Our thanks also go to archpriest Joseph Hili for the opportunity to work together and bring this vision to life in our beautiful square.”
 
 Sign up to our free newsletters
 
@@ -11706,11 +4854,11 @@ Subscribe
 
 PREVIOUS
 
-Today's front pages – December 18, 2026
+China pulls 'Dune' screenings in reported Dalai Lama furore
 
 NEXT
 
-UK PM details plan to reduce House of Lords by 'at least half'
+Malta to host Commonwealth foreign ministers’ meeting in June 2027
 
 Checking your account…
 
@@ -11794,16 +4942,697 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Today's front pages – December 18, 2026
+### Was Maradona killed by negligent doctors? Argentina court set to rule
 
-- ID: 563
-- Link: https://timesofmalta.com/article/today-front-pages-december-18-2026.1138763
-- Published: 2026-12-18T08:30:00+01:00
-- Status: full text (HTTP 200, ~2789 chars)
+- ID: 643
+- Link: https://timesofmalta.com/article/maradona-killed-negligent-doctors-argentina-court-set-rule.1138818
+- Published: 2026-12-19T08:58:00+01:00
+- Status: full text (HTTP 200, ~6229 chars)
 
 Skip to content
 
-Today's front pages – December 18, 2026
+Was Maradona killed by negligent doctors? Argentina court set to rule
+
+Football legend, who had a history of substance abuse, died in 2020
+
+World
+
+Football
+
+19 December 2026
+
+|
+
+AFP
+
+| Comments:
+
+4 min read
+
+Diego Armando Maradona gestures to supporters as he leaves the field on November 2, 2019. Photo: AFP
+
+An emotional six-month trial over the 2020 death of Argentine football legend Diego Maradona comes to a climax on Tuesday when judges will rule whether he was killed by a negligent medical team.
+
+Three doctors, two nurses, and a psychologist are accused of failing to adequately care for Maradona while he was recovering from surgery for a brain clot.
+
+The larger-than-life footballer, who had a history of substance abuse, was found dead in his bed in a residence in the Buenos Aires suburb of Tigre that he had rented for his convalescence.
+
+His death aged 60 from a heart attack and pulmonary edema plunged the country into mourning in the middle of the Covid-19 pandemic.
+
+Tens of thousands of Argentines defied social distancing rules to pay their respects to one of football's greatest ever players as he lay in state at the presidential palace.
+
+The prosecution has requested prison sentences ranging from four to 12 years for the accused, arguing that they "abandoned (Maradona) to his fate."
+
+Lawyers for Maradona's family have sought tougher sentences, of up to 16 years.
+
+Three of the accused are charged with homicide with "dolo eventual" - undertaking actions or omissions despite knowing they could lead to death.
+
+Even if convicted, the defendants will not be sent to prison until they have exhausted the appeals process, prosecutor Cosme Iribarren confirmed to AFP.
+
+"If the outcome is unfavourable, we will obviously appeal," Francisco Oneto, defense lawyer for one of the main defendants, neurosurgeon Leopoldo Luque, told AFP.
+
+A woman uses her mobile phone in front of a wall with posters that read in spanish 'Justice for D10s' near the San Isidro court ahead of the trial. Photo: AFP
+
+'Not unavoidable'
+
+The verdict will bring the curtain down on the second trial held over the death of Argentina's rags-to-riches "pibe de oro" (golden boy).
+
+A first trial held in 2025 was annulled after it was revealed that one of the presiding judges took part in an unauthorized documentary about the case, angering a nation where Maradona is revered as a demi-god.
+
+The second trial heard from over 70 witnesses at hearings lasting up to 16 hours, marked by shouting matches between the prosecution and defense and intense emotion.
+
+Gianinna Maradona, one of the star's daughters, rushed out of the courtroom clutching her forehead when the defense, without warning, played a video of her father's autopsy.
+
+Several of the accused broke down while testifying.
+
+The prosecution argues that the defendants ignored clear signs that the condition of the former Naples star was rapidly deteriorating.
+
+They say his grossly swollen abdomen, edema and robotic voice should have rung alarm bells.
+
+"They (the accused) did everything in their power to ensure that nothing was done," prosecutor Patricio Ferrari said during his closing arguments.
+
+On Tuesday, fans of the man whose features are memorialized in countless murals and tattoos in Argentina, will gather outside the courthouse for the verdict.
+
+Maradona's eldest son Diego Junior, who did not attend the trial, is expected to be present for the verdict.
+
+"Our expectation is that the court will recognize that this death was not an unavoidable tragedy, but rather the consequence of specific decisions and omissions," lawyers for Jana Maradona, another of the star's daughters, told AFP.
+
+VIP patient
+
+The defendants have all blamed each other for deficiencies in Maradona's care.
+
+The house where he died had no defibrillator, ventilator, hospital bed and no ambulance at the ready.
+
+Luque, the neurosurgeon, has rejected allegations of negligence, insisting he was completely devoted to his patient.
+
+"I wasn't with him for fame or money. I was there because I loved him," he told the court tearfully.
+
+His defense team have urged the court to "not convict an innocent man just to honor an idol."
+
+Psychiatrist Agustina Cosachov told the court she never imagined, when she gave the nod for Maradona to be discharged from hospital, that the conditions of his home convalescence would prove deficient.
+
+"How could I have imagined that they wouldn't provide everything necessary for a VIP patient?" she said indignantly.
+
+The prosecution has requested a 12-year prison sentence for Luque, 10 years for Nancy Forlini, the home-care coordinator for Maradona's health provider, and eight years for Cosachov.
+
+The three are accused of homicide with conditional intent (dolo eventual).
+
+The prosecution is seeking involuntary manslaughter convictions and lighter sentences for the other three accused.
+
+The case against a seventh accused, was dropped.
+
+An eighth person charged in the affair, a nurse, will be tried separately.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Inside Kitchen Lab Malta – the appliance expo booked for one client at a time
+
+NEXT
+
+Unique Christmas tree in Għajnsielem
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Inside Kitchen Lab Malta – the appliance expo booked for one client at a time
+
+- ID: 644
+- Link: https://timesofmalta.com/article/inside-kitchen-lab-malta-appliance-expo-booked-one-client-time-a2.1138797
+- Published: 2026-12-19T08:41:00+01:00
+- Status: full text (HTTP 200, ~5896 chars)
+
+Skip to content
+
+Inside Kitchen Lab Malta – the appliance expo booked for one client at a time
+
+At Kitchen Lab Malta’s appliance expo, each visit is private and every appliance on display is functional. CRO Christian Muscat Rolé explains how the model serves both homeowners and the kitchen companies and designers who refer them
+
+Design
+
+19 December 2026
+
+| Comments:
+
+4 min read
+
+Sponsored article
+
+As Malta’s first appliance expo, Kitchen Lab Malta offers a holistic experience beyond that of the traditional showroom.
+
+Visitors to Kitchen Lab Malta in Ħaż-Żebbuġ find a private parking space reserved in their name. Inside, the expo has been pre-booked for them alone, where the team has food and drink ready prepared and may even run a dishwasher load to demonstrate how it works. Some hesitate at first. “Clients ask us, ‘Is this for me?’” says Christian Muscat Rolé, CRO of Kitchen Lab Malta. “But if you’re investing in appliances that will be in your home for years, why should it feel like you’re in a rush or pushed out of the shop?”
+
+As Malta’s first appliance expo, Kitchen Lab Malta offers a holistic experience beyond that of the traditional showroom. Each visit is a private consultation with a dedicated consultant, who matches appliances to the client’s lifestyle, design and budget.
+
+Offering mainly B2B services, Kitchen Lab Malta adapts to every client, for both large and small projects, in part or whole.
+
+“An appliance can change how you live,” says Muscat Rolé. “Time is scarce for everyone, and appliances can help you win back some of it to spend with your loved ones instead of doing the dishes, for example.” While the right appliance can be life-changing, the wrong choice is hard to undo, he adds. “Appliances are not easy to replace – it takes time, work leave and stress.”
+
+This is where Kitchen Lab comes in. “One five-minute explanation could change a client’s next five years,” he says. Appointments last up to two hours, and the expo takes about four a day. Consultation comes without agenda – which sometimes can mean advising against a purchase. “If we see that an appliance is not for you, we’re not scared of saying so. We’ll suggest something better that’s still in keeping with the overall design.”
+
+After spotting a gap in the market for an appliance expo, Muscat Rolé resigned from his previous role and had the opportunity to develop the idea to ETV, an importer with 40 years in the sector and now Kitchen Lab’s parent company. “There were a few sleepless nights – especially as, when I resigned, I had a three-month-old daughter – but it means I can combine what I love doing with my passion for people.”
+
+Kitchen Lab’s commitment to human connection not only extends to empathic after-sales care but also ensures synchronisation with furniture and kitchen designers through its tailor-made services.
+
+The Kitchen Lab Malta portfolio has grown with the return to Malta of German brand Bauknecht, which is already on sale ahead of a full launch in January. “It was the one brand I always wanted to get under our cap,” he says. The full range beyond Bauknecht covers around 39 brands, including Liebherr, Bora and Falmec, with options available to suit all budgets.
+
+Offering mainly B2B services, Kitchen Lab Malta adapts to every client, for both large and small projects, in part or whole. Most clients arrive with a kitchen design in progress, and around 90 per cent of visitors are referred by the kitchen companies, studios and designers already working on their homes. The company’s tagline, Your Experience Redefined , is aimed first at these trade partners, who get professional training, an online quoting system linked to Kitchen Lab’s own, and a supplier that stays out of their pricing strategies. “We work with everyone from designers, furniture companies and appliance stores to homeowners,” Muscat Rolé explains, adding that Kitchen Lab also trains around 150 professionals in the industry. “We appreciate the human behind the email,” he says. “I believe in win-wins. Let’s win together – so that ultimately, the client wins.”
+
+Kitchen Lab’s commitment to human connection not only extends to empathic after-sales care but also ensures synchronisation with furniture and kitchen designers through its tailor-made services. The client leaves their consultation with a written quotation, Muscat Rolé explains, and within hours the designer receives the same information by email, including the dimensions needed to plan cabinets and worktops around each appliance. The final price is agreed with the kitchen company.
+
+The Kitchen Lab Malta portfolio has grown with the return to Malta of German brand Bauknecht, which is already on sale ahead of a full launch in January.
+
+“Buying appliances separately means double the paperwork, the stress and the calls – and there’s still a chance that, upon installation, the hob may not fit the worktop. That’s a huge headache, which we help you avoid,” he concludes. “We’re here to offer an experience, and to make your appliance journey seamless.”
+
+Kitchen Lab Malta services are available on request through kitchen companies and designers, or by private consultation booked online at klabmalta.mt .
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Cameras down: 'No phone' concerts catch on
+
+NEXT
+
+Was Maradona killed by negligent doctors? Argentina court set to rule
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Cameras down: 'No phone' concerts catch on
+
+- ID: 645
+- Link: https://timesofmalta.com/article/cameras-down-no-phone-concerts-catch.1138817
+- Published: 2026-12-19T08:30:00+01:00
+- Status: full text (HTTP 200, ~5292 chars)
+
+Skip to content
+
+Cameras down: 'No phone' concerts catch on
+
+Singer Phoebe Bridgers had a strict no phone policy during her 2026 tour
+
+World
+
+Entertainment
+
+Music
+
+19 December 2026
+
+|
+
+AFP
+
+| Comments:
+
+3 min read
+
+Will 2027 see more phone-free concerts? Photo: Shutterstock
+
+American folk singer Phoebe Bridgers has become the latest major artist to impose a no-phones policy at her concerts, adopting a practice that supporters see as a victory in the battle against screens.
+
+When Bridgers, 32, announced her "The Lost Tour" through North America and Europe in June, the "Scott Street" singer posted a simple message to fans: "I’m going on tour no phones".
+
+She has been telling fans on stage that her rise as an artist has coincided with "a shitty couple years" in her personal life, particularly due to the death of her father. The phone ban helps her to cope with the scrutiny on stage.
+
+Like other older stars, from Bob Dylan to Jack White and Alicia Keys, she has turned to the US-based manufacturer of lockable phone pouches, Yondr, to help store concert-goers' phones as they enter her venues.
+
+Melie Bredoux, a 19-year-old student who attended her gig in Paris on December 4, is like many of Bridger's Gen Z fans who grew up as digital natives and instinctively reach for their phones at all times.
+
+She told AFP she normally records a few clips at concerts and "loves rewatching" them and sharing them with friends on social media.
+
+She was slightly annoyed as she queued to lock her phone up, but ultimately approved of the experience.
+
+"We all held hands; some people were crying... We felt much more connected. I thought it was really nice," she told AFP.
+
+Flashlights and stickers
+
+Other artists have taken different approaches to reducing the sight of thousands of screens being held aloft while seeking to improve the fan experience by encouraging spectators to focus on the music rather than think about the video.
+
+British band Placebo announce a phone ban before their shows, and the rule is enforced by security guards armed with powerful flashlights who hunt down offenders. Singer Brian Molko even insulted ticketholders from the stage at a concert in Milan in November.
+
+Another tactic has been adopted from the nightclub world where top electronic music venues in Europe like Berghain in Berlin or Fabric in London have long placed stickers over the camera lenses of patrons as they arrive for a night.
+
+"We’re really not trying to stop people from seeing what goes on in there; we want them to live in the moment," Arnaud Perrine, the co-founder of one of Paris's newest clubs, Mia Mao, told AFP. "But if you don’t play along, you risk getting kicked out!"
+
+'Every single minute'
+
+Some of the no-phone, digital detox evangelists may be doing it for their own reasons, however, points out Loic Riom, a sociologist at the University of Fribourg in Switzerland.
+
+It enables them "to create a distinctive, unconventional identity," he explained to AFP. "Then there’s the question of control over their image: some artists try to exert as much more control over it as possible. But with social media, it slips out of their hands."
+
+The practice has also had pushback from other artists who either see it as patronising, repressive, or unfairly depriving fans of the full experience.
+
+Some of Phoebe Bridgers' fans criticised delays getting into London's O2 Arena in early December, where some missed the beginning of the concert, possibly because of delays caused by queues for the phone pouches.
+
+California-born superstar Billie Eilish told British magazine NME in May that she had no issue with fans recording her.
+
+"My generation and the generations below, we love to film stuff. All I do is film stuff and take pictures of everything all the time!" she explained.
+
+"When I would go to concerts or festivals or whatever, I would film every single minute of it. And you know what? I would watch every single video that I took over and over and over and over until I had this audio of the crowd memorised," she added.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+December 19: The front page of Times of Malta 10, 25 and 50 years ago
+
+NEXT
+
+Inside Kitchen Lab Malta – the appliance expo booked for one client at a time
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### December 19: The front page of Times of Malta 10, 25 and 50 years ago
+
+- ID: 646
+- Link: https://timesofmalta.com/article/december-19-front-page-times-malta-10-25-50-years-ago.1138153
+- Published: 2026-12-19T08:03:00+01:00
+- Status: fetch failed (HTTP 200)
+
+### How restoration uncovered the origins of Valletta’s beloved Christmas crib
+
+- ID: 647
+- Link: https://timesofmalta.com/article/restoration-uncovered-origins-valletta-beloved-christmas-crib.1138810
+- Published: 2026-12-19T07:40:00+01:00
+- Status: full text (HTTP 200, ~10065 chars)
+
+Skip to content
+
+How restoration uncovered the origins of Valletta’s beloved Christmas crib
+
+Emvin Cremona’s Nativity tableau at the Jesuit Church once formed part of a much grander artistic ensemble created for the 1965 Christmas Goodwill Appeal
+
+Opinion
+
+Heritage
+
+Valletta
+
+Christmas
+
+19 December 2026
+
+|
+
+Daniela Apap Bologna
+
+| Comments:
+
+6 min read
+
+The crib was set up on the Granaries in Floriana, opposite the Catholic Institute. Image: DOI
+
+The Nativity Tableau by Emvin Cremona (1919-1987), survives in the collective memory of many as the Crib displayed at the Jesuit Church during Advent. It was traditionally placed outside the presbytery on the Epistle side underneath the dome.
+
+Following years of absence due to its state of preservation, the Jesuit Church Foundation launched a conservation project that was completed and inaugurated last week. The project was funded by The Alfred Mizzi Foundation and restored by Atelier del Restauro.
+
+The minimalist angular style, striking palette and sharp contrasting shadows of this tableau are the undisputed works by Emvin Cremona. Notwithstanding the definite attribution, research was conducted to ascertain the origins of its commission and to recreate the intrinsic narrative that accompanies all works of art. What emerges during this research is a lost connection between the Jesuit Nativity Tableau that survives as a fragment and a much larger artistic crib designed by Cremona in 1965 for the Christmas Goodwill Appeal celebrations that took place over advent on the Granaries, Floriana.
+
+A 1965 video of the crib. Video: DOI
+
+The Christmas Goodwill Appeal was the modern-day equivalent of L-Istrina, an annual Christmas donations marathon in aid of the Malta Community Chest Fund. Active on a much smaller scale as early as 1951, it obtained formal patronage during the Christmas of 1965 and included as Patrons the Governor General Sir Maurice Dorman, Prime Minister George Borg Olivier, Archbishop Michael Gonzi and all the residing diplomatic corps that included the Ambassadors of the United States, the Republic of Italy, West-Germany, the Charge d’Affaires for France and the British High Commissioner. The high-level of patronage reflects a direct response to the strong post-independence sentiment prevalent that year. A spirit that encouraged unity and promoted a concerted effort from all entities to celebrate the spirit of Christmas in the grandest of manners befitting an Independent Island.
+
+Photo courtesy DOI Archives
+
+Apart from the above-mentioned patronage, the Appeal functioned under the direction of a very active chairman Paul J. Naudi and a committee that included among others Rev. Philip Calleja, who takes on his role as rector of the Jesuit Church later on in 1967. Rev. Calleja was the only member of the clergy sitting on this committee and was most likely representing the interests of the church who at the time had recently concluded the long-drawn Vatican Council II.
+
+The Christmas Goodwill Appeal entrusted Emvin Cremona with the overall design of the performance stage and the artistic crib. The stage set was constructed by the British Armed Forces whilst the production of the crib was financed by the Italian Embassy and constructed by the U.S. Sixth Fleet. The ensemble was inaugurated on the Granaries on December 14 launching its vast programme of activities.
+
+In the midst of Emvin’s design stood a sensational 45-foot Douglass-Fir tree sourced from the forests in the State of Washington. The tree was gifted by the American shipping line company Export-Isbransten Line under the coordination of the American Embassy in Malta. The 17,000-mile journey of this tree by land to New York, across the sea onboard the SS. Independence to the ports of Naples and by air to Malta, was a source of great excitement and was covered extensively by the Times of Malta from the date of its felling on November 10 till its late arrival on the Granaries on December 4 when it was hoisted in place.
+
+The decorations and lighting for the tree were donated by the French Charge d’Affaire, the British High Commission and Embassy of West Germany. In a further drive to enhance the spirit of Christmas,100 conifer trees were distributed by the local government throughout Malta and Gozo. Their presence stood as a symbol of goodwill, inviting all to donate food, hampers and gifts in aid of the needy.
+
+Details of the crib. Photo: DOI Archives
+
+A highlight of the Granaries’ set-up was certainly Cremona’s modernist artistic crib. Its structure was made from expanded polystyrene donated by the company Jablo Plastic Industries (Malta). It consisted of a Levantine architectural fantasy evoking the skylines of Bethlehem, having on the one side a composite qubba or flat-roofed square tower surmounted by a dome and on the other a continuous crenellated roof. The central sloped and arched hollow area at the front was intended as the grotto in which the main part of the Nativity unfolded.
+
+The figurative ensemble of this Nativity scene included an extraordinarily large frontal figure of the Archangel Gabriel tightly inserted in an almond shape positioned directly above the Infant Jesus. To the right of the angel was a prominent electrified futuristically designed star of Bethlehem that counterbalanced the composition and drew the eyes of the onlooker to the main scene.
+
+A detail from the design. Photo: DOI Archives
+
+Apart from the figures that survive at the Jesuits, the original design included other high-density cardboard figures, amongst which were four shepherds, sheep, stand-alone trees, an ox and a donkey lying behind a trough complete with hay. All figures were anchored firmly by cables visible in various footage.
+
+The performance stage set up to the left of the crib was decorated with an angular festoon that had a hypnotic Eye of Providence at its center. This symbol of divine watchfulness was probably intended as emphasis on the religious theme over all the celebrations pertaining to the Christmas Goodwill Appeal.
+
+Anna Cremona, Emvin’s daughter who witnessed the whole scene, described it beautifully as: “set up on the Granaries in Floriana, opposite the Catholic Institute; on the furthest away corner and, more or less, facing the church. It was great… The whole installation, including the crib itself which was very eye-catching and beautifully lit up… it was all to my father’s original design…”
+
+Nativity Display in Pjazza Regina. Possibly 1967, 1968. Image Courtesy of Imperial War Museum
+
+In subsequent years the Appeal mounted the crib on other prominent sites within Valletta. So far, it has been documented in use for the celebrations of December 1966 under the Portico of the Main Guard at St. George’s Square and in ‘67 and ‘68 in Republic Square, albeit without the expanded polystyrene structure, which was specifically commissioned for the Granaries.
+
+It is possible to suggest that Rev. Philip Calleja would have in some way been invested in the iconography and narrative of the creation of this crib. Apart from being the only representative of the clergy, Rev. Calleja had in 1964 already expressed interest in setting up an artistic crib on Great Siege Square, Valletta, between December 19 and 28, 1964. Permission for this was denied by the Commissioner of Police. He probably invested his energy in the creation of the one under study.
+
+Under the Portico of the Main Guard Building, St. George’s Square, Valletta. 1966. Image courtesy of DOI
+
+It is also being suggested that once the Christmas Goodwill’s activity died down, Rev. Calleja, by then Rector of the Jesuit Church, would have automatically become the new custodian of Cremona’s work establishing the annual tradition of exhibiting this crib at Advent, an event so fondly remembered by Valletta residents.
+
+The fragment of the original crib survives today thanks to the foresight of many who cared for this monument and its artefacts. The sponsorship for its restoration by the Alfred Mizzi Foundation is certainly a final act of generosity towards its preservation and more importantly its enjoyment in situ as intended by the Rev. Mgr. Philip Calleja. A future art-historical study on Cremona’s modernist designs for the 1965 Christmas ensemble and its wider political and ideological context shall be the subject of an upcoming paper.
+
+Daniela Apap Bologna is an Art Historian.
+
+Acknowledgements
+
+The author acknowledges the following for their assistance: Rev. Prof. Nicholas J. Doublet and the members of the Jesuit Church Foundation; Ray Bondin, then Chairman of Valletta Rehabilitation Project for making this artefact accessible in 2002; Anna Cremona for making the contextual insight possible; Carl-Joseph Farrugia at the Department of Information for his assistance on imagery and Prof. Keith Sciberras for his invaluable insight.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Today's front pages - December 19, 2026
+
+NEXT
+
+December 19: The front page of Times of Malta 10, 25 and 50 years ago
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Today's front pages - December 19, 2026
+
+- ID: 648
+- Link: https://timesofmalta.com/article/today-front-pages-december-19-2026.1138816
+- Published: 2026-12-19T07:26:00+01:00
+- Status: full text (HTTP 200, ~2260 chars)
+
+Skip to content
+
+Today's front pages - December 19, 2026
 
 The top stories in Malta's newspapers
 
@@ -11811,11 +5640,7 @@ National
 
 Media
 
-Energy
-
-Accident
-
-18 December 2026
+19 December 2026
 
 |
 
@@ -11825,25 +5650,17 @@ Times Of Malta
 
 1 min read
 
-File photo: Times of Malta
+Times of Malta file photo
 
-These are the leading stories making front-page headlines in Malta this Friday.
+These are the leading stories making front-page headlines in Malta this Saturday.
 
-Times of Malta leads with the death of 31-year-old Praneesh Reddy and the serious injury of an Italian colleague during interconnector cable works at Baħar iċ-Ċagħaq.
+Times of Malta reports on the disruption to Gozo ferry services caused by crew members striking over working hours, alongside a tragic incident where 14 migrants drowned off the coast of Lampedusa.
 
-The newspaper also reports on the police department's decision to hire an auctioneer facing money laundering charges to conduct a firearms sale this weekend.
+The Malta Independent also leads with the industrial action at Gozo Channel while highlighting a Central Bank forecast that predicts steady economic growth for the country through 2029.
 
-The Malta Independent also features the fatal workplace accident on its front page, noting that the victim died after being struck by a recoiling cable.
+L-Orizzont focuses on the Central Bank's economic outlook, noting that Malta's domestic economic growth is expected to remain stable over the coming three years.
 
-The paper also highlights the appointment of former Labour MP Amanda Spiteri Grech as the new CEO of Jobsplus.
-
-L-Orizzont similarly reports on the death of the Indian worker and highlights the GWU’s call for prioritised occupational health and safety standards.
-
-It also covers Prime Minister Robert Abela’s remarks regarding the benefits small businesses stand to gain from a trade agreement between the European Union and India.
-
-In-Nazzjon also covers the tragedy at Baħar iċ-Ċagħaq and provides details on the magisterial inquiry led by Magistrate Joe Mifsud.
-
-The newspaper separately reports on a visit by the PN leader to the RISE Foundation, where he emphasised the duty to ensure that former prisoners can reintegrate into society with dignity.
+In-Nazzjon highlights a call from the Malta Hotels and Restaurants Association for urgent traffic management solutions following a fatal accident, and reports on the exclusion of Gozitan local councils from a government scheme.
 
 Sign up to our free newsletters
 
@@ -11853,11 +5670,991 @@ Subscribe
 
 PREVIOUS
 
-December 18: The front page of Times of Malta 10, 25 and 50 years ago
+The three internets
 
 NEXT
 
-Repubblika files police complaint on '€8.9m Ħal Far motorsport direct orders'
+How restoration uncovered the origins of Valletta’s beloved Christmas crib
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### The three internets
+
+- ID: 649
+- Link: https://timesofmalta.com/article/three-internets.1138712
+- Published: 2026-12-19T06:50:00+01:00
+- Status: full text (HTTP 200, ~7076 chars)
+
+Skip to content
+
+The three internets
+
+Europe is the epicentre of an alternative internet approach that addresses the flaws of the American model and the abuses of the Chinese one, says Philip Micallef
+
+Opinion
+
+Comment
+
+China
+
+19 December 2026
+
+|
+
+Philip Micallef
+
+| Comments:
+
+4 min read
+
+The Chinese government restricts access to Google, YouTube, Facebook, Instagram, Twitter, WhatsApp, CNN and The New York Times. Photo: Shutterstock.com
+
+Today’s internet is becoming neither global nor open. More than 40% of the world’s population now lives in countries where internet access is controlled by the authorities. The Chinese government, for example, restricts access to Google, YouTube, Facebook, Instagram, Twitter, WhatsApp, CNN and The New York Times, among others. There are, of course, Chinese versions of those digital products. In India, Iran, Russia, Saudi Arabia and many other countries, the government blocks websites and censors their content.
+
+The internet is no longer decentralised either. While it is true that the internet has empowered many individuals and groups by giving them a better chance of being heard and influencing others – including their governments – it has also evolved in a way that gives other governments and the tech giants – Google, Microsoft, Amazon and Facebook – ever-greater control over the internet. As a result, in many countries, the one hailed technology of political liberation has become a tool of repression.
+
+The internet is not free. Google searches, Facebook meetings, Twitter messages and WhatsApp chats may appear to be free but they’re not. We pay for them by letting those who provide these services know virtually everything about us. That information enables them to dominate the lucrative market for global advertising.
+
+But, perhaps, the most important trend transforming the internet is the way it is fragmenting into three distinct blocks. The world is on its way to having a Chinese, an American and a European internet.
+
+The Chinese internet is closed, censored, protectionist and has high barriers to entry for companies from outside its digital borders. These cyber borders transcend the geographic borders of the country and include countries like North Korea. Its main competitive advantage is the almost one billion internet users in China. Its most influential protagonist is the central government and its national security, intelligence and citizen control services. Its great weakness is trying to use barriers from the past (protectionism and censorship) to contain the high-speed arrival of 21st-century digital innovations.
+
+Then we have the United States version of the internet, which is anarchic, innovative, aggressively commercial and with strong monopolistic tendencies. The central players are the giant technology companies. With their huge war chests, large pools of technological talent and their unmatched prowess for innovation, they have a dynamism that their foreign counterparts simply can’t rival.
+
+The US internet is anarchic, innovative, aggressively commercial and with strong monopolistic tendencies - Philip Micallef
+
+But the vulnerability of the American system is that a business model based on the bartering of free digital services in exchange for users’ personal data is not sustainable. Nor is the monopolistic control the tech companies enjoy. Or their indifference to the malicious use of their platforms by some actors that seek to sow social chaos, polarisation and to influence elections. This is already beginning to change.
+
+Europe, on the other hand, is the epicentre of an alternative internet approach that addresses the flaws of the American model and the abuses of the Chinese one. The European internet is more regulated, tries to protect users, confronts monopolies and defends democratic values. The European Commission has imposed billions of dollars in fines on Google, Apple, Microsoft and other tech companies.
+
+In 2018, the European Union adopted the General Data Protection Regulation (GDPR), setting strict guidelines for the collection, storage and management of personal data. This regulation is the concrete manifestation of a legal approach that treats the protection of personal data as a fundamental human right.
+
+While the Chinese system is based on an autocratic regime’s need to control the country’s huge population and the US system on its business and technological dynamism, Europe is trying to influence the others by exporting its philosophy and system of rules based on democratic and humanistic values.
+
+These three blocs are already fighting fiercely to gain full control over their respective areas of digital sovereignty and the frictions between them are obvious. In addition to applying their antitrust and tax laws to American companies, the Europeans threaten to restrict Big Tech’s access to their market if they don’t conform to their rules. For its part, the United States is imposing sanctions and blocking companies like Huawei. China, naturally, is fighting back.
+
+We will eventually have three internets but the defining battle will be between the United States and China. And the confrontations of these digital superpowers will not be restricted to cyberspace and to the protection and expansion of their digital sovereignty. We already see this in the efforts of Washington and Beijing to ensure that their companies dominate 5G technology, the new generation of mobile telephony that will revolutionise communications and transform the internet.
+
+However, these are just skirmishes. The real clash will be over who will gain leadership in the field of artificial intelligence, an emerging technology that will remake the world.
+
+We have entered a new phase of the internet life cycle.
+
+Philip Micallef is a former executive chairman of the Malta Communications Authority and chief executive of the Bermuda Regulatory Authority.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Letters to the editor – December 19, 2026
+
+NEXT
+
+Today's front pages - December 19, 2026
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Letters to the editor – December 19, 2026
+
+- ID: 650
+- Link: https://timesofmalta.com/article/letters-editor-december-19-2026.1138769
+- Published: 2026-12-19T06:40:00+01:00
+- Status: full text (HTTP 200, ~3762 chars)
+
+Skip to content
+
+Letters to the editor – December 19, 2026
+
+Today’s letters by Times of Malta readers
+
+Opinion
+
+Letters
+
+19 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+2 min read
+
+Image: Times of Malta
+
+Keep an eye on fish farms
+
+Anthony Trevisan of Paphos, Cyprus, writes:
+
+In recent days, the Australian Pesticide Authority was forced, under duress, to grant a temporary short-term approval to the use of antibiotic Florfenicol to treat an epidemic of the bacterial disease called Piscirickettsia on Tasmanian salmon fish farms.
+
+Tasmanian fish farms produce over 74,000 tonnes of salmon a year. It’s a billion-dollar industry in Tasmania but, yet, the government has been strenuously trying to shut it down. Yes, shut it down!
+
+The government has been negotiating a compensation figure for a year, and offers have been made.
+
+A fish farm off St Paul’s Bay. File photo: Times of Malta
+
+I believe the government and the owners are getting closer to agreement to shut down this polluting industry.
+
+Tasmania does not have the economic foundation of a tourism-based economy. Although it has a budding tourist industry, it is a work-in-progress, and State revenue mainly comes from production of dairy items, lobster fishing and timber industries.
+
+The salmon farming industry is very significant, but when it started to challenge the Tasmanian ecology, a decision was made quickly and without any hesitation.
+
+Buy out the owners and shut the farms down and let the seabed recover from the toxins and other nefarious residues being deposited on the Tasmanian seabed. Is the Maltese government regularly monitoring levels of antibiotic and other toxin residues in fish meat and what is in the water around these concentrated ponds of toxins and poisons? It is widely known that growth hormone-laced fish food and straight antibiotics are fed to fish in the fish farming industry even in tightly controlled theatres.
+
+In Malta, control of any kind, when it gets in the way of profit, is sheer heresy. Controls become just a gossamer of resistance simply waved away either through corruption, political protection or simply done and nobody ever finds out.
+
+Malta’s economy is dependent on clean waters around it. It must be protected. What is the regulator of such matters in Malta doing? Are regular tests by independent bodies carried out? And where are the results found or published?
+
+Protect Maltese waters from toxins produced by fish farmers.
+
+Talk to power
+
+Carmel Sciberras of Naxxar writes:
+
+The archbishop and the president of Malta are not afraid to talk to power. But is power really listening?
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Announcements – December 19, 2026
+
+NEXT
+
+The three internets
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Announcements – December 19, 2026
+
+- ID: 651
+- Link: https://timesofmalta.com/article/announcements-december-19-2026.1138812
+- Published: 2026-12-19T06:30:00+01:00
+- Status: full text (HTTP 200, ~2993 chars)
+
+Skip to content
+
+Announcements – December 19, 2026
+
+Today’s social and personal listings
+
+Community
+
+Social and personal
+
+19 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+2 min read
+
+Photo: Times of Malta
+
+In Memoriam
+
+CALLEJA. In loving memory of JEAN PAUL who passed away on December 15. He leaves to mourn his loss his sister Stephanie her husband Edward, Felicity, Nicholas, Olga and his nephew and nieces. A Mass for the repose of his soul will be celebrated on December 21, at 2pm, at St Gregory’s parish church, Sliema. Lord, grant him eternal rest.
+
+NAUDI. Cherished and unfading memories of a very beloved mother, grandmother and great-grandmother, MARY, today the 40th anniversary of her passing away. Fondly remembered by her son Anton and his wife Marlene, in-laws, grandchildren and great-grandchildren. Forever in our thoughts and prayers. The 9.30am Mass being said today, at Stella Maris parish church, Sliema, will be offered for the repose of her soul. May she rest in peace.
+
+TABONE. In ever loving memory of COLIN, today the seventh anniversary of his death. Time passes but the pain of missing you never does. Helen, David, Nicky, Joanna and their families. A Mass for the repose of his soul will be said today, Saturday, at 6pm, at St Patrick’s church, Sliema. May he rest in peace.
+
+GEORGE FARRUGIA A beloved husband and father, on the 18th anniversary of his death. Treasured memories. His wife Lorraine, his sons Kevin and Jonathan and their respective families. Lord, grant him eternal rest
+
+To book an obituary or an In Memoriam notice from Monday to Friday – during office hours (8am-4pm) – e-mail [email protected] . On Saturday and Sunday, all day, and Monday to Friday after office hours, e-mail [email protected] .
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Busy year? One MTA official clocked 874 hours of overtime, auditor finds
+
+NEXT
+
+Protecting our fireworks tradition and also protecting our food chain
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Busy year? One MTA official clocked 874 hours of overtime, auditor finds
+
+- ID: 652
+- Link: https://timesofmalta.com/article/busy-year-one-mta-official-clocked-874-hours-overtime-auditor-finds.1138811
+- Published: 2026-12-19T06:30:00+01:00
+- Status: full text (HTTP 200, ~4513 chars)
+
+Skip to content
+
+Busy year? One MTA official clocked 874 hours of overtime, auditor finds
+
+Auditor general flags serious weaknesses as 12 employees each pocketed over €10,000 in overtime pay
+
+National
+
+Tourism
+
+Employment
+
+19 December 2026
+
+|
+
+Neville Borg
+
+| Comments:
+
+2 min read
+
+An audit into MTA’s operations flagged a series of shortcomings in its management of overtime claims. File photo: Jonathan Borg
+
+One Malta Tourism Authority (MTA) official logged 874 hours of overtime for “routine” tasks throughout 2025 – the equivalent of 109 extra eight-hour working days, according to a report by the auditor general.
+
+The report, published on Monday, describes “critical control weaknesses” in how the MTA handles overtime claims filed by its employees.
+
+For a start, the regulator had two systems in place to log extra hours worked by its team members, one tracking time off in lieu (TOIL) and another recording overtime payments.
+
+However, no reconciliation between the two systems ever took place, raising concerns that the employees may have been compensated twice for the same hours, “through both TOIL and payment”.
+
+The auditor also flagged frequent delays in approving overtime claims, sometimes with a gap of up to six months between when the overtime was carried out and approved.
+
+“This raises doubts about the quality of the underlying verifications performed,” the auditor general said.
+
+And overtime claims often “exhibited anomalies”, the report reveals. These include poor or non-existent tracking of working times and “extreme daily working hours”.
+
+12 employees each received over €10,000 in overtime
+
+In total, the MTA issued just over €416,000 in overtime payments to 128 employees throughout 2025.
+
+However, more than a third of these payments (37%) went to just 12 employees, each of whom received overtime payouts of more than €10,000.
+
+One official, in particular, recorded a hefty 874 hours of overtime in 2025, the auditor general found, with these extra hours “covering mainly routine tasks”.
+
+This works out to roughly 109 additional eight-hour working days, or an average of 17 hours each week.
+
+Some of the official’s overtime claims were “recorded for ‘minutes’ in relation to board secretary duties”, despite the official already being paid separately for that same task, at a rate of €100 per sitting.
+
+In one instance, an official’s overtime was paid twice, once at a rate of time and a half and again at double time
+
+The official’s overtime logs included weekdays, weekends and public holidays but featured “generic” descriptions of the work carried out, at best. “At times, these lacked the description completely,” the auditor noted.
+
+The auditor also flagged irregularities in how overtime was calculated, leading to both “overpayments and underpayments”.
+
+In one instance, an official’s overtime was paid twice, once at a rate of time and a half and again at double time.
+
+In his report, auditor general Charles Deguara urged the MTA to streamline its internal systems to eliminate “the risk of duplicate claims” and set thresholds for overtime claims “to prevent the heavy concentration of overtime on any one officer”.
+
+In reply, the MTA pledged to revamp the systems it uses to track and process overtime claims and ensure that “any overpayments are recouped”.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Announcements – December 19, 2026
+
+NEXT
+
+Protecting our fireworks tradition and also protecting our food chain
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Editorial: Does anyone care about waste?
+
+- ID: 653
+- Link: https://timesofmalta.com/article/editorial-anyone-care-waste.1138776
+- Published: 2026-12-19T06:30:00+01:00
+- Status: full text (HTTP 200, ~5796 chars)
+
+Skip to content
+
+Editorial: Does anyone care about waste?
+
+The publication of a report by the auditor general should mark the start of a process of accountability, not its conclusion
+
+Opinion
+
+Editorial
+
+Parliament
+
+Taxation
+
+19 December 2026
+
+|
+
+Times Of Malta
+
+| Comments:
+
+3 min read
+
+Project Green has accumulated losses of €3 million since it was set up. Photo: Facebook/Project Green
+
+Government contributions to public entities increased by €153 million last year, a 17 per cent rise. This week’s report by the auditor general raises questions about whether the considerable autonomy these organisations enjoy is matched by a corresponding sense of responsibility.
+
+The Valletta Cultural Agency purchased three mobile phones at nearly €2,000 each. Project Green spent almost €685,000 on advertising and related activities, over €200,000 on sponsorships and €54,000 on merchandise. The Malta Tourism Authority engaged consultants without contractual provisions requiring reports on their activities or progress.
+
+Even the Ministry for Finance has procured media services through annually renewed direct orders for at least eight years, without adequately defined deliverables.
+
+Not all of this expenditure is necessarily wasteful. Nor should financial responsibility be confused with indiscriminate parsimony. Yet, some public entities appear excessively preoccupied with their own promotion. The taxpayer pays for a public garden and then pays to be told about it.
+
+One wonders whether the taxpayer would sometimes prefer another garden.
+
+The findings are particularly pertinent given the Malta Fiscal Advisory Council’s warnings this week about the growth in public expenditure. Financial restraint should not come at the expense of necessary investment or essential public services while questionable expenditure elsewhere goes unchallenged.
+
+The auditor general is doing his job. Is parliament doing its own?
+
+The publication of an audit report should mark the start of a process of accountability, not its conclusion. Yet, the annual catalogue of shortcomings risks becoming a seasonal feature of the news, generating a few days of indignation before being consigned to collective amnesia.
+
+The Public Accounts Committee should regularly summon the executives of public entities to justify their expenditure, explain their priorities and demonstrate that previous assurances of corrective action have been honoured.
+
+Yet, earlier this month, the committee was discussing which witnesses to summon in relation to an audit report on Enemalta, published nearly two and a half years ago.
+
+Whenever the subject of a full-time parliament is raised, we are invited to consider how much more it would cost the taxpayer. Perhaps we should consider how much our part-time parliament is already costing us.
+
+We have created a sprawling network of public entities employing full-time executives, some on generous salaries, with substantial budgets at their disposal. We have entrusted their parliamentary scrutiny to people expected to fit that responsibility around other professional commitments.
+
+Paying parliamentarians to work full-time and equipping them with professional support to scrutinise public expenditure could save us considerably more than it costs. There is something perverse about economising on the institutions whose function is to ensure that the government economises.
+
+The prospect of an uncomfortable afternoon spent explaining one’s spending decisions before a parliamentary committee, in full public view, might itself encourage greater prudence.
+
+Embarrassment is an instrument of democratic accountability. Public executives should worry that persistently poor judgement might jeopardise their prospects of reappointment. Ministers should worry about their political careers. Governments should worry about losing votes.
+
+Not every instance of wasteful expenditure warrants a police investigation. But the fact that nobody is going to prison does not mean that nobody should lose their job.
+
+There is a responsibility on the rest of us too. Perhaps we have become so accustomed to scandals involving millions that mundane instances of wastefulness no longer offend us. Perhaps economic prosperity has dulled our appreciation of the opportunity cost of squandered public funds.
+
+Those entrusted with our money should fear the consequences of squandering it. But that requires a public that is still capable of being angered when they do so.
+
+If we cease to care how our money is spent, we should hardly be surprised when those who spend it cease to care either.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Announcements – December 19, 2026
+
+NEXT
+
+Protecting our fireworks tradition and also protecting our food chain
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Protecting our fireworks tradition and also protecting our food chain
+
+- ID: 654
+- Link: https://timesofmalta.com/article/protecting-fireworks-tradition-protecting-food-chain.1138710
+- Published: 2026-12-19T06:30:00+01:00
+- Status: full text (HTTP 200, ~7914 chars)
+
+Skip to content
+
+Protecting our fireworks tradition and also protecting our food chain
+
+A tradition worth preserving must never come at the expense of the food we put on our tables, writes Arthur Azzopardi
+
+Opinion
+
+Comment
+
+Fireworks
+
+Food and drink
+
+19 December 2026
+
+|
+
+Arthur Azzopardi
+
+| Comments:
+
+4 min read
+
+The Salini fireworks explosion last June. File photos
+
+Malta’s fireworks tradition is something we should be immensely proud of. It is an art passed down from generation to generation, sustained largely by volunteers whose dedication, craftsmanship and passion deserve our admiration and gratitude. It is a tradition which we must protect, preserve and encourage.
+
+The unfortunate events in Siġġiewi, just six months after the explosion in Salini, warrant attention to an aspect of such incidents which is too easily overlooked. While wishing those injured a speedy recovery and expressing solidarity with their families and the pyrotechnic community, I have a number of questions.
+
+My questions are not directed at our fireworks enthusiasts. They are directed at our public authorities.
+
+Whenever a fireworks factory explodes, considerable attention is understandably devoted to establishing the cause thereof. But who is entrusted with establishing the environmental consequences?
+
+What happens to the chemicals dispersed over the surrounding agricultural land? What happens when it rains? What happens to the soil, the subsoil and the underground water, which our farmers extract to irrigate their fields? Ultimately, what ends up on our plates?
+
+In 2019, Colette Pace and Prof. Alfred J. Vella published a study entitled ‘Contamination of water resources of a small island state by fireworks-derived perchlorate: A case study from Malta’. Perchlorate was detected in 44 per cent of the groundwater samples examined and 62 per cent of the stormwater runoff samples. It was also detected in tap water samples. Separate research undertaken by Pace in 2018 established its presence in Maltese soil.
+
+The European Commission recognises that pyrotechnic activity can contribute to perchlorate contamination while the European Food Safety Authority has identified contaminated irrigation water as a pathway through which perchlorate can enter vegetables.
+
+Perchlorate can interfere with the thyroid gland’s absorption of iodine. Prolonged exposure at sufficiently high concentrations warrants particular consideration in relation to pregnant women, infants and young children.
+
+The mere detection of perchlorate does not establish a danger to human health. That depends on the concentration detected and the extent of exposure. But, surely, this is precisely why we need to carry out the necessary tests.
+
+On June 2, following the Salini explosion, the Food Safety and Security Authority issued an official statement expressly referring to its responsibilities under Chapter 649 of the Laws of Malta and announcing investigations into possible contamination of food, animal feed and agricultural produce.
+
+Six months have since elapsed. Can the authority kindly inform us of the outcome?
+
+Was the soil tested? Was the subsoil tested? Were samples taken from agricultural wells, reservoirs and boreholes? Were further tests undertaken following rainfall? Were farmers informed of the results?
+
+Has a similar, if not more comprehensive, exercise been initiated following the Siġġiewi explosion?
+
+If these investigations have been undertaken, let the respective authorities publish their findings. If not, what are we waiting for?
+
+While I welcome the proposed reform of our pyrotechnics legislation, the authorities need not await new legislation before taking appropriate action.
+
+Article 7 of Regulation (EC) No. 178/2002 provides for proportionate precautionary measures where a possible risk to human health has been identified but scientific uncertainty persists. Article 14 prohibits unsafe food from being placed on the market.
+
+The soil, subsoil, agricultural produce and irrigation sources must be appropriately examined - Arthur Azzopardi
+
+Regulation (EC) No. 852/2004 addresses contamination arising from, inter alia, soil, water and air.
+
+Commission Regulation (EU) 2023/915 establishes maximum permissible concentrations of perchlorate in specified foodstuffs.
+
+The EU’s Water Framework and Groundwater Directives also establish obligations concerning the protection of our water resources.
+
+Locally, we have Chapters 649 and 549 of the Laws of Malta and the relevant subsidiary legislation.
+
+Let us assume that the vegetables presently growing around the Siġġiewi factory are tested and found safe. Does that necessarily mean that vegetables grown in those same fields six months hence will also be safe?
+
+Not necessarily. Chemicals deposited on agricultural land may subsequently migrate through the subsoil into groundwater, which may then be extracted for irrigation.
+
+I appeal to the ministers responsible for food safety, agriculture, the environment, water resources and public health to ensure a coordinated scientific investigation. Its geographical extent should be determined scientifically, taking into account wind direction, rainfall, topography and underground water movement.
+
+The soil, subsoil, agricultural produce and irrigation sources must be appropriately examined. Testing should extend to other potential contaminants identified by experts and be repeated following rainfall and at scientifically justified intervals.
+
+Where warranted, proportionate precautionary measures must be taken. Farmers should receive appropriate assistance, including financial help where justified.
+
+Above all, publish the results. Generic assurances are no substitute for scientific evidence.
+
+The forthcoming legislative reform should establish a mandatory environmental and food safety response protocol following fireworks factory explosions, including continued monitoring where necessary and publication of findings. Baseline environmental testing would also help distinguish existing contamination from that attributable to individual incidents.
+
+Such measures would protect our fireworks enthusiasts from unfounded allegations and our farmers from unnecessary speculation concerning the safety of their produce.
+
+Protecting our magnificent fireworks tradition, our agricultural sector and public health are not mutually exclusive objectives.
+
+The State’s responsibilities do not end when the last fire is extinguished. They extend to establishing what consequences, if any, an explosion may have had on the food we place before our children.
+
+The science is there. The law is there. What exactly are we waiting for?
+
+Arthur Azzopardi is a lawyer and managing partner at Arthur Azzopardi and Associates.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Announcements – December 19, 2026
+
+NEXT
+
+Editorial: Does anyone care about waste?
 
 Checking your account…
 
@@ -11943,4577 +6740,195 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ## TVM
 
-### The story behind the Christmas Projection in Castille - TVMnews.mt
+### Archbishop Charles Scicluna appointed to the Vatican’s Dicastery for Legislative Texts - TVMnews.mt
 
-- ID: 564
-- Link: https://tvmnews.mt/en/news/the-story-behind-the-christmas-projection-in-castille/
-- Published: Fri, 18 Dec 2026 19:13:25 GMT
-- Status: full text (HTTP 200, ~7179 chars)
+- ID: 655
+- Link: https://tvmnews.mt/en/news/archbishop-charles-scicluna-appointed-to-the-vaticans-dicastery-for-legislative-texts/
+- Published: Sat, 19 Dec 2026 11:58:10 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/archbishop-charles-scicluna-appointed-to-the-vaticans-dicastery-for-legislative-texts/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d912150>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-EN
+### Malta to host Commonwealth Foreign Affairs Ministers’ meeting - TVMnews.mt
 
-MT
+- ID: 656
+- Link: https://tvmnews.mt/en/news/malta-to-host-commonwealth-foreign-affairs-ministers-meeting/
+- Published: Sat, 19 Dec 2026 09:10:40 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/malta-to-host-commonwealth-foreign-affairs-ministers-meeting/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d913a50>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-News
+### Aeroitalia starts operating Comiso-Malta flights three times a week - TVMnews.mt
 
-Current Affairs
+- ID: 657
+- Link: https://tvmnews.mt/en/news/aeroitalia-starts-operating-comiso-malta-flights-three-times-a-week/
+- Published: Sat, 19 Dec 2026 09:40:43 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/aeroitalia-starts-operating-comiso-malta-flights-three-times-a-week/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d91f3d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-Foreign Affairs
+### Veni ad Bethlehem – 41.4 metre nativity scene in Luqa - TVMnews.mt
 
-European Union
+- ID: 658
+- Link: https://tvmnews.mt/en/news/veni-ad-bethlehem-41-4-metre-nativity-scene-in-luqa/
+- Published: Sat, 19 Dec 2026 17:25:43 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/veni-ad-bethlehem-41-4-metre-nativity-scene-in-luqa/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d91c190>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-Sport
+### Driver found driving 8 times over the legal alcohol limit - TVMnews.mt
 
-TVMi
+- ID: 659
+- Link: https://tvmnews.mt/en/news/driver-found-driving-8-times-over-the-legal-alcohol-limit/
+- Published: Sat, 19 Dec 2026 07:20:52 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/driver-found-driving-8-times-over-the-legal-alcohol-limit/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d912e50>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-LIVE
+### First edition of Malta Skills Championships - TVMnews.mt
 
-TVM
+- ID: 660
+- Link: https://tvmnews.mt/en/news/first-edition-of-malta-skills-championships/
+- Published: Sat, 19 Dec 2026 12:37:48 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/first-edition-of-malta-skills-championships/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d93ad10>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-TVM+
+### Malta assumes 5+5 Dialogue presidency on research and higher education - TVMnews.mt
 
-TVMSport+
+- ID: 661
+- Link: https://tvmnews.mt/en/news/malta-assumes-55-dialogue-presidency-on-research-and-higher-education/
+- Published: Sat, 19 Dec 2026 07:58:11 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/malta-assumes-55-dialogue-presidency-on-research-and-higher-education/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d93a6d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-Magic
+### ‘Milied mal-Għaqdiet’: Three days of entertainment for the family - TVMnews.mt
 
-Radju Malta
+- ID: 662
+- Link: https://tvmnews.mt/en/news/milied-mal-ghaqdiet-three-days-of-entertainment-for-the-family/
+- Published: Sat, 19 Dec 2026 11:05:05 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/milied-mal-ghaqdiet-three-days-of-entertainment-for-the-family/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d91ca50>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-Radju Malta 2
+### U.S.: Luigi Mangione sentenced to over 35 years in prison - TVMnews.mt
 
-JOBS
+- ID: 663
+- Link: https://tvmnews.mt/en/news/u-s-luigi-mangione-sentenced-to-over-35-years-in-prison/
+- Published: Sat, 19 Dec 2026 09:58:28 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/u-s-luigi-mangione-sentenced-to-over-35-years-in-prison/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d9560d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-Current Affairs
+### Man admitted indecent act on woman at a Red Cross office - TVMnews.mt
 
-The story behind the Christmas Projection in Castille
+- ID: 664
+- Link: https://tvmnews.mt/en/news/man-admitted-indecent-act-on-woman-at-a-red-cross-office/
+- Published: Sat, 19 Dec 2026 11:12:28 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/man-admitted-indecent-act-on-woman-at-a-red-cross-office/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d912290>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-by TVM Newsroom
+### New pathway at Ħaġar Qim and Imnajdra improves access and safety to visitors - TVMnews.mt
 
-December 18, 2026
+- ID: 665
+- Link: https://tvmnews.mt/en/news/new-pathway-at-hagar-qim-and-imnajdra-improves-access-and-safety-to-visitors/
+- Published: Sat, 19 Dec 2026 08:22:27 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/new-pathway-at-hagar-qim-and-imnajdra-improves-access-and-safety-to-visitors/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d93b010>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-December 18, 2026
+### 11 year old girl hospitalised after being hit by a bus in Sliema - TVMnews.mt
 
-Aqra bil-
+- ID: 666
+- Link: https://tvmnews.mt/en/news/11-year-old-girl-hospitalised-after-being-hit-by-a-bus-in-sliema/
+- Published: Sat, 19 Dec 2026 16:44:08 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/11-year-old-girl-hospitalised-after-being-hit-by-a-bus-in-sliema/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d955f50>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-Malti
+### Economy expected to grow by 4% annually till 2029 – Central Bank - TVMnews.mt
 
-Like Elfis, who saw the fruits of his labour for the first time, the author of the rhyming poem, Professor Michael Spagnol, and actor Ray Calleja witnessed the story of Elfis Presley come to life on the façade of Castille for the first time.
+- ID: 667
+- Link: https://tvmnews.mt/en/news/economy-expected-to-grow-by-4-annually-till-2009-central-bank/
+- Published: Sat, 19 Dec 2026 07:42:21 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/economy-expected-to-grow-by-4-annually-till-2009-central-bank/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d9490d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-Just a few minutes after the projection ended, we met Ray Calleja with tears in his eyes.
+### Alex Borg calls for Gozo-specific economic policies to support local businesses - TVMnews.mt
 
-“I have always loved Christmas this way. As children, it always filled us with excitement. … The whole family would gather, and we would meet up with both my mother’s and my father’s sides of the family. These were always very exciting moments. You would see cousins you hadn’t seen for an entire year. I always remember that childhood anticipation of receiving a present. When I was a child, you couldn’t acquire things as easily as you can today.”
+- ID: 668
+- Link: https://tvmnews.mt/en/news/alex-borg-calls-for-gozo-specific-economic-policies-to-support-local-businesses/
+- Published: Sat, 19 Dec 2026 16:54:41 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/alex-borg-calls-for-gozo-specific-economic-policies-to-support-local-businesses/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d954810>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-Ray Calleja – Actor
+### American soldier found guilty of wire fraud over bets on removal of former Venezuelan President - TVMnews.mt
 
-Professor Spagnol told us that he wrote this rhyming poem in almost a single day while attending a conference in Rome.
+- ID: 669
+- Link: https://tvmnews.mt/en/news/american-soldier-found-guilty-of-wire-fraud-over-bets-on-removal-of-former-venezuelan-president/
+- Published: Sat, 19 Dec 2026 11:24:21 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/american-soldier-found-guilty-of-wire-fraud-over-bets-on-removal-of-former-venezuelan-president/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d90cf10>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-“There is a lot of enjoyment in the rhymes and wordplay surrounding this elf who wraps a thousand presents. His name is Elfis Presley because he has a quiff on his head, loves singing and has sideburns. At the beginning, there is this contrast, humour, lots of children, lots of presents … and many elves making these presents. Then, … halfway through, the story changes and everything focuses on one elf, one present and one child. It is there, in that special moment, that we witness what feels like the magic of Christmas.”
+### Vjal Kulħadd project: Mgr Mikiel Azzopardi Street given new look in Siġġiewi - TVMnews.mt
 
-Prof. Michael Spagnol – Author
+- ID: 670
+- Link: https://tvmnews.mt/en/news/vjal-kuhadd-project-mgr-mikiel-azzopardi-street-given-new-look-in-siggiewi/
+- Published: Sat, 19 Dec 2026 10:43:02 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/vjal-kuhadd-project-mgr-mikiel-azzopardi-street-given-new-look-in-siggiewi/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d954690>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-The production of the projection itself took almost three and a half weeks.
+### Romania accuses Russia of attacking three cargo ships off its coast - TVMnews.mt
 
-Audiovisual projection specialist Gerald Agius Ordway explained how, to transform the façade of Castille into the elves’ workshop, his team divided it into different sections, highlighting the building’s architectural features.
+- ID: 671
+- Link: https://tvmnews.mt/en/news/romania-accuses-russia-of-attacking-three-cargo-ships-off-its-coast/
+- Published: Sat, 19 Dec 2026 17:48:20 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/romania-accuses-russia-of-attacking-three-cargo-ships-off-its-coast/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9e29f2d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-The façade had already been scanned and a model had been created for previous projections held at the same location.
+### Man arrested after jumping from Aparthotel balcony onto car in St. Paul’s Bay - TVMnews.mt
 
-“The main challenge at the moment is the weather. When it rains, you have a lot of expensive equipment outside. Once everything is set up, you have to find ways to protect it from the rain and continue operating despite the weather. You have to plan ahead to ensure that everything keeps running, come rain or shine.”
+- ID: 672
+- Link: https://tvmnews.mt/en/news/man-arrested-after-jumping-from-aparthotel-balcony-onto-car-in-st-pauls-bay/
+- Published: Sat, 19 Dec 2026 16:41:18 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/man-arrested-after-jumping-from-aparthotel-balcony-onto-car-in-st-pauls-bay/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d93b250>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-Gerald Agius Ordway – Audiovisual Projection Specialist
+### Man fined €4,450 after he admitted driving under the influence of drugs - TVMnews.mt
 
-To fulfil his wish, Santa takes Elfis aboard his sleigh. From his hiding place in the living room of a house, the elf sees, for the first time, a child’s face light up with joy upon spotting the present he had wrapped with his own hands.
+- ID: 673
+- Link: https://tvmnews.mt/en/news/man-fined-e4450-after-he-admitted-driving-under-the-influence-of-drugs/
+- Published: Sat, 19 Dec 2026 08:55:25 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/man-fined-e4450-after-he-admitted-driving-under-the-influence-of-drugs/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d947090>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
-For Professor Spagnol, this is the message behind the rhyming poem associated with the Rigal bi Mħabba (A Gift with Love) initiative.
+### Youth who assaulted cab driver to be arraigned under summons rather than arrest - TVMnews.mt
 
-“We may lose something materially, but emotionally we gain much more. My loss becomes your gain, and your gain becomes mine too.”
-
-Prof. Michael Spagnol – Author
-
-For Ray Calleja, what Elfis discovered that evening is something we rarely stop to appreciate in today’s fast-paced world.
-
-“If only we could slow down a little, stop for a moment, look around us and see the impact of beautiful things. A simple gift, a simple smile or a kind word to someone — imagine how much you can give through these small gestures. I believe that is where the true meaning of Christmas lies.”
-
-Ray Calleja – Actor
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-FURTHER READING
-
-Kenya: Five die after eating hippopotamus meat contaminated with anthrax
-
-December 16, 2026
-
-Facade improvements and roof maintenance at 12 social housing apartments in Paola
-
-December 17, 2026
-
-5 year scheme to deliver at least 30 Heritage restoration projects
-
-December 14, 2026
-
-Around 500 children and adolescents with ADHD to benefit from new free medication
-
-December 17, 2026
-
-Former football players at padel tournament in aid of The Malta Trust Foundation
-
-December 14, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 20:14:04 by W3 Total Cache
-
--->
-
-### More establishments in Malta encouraged to welcome pets - TVMnews.mt
-
-- ID: 565
-- Link: https://tvmnews.mt/en/news/more-establishments-in-malta-encouraged-to-welcome-pets/
-- Published: Fri, 18 Dec 2026 11:35:40 GMT
-- Status: full text (HTTP 200, ~8733 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-More establishments in Malta encouraged to welcome pets
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-This initiative, which forms part of the implementation of an electoral promise, also aims to create an official list of pet-friendly establishments, making it easier for pet owners to identify places where they can enjoy quality time with their animals.
-
-As part of this work, the first consultation meeting was held with representatives from various entities and organisations representing the tourism, hospitality and commercial sectors. Among the proposals discussed was the introduction of a rating system recognising the different levels of facilities and services that establishments offer for pets.
-
-Parliamentary Secretary for Animal Welfare Alicia Bugeja Said stressed the importance of continuing to work towards a society that increasingly recognises the role of pets in the lives of Maltese and Gozitan families. “For many families, pets are an integral part of the family. Through this initiative, we want to create more opportunities for families to enjoy quality time in the company of their animals. At the same time, we want to encourage businesses to invest in new services, while ensuring that animal welfare, public health and the comfort of all consumers are respected,” the Parliamentary Secretary said.
-
-Minister for the Environment Miriam Dalli stressed that animal welfare should also be reflected in the way services and public spaces are developed in the country. “We want a country where animal welfare is part of our culture and everyday life. Through this initiative, we want to make it easier for pet owners to enjoy what our country has to offer, while giving businesses the tools they need to adapt their services. This is why we want to work together with operators to develop guidelines that are practical and respect everyone’s needs,” Minister Miriam Dalli said.
-
-This initiative also has the potential to strengthen Malta’s tourism product by developing a niche tourism market that attracts visitors travelling with their pets.
-
-Through cooperation between the Government and the stakeholders concerned, work will continue on developing criteria that safeguard the interests of animals, their owners, businesses and the general public, while further strengthening Malta’s position as a more inclusive and pet-friendly destination.
-
-The Parliamentary Secretariat for Animal Welfare, within the Ministry for Energy, the Environment and the Regeneration of the Grand Harbour, is working on an initiative aimed at increasing the number of pet-friendly spaces and establishments in Malta. The initiative will establish clear criteria and guidelines to encourage more commercial and tourism establishments to welcome pets.
-
-The initiative, which forms part of the implementation of an electoral promise, also aims to create an official list of pet-friendly establishments, making it easier for pet owners to find places where they can enjoy quality time with their animals.
-
-As part of this work, the first consultation meeting was held with representatives from various entities and organisations representing the tourism, hospitality and commercial sectors. Among the proposals discussed was the introduction of a rating system recognising the different levels of facilities and services that establishments offer for pets.
-
-Parliamentary Secretary for Animal Welfare Alicia Bugeja Said stressed the importance of continuing to work towards a society that increasingly recognises the role of pets in the lives of Maltese and Gozitan families. “Pets are an integral part of many families. Through this initiative, we want to create more opportunities for families to enjoy quality time in the company of their animals. At the same time, we want to encourage businesses to invest in new services, while ensuring that animal welfare, public health and the comfort of all consumers are respected,” the Parliamentary Secretary said.
-
-Minister for the Environment Miriam Dalli stressed that animal welfare should also be reflected in the way services and public spaces are developed in the country. “We want a country where animal welfare is part of our culture and everyday life. Through this initiative, we want to make it easier for pet owners to enjoy what our country has to offer, while giving businesses the tools they need to adapt their services. This is why we want to work together with operators to develop guidelines that are practical and respect everyone’s needs,” Minister Miriam Dalli said.
-
-This initiative also has the potential to strengthen Malta’s tourism product by developing a niche tourism market that attracts visitors travelling with their pets.
-
-Through cooperation between the Government and the stakeholders concerned, work will continue on developing criteria that safeguard the interests of animals, their owners, businesses and the general public, while further strengthening Malta’s position as a more inclusive and pet-friendly destination.
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-FURTHER READING
-
-Hospice brings 60 families together to remember loved ones this Christmas
-
-December 17, 2026
-
-Foreign workers embrace the Maltese language
-
-December 15, 2026
-
-€3.7m in EU assistance for Malta following Storm Harry damages
-
-December 17, 2026
-
-17 illegal migrants arrested at airport and in Paola
-
-December 14, 2026
-
-Winners of the 2026 National Volunteer Award Announced
-
-December 12, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 12:36:36 by W3 Total Cache
-
--->
-
-### PN calls for Malta in Motion agency’s financial plan - TVMnews.mt
-
-- ID: 566
-- Link: https://tvmnews.mt/en/news/pn-calls-for-malta-in-motion-agencys-financial-plan/
-- Published: Fri, 18 Dec 2026 08:09:25 GMT
-- Status: full text (HTTP 200, ~4680 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-PN calls for Malta in Motion agency’s financial plan
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-The Nationalist Party has called on the Government to publish the financial plan for the new Malta in Motion agency and clarify whether Cabinet has approved its establishment and funding.
-
-In a statement, Shadow Minister for Sustainable Mobility Ivan Castillo said that Minister Chris Bonett had indicated that the agency could be funded through Transport Malta’s allocation for administrative expenses.
-
-Referring to the financial estimates, Castillo said that the allocation under this vote for next year is less than half the total allocated for this year. He added that Transport Malta employed 217 people in 2025.
-
-The Nationalist Party called on the Government to clarify how it intends to fund the operations of both entities, how much the new agency will cost and how many people it will employ.
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-FURTHER READING
-
-17 illegal migrants arrested at airport and in Paola
-
-December 14, 2026
-
-Serbia: Death toll rises to 13 following factory explosion
-
-December 13, 2026
-
-Momentum calls for 3 % electoral threshold to guarantee Parliamentary representation
-
-December 14, 2026
-
-Marsa Athletics Stadium to Be Upgraded Through €6.7 Million Investment
-
-December 12, 2026
-
-Hospice brings 60 families together to remember loved ones this Christmas
-
-December 17, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 09:09:30 by W3 Total Cache
-
--->
-
-### PN calls for a clear account of the Fish Friday scheme in schools - TVMnews.mt
-
-- ID: 567
-- Link: https://tvmnews.mt/en/news/pn-calls-for-a-clear-account-of-the-fish-friday-scheme-in-schools/
-- Published: Fri, 18 Dec 2026 17:41:52 GMT
-- Status: full text (HTTP 200, ~5415 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-PN calls for a clear account of the Fish Friday scheme in schools
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-The Nationalist Party has called on the Government to explain how the Fish Fridays initiative was implemented in Maltese and Gozitan schools and what results it achieved.
-
-In a statement, Nationalist MPs Toni Bezzina and Jerome Caruana Cilia said that, while the Government had marked the measure as implemented in its Budget Implementation Report, Minister Anton Refalo had stated in a parliamentary reply that the initiative had reached around 2,300 students across four schools. He added that a call for tenders was being prepared to continue the programme.
-
-They called for an explanation in light of the fact that, while the report listed 73,500 portions of fish, the Minister referred to around 2,300 students in his reply to the parliamentary question.
-
-The Nationalist Party called on the Government to provide an account of the portions distributed, state how much funding had been allocated for the coming year, clarify whether the fish had been caught by local fishermen, indicate the stage reached in the tendering process, and specify how many portions of fish each student had eaten.
-
-Fish Fridays PN
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Related
-
-Stray Cat Scheme – PN asks why Gozo’s...
-
-December 18, 2026
-
-PN proposes legal amendments to strengthen justice and...
-
-December 10, 2026
-
-PN Leader Alex Borg meets with Ombudsman
-
-December 9, 2026
-
-PN says fewer students are choosing STEM subjects
-
-November 27, 2026
-
-Chayenne Riolo approved as PN Communications Director
-
-November 17, 2026
-
-PN calls a General Council to discuss new...
-
-November 17, 2026
-
-FURTHER READING
-
-Government invests in maintenance and restoration programme for public cemeteries
-
-December 17, 2026
-
-Foreign workers embrace the Maltese language
-
-December 15, 2026
-
-Republic Day honours bestowed on 11 Maltese citizens
-
-December 13, 2026
-
-Gas pipeline derogation extended as part of the EU Grids Package negotiations
-
-December 16, 2026
-
-Public procurement remains the main area of concern for National Audit Office
-
-December 15, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 18:42:38 by W3 Total Cache
-
--->
-
-### AFM marks 60 years since the first take over of the Ceremonial Saluting Guns with a parade - TVMnews.mt
-
-- ID: 568
-- Link: https://tvmnews.mt/en/news/afm-marks-60-years-since-the-first-take-over-of-the-ceremonial-saluting-guns-with-a-parade/
-- Published: Fri, 18 Dec 2026 17:53:09 GMT
-- Status: full text (HTTP 200, ~7521 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-AFM marks 60 years since the first take over of the Ceremonial Saluting Guns with a parade
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-For the first time in its history, the Armed Forces of Malta (AFM) held a military parade dedicated to the ceremonial saluting guns, marking 60 years since responsibility for firing them was handed over to the Maltese Army.
-
-Just as the clock struck nine in the morning, the Brigadier, Commander of the Armed Forces of Malta, arrived. A few minutes later, accompanied by the AFM Band, the parade began, with the participation of more than 60 members of the Armed Forces.
-
-The history of these British guns, known as 25-pounders, dates back to 1939, when they first entered service with the British Army. They were among the most widely used artillery guns during the Second World War.
-
-During the war, these guns were stationed at the Saluting Battery in Valletta, from where they fired salutes to warships and dignitaries visiting Malta. This tradition was later continued at Fort St Elmo until the early 1970s.
-
-Lieutenant Colonel John Stroud explained to TVMnews how, exactly 60 years ago, on 18 December 1966, an event took place that carried significance beyond the military sphere.
-
-“From a political perspective, we are seeing a country that has gained its Independence and has its own army. The British were therefore recognising this by handing over responsibility for firing guns on state occasions to what was then the Malta Land Force.”
-
-John Stroud – Lieutenant Colonel
-
-It was the Second Regiment of the Royal Malta Artillery, which at the time was still part of the British Army, that transferred this responsibility to the Malta Land Force, the first Maltese army under a Maltese Government, which had been established a year earlier.
-
-In 1973, when the Malta Land Force was renamed the Armed Forces of Malta, it inherited six ceremonial saluting guns, along with a tradition that remains alive to this day.
-
-“They maintained this tradition, whereby whenever a national salute is required, whether during Maltese state parades or to mark the arrival of foreign dignitaries, these saluting guns are fired as a mark of particular significance and recognition.”
-
-John Stroud – Lieutenant Colonel
-
-Captain Christopher Pulo led the parade and explained to TVMnews that each ceremony requires different preparations, and that behind the precision and coordination between the soldiers lie weeks of training and rehearsals.
-
-“We start preparing weeks in advance to ensure that everyone is trained and knows exactly what they need to do during the parade. In addition, although we always keep the guns in the best possible condition, whenever a parade is approaching, we have to clean them so that they look their best during the ceremony.” (26s)
-
-Christopher Pulo – Captain
-
-One of the highlights of the parade was the Gun Carriage, which was brought out for the first time since it was used at the state funeral of former Prime Minister Dom Mintoff.
-
-On the command of the officer in charge, four of the six ceremonial saluting guns were fired to mark the anniversary.
-
-With the final shot, the Maltese National Anthem was played, bringing to a close a ceremony that commemorated 60 years of Malta’s military history as an independent nation.
-
-AFM parade
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Related
-
-91 vehicles and 160 personnel behind the scenes...
-
-December 11, 2026
-
-Watch: Explosive material being removed from the Siġġiewi...
-
-December 5, 2026
-
-Armed Forces Band performed concert at the Mediterranean...
-
-July 25, 2026
-
-AFM soldiers take part in military shooting training...
-
-July 8, 2026
-
-AFM rescues 8 people who found themselves in...
-
-August 18, 2025
-
-PL accuses PN of extremist campaign against AFM
-
-March 25, 2025
-
-FURTHER READING
-
-MCCAA issues public warning over three toys posing choking risks
-
-December 14, 2026
-
-17 illegal migrants arrested at airport and in Paola
-
-December 14, 2026
-
-New guidelines and educational campaign on cat feeding in public areas
-
-December 12, 2026
-
-Public finance: Fiscal Council approves government’s forecasts but concerned over expenditure increase
-
-December 15, 2026
-
-Trade union membership rises by 3% to 117,000 members
-
-December 16, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 18:54:13 by W3 Total Cache
-
--->
-
-### Four arrested on suspicion of drug trafficking in Xewkija - TVMnews.mt
-
-- ID: 569
-- Link: https://tvmnews.mt/en/news/four-arrested-on-suspicion-of-drug-trafficking-in-xewkija/
-- Published: Fri, 18 Dec 2026 13:08:16 GMT
-- Status: full text (HTTP 200, ~4784 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Four arrested on suspicion of drug trafficking in Xewkija
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Four persons, three men and a woman, have been arrested during a Police operation in Xewkija, in connection with an investigation into an alleged organised crime group involved in drug trafficking.
-
-During searches in five properties, the Police recovered a substance suspected of being cocaine, including sachets prepared for sale as well as cash, mobile phones, weighing scales and material for packaging drugs.
-
-The first two arrests were of two men aged 47 and 38 years. The other two persons, a 46-year-old man and a 48-year-old woman, were arrested at two other residences. An unlicenced firearm was found in the woman’s possession.
-
-The four persons are being detained under arrest and are expected to be arraigned in the Gozo Courts this afternoon, Magistrate Jean Paul Grech presiding. They will be charged with drug trafficking and forming part of an organised crime group.
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-FURTHER READING
-
-Driver cleared of causing injuries to cyclist
-
-December 17, 2026
-
-Around 500 children and adolescents with ADHD to benefit from new free medication
-
-December 17, 2026
-
-Shooting in Ta’ Ġiorni: Inspector testifies accused said he wanted to scare workers
-
-December 15, 2026
-
-Auditor General’s Report – PN holds PM, Finance Minister responsible for shortcomings
-
-December 16, 2026
-
-Two traffic fines overturned by court due to procedural errors
-
-December 12, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 17:00:36 by W3 Total Cache
-
--->
-
-### Sicily offers young people €500 a month to stay on the island - TVMnews.mt
-
-- ID: 570
-- Link: https://tvmnews.mt/en/news/sicily-offers-young-people-e500-a-month-to-stay-on-the-island/
-- Published: Fri, 18 Dec 2026 10:03:41 GMT
-- Status: full text (HTTP 200, ~5132 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Sicily offers young people €500 a month to stay on the island
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Sicilian authorities have approved a scheme that will provide around 2,000 young people with €500 a month as an incentive to stay on the island.
-
-The grant will be available to young people aged between 18 and 25 from low-income families. Those selected will receive up to €6,000 a year, which can be used to cover university fees, vocational training and rent.
-
-Sicily is one of Italy’s poorest regions and has long struggled with high levels of emigration. It is estimated that around 163,000 young people left the island between 2011 and 2024.
-
-Ismaele La Vardera, the politician who proposed the scheme, had called for €25 million to be allocated to it. However, the regional authorities approved only €1 million for the “experimental” measure.
-
-Sicily
-
-Photos
-
-Josè Barbosa - Pexels
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Related
-
-Minister Clint Camilleri attends the opening of Taormina...
-
-November 13, 2026
-
-Maltese nationals investigated in Italy over €670,000 that...
-
-August 2, 2026
-
-AFM soldiers take part in military shooting training...
-
-July 8, 2026
-
-Catania: Owner trains dog to dispose of waste
-
-February 21, 2026
-
-Strong quake felt off Sicily during the night
-
-April 16, 2025
-
-Sicily hit by heavy flooding
-
-October 19, 2024
-
-FURTHER READING
-
-‘Ninni La Tibkix Iżjed’: A Maltese Christmas carol celebrated through European music tradition
-
-December 16, 2026
-
-Two traffic fines overturned by court due to procedural errors
-
-December 12, 2026
-
-Pjazza Fra Diegu in Ħamrun Transformed into a Christmas Village
-
-December 12, 2026
-
-Man fined €2,500 after being found guilty of causing injuries to driver following collision
-
-December 15, 2026
-
-17th edition of Nativity village ‘Bethlehem f’Għajnsielem’ inaugurated
-
-December 13, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 11:04:04 by W3 Total Cache
-
--->
-
-### Stray Cat Scheme – PN asks why Gozo’s Local Councils were left out - TVMnews.mt
-
-- ID: 571
-- Link: https://tvmnews.mt/en/news/stray-cat-scheme-pn-asks-why-gozos-local-councils-were-left-out/
-- Published: Fri, 18 Dec 2026 17:09:28 GMT
-- Status: full text (HTTP 200, ~5013 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Stray Cat Scheme – PN asks why Gozo’s Local Councils were left out
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-The Nationalist Party has called on the Government to explain why none of Gozo’s 14 local councils were among the 47 local councils that applied for the €100,000 scheme, intended to support around 2,000 people who feed stray cats.
-
-In a statement, Nationalist MPs Janice Abela Chetcuti, Frank Anthony Tabone and Bernice Bonello said that, following instructions from the Department for Animal Welfare, information about the scheme was only distributed to local councils in Malta.
-
-The Nationalist Party asked who had taken this decision, why Gozo’s local councils had not been given the same opportunity, whether they had been eligible to apply, and whether equivalent funding had been allocated for Gozo.
-
-feeders Gozo PN
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Related
-
-Gozo Tourism Association calls for increase in environmental...
-
-December 11, 2026
-
-PN proposes legal amendments to strengthen justice and...
-
-December 10, 2026
-
-PN Leader Alex Borg meets with Ombudsman
-
-December 9, 2026
-
-PN says fewer students are choosing STEM subjects
-
-November 27, 2026
-
-GTA proposes a €4-per-night eco-contribution in Gozo
-
-November 26, 2026
-
-Gozo Church survey: Strong faith, but an uncertain...
-
-November 26, 2026
-
-FURTHER READING
-
-Two in Court on theft of watch valued at €7,000
-
-December 14, 2026
-
-China earthquake leaves 60 dead, 100 injured
-
-December 14, 2026
-
-Wind is today expected to reach Force 6 in exposed areas
-
-December 12, 2026
-
-Two restored Francesco Zahra paintings and new lunettes inaugurated at Żurrieq church
-
-December 13, 2026
-
-Labour Party raises €1.3 million during Sunday’s marathon
-
-December 14, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 18:10:04 by W3 Total Cache
-
--->
-
-### Tallinja għal L-Istrina turns 10! On Saturday, use the buses for a just cause - TVMnews.mt
-
-- ID: 572
-- Link: https://tvmnews.mt/en/news/tallinja-ghal-l-istrina-turns-10-on-saturday-use-the-buses-for-a-just-cause/
-- Published: Fri, 18 Dec 2026 14:50:49 GMT
-- Status: full text (HTTP 200, ~5878 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Tallinja għal L-Istrina turns 10! On Saturday, use the buses for a just cause
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Malta Public Transport is once again joining forces with the Office of the President to support L-Istrina, with the tenth edition of the Tallinja għal L-Istrina initiative taking place on Saturday, 19 December.
-
-Through this initiative, the company will once again make a donation to the Malta Community Chest Fund for every journey undertaken by bus during that day, including journeys made by passengers benefiting from free public transport.
-
-Her Excellency President Myriam Spiteri Debono expressed her appreciation towards the management and staff of Malta Public Transport for the support they have long been extending to the MCCF. The President pointed out that over the past ten years, this initiative brought together the private sector and the community in a spirit of solidarity. The President remarked that the spirit of this initiative is in its very simplicity, because through a journey on the buses, one will be helping the Malta Community Chest Fund to continue to assist individuals and families, particularly those facing health problems.
-
-Felipe Cosmen, Chairman of Malta Public Transport, urged the public to join this initiative by choosing buses to travel on the day. “Besides being an opportunity to opt for more sustainable transport, travelling by bus on 19 December is also a simple way of making a positive contribution. Every journey helps so that a daily activity goes towards a contribution to a just cause supporting people and families in need. Once again, we are happy to continue our collaboration with the Office of the President and the MCCF, and we urge everyone to join us and show their support.”
-
-Since it was first launched in 2016, Malta Public Transport has donated over €391,000 to the Malta Community Chest Fund through this initiative, thus showing its commitment towards supporting the community through its services.
-
-Tallinja għal L-Istrina turns 10! On Saturday
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-FURTHER READING
-
-L-Istrina BOV Piggy Bank: President visits BOV during counting of donations collected by students
-
-December 16, 2026
-
-Five-year imprisonment for man who entered Malta carrying 768 grams of cocaine in his stomach
-
-December 12, 2026
-
-Public finance: Fiscal Council approves government’s forecasts but concerned over expenditure increase
-
-December 15, 2026
-
-Repubblika calls on Government and Opposition to discuss constitutional reform
-
-December 12, 2026
-
-Parliament approves Budget 2027
-
-December 14, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 15:51:25 by W3 Total Cache
-
--->
-
-### Three parcels of land in Fgura given on temporary emphyteusis for storage of festa decorations - TVMnews.mt
-
-- ID: 573
-- Link: https://tvmnews.mt/en/news/three-parcels-of-land-in-fgura-given-on-temporary-emphyteusis-for-storage-of-festa-decorations/
-- Published: Fri, 18 Dec 2026 13:40:10 GMT
-- Status: full text (HTTP 200, ~5013 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Three parcels of land in Fgura given on temporary emphyteusis for storage of festa decorations
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Minister for Accommodation and Lands Owen Bonnici presided over a signing through which the Lands Authority gave three parcels of land in Triq Mahatma Gandhi, Fgura to the locality’s External Festivities Committee on a 50-year temporary emphyteusis, for the building of three garages to store festa decorations.
-
-“Through this signing, the Government is continuing to boost its support for voluntary organisations with an important role in the life of our communities. The Fgura Commission is an integral part of the local traditions and identity, and this signing will help it to improve its activities for the good of the community”, Minister Bonnici said.
-
-Christian Brincat, representing the Commission, said this was an important step, and the space will be used for manufacturing the decorations and other festa- related needs.
-
-The public property consists of three plots jointly covering some 84.44 square metres.
-
-The agreement was signed by Lands Authority Chief Executive Robert Vella and by Christian Brincat on behalf of the Commission.
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-FURTHER READING
-
-Wind is today expected to reach Force 6 in exposed areas
-
-December 12, 2026
-
-Motorcyclist sustains grievous injuries following Birkirkara collision
-
-December 16, 2026
-
-31 year old Indian man loses his life in workplace incident in Baħar iċ-Ċagħaq
-
-December 17, 2026
-
-From Birgu to the Vatican: Charles Callus’s Christmas cribs convey a message of peace and love
-
-December 16, 2026
-
-Man sentenced to two years in prison for armed robbery at grocery shop in Birkirkara
-
-December 18, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 14:40:27 by W3 Total Cache
-
--->
-
-### "The Worst Film in The History of Marvel" – Avengers: Doomsday receives negative reviews - TVMnews.mt
-
-- ID: 574
-- Link: https://tvmnews.mt/en/news/the-worst-film-in-the-history-of-marvel-avengers-doomsday-receives-negative-reviews/
-- Published: Fri, 18 Dec 2026 17:07:24 GMT
-- Status: full text (HTTP 200, ~5035 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Foreign Affairs Lifestyle
-
-“The Worst Film in The History of Marvel” – Avengers: Doomsday receives negative reviews
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-The film Avengers: Doomsday is receiving negative reviews from several critics, despite the extensive promotional campaign ahead of its release. The Independent called it “the worst film in Marvel history”, while The Times described it as “36 superheroes in search of a good story”.
-
-The two-and-a-half-hour film brings together characters from the X-Men, Fantastic Four and Avengers franchises. The main cast includes Ian McKellen, Chris Evans and Florence Pugh.
-
-On Rotten Tomatoes , only 42% of critics gave it a positive review. Despite the criticism, Forbes is predicting that the film could generate almost one billion dollars in its opening week.
-
-film
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Related
-
-Films Commissioner: Maltese workers should have the same...
-
-December 5, 2026
-
-Trump announces 100% tariffs on non-American films
-
-May 5, 2025
-
-‘Back to the 90s’ chooses Malta for filming...
-
-April 22, 2025
-
-€2 million scheme for production of Maltese films...
-
-March 7, 2025
-
-PL says Auditor has debunked PN’s claims on...
-
-November 12, 2024
-
-PN says support which Government is giving to...
-
-August 9, 2024
-
-FURTHER READING
-
-Catherine Agius’s killer is released from prison on parole; her relatives are shocked
-
-December 16, 2026
-
-From Birgu to the Vatican: Charles Callus’s Christmas cribs convey a message of peace and love
-
-December 16, 2026
-
-Trump says that both Russia and Ukraine have a part to play in ending the war
-
-December 15, 2026
-
-Court of Appeal confirms that Maltaticket.com must pay €100,214.34 to Heritage Malta
-
-December 18, 2026
-
-Parliament approves Budget 2027
-
-December 14, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 18:07:40 by W3 Total Cache
-
--->
-
-### Gozo Channel hit by industrial action - one vessel out of service - regular schedule suspended - TVMnews.mt
-
-- ID: 575
-- Link: https://tvmnews.mt/en/news/gozo-channel-hit-by-industrial-action-one-vessel-out-of-service-regular-schedule-suspended/
-- Published: Fri, 18 Dec 2026 15:14:37 GMT
-- Status: full text (HTTP 200, ~5193 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Gozo Channel hit by industrial action – one vessel out of service – regular schedule suspended
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Just one week before Christmas, Gozo Channel has suspended its regular schedule of trips between Malta and Gozo, and one vessel is unable to operate because of a shortage of officers.
-
-The company announced that, with effect from today, vessels are operating a shuttle service and leaving from Ċirkewwa and Mġarr as soon as they are loaded and ready to put to sea.
-
-Gozo Channel said in a statement that the Malta Tug Crew Union informed it in the past hours that the ships’ officers, known as Chiefs, decided unanimously to apply a limit on their weekly hours of work, with immediate effect and without advance notice.
-
-The company added that at the same time, several officers reported sick, and others did not agree to cover their colleagues’ shifts.
-
-In a reaction on social media, the Gozo Minister said that, based on advice the company had been given, these decisions were without legal basis.
-
-The Minister stressed that as much as workers’ rights should be respected, the rights of Gozitans to have an essential and operational service should also be respected.
-
-Minister Camilleri said he would take the necessary steps to reduce the inconvenience and for the service to be normalised as soon as possible
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-FURTHER READING
-
-Ċafċif: Where poetry meets music and the sea
-
-December 12, 2026
-
-Court orders confiscation of €1,500 from Lawrence and Emanuela Pace’s personal guarantees
-
-December 18, 2026
-
-President expresses concern about “different treatments” that can have a wrong effect on foreign workers with families in Malta
-
-December 13, 2026
-
-Two restored Francesco Zahra paintings and new lunettes inaugurated at Żurrieq church
-
-December 13, 2026
-
-Christmas fair raises funds to help RMJ Horse Rescue
-
-December 15, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 16:14:51 by W3 Total Cache
-
--->
-
-### Over €1 million invested to embellish Pjazza Ġanni Bonnici in Mosta - TVMnews.mt
-
-- ID: 576
-- Link: https://tvmnews.mt/en/news/minister-for-infrastructure-planning-and-works-jonathan-attard-and-minister-for-local-government-and-public-works-alison-zerafa-civelli-officially-inaugurated-an-embellishment-project-in-pjazza-ganni/
-- Published: Fri, 18 Dec 2026 12:54:32 GMT
-- Status: full text (HTTP 200, ~6750 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Over €1 million invested to embellish Pjazza Ġanni Bonnici in Mosta
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Minister for Infrastructure, Planning and Works Jonathan Attard and Minister for Local Government and Public Works Alison Zerafa Civelli officially inaugurated an embellishment project in Pjazza Ġanni Bonnici and the restoration of a shelter in Mosta.
-
-The project was a joint effort between Infrastructure Malta and the Department of Public Works, through an investment exceeding €1 million. Works included reconstruction of the road, improvement of below-ground services, improvement of the rainwater collection system and embellishment of the square and interventions on the historic shelter.
-
-Minister Attard stated during the inauguration that the project is an example of how investment in the infrastructure improves residents’ quality of life, while adding new value to public spaces and the locality’s historic heritage. “Infrastructure should serve the community. We want public spaces that are not just functional, but also places where people cn meet nd enjoy their locality.”
-
-Minister Alison Zerafa Civelli described this project as an example of how, through the Framework Agreement, the Government is continuing to invest directly in localities and public spaces that are part of the residents’ daily lives. “We want Local Councils to have more resources and tools to further improve their localities, as we believe investment in public spaces is a direct investment in the residents’ quality of life.”
-
-Mosta Mayor Joseph Gatt thanked both Ministries for their collaboration and investment, while emphasising the importance of public spaces continuing to improve or the benefit of residents.
-
-With an investment of over €560,000, Infrastructure Malta reconstructed Curate Calleja Street and Tower Street, improved below-ground services, the drainage system and house connections. It installed a new potable water system and Enemalta cables. A rainwater collection system has also been upgraded to avoid water seeping into the shelter, which has been cleaned up to make it accessible to the public.
-
-The Public Works Department carried out embellishment works in the square and alleys, through an investment of close to €500,000 under the Framework Agreement. This included new paving, improvement in the rainwater system, preparation for the base of a new fountain, traffic management arrangements, and the installation of four stone benches. New steps have been added, as well as a handrail around the shelter to improve safety.
-
-Pjazza Ġanni Bonnici and the shelter are linked to Mosta’s history and identity. Through these interventions, public spaces are being upgraded and added value is being given to the site.
-
-Infrastructure Malta CEO Steve Ellul, Community Projects Division Director General Architect Nadia Ellul and members of the Local Council were present, as well as Mosta residents.
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-FURTHER READING
-
-Man sentenced to two years in prison for armed robbery at grocery shop in Birkirkara
-
-December 18, 2026
-
-More establishments in Malta encouraged to welcome pets
-
-December 18, 2026
-
-Toy with darts withdrawn from the market because it poses choking hazard for children
-
-December 14, 2026
-
-Msida Local Council calls for construction of elderly care home to be postponed
-
-December 12, 2026
-
-Young woman charged in connection with Jacky’s death in New York returns home
-
-December 18, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 13:57:29 by W3 Total Cache
-
--->
-
-### Dismantling of the tanks at the 31st March plant in Birżebbuġa begins - TVMnews.mt
-
-- ID: 577
-- Link: https://tvmnews.mt/en/news/dismantling-of-the-tanks-at-the-31st-march-plant-in-birzebbuga-begins/
-- Published: Fri, 18 Dec 2026 16:59:08 GMT
-- Status: full text (HTTP 200, ~6592 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs Environment
-
-Dismantling of the tanks at the 31st March plant in Birżebbuġa begins
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-After being used for more than a century to store fuel in the heart of Birżebbuġa, Enemalta is dismantling the tanks at the 31 March 1979 plant, known among residents as the Shell tanks.
-
-The removal of the tanks means an end to the inconvenience residents of Birżebbuġa have endured for so many years, particularly due to fuel odours and tanker truck traffic.
-
-Once the site has been cleared, a project will begin to transform it into a space that will benefit the residents of Birżebbuġa.
-
-For more than a century, residents of Birżebbuġa had to contend with fuel odours, tanker truck traffic and the inconvenience associated with fuel storage. This inconvenience is now set to come to an end once and for all, as Enemalta dismantles the tanks. The site, which was an eyesore in the area and a source of nuisance for residents, will eventually be transformed into a space that benefits the community.
-
-These tanks were used by Enemalta to store fuel, including both diesel and petrol. Enemalta Executive Chairman Ryan Fava explained the process, which is being carried out with caution by the company.
-
-“In February of this year, following various works that had been carried out, we began the decommissioning of these tanks. Enemalta also took care of the decommissioning of the Shell bridge. Now that the tanks are gas-free, they are being dismantled and removed. This site will now be transformed from an industrial site into an alternative space that complements the Birżebbuġa area.”
-
-Ryan Fava, Enemalta Executive Chairman
-
-The closure of the plant was made possible thanks to a €70 million investment by Enemed in a new fuel storage and distribution facility in Ħas-Saptan. The relocation of the plant resulted in the removal of 44 tanker truck journeys that used to pass through the streets of Birżebbuġa every day.
-
-In a statement, the Ministry for Energy said that this work also includes the regeneration project for the Shell bridge and the dismantling of the 12 fuel storage tanks at San Luċjan, in Qajjenza. Through the Siċċa project, green and recreational spaces are set to be created, alongside opportunities for education, research and innovation.
-
-Energy and Environment Minister Miriam Dalli said that the removal of the tanks meant that the promise made to the residents of Birżebbuġa had been fulfilled. The last tanker truck left the plant five years ago and, following an extensive process of cleaning and decontaminating the tanks to eliminate fuel-related risks, they are now being dismantled. She explained that work will now continue to ensure that the alternative site replacing the tanks improves residents’ quality of life.
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-FURTHER READING
-
-Nearly 700 summonses and 97 charges during traffic controls held in November
-
-December 13, 2026
-
-New Israeli government opens inquiry into the October 2023 Hamas attack
-
-December 14, 2026
-
-MV Logos Hope arrives in Malta – a floating fair with 5,000 books
-
-December 14, 2026
-
-Driver punched while transporting two passengers; Police investigating
-
-December 16, 2026
-
-Auditor General’s Report – PN holds PM, Finance Minister responsible for shortcomings
-
-December 16, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 17:59:26 by W3 Total Cache
-
--->
-
-### Court of Appeal confirms that Maltaticket.com must pay €100,214.34 to Heritage Malta - TVMnews.mt
-
-- ID: 578
-- Link: https://tvmnews.mt/en/news/court-of-appeal-confirms-that-maltaticket-com-must-pay-e100214-34-to-heritage-malta/
-- Published: Fri, 18 Dec 2026 07:05:53 GMT
-- Status: full text (HTTP 200, ~6391 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Court of Appeal confirms that Maltaticket.com must pay €100,214.34 to Heritage Malta
-
-by Fiorella Pace
-
-December 18, 2026
-
-By Fiorella Pace
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-The Court of Appeal dismissed an appeal lodged by Maltaticket.com Limited against Heritage Malta and upheld a judgement ordering the company to pay the agency €100,214.34. The judgement was delivered by Chief Justice Mark Chetcuti, together with Judges Christian Falzon Scerri and Josette Demicoli.
-
-The dispute dates back to 2007, when Heritage Malta engaged Maltaticket to manage its ticketing system. The agreement was initially for a period of four years, with automatic renewal unless either party notified the other at least 180 days before its expiry.
-
-When Heritage Malta decided not to renew the contract, Maltaticket claimed that the agency had acted in bad faith and argued that discussions about a new agreement had been nothing more than a pretext.
-
-However, the Court concluded that Heritage Malta had exercised its right not to renew the agreement and had given notice within the stipulated timeframe.
-
-Maltaticket had claimed that Heritage Malta had copied the design of its tickets and the terms of sale for use in its new ticketing system. It sought compensation for this, but the Court dismissed the claim. The Court explained that, although a design or text may be protected by copyright, Maltaticket had failed to prove that it held the necessary economic rights over the terms of sale.
-
-The Court found that Heritage Malta had breached the contract in a specific case involving tickets for the Ħal Saflieni Hypogeum. While the agreement was still in force, the agency had prevented Maltaticket from selling, through its system, tickets for visits scheduled for a future date. Maltaticket was awarded €1,000 in compensation for this breach of contract.
-
-court Heritage Malta Maltaticket.com
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Fiorella Pace
-
-Gradwata fil-B. Comms (Hons). Ilha taħdem fil-ġurnaliżmu 20 sena, 14 minnhom mal-Public Broadcasting Services. Minbarra x-xogħol ġurnalistiku, mal-istazzjon nazzjonali, ipproduċiet u ppreżentat programmi u hi wkoll qarrejja tal-aħbarijiet.
-
-Related
-
-Homeless man sentenced to 11 months in prison...
-
-December 16, 2026
-
-€14,400 in compensation for Transport Malta official assaulted...
-
-December 16, 2026
-
-Man remanded in custody after admitting to breaching...
-
-December 16, 2026
-
-Two traffic fines overturned by court due to...
-
-December 12, 2026
-
-Court rejects BirdLife’s case against the opening of...
-
-December 11, 2026
-
-Admits to breaching bail conditions, ordered to pay...
-
-December 7, 2026
-
-FURTHER READING
-
-Wind is today expected to reach Force 6 in exposed areas
-
-December 12, 2026
-
-Etihad Airways to operate daily flights between Malta and Abu Dhabi from June to October
-
-December 16, 2026
-
-‘Ninni La Tibkix Iżjed’: A Maltese Christmas carol celebrated through European music tradition
-
-December 16, 2026
-
-British Police locate Jeremy Harbinson and serve him with a summons to testify in three cases
-
-December 15, 2026
-
-China earthquake leaves 60 dead, 100 injured
-
-December 14, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 08:06:27 by W3 Total Cache
-
--->
-
-### Court orders confiscation of €1,500 from Lawrence and Emanuela Pace’s personal guarantees - TVMnews.mt
-
-- ID: 579
-- Link: https://tvmnews.mt/en/news/court-orders-confiscation-of-e1500-from-lawrence-and-emanuela-paces-personal-guarantees/
-- Published: Fri, 18 Dec 2026 07:15:39 GMT
-- Status: full text (HTTP 200, ~6001 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Court orders confiscation of €1,500 from Lawrence and Emanuela Pace’s personal guarantees
-
-by Fiorella Pace
-
-December 18, 2026
-
-By Fiorella Pace
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-In a decree delivered by Magistrate Lara Lanfranco in connection with a breach of the bail conditions imposed on Lawrence and Emanuela Pace, both aged 73, the Court ordered the confiscation of €1,500 from their personal guarantees, while allowing them to remain on bail.
-
-Lawrence and Emanuela Pace, from Marsa, are accused of usury and money laundering. They were charged in February this year, along with four other members of their family.
-
-The Magistrate noted that there had been repeated breaches of the bail conditions imposed on the Paces. However, in view of the circumstances of the case and the evidence presented, she decided not to revoke their bail.
-
-Lawrence and Emanuela Pace allegedly failed on several occasions to sign at the Police station, as required under the bail conditions imposed by the Court. An inspector confirmed the missed signatures, while the defence presented a medical certificate in respect of Emanuela Pace. The Court observed that, while Emanuela Pace’s absences may have been due to medical reasons, Lawrence Pace had provided no justification for his failure to sign.
-
-Lawrence and Emanuela Pace were represented by lawyers Franco Debono, Marion Camilleri and Eman Cuschieri.
-
-breach of bail conditions court
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Fiorella Pace
-
-Gradwata fil-B. Comms (Hons). Ilha taħdem fil-ġurnaliżmu 20 sena, 14 minnhom mal-Public Broadcasting Services. Minbarra x-xogħol ġurnalistiku, mal-istazzjon nazzjonali, ipproduċiet u ppreżentat programmi u hi wkoll qarrejja tal-aħbarijiet.
-
-Related
-
-Court of Appeal confirms that Maltaticket.com must pay...
-
-December 18, 2026
-
-Homeless man sentenced to 11 months in prison...
-
-December 16, 2026
-
-€14,400 in compensation for Transport Malta official assaulted...
-
-December 16, 2026
-
-Man remanded in custody after admitting to breaching...
-
-December 16, 2026
-
-Two traffic fines overturned by court due to...
-
-December 12, 2026
-
-Court rejects BirdLife’s case against the opening of...
-
-December 11, 2026
-
-FURTHER READING
-
-Record number of students studying health and safety at work
-
-December 13, 2026
-
-Constable Johann Vella awarded Ġieh ir-Repubblika for his outstanding courage in Ta’ Ġiorni shooting
-
-December 13, 2026
-
-Jeremy Harbinson describes the Attorney General’s handling of the Vitals case as “fundamentally flawed”
-
-December 16, 2026
-
-100 kg of cocaine hidden in artificial onions in Spain has been recovered
-
-December 16, 2026
-
-Public finance: Fiscal Council approves government’s forecasts but concerned over expenditure increase
-
-December 15, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 08:16:04 by W3 Total Cache
-
--->
-
-### Woman granted bail after theft and resisting police in Sliema - TVMnews.mt
-
-- ID: 580
-- Link: https://tvmnews.mt/en/news/woman-granted-bail-after-theft-and-resisting-police-in-sliema/
-- Published: Fri, 18 Dec 2026 07:24:27 GMT
-- Status: full text (HTTP 200, ~5623 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Woman granted bail after theft and resisting police in Sliema
-
-by Fiorella Pace
-
-December 18, 2026
-
-By Fiorella Pace
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Marouska Falzon Camilleri, a 46-year-old woman from Santa Luċija, admitted that on Wednesday, at a shop in Tigné Point, Sliema, she failed to obey the orders of two Police constables, breached the public peace and resisted two Police officers. Falzon Camilleri also admitted to stealing goods worth €77 from the shop. She was further charged with becoming a recidivist as a result. The accused formally apologised for her behaviour towards the Police.
-
-Magistrate Yana Micallef Stafrace granted her bail on condition that she signs at a Police station once a week. She was ordered to deposit €1,000 and provide a personal guarantee of €10,000. The Court also ordered that a pre-sentencing report be prepared.
-
-The Magistrate also issued a restraining order in favour of the shop employees and ordered Camilleri not to approach the shop from which she had stolen.
-
-The prosecution was led by Inspector Charlon Borg. Camilleri was assisted by lawyers Kris Busietta and Alessandro Farrugia.
-
-court Sliema theft
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Fiorella Pace
-
-Gradwata fil-B. Comms (Hons). Ilha taħdem fil-ġurnaliżmu 20 sena, 14 minnhom mal-Public Broadcasting Services. Minbarra x-xogħol ġurnalistiku, mal-istazzjon nazzjonali, ipproduċiet u ppreżentat programmi u hi wkoll qarrejja tal-aħbarijiet.
-
-Related
-
-Court orders confiscation of €1,500 from Lawrence and...
-
-December 18, 2026
-
-Court of Appeal confirms that Maltaticket.com must pay...
-
-December 18, 2026
-
-Homeless man sentenced to 11 months in prison...
-
-December 16, 2026
-
-€14,400 in compensation for Transport Malta official assaulted...
-
-December 16, 2026
-
-Man remanded in custody after admitting to breaching...
-
-December 16, 2026
-
-Two traffic fines overturned by court due to...
-
-December 12, 2026
-
-FURTHER READING
-
-Nearly 700 summonses and 97 charges during traffic controls held in November
-
-December 13, 2026
-
-Man fined €3,000 for driving without a licence, colliding with car in Birkirkara
-
-December 12, 2026
-
-PL challenges Opposition prior to the Budget 2027 vote
-
-December 14, 2026
-
-Labour Party visits Civil Protection Department employees
-
-December 17, 2026
-
-Two traffic fines overturned by court due to procedural errors
-
-December 12, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 08:24:50 by W3 Total Cache
-
--->
-
-### More than 31,000 people register to donate their organs after death in 10 years - TVMnews.mt
-
-- ID: 581
-- Link: https://tvmnews.mt/en/news/more-than-31000-people-register-to-donate-their-organs-after-death-in-10-years/
-- Published: Fri, 18 Dec 2026 19:07:56 GMT
-- Status: full text (HTTP 200, ~6637 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-More than 31,000 people register to donate their organs after death in 10 years
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Over the past ten years, 31,000 people have registered to have their organs donated after their death to patients in need. This was announced by the Minister for Youth, Wellbeing and the Implementation of the Electoral Programme, Omar Farrugia, on the occasion of the tenth anniversary of the National Organ Donor Register.
-
-Following awareness campaigns highlighting the importance of this register, the number of people registered to donate their organs after death has increased by more than 2,400 over the past two and a half years. In Malta, it is estimated that approximately 260 lives have been saved since the register was established, thanks to organ donations from deceased individuals who were registered as donors.
-
-People who donate their organs after death can save up to eight other lives. This is because various organs and tissues can be recovered from the body, provided they are in a suitable condition for transplantation. These include the kidneys, lungs, liver, heart, pancreas, small intestine, and tissues such as the corneas, cartilage, ligaments and heart valves.
-
-Minister Farrugia stated that organ donation is a significant act of generosity towards people who are fighting for their lives or hoping to improve their quality of life. He also highlighted the need to raise further awareness about the importance of this register.
-
-“Everyone can make a difference in people’s lives. You can save someone else’s life, and that is the purpose of this register. The Government remains committed to ensuring that this register continues to grow so that, when people are in need, they can find the support necessary to continue living their lives. Therefore, we encourage more people to take this courageous step and register as organ donors,” stated Minister Farrugia.
-
-The President of the Transplant Support Group, Josette Parnis, said: “Today, we heard the testimonies of people who have benefited from this register, received a transplant and are now enjoying its benefits. We are also celebrating all the new individuals who are registering.”
-
-In the coming days, the Ministry will launch a collaborative campaign to raise further awareness about this subject, which has the potential to make a difference in people’s lives.
-
-organ donation
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Related
-
-Passion play to creates awareness about organ donation
-
-March 21, 2024
-
-Watch: Shirley wishes to find kidney donor to...
-
-March 15, 2024
-
-New surgery at Mater Dei permits removal of...
-
-February 26, 2024
-
-PN moves bill for organ donation to become...
-
-February 21, 2024
-
-“If we hadn’t donated our son’s organs, we...
-
-April 15, 2023
-
-“I think daily about the woman who gave...
-
-December 3, 2022
-
-FURTHER READING
-
-Record number of students studying health and safety at work
-
-December 13, 2026
-
-Repubblika calls on Government and Opposition to discuss constitutional reform
-
-December 12, 2026
-
-Constable Johann Vella awarded Ġieh ir-Repubblika for his outstanding courage in Ta’ Ġiorni shooting
-
-December 13, 2026
-
-Appeal Court confirms 3-year prison term for man who touched woman’s intimate parts during a massage
-
-December 15, 2026
-
-€20,000 pilot programme to empower people with disabilities
-
-December 14, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 20:08:49 by W3 Total Cache
-
--->
-
-### Man sentenced to two years in prison for armed robbery at grocery shop in Birkirkara - TVMnews.mt
-
-- ID: 582
-- Link: https://tvmnews.mt/en/news/man-sentenced-to-two-years-in-prison-for-armed-robbery-at-grocery-shop-in-birkirkara/
-- Published: Fri, 18 Dec 2026 07:31:43 GMT
-- Status: full text (HTTP 200, ~5488 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Current Affairs
-
-Man sentenced to two years in prison for armed robbery at grocery shop in Birkirkara
-
-by Fiorella Pace
-
-December 18, 2026
-
-By Fiorella Pace
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Riste Crvenov, a 31-year-old Macedonian man who lives in Birkirkara, admitted that on 8 December, at around 8pm, he stole €409 from a grocery shop in Triq l-Imsida, Birkirkara. He admitted that the robbery involved violence and that he was armed with a knife.
-
-Magistrate Yana Micallef Stafrace sentenced him to two years in prison, a fine of €116.47 and a three-year treatment order in view of his drug addiction. He was also ordered to repay the stolen amount within three months.
-
-Crvenov also admitted that, during the robbery, he unlawfully detained a person and that the offence was committed while he was subject to a probation order.
-
-The prosecution was led by Inspectors Keith Rizzo, Stephen Gulia and Leeroy Balzan Engerer. Lawyer Martina Muscat represented the Office of the Attorney General, while the accused was assisted by legal aid lawyer Mark Mifsud Cutajar.
-
-court theft
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Fiorella Pace
-
-Gradwata fil-B. Comms (Hons). Ilha taħdem fil-ġurnaliżmu 20 sena, 14 minnhom mal-Public Broadcasting Services. Minbarra x-xogħol ġurnalistiku, mal-istazzjon nazzjonali, ipproduċiet u ppreżentat programmi u hi wkoll qarrejja tal-aħbarijiet.
-
-Related
-
-Woman granted bail after theft and resisting police...
-
-December 18, 2026
-
-Court orders confiscation of €1,500 from Lawrence and...
-
-December 18, 2026
-
-Court of Appeal confirms that Maltaticket.com must pay...
-
-December 18, 2026
-
-Homeless man sentenced to 11 months in prison...
-
-December 16, 2026
-
-€14,400 in compensation for Transport Malta official assaulted...
-
-December 16, 2026
-
-Man remanded in custody after admitting to breaching...
-
-December 16, 2026
-
-FURTHER READING
-
-Watch: Helicopter crashes in Philippines after hitting trees
-
-December 14, 2026
-
-Nationalist Party raised €2.9 million during this year
-
-December 14, 2026
-
-€20,000 pilot programme to empower people with disabilities
-
-December 14, 2026
-
-Man arrested after being caught with drugs at a Paceville gaming establishment
-
-December 14, 2026
-
-Parliament approves Budget 2027
-
-December 14, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 08:32:34 by W3 Total Cache
-
--->
-
-### Young woman charged in connection with Jacky’s death in New York returns home - TVMnews.mt
-
-- ID: 583
-- Link: https://tvmnews.mt/en/news/young-woman-charged-in-connection-with-jackys-death-in-new-york-returns-home/
-- Published: Fri, 18 Dec 2026 09:21:03 GMT
-- Status: full text (HTTP 200, ~5443 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Foreign Affairs
-
-Young woman charged in connection with Jacky’s death in New York returns home
-
-by Elena Festari
-
-December 18, 2026
-
-By Elena Festari
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-A 15-year-old girl charged in connection with the death of a 42-year-old Chinese chef on the New York subway is set to be released from custody following a court ruling in Brooklyn.
-
-The case concerns the death of Liang Jie Cai, known as Jacky, who died on 4 December after allegedly being assaulted by three teenagers while returning home from work.
-
-The Court ordered that the girl remain under her mother’s supervision, receive her education at home and be monitored by the non-governmental organisation Good Shepherd, which must report to the Court if she breaches any of the conditions imposed on her.
-
-The girl is facing less serious charges, including attempted assault, making threats and theft of services. Her lawyer argued that she was not involved in the fatal attack on the subway platform.
-
-Meanwhile, two other teenagers, aged 17 and 13, remain in custody and are facing murder charges. The 17-year-old will be tried as an adult and has pleaded not guilty.
-
-The girl’s case is expected to continue on 11 January.
-
-Read more about the case of Liang Jie Cai
-
-Chinese chef dies after being attacked by group of youths on New York subway in the US
-
-Jacky Liang Jie Cai
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Elena Festari
-
-Elena Festari bħalissa qed tistudja l-Baċellerat fil-Ġurnaliżmu ġewwa l-MCAST. Għandha interess qawwi fil-qasam tal-marketing u l-komunikazzjoni, fejn tħobb tesplora kif il-midja u l-kontenut diġitali jinfluwenzaw lill-pubbliku.
-
-FURTHER READING
-
-PM inaugurates Palazzo Giuseppe hotel in Rabat, Gozo
-
-December 13, 2026
-
-Homeless man sentenced to 11 months in prison for stealing mobile phone from Dar Papa Franġisku
-
-December 16, 2026
-
-Court of Appeal confirms that Maltaticket.com must pay €100,214.34 to Heritage Malta
-
-December 18, 2026
-
-Etihad Airways to operate daily flights between Malta and Abu Dhabi from June to October
-
-December 16, 2026
-
-Egrant: Jonathan Ferris acquitted of perjury charge – Court deems that mistakes probably resulted from memory lapses
-
-December 14, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 10:22:24 by W3 Total Cache
-
--->
-
-### “They Were Almost There” – Six children and eight women die near Lampedusa” - TVMnews.mt
-
-- ID: 584
-- Link: https://tvmnews.mt/en/news/they-were-almost-there-six-children-and-eight-women-die-near-lampedusa/
-- Published: Fri, 18 Dec 2026 16:56:30 GMT
-- Status: full text (HTTP 200, ~5391 chars)
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Foreign Affairs
-
-“They Were Almost There” – Six children and eight women die near Lampedusa”
-
-by TVM Newsroom
-
-December 18, 2026
-
-December 18, 2026
-
-Aqra bil-
-
-Malti
-
-Six children and eight women lost their lives at sea near the island of Lampedusa last night.
-
-The eight-metre dinghy, which had departed from Libya, was carrying 49 people when it reached the southern coast of Lampedusa at around midnight.
-
-The migrants attempted to reach the shore, but the dinghy capsized, and many of them could not swim. The island’s Mayor, Filippo Mannino, said the migrants had almost made it, and that the rough seas had probably caused them to be thrown against the rocks.
-
-A further 32 migrants were rescued.
-
-“Thirty-two people were rescued immediately and transferred to the Briacola hotspot, where our medical team provided them with first aid.”
-
-Imad Dalil, Red Cross Director
-
-Footage released by the Italian Coast Guard shows the moment one of the rescue workers jumped into the sea to help one of the migrants who was in difficulty.
-
-With this tragedy, which occurred on International Migrants Day, the number of people who have lost their lives while crossing the Mediterranean this year has exceeded 1,200.
-
-Lampedusa Migration
-
-Facebook
-
-Twitter
-
-WhatsApp
-
-Copy Link
-
-Related
-
-Malta and France hold talks on migration and...
-
-December 9, 2026
-
-At least 12 persons die as migrant boat...
-
-September 4, 2024
-
-Greek coast guard faces claims of having thrown...
-
-June 17, 2024
-
-Australia to tighten visa regulations
-
-December 11, 2023
-
-Hundreds of immigrants transferred from Lampedusa to Sicily
-
-September 16, 2023
-
-Malta’s population went up to 542,000 in 2022
-
-July 10, 2023
-
-FURTHER READING
-
-Repubblika calls on Government and Opposition to discuss constitutional reform
-
-December 12, 2026
-
-Parliament approves Budget 2027
-
-December 14, 2026
-
-UK Prime Minister wants to abolish House of Lords and replace it with an elected Senate
-
-December 17, 2026
-
-Auditor General’s Report – PN holds PM, Finance Minister responsible for shortcomings
-
-December 16, 2026
-
-Public procurement remains the main area of concern for National Audit Office
-
-December 15, 2026
-
-Cookies
-
-| Contact | Privacy Policy | Terms & Conditions | I have a Story
-
-Facebook
-
-Twitter
-
-Instagram
-
-All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
-
-EN
-
-MT
-
-News
-
-Current Affairs
-
-Foreign Affairs
-
-European Union
-
-Sport
-
-TVMi
-
-LIVE
-
-TVM
-
-TVM+
-
-TVMSport+
-
-Magic
-
-Radju Malta
-
-Radju Malta 2
-
-JOBS
-
-Cookies
-
-We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
-
-Settings Accept
-
-Cookies
-
-Close
-
-Privacy Overview
-
-This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
-
-Necessary
-
-Necessary
-
-Always Enabled
-
-Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
-
-_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
-
-cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
-
-cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
-
-cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
-
-cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
-
-viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
-
-Analytics
-
-analytics
-
-Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
-
-Save & Accept
-
-; rel="https://api.w.org/"
-
-Link: ; rel="alternate"; title="JSON"; type="application/json"
-
-Link: ; rel=shortlink
-
-Minified using Disk
-
-Served from: tvmnews.mt @ 2026-12-18 17:57:11 by W3 Total Cache
-
--->
+- ID: 674
+- Link: https://tvmnews.mt/en/news/youth-who-assaulted-cab-driver-to-be-arraigned-under-summons-rather-than-arrest/
+- Published: Sat, 19 Dec 2026 14:59:46 GMT
+- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/youth-who-assaulted-cab-driver-to-be-arraigned-under-summons-rather-than-arrest/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7f4a9d956590>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
 
 ## MaltaToday
 
-### Two charged with using lifted card details from people back in Sweden to buy iPhones in Malta - MaltaToday
+### Malta with highest share of businesses experiencing major cybersecurity incidents - MaltaToday
 
-- ID: 585
-- Link: https://www.maltatoday.com.mt/news/court_and_police/146410/two_charged_with_using_lifted_card_details_from_people_back_in_sweden_to_buy_iphones_in_malta_
-- Published: Fri, 18 Dec 2026 13:43:00 GMT
+- ID: 675
+- Link: https://www.maltatoday.com.mt/news/national/146297/malta_with_highest_share_of_businesses_experiencing_major_cybersecurity_incidents
+- Published: Sat, 19 Dec 2026 05:30:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Gozo Channel fleet down to two ships as employees agree on new working hours - MaltaToday
+### Gozo needs its own economic policy, PN says - MaltaToday
 
-- ID: 586
-- Link: https://www.maltatoday.com.mt/news/national/146409/gozo_channel_fleet_down_to_two_ships_as_employees_agree_on_new_working_hours
-- Published: Fri, 18 Dec 2026 13:42:00 GMT
+- ID: 676
+- Link: https://www.maltatoday.com.mt/news/national/146418/gozo_needs_its_own_economic_policy_pn_says
+- Published: Sat, 19 Dec 2026 11:59:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### 'Nobody could touch him': estate agent ordered to repay Gozitan couple €900,000 over Bulgarian land fraud - MaltaToday
+### Police arrest drunk man after jumping from balcony onto car in St Paul’s Bay - MaltaToday
 
-- ID: 587
-- Link: https://www.maltatoday.com.mt/news/court_and_police/146414/nobody_could_touch_him_estate_agent_ordered_to_repay_gozitan_couple_900000_over_bulgarian_land_fraud
-- Published: Fri, 18 Dec 2026 15:58:00 GMT
+- ID: 677
+- Link: https://www.maltatoday.com.mt/news/court_and_police/146436/police_arrest_drunk_man_after_jumping_from_balcony_onto_car_in_st_pauls_bay
+- Published: Sat, 19 Dec 2026 14:17:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Qrendi gardener who fired shotgun to scare off neighbour given suspended sentence - MaltaToday
+### Malta to host Commonwealth Foreign Affairs Ministers Meeting next June - MaltaToday
 
-- ID: 588
-- Link: https://www.maltatoday.com.mt/news/court_and_police/146413/qrendi_gardener_who_fired_shotgun_to_scare_off_neighbour_given_suspended_sentence
-- Published: Fri, 18 Dec 2026 15:35:00 GMT
+- ID: 678
+- Link: https://www.maltatoday.com.mt/news/national/146415/malta_to_host_commonwealth_foreign_affairs_ministers_meeting_next_june
+- Published: Sat, 19 Dec 2026 09:35:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Authorities warn of fraudulent egg donation recruitment messages - MaltaToday
+### Archbishop appointed member of Vatican's Dicastery for Legislative Texts - MaltaToday
 
-- ID: 589
-- Link: https://www.maltatoday.com.mt/news/national/146405/authorities_warn_of_fraudulent_egg_donor_recruitment_messages
-- Published: Fri, 18 Dec 2026 12:29:00 GMT
+- ID: 679
+- Link: https://www.maltatoday.com.mt/news/national/146431/archbishop_appointed_member_of_vaticans_dicastery_for_legislative_texts
+- Published: Sat, 19 Dec 2026 13:35:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### MHRA calls for emergency traffic plan after Coast Road gridlock - MaltaToday
+### ADPD Chairperson says she might resign if she doesn't see internal progress by end of January - MaltaToday
 
-- ID: 590
-- Link: https://www.maltatoday.com.mt/news/national/146411/mhra_calls_for_emergency_traffic_plan_after_coast_road_gridlock
-- Published: Fri, 18 Dec 2026 13:49:00 GMT
+- ID: 680
+- Link: https://www.maltatoday.com.mt/news/national/146417/adpd_chairperson_says_she_might_resign_if_she_doesnt_see_internal_progress_by_end_of_january
+- Published: Sat, 19 Dec 2026 10:45:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### EU emission rules could drive business away from European ports, Fearne says - MaltaToday
+### Authorities discover more bodies near Lampedusa in biggest migrant crossing accident since April - MaltaToday
 
-- ID: 591
-- Link: https://www.maltatoday.com.mt/news/national/146412/eu_emission_rules_could_drive_business_away_from_european_ports_fearne_says
-- Published: Fri, 18 Dec 2026 15:35:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### More businesses could open their doors to pets under new government initiative - MaltaToday
-
-- ID: 592
-- Link: https://www.maltatoday.com.mt/news/national/146401/more_businesses_could_open_their_doors_to_pets_under_new_government_initiative
-- Published: Fri, 18 Dec 2026 11:11:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Malta takes presidency of Mediterranean research and innovation dialogue - MaltaToday
-
-- ID: 593
-- Link: https://www.maltatoday.com.mt/news/national/146408/malta_takes_presidency_of_mediterranean_research_and_innovation_dialogue
-- Published: Fri, 18 Dec 2026 13:17:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Cocaine, firearm and jewellery seized in drug trafficking operation - MaltaToday
-
-- ID: 594
-- Link: https://www.maltatoday.com.mt/news/court_and_police/146406/cocaine_firearm_and_jewellery_seized_in_drug_trafficking_operation_
-- Published: Fri, 18 Dec 2026 12:44:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Repubblika files criminal complaint over procurement failings in Ħal Far drag race track - MaltaToday
-
-- ID: 595
-- Link: https://www.maltatoday.com.mt/news/national/146399/repubblika_files_criminal_complaint_over_procurement_failings_in_al_far_drag_race_track
-- Published: Fri, 18 Dec 2026 08:49:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Trump says he has ‘nothing to hide’ after last-minute Epstein files veto - MaltaToday
-
-- ID: 596
-- Link: https://www.maltatoday.com.mt/news/world/146402/trump_says_he_has_nothing_to_hide_after_congress_overturns_epstein_files_veto
-- Published: Fri, 18 Dec 2026 11:17:00 GMT
+- ID: 681
+- Link: https://www.maltatoday.com.mt/news/world/146442/authorities_discover_more_bodies_near_lampedusa_in_biggest_migrant_crossing_accident_since_april
+- Published: Sat, 19 Dec 2026 16:19:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ## MaltaToday Comment
@@ -16522,128 +6937,149 @@ _Source failed: no usable articles in feed_
 
 ## Independent
 
+### Infrastructure Malta revamps Triq Monsinjur Mikiel Azzopardi in Siġġiewi - The Malta Independent Online
+
+- ID: 682
+- Link: https://www.independent.com.mt/articles/2026-12-19/local-news/Infrastructure-Malta-revamps-Triq-Monsinjur-Mikiel-Azzopardi-in-Siggiewi-6736295638
+- Published: Sat, 19 Dec 2026 10:04:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### TMID Editorial: The normalisation of aggression - The Malta Independent Online
+
+- ID: 683
+- Link: https://www.independent.com.mt/articles/2026-12-19/local-news/TMID-Editorial-The-normalisation-of-aggression-6736295636
+- Published: Sat, 19 Dec 2026 07:49:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
 ### Archbishop opens mother-and child hospital in Ghana - The Malta Independent Online
 
-- ID: 597
-- Link: https://www.independent.com.mt/articles/2026-12-18/local-news/Archbishop-opens-mother-and-child-hospital-in-Ghana-6736295614
+- ID: 684
+- Link: https://www.independent.com.mt/articles/2026-12-18/local/Archbishop-opens-mother-and-child-hospital-in-Ghana-6736295614
 - Published: Fri, 18 Dec 2026 09:48:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Record fleet opens 26th MAPFRE Euromed International Championships - The Malta Independent Online
+### Twenty Years of Friendship in Malta - The Malta Independent Online
 
-- ID: 598
-- Link: https://www.independent.com.mt/articles/2026-12-18/sports-others/Record-fleet-opens-26th-MAPFRE-Euromed-International-Championships-6736295613
-- Published: Fri, 18 Dec 2026 09:32:00 GMT
+- ID: 685
+- Link: https://www.independent.com.mt/articles/2026-12-19/newspaper-lifestyleculture/Twenty-Years-of-Friendship-in-Malta-6736295605
+- Published: Sat, 19 Dec 2026 07:35:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Four arrested in connection with drug trafficking in Gozo - The Malta Independent Online
+### Local - The Malta Independent Online
 
-- ID: 599
-- Link: https://www.independent.com.mt/articles/2026-12-18/local-news/Four-arrested-in-connection-with-drug-trafficking-in-Gozo-6736295620
-- Published: Fri, 18 Dec 2026 12:39:00 GMT
+- ID: 686
+- Link: https://www.independent.com.mt/local/articles/2004-04-06/local-news/Malta-To-sing-eighth-on-the-Eurovision-semi-final-night-65790?pg=21161
+- Published: Sat, 19 Dec 2026 08:30:33 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### TMID Editorial: Malta’s cocaine problem - The Malta Independent Online
+### EU Emissions Trading System must not undermine competitiveness, Fearne says - The Malta Independent Online
 
-- ID: 600
-- Link: https://www.independent.com.mt/articles/2026-12-18/newspaper-leader/TMID-Editorial-Malta-s-cocaine-problem-6736295607
-- Published: Fri, 18 Dec 2026 08:43:00 GMT
+- ID: 687
+- Link: https://www.independent.com.mt/articles/2026-12-19/local-news/EU-Emissions-Trading-System-must-not-undermine-competitiveness-Fearne-says-6736295631
+- Published: Sat, 19 Dec 2026 05:57:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Maltese teenage brothers with 10 published books between them meet Prime Minister - The Malta Independent Online
+### Archbishop Charles Scicluna appointed to Vatican's Dicastery for Legislative Texts - The Malta Independent Online
 
-- ID: 601
-- Link: https://www.independent.com.mt/articles/2026-12-18/local/Maltese-teenage-brothers-with-10-published-books-between-them-meet-Prime-Minister-6736295606
-- Published: Fri, 18 Dec 2026 08:40:00 GMT
+- ID: 688
+- Link: https://www.independent.com.mt/articles/2026-12-19/local/Archbishop-Charles-Scicluna-appointed-to-Vatican-s-Dicastery-for-Legislative-Texts-6736295641
+- Published: Sat, 19 Dec 2026 11:46:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Malta to host the Commonwealth Foreign Affairs Ministers meeting in June 2027 - The Malta Independent Online
+
+- ID: 689
+- Link: https://www.independent.com.mt/articles/2026-12-19/local/Malta-to-host-the-Commonwealth-Foreign-Affairs-Ministers-meeting-in-June-2027-6736295639
+- Published: Sat, 19 Dec 2026 10:06:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Lazio, Inter win to lead the pack in Serie A; Bayern back on track after beating Werder Bremen - The Malta Independent Online
+
+- ID: 690
+- Link: https://www.independent.com.mt/articles/2026-12-19/football/Lazio-Inter-win-to-lead-the-pack-in-Serie-A-Bayern-back-on-track-after-beating-Werder-Bremen-6736295634
+- Published: Sat, 19 Dec 2026 07:11:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Reminiscing the masters: Anthony Calleja brings the legacy of Maltese modernism into the present - The Malta Independent Online
+
+- ID: 691
+- Link: https://www.independent.com.mt/articles/2026-12-19/newspaper-lifestyleculture/Reminiscing-the-masters-Anthony-Calleja-brings-the-legacy-of-Maltese-modernism-into-the-present-6736295604
+- Published: Sat, 19 Dec 2026 07:27:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### First Malta Skills Championships concludes with four champions set for EuroSkills 2027 - The Malta Independent Online
+
+- ID: 692
+- Link: https://www.independent.com.mt/articles/2026-12-19/local/First-Malta-Skills-Championships-concludes-with-four-champions-set-for-EuroSkills-2027-6736295640
+- Published: Sat, 19 Dec 2026 11:45:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ### Government must provide a clear account Fish Fridays initiative, PN says - The Malta Independent Online
 
-- ID: 602
-- Link: https://www.independent.com.mt/articles/2026-12-18/local-news/Government-must-provide-a-clear-account-Fish-Fridays-initiative-PN-says-6736295623
+- ID: 693
+- Link: https://www.independent.com.mt/articles/2026-12-18/local/Government-must-provide-a-clear-account-Fish-Fridays-initiative-PN-says-6736295623
 - Published: Fri, 18 Dec 2026 13:33:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Gozo Channel faces disruption as officers impose limit on weekly working hours - The Malta Independent Online
-
-- ID: 603
-- Link: https://www.independent.com.mt/articles/2026-12-18/local-news/Gozo-Channel-faces-disruption-as-officers-impose-limit-on-weekly-working-hours-6736295624
-- Published: Fri, 18 Dec 2026 13:38:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Central Bank's forecast 2026-2029: Growth expected to remain steady - The Malta Independent Online
-
-- ID: 604
-- Link: https://www.independent.com.mt/articles/2026-12-18/local/Central-Bank-s-forecast-2026-2029-Growth-expected-to-remain-steady-6736295612
-- Published: Fri, 18 Dec 2026 09:30:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Repubblika requests criminal investigation into €8.9 million Ħal Far motorsport direct orders - The Malta Independent Online
-
-- ID: 605
-- Link: https://www.independent.com.mt/articles/2026-12-18/local-news/Repubblika-requests-criminal-investigation-into-8-9-million-Hal-Far-motorsport-direct-orders-6736295608
-- Published: Fri, 18 Dec 2026 08:55:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ### Tallinja għal L-istrina turns 10! This Saturday, choose the bus for a good cause - The Malta Independent Online
 
-- ID: 606
-- Link: https://www.independent.com.mt/articles/2026-12-18/local-news/Tallinja-ghal-L-istrina-turns-10-This-Saturday-choose-the-bus-for-a-good-cause-6736295619
+- ID: 694
+- Link: https://www.independent.com.mt/articles/2026-12-18/local/Tallinja-ghal-L-istrina-turns-10-This-Saturday-choose-the-bus-for-a-good-cause-6736295619
 - Published: Fri, 18 Dec 2026 12:35:00 GMT
+- Status: title-only (article fetch HTTP 403)
+
+### Updated: Gozo Channel faces disruption as officers impose limit on weekly working hours - The Malta Independent Online
+
+- ID: 695
+- Link: https://www.independent.com.mt/articles/2026-12-18/local/Gozo-Channel-faces-disruption-as-officers-impose-limit-on-weekly-working-hours-6736295624
+- Published: Fri, 18 Dec 2026 13:38:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ### Over 31,000 people registered as organ donors over the past ten years - The Malta Independent Online
 
-- ID: 607
-- Link: https://www.independent.com.mt/articles/2026-12-18/local-news/Over-31-000-people-registered-as-organ-donors-over-the-past-ten-years-6736295630
+- ID: 696
+- Link: https://www.independent.com.mt/articles/2026-12-18/local/Over-31-000-people-registered-as-organ-donors-over-the-past-ten-years-6736295630
 - Published: Fri, 18 Dec 2026 15:04:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### The BOV Foundation launches publication on ‘Moving with the Wind, Like Waves’ - The Malta Independent Online
+### Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times - The Malta Independent Online
 
-- ID: 608
-- Link: https://www.independent.com.mt/articles/2026-12-18/business-news/The-BOV-Foundation-launches-publication-on-Moving-with-the-Wind-Like-Waves-6736295629
-- Published: Fri, 18 Dec 2026 14:47:00 GMT
+- ID: 697
+- Link: https://www.independent.com.mt/articles/2026-12-19/world-news/Richard-Glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times-6736295633
+- Published: Sat, 19 Dec 2026 07:08:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### PN criticises exclusion of Gozo local councils from cat feeder grant - The Malta Independent Online
+### Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson - The Malta Independent Online
 
-- ID: 609
-- Link: https://www.independent.com.mt/articles/2026-12-18/local-news/PN-criticises-exclusion-of-Gozo-local-councils-from-cat-feeder-grant-6736295622
-- Published: Fri, 18 Dec 2026 13:29:00 GMT
+- ID: 698
+- Link: https://www.independent.com.mt/articles/2026-12-19/world-news/Luigi-Mangione-gets-more-than-35-years-in-prison-in-the-killing-of-UnitedHealthcare-s-Brian-Thompson-6736295632
+- Published: Sat, 19 Dec 2026 06:59:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Social protection accounts for more than one-fourth of government expenditure – NSO - The Malta Independent Online
+### The UK wants to abolish the House of Lords after 700 years. Here's what that means - The Malta Independent Online
 
-- ID: 610
-- Link: https://www.independent.com.mt/articles/2026-12-18/local/Social-protection-accounts-for-more-than-one-fourth-of-government-expenditure-NSO-6736295615
-- Published: Fri, 18 Dec 2026 10:04:00 GMT
+- ID: 699
+- Link: https://www.independent.com.mt/articles/2026-12-19/world-news/The-UK-wants-to-abolish-the-House-of-Lords-after-700-years-Here-s-what-that-means-6736295635
+- Published: Sat, 19 Dec 2026 07:16:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### More than 100 swimmers sign up to join Neil Agius for L-Istrina on Boxing Day - The Malta Independent Online
+### Local - The Malta Independent Online
 
-- ID: 611
-- Link: https://www.independent.com.mt/articles/2026-12-18/human/More-than-100-swimmers-sign-up-to-join-Neil-Agius-for-L-Istrina-on-Boxing-Day-6736295616
-- Published: Fri, 18 Dec 2026 10:34:00 GMT
+- ID: 700
+- Link: https://www.independent.com.mt/local/articles/2005-02-26/local-news/articles/2026-12-12/local-news/KM-Malta-Airlines-does-not-require-pilots-to-speak-a-word-of-Maltese-David-Casa-6736295440
+- Published: Fri, 18 Dec 2026 09:58:18 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### MHRA calls for traffic management to become a central pillar of national resilience - The Malta Independent Online
+### Others - The Malta Independent Online
 
-- ID: 612
-- Link: https://www.independent.com.mt/articles/2026-12-18/local/MHRA-calls-for-traffic-management-to-become-a-central-pillar-of-national-resilience-6736295621
-- Published: Fri, 18 Dec 2026 12:39:00 GMT
+- ID: 701
+- Link: https://www.independent.com.mt/archive/sports-others?pg=4
+- Published: Wed, 05 Sep 2018 04:09:11 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Ġanni Bonnici Square in Mosta given new lease of life after €1 million project - The Malta Independent Online
+### News - The Malta Independent Online
 
-- ID: 613
-- Link: https://www.independent.com.mt/articles/2026-12-18/local-news/Ganni-Bonnici-Square-in-Mosta-given-new-lease-of-life-after-1-million-project-6736295618
-- Published: Fri, 18 Dec 2026 12:26:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Around 500 children and adolescents with ADHD to benefit from new free medication - The Malta Independent Online
-
-- ID: 614
-- Link: https://www.independent.com.mt/articles/2026-12-17/local/Around-500-children-and-adolescents-with-ADHD-to-benefit-from-new-free-medication-6736295572
-- Published: Thu, 17 Dec 2026 10:38:00 GMT
+- ID: 702
+- Link: https://www.independent.com.mt/archive/local-news/1000?pg=2
+- Published: Sat, 23 Mar 2024 06:18:11 GMT
 - Status: title-only (article fetch HTTP 403)

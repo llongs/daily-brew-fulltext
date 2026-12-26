@@ -131,8 +131,20 @@
       "date": "2026-12-25",
       "generated_at": "2026-12-25T06:01:27.387225+01:00",
       "total": 540
+    },
+    "2026-12-26.json": {
+      "categories": {
+        "China Important News": 136,
+        "International Important News": 292,
+        "Malta Local News": 47,
+        "Malta Local Opinions": 2,
+        "Taiwan Representative Office News": 0
+      },
+      "date": "2026-12-26",
+      "generated_at": "2026-12-26T05:42:21.894012+01:00",
+      "total": 477
     }
   },
-  "latest": "2026-12-25.json",
-  "updated_at": "2026-12-25T06:01:27.387225+01:00"
+  "latest": "2026-12-26.json",
+  "updated_at": "2026-12-26T05:42:21.894012+01:00"
 }

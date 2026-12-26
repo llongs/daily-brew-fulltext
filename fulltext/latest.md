@@ -1,1755 +1,3914 @@
-# Malta full-text digest — 2026-12-25
+# Malta full-text digest — 2026-12-26
 
-Run: 2026-12-25 04:35 UTC (GitHub-hosted ubuntu-latest runner)
+Run: 2026-12-26 04:35 UTC (GitHub-hosted ubuntu-latest runner)
 
-Full text: Lovin Malta, Times of Malta
-Title-only: MaltaToday, MaltaToday Comment, Independent
-Failed this run: Newsbook, The Shift
+Full text: Newsbook, The Shift, Lovin Malta, Times of Malta, TVM
+Title-only: MaltaToday, Independent
+Failed this run: MaltaToday Comment
 
 Title-only means the article page could not be fetched from the runner (MaltaToday and Independent have returned Cloudflare 403 since 2026-11-07); the title and direct link are recorded instead. A successful fetch is kept as full text.
 Mode: incremental -- this run fetched every article not seen in previous fulltext/*.md documents or store/*.jsonl records (Times: lastmod within 48h; Google News: 2-day window; no per-source count cap). New articles carry incrementing IDs; see store/manifest.json.
-Counts: Newsbook: 0 total (0 new this run); The Shift: 0 total (0 new this run); Lovin Malta: 12 total (12 new this run); Times of Malta: 44 total (44 new this run), 86 already seen; TVM: 21 total (21 new this run), 22 already seen; MaltaToday: 5 total (5 new this run), 11 already seen; MaltaToday Comment: 2 total (2 new this run), 2 already seen; Independent: 28 total (28 new this run), 34 already seen.
+Counts: Newsbook: 9 total (9 new this run), 1 already seen; The Shift: 4 total (4 new this run), 6 already seen; Lovin Malta: 4 total (4 new this run), 8 already seen; Times of Malta: 10 total (10 new this run), 85 already seen; TVM: 15 total (15 new this run), 22 already seen; MaltaToday: 4 total (4 new this run), 5 already seen; MaltaToday Comment: 0 total (0 new this run), 2 already seen; Independent: 8 total (8 new this run), 24 already seen.
 
 ## Newsbook
 
-_Source failed: HTTPSConnectionPool(host='newsbook.com.mt', port=443): Max retries exceeded with url: /en/category/news/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='newsbook.com.mt', port=443) at 0x7fd78d8dd250>, 'Connection to newsbook.com.mt timed out. (connect timeout=30)'))_
+### Record number of attendees for Caritas Christmas Day lunch
+
+- ID: 1358
+- Link: https://newsbook.com.mt/en/record-number-of-attendees-for-caritas-christmas-day-lunch/
+- Published: Fri, 25 Dec 2026 17:00:19 +0000
+- Status: full text (HTTP 200, ~4325 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Church
+
+Local
+
+Record number of attendees for Caritas Christmas Day lunch
+
+Add as a preferred
+
+source on Google
+
+By
+
+Neil Camilleri -
+
+December 25, 2026 6:00 PM
+
+Ritratt: Arċidjoċesi ta' Malta
+
+A record 660 people attended the Christmas Day lunch organised by Caritas and held at the Archbishop’s Curia in Floriana.
+
+The initiative, now marking its 11th year, offers a Christmas gathering for people who lack the means to prepare a festive meal or would otherwise spend the celebrations on their own. Around 600 people were served last year.
+
+Attendees were served soup, turkey with roast potatoes and vegetables, and desert. They also received handmade Chrismas cards while children received gifts.
+
+More than a hundred volunteers worked behind the scenes to serve food and a Christmas atmosphere to the attendees, whose ages ranged from 5 months to 95 years.
+
+1 of 5
+
+Ritratt Caritas
+
+Ritratt: Caritas
+
+Ritratt: Caritas
+
+Ritratt: Caritas
+
+Ritratt: Caritas
+
+Archbishop Charles Scicluna blessed the food and those present. He was accompanied by Auxiliary Bishop Joseph Galea-Curmi.
+
+Prime Minister Robert Abela and Opposition Leader Alex Borg also attended.
+
+Apart from serving lunch to those who attended, the organisers delivered meals, through Marta’s Kitchen, to those who could not attend because of health or mobility difficulties.
+
+Residents from Caritas Malta’s therapeutic communities were involved in the organisation of the lunch. This included participants in its Persons in Prisons (PIP) programme, who helped prepare and serve the meal.
+
+Kitchen Concepts provided the food, which was prepared at Vecchia Napoli restaurants with the support of The Alfred Mizzi Foundation.
+
+Traditional Christmas sweets will be prepared by the President of Malta’s kitchen, while the band X-Tend provided music and entertainment for the 11th consecutive year.
+
+1 of 4
+
+Ritratt: Arċidjoċesi ta' Malta
+
+Ritratt: Arċidjoċesi ta' Malta
+
+Ritratt: Arċidjoċesi ta' Malta
+
+Ritratt: Arċidjoċesi ta' Malta
+
+Stay updated. Download the free app.
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article Tanker crew member medically evacuated by AFM
+
+Neil Camilleri
+
+Neil Camilleri huwa d-Deputy News Manager ta' Newsbook Malta.
+
+MORE ARTICLES
+
+Man facing 16 charges over Valletta brawl granted bail
+
+Damian Micallef December 24, 2026
+
+James Manfre, who allegedly assaulted a police inspector and threatened to kill him and his colleagues, has been granted bail against a €3,500 deposit and a €6,000 personal guarantee.
+
+BOV and APS experience disruptions amid cyber threat concerns
+
+Damian Micallef December 24, 2026
+
+APS Bank temporarily suspended its online banking services amid reports of cyber threats targeting banking infrastructure, following service disruptions experienced by BOV customers on Wednesday.
+
+How a young boy in Luqa started a national Christmas tradition
+
+Damian Micallef December 24, 2026
+
+Dating back to Christmas Eve in 1883, the traditional Christmas sermon delivered by a child has become one of Malta’s most cherished religious and cultural customs, bringing generations together to celebrate the birth of Jesus Christ.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+Make room for Jesus to truly celebrate Christmas – Bishop Teuma
+
+December 24, 2026
+
+Franciscan friars celebrate Christmas with a message of unity in diversity
+
+December 24, 2026
+
+“May this peace of Christmas grow and spread throughout the world”...
+
+December 25, 2026
+
+### Tanker crew member medically evacuated by AFM
+
+- ID: 1359
+- Link: https://newsbook.com.mt/en/tanker-crew-member-medically-evacuated-by-afm/
+- Published: Fri, 25 Dec 2026 15:34:03 +0000
+- Status: full text (HTTP 200, ~3656 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Local
+
+Tanker crew member medically evacuated by AFM
+
+Add as a preferred
+
+source on Google
+
+By
+
+Neil Camilleri -
+
+December 25, 2026 4:34 PM
+
+Ritratt: Forzi Armati ta' Malta
+
+A sailor who was involved in a medical emergency was airlifted to Mater Dei Hospital by the Armed Forces of Malta this morning.
+
+The AFM said that its Rescue Coordination Centre (RCC) was notified to a medical emergency involving a crew member aboard a tanker located east of Malta.
+
+Following the request, an Armed Forces of Malta helicopter was dispatched to the vessel to carry out the medical evacuation.
+
+Upon reaching the tanker, the helicopter landed on the vessel’s deck, allowing the crew member to be safely evacuated.
+
+The helicopter proceeded to Mater Dei Hospital, where it landed on the hospital’s helipad. The patient was then handed over to Mater Dei Hospital medical personnel for further assessment and treatment.
+
+Stay updated. Download the free app.
+
+TAGS
+
+Armed Forces Of Malta
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article Watch: “Let us rediscover what it means to be human and act with humanity” – Pope Leo XIV
+
+Next article Record number of attendees for Caritas Christmas Day lunch
+
+Neil Camilleri
+
+Neil Camilleri huwa d-Deputy News Manager ta' Newsbook Malta.
+
+RELATED ARTICLES MORE FROM AUTHOR
+
+Local
+
+Two woman brought ashore from rescue ship off Malta
+
+Local
+
+Controlled explosions continue at Siġġiewi fireworks factory site
+
+Local
+
+Swimmer airlifted to safety from Dragonara cave
+
+Local
+
+Two medically evacuated from oil tanker
+
+Local
+
+Ship passenger medically evacuated
+
+Local
+
+Sailor medically evacuated after suffering grievous hand injury at sea
+
+MORE ARTICLES
+
+Students use 3D printing to help people with limited mobility
+
+Damian Micallef December 24, 2026
+
+Young entrepreneurs behind Easy Grip met Speaker Carmelo Abela to discuss their initiative aimed at making everyday tasks more accessible to people with limited mobility.
+
+The Archbishop’s liturgical celebrations for the Christmas period
+
+John Paul Cordina December 24, 2026
+
+As is custom, the Christmas period will see Archbishop Charles Scicluna lead a series of liturgical celebrations that commence on Christmas Eve and which will be open to the public.
+
+Metsola calls for unity, hope and peace in Christmas message
+
+Damian Micallef December 24, 2026
+
+European Parliament President Roberta Metsola has called for solidarity and unity in her Christmas message, remembering those affected by war, loneliness and hardship.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+Watch: Malta’s Santa Claus and his collection of over 600 nativity...
+
+December 24, 2026
+
+15-year-old girl reported missing
+
+December 24, 2026
+
+Gozo Tourism Association welcomes Franco Mercieca’s appointment
+
+December 24, 2026
+
+### Watch: âLet us rediscover what it means to be human and act with humanityâ – Pope Leo XIV
+
+- ID: 1360
+- Link: https://newsbook.com.mt/en/watch-let-us-rediscover-what-it-means-to-be-human-and-act-with-humanity-pope-leo-xiv/
+- Published: Fri, 25 Dec 2026 11:25:47 +0000
+- Status: full text (HTTP 200, ~5422 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Church
+
+International
+
+Watch: “Let us rediscover what it means to be human and act with humanity” – Pope Leo XIV
+
+Add as a preferred
+
+source on Google
+
+By
+
+Neil Camilleri -
+
+December 25, 2026 12:25 PM
+
+Pope Leo XIV said today that God is the light that shines bright and protects us from the darkness which is still present but does not overcome the light.
+
+The Pontiff was delivering his traditional Christmas Urbi et Orbi message from the Vatican.
+
+“The mystery we celebrated last night needs no words, rather it needs silence. I feel the need and duty to call for renewed awakening of conscience,” said the Pope.
+
+“The age in which we live, which is marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our conscuence. God became man for us. Let us wake up and rise. Let us recover our awarness of what it means to be human and act with humanity.”
+
+The Pope said it is only the Creator who can awaken us and awaken in us the magnificent humanity for which we were created.
+
+“Only God’s love can awaken us from the slumber of reason and responbislity that lies at the root of so many tragedies afflicting our humanity.
+
+Ritratt: Vatican Media
+
+The light shines in the darkness. The darkness does not overcome the light. Yet how resistant the darkness is, how much it still surrounds us. It is the darkness and cold that children are suffering in Ukraine, where civilian casualties are mounting. It is the suffering of the children of Gaza, where there is insufficient humanitarian aid and where people have been afflicted by recent heavy rains. It is the hunger of the children of Sudan, a country ravaged by a seemingly endless civil war. It is the darkness of countless conflicts that are being fought around the world at this very moment. It is the darkness and cold endured by abandoned children and orphans, by those who suffer violence and are forced to live in the streets. By the children denied the right to be born. By the homeless, and those who have lost the joy of living and the meaning of life. The darkness enveloping so many of our cities where violence is on the rise, especially among young people. It is the darkness of humanity wounded by sin, which is the source of every darkness.”
+
+“Yet in the darkness of night, his star shines. It helps us to reawaken and look beyond the gloom. This is the true light that illuminates the world. Do not be afraid for the angels annoucned to you that this frail little child will be our comfort and joy, and will finally bring us peace. Let us open our hearts to him, to the good, the true and the beautiful. People of goodwill, we are all loved, all precious in God’s eyes. For us he became man.”
+
+The Pope expressed gratitude to the priests, to all the dicsciples of Jesus, to all men and women of goodwill, and to those who work for peace, foster harmony and heal divisions.
+
+“Jesus is the Prince of Peace. May the peace of the Lord be with you all.”
+
+At the end of his message, Pope Leo delivered his blessing in several languages.
+
+Stay updated. Download the free app.
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article “Jesus came to light up the hearts darkened by weakness and sin” – Archbishop
+
+Next article Tanker crew member medically evacuated by AFM
+
+Neil Camilleri
+
+Neil Camilleri huwa d-Deputy News Manager ta' Newsbook Malta.
+
+MORE ARTICLES
+
+Record number of attendees for Caritas Christmas Day lunch
+
+Neil Camilleri December 25, 2026
+
+A record 660 people attended the Christmas Day lunch organised by Caritas and held at the Archbishop’s Curia in Floriana.
+
+Keep some cash, but no need for panic – Malta bankers
+
+John Paul Cordina December 23, 2026
+
+The Malta Bankers’ Association echoed the European Central Bank’s recommendation to keep some cash in hand as a precaution against potential disruptions caused by cyber attacks, but insisted that there was no need to panic and carry out “unnecessary or excessive” bank withdrawals.
+
+Franco Mercieca sworn in as tourism minister
+
+John Paul Cordina December 23, 2026
+
+Franco Mercieca was sworn in as tourism minister on Wednesday, a day after the resignation of his predecessor Jo Etienne Abela, in an appointment which saw one Gozitan surgeon replaced by another.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+The Archbishop’s liturgical celebrations for the Christmas period
+
+December 24, 2026
+
+“Jesus came to light up the hearts darkened by weakness and...
+
+December 25, 2026
+
+Record number of attendees for Caritas Christmas Day lunch
+
+December 25, 2026
+
+### âJesus came to light up the hearts darkened by weakness and sinâ – Archbishop
+
+- ID: 1361
+- Link: https://newsbook.com.mt/en/jesus-came-to-light-up-the-hearts-darkened-by-weakness-and-sin-archbishop/
+- Published: Fri, 25 Dec 2026 09:46:34 +0000
+- Status: full text (HTTP 200, ~7432 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Church
+
+Local
+
+“Jesus came to light up the hearts darkened by weakness and sin” – Archbishop
+
+Updated 04:39 PM
+
+Add as a preferred
+
+source on Google
+
+By
+
+Neil Camilleri -
+
+December 25, 2026 10:46 AM
+
+Ritratt: Arċidjoċesi ta’ Malta
+
+Archbishop Charles Scicluna has urged Christians not to be afraid to open their hearts to Jesus and welcome him into their lives, reminding them that the message of Christmas is one of joy and hope, capable of illuminating even the darkest hearts clouded by weakness and sin.
+
+In his homily during Midnight Mass, the Archbishop focused on the announcement of Jesus’ birth to the shepherds of Bethlehem, as recounted in the Gospel according to St Luke. He noted that the announcement took place at night, when the angel of the Lord appeared to the shepherds and the glory of the Lord shone around them, leaving them overwhelmed with great fear.
+
+He recalled that in Scripture, those who encounter the presence of God are often overcome by fear, so much so that both Zechariah and Mary of Nazareth were reassured with the words: “Do not be afraid!” The Archbishop explained that in the presence of God, human beings recognise how small and sinful they are, but also how holy, loving and merciful God is.
+
+“‘Do not be afraid!’ What a beautiful invitation the angel makes to the shepherds of Bethlehem,” the Archbishop said, stressing that the Christmas announcement is one of great joy for all people and a light shining in the darkness.
+
+1 of 4
+
+Ritratt: Arċidjoċesi ta’ Malta
+
+Ritratt: Arċidjoċesi ta’ Malta
+
+Ritratt: Arċidjoċesi ta’ Malta
+
+Ritratt: Arċidjoċesi ta’ Malta
+
+He also recalled the angel’s words announcing to the shepherds that a Saviour, the Messiah and the Lord had been born in Bethlehem, and that the sign given to them would be a baby wrapped in swaddling clothes and lying in a manger.
+
+The Archbishop invited Christians to pause and reflect on this mystery of love, humility and consolation, and to pray that the light of Christ would also shine in their hearts, even when they are darkened by weakness and sin.
+
+He concluded his homily with the words: “May this also be our decision: to approach the manger of Bethlehem and, as we see a little baby, worship the God who, because he loves us, has saved us.”
+
+His homily followed the traditional children’s sermon.
+
+Meanwhile, earlier, during a Mass celebrated at St John’s Co-Cathedral in Valletta, the Archbishop again referred to the angel’s invitation to Joseph not to be afraid to take Mary into his home, saying that this was an invitation extended to each and every one of us on this holy night.
+
+He explained that this invitation means that we should not be afraid, but should open our hearts and welcome Mary and her son into our lives. He also recalled that the name Jesus means that God saves, while the name Emmanuel means that God is with us.
+
+The Archbishop concluded by encouraging Christians, just as Joseph did, to do what the Lord asks of them, not to be afraid to open their hearts, and to recognise Jesus as their Saviour and the God who is with us.
+
+Christmas Day homily
+
+Archbishop Charles Scicluna has urged Christians not to be afraid to open their hearts to Jesus and welcome him into their lives, describing the message of Christmas as one of joy, hope and light capable of illuminating even the darkest hearts.
+
+In his Christmas homily, the Archbishop reflected on the Gospel account of the angel appearing to shepherds in the fields of Bethlehem at night, announcing the birth of the Saviour.
+
+He highlighted the shepherds’ fear at encountering the presence of God, explaining that such a reaction is common in Scripture, where people become aware of their own weaknesses and sins in the face of God’s holiness and love.
+
+However, the angel’s message was one of reassurance: “Do not be afraid, for I bring you good news of great joy.”
+
+Archbishop Scicluna said the Christmas announcement was a message of joy for all people, describing it as a light shining in the darkness.
+
+He invited Christians to reflect on the humility and love embodied by the newborn Jesus, who was laid in a manger, yet was proclaimed by the angel as the Saviour, the Messiah and the Lord.
+
+The Archbishop encouraged the faithful to approach the manger in Bethlehem, as the shepherds did, and contemplate the mystery of a God who became a small and vulnerable child out of love for humanity.
+
+He urged Christians to allow the light of Christ to shine in their hearts, despite their weaknesses and sins, and to embrace the Christmas message of salvation and hope.
+
+Stay updated. Download the free app.
+
+TAGS
+
+Christmas
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article Teatru Salesjan is becoming a thriving cultural hub
+
+Next article Watch: “Let us rediscover what it means to be human and act with humanity” – Pope Leo XIV
+
+Neil Camilleri
+
+Neil Camilleri huwa d-Deputy News Manager ta' Newsbook Malta.
+
+RELATED ARTICLES MORE FROM AUTHOR
+
+Church
+
+Make room for Jesus to truly celebrate Christmas – Bishop Teuma
+
+Lifestyle
+
+Watch: From Malta to Japan: Thousands of letters find their way to Santa’s post office
+
+Lifestyle
+
+Vintage buses bring Christmas cheer to the streets of Pembroke
+
+Lifestyle
+
+Watch: Giant Christmas tree lifted into place in Vatican City
+
+Business
+
+Lidl launches international Christmas campaign: discovering the magic of enjoyment is more to value
+
+Local
+
+Children left empty-handed despite being promised a Christmas gift
+
+MORE ARTICLES
+
+Students use 3D printing to help people with limited mobility
+
+Damian Micallef December 24, 2026
+
+Young entrepreneurs behind Easy Grip met Speaker Carmelo Abela to discuss their initiative aimed at making everyday tasks more accessible to people with limited mobility.
+
+Metsola calls for unity, hope and peace in Christmas message
+
+Damian Micallef December 24, 2026
+
+European Parliament President Roberta Metsola has called for solidarity and unity in her Christmas message, remembering those affected by war, loneliness and hardship.
+
+President urges Maltese living abroad to keep their language alive
+
+Damian Micallef December 24, 2026
+
+President Myriam Spiteri Debono has called on the Maltese diaspora to preserve its language, culture and traditions in her Christmas and New Year message.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+Record number of attendees for Caritas Christmas Day lunch
+
+December 25, 2026
+
+The Archbishop’s liturgical celebrations for the Christmas period
+
+December 24, 2026
+
+Watch: “Let us rediscover what it means to be human and...
+
+December 25, 2026
+
+### âMay this peace of Christmas grow and spread throughout the worldâ â Pope Leo XIV
+
+- ID: 1362
+- Link: https://newsbook.com.mt/en/may-this-peace-of-christmas-grow-and-spread-throughout-the-world-pope-leo-xiv/
+- Published: Fri, 25 Dec 2026 08:18:57 +0000
+- Status: full text (HTTP 200, ~7943 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Church
+
+International
+
+“May this peace of Christmas grow and spread throughout the world” – Pope Leo XIV
+
+Add as a preferred
+
+source on Google
+
+By
+
+Neil Camilleri -
+
+December 25, 2026 9:18 AM
+
+Pope Leo XIV prayed on Christmas Eve that the peace of Christmas would spread throughout the world.
+
+The Pontiff was celebrating Mass during the Night on the Solemnity of the Nativity of the Lord, at St Peter’s Basilica at the Vatican. Around 6,000 people filled St. Peter’s Basilica.
+
+Before beginning the celebration, he greeted the thousands gathered outside in the Square, wishing them all a merry and blessed Christmas.
+
+The Pope reminded everyone that “we are no longer alone” and stressed that with God’s help, “we can take up once again the tangled threads of our present circumstances and untangle them into strands of hope.”
+
+“On this holy night, it is such a joy to be able to celebrate our faith together, our faith in God made man, God who is born as Emmanuel, God with us,” the Pope said. No matter where people were watching, he reminded them that “we are all united in celebrating this holy night, the night on which Jesus is born anew in our hearts, in our families and in our communities.”
+
+In his homily, the Pope reflected on the solemn proclamation—The Nativity of our Lord Jesus Christ—an ancient text that places Jesus’ birth within the events of salvation history, the promises of the Old Testament, and the founding of Rome.
+
+Amid the great events mentioned, a child is born, “unknown to most, seemingly insignificant in comparison with so many momentous occurrences, and yet a unique event of salvation for the entire human race.”
+
+The Pope pointed out that most people at that time would not have thought twice about the birth of a child in Bethlehem. Yet, it is precisely in that little town, “unbeknownst to all,” that God offered his answer to “the longing for joy, light, freedom, peace and life of men and women in every age and place” as the Prophet Isaiah described.
+
+The words of the prophet were spoken at a time marked by anxiety, invasions, uncertainty, wars, and instability. Despite this, he announces, in God’s name, the birth of a child that will be “a good father, a mighty king, a wise guide and an advocate of peace and justice” for his people.
+
+“ We are no longer alone”
+
+Pope Leo explained the world that Isaiah describes is emblematic of the many times in human history where people have found themselves “powerless to heal the wounds caused by its own errors, injustices and deceptions, anxiously waiting for an event or a person capable of untangling seemingly insoluble knots.”
+
+This centuries-old expectation was answered once and for all in the Incarnation. By becoming man, the Pope noted how God gave us a way to live: sharing with others. He prepared an example for us to follow.
+
+This Mass reminds us all that we are not alone anymore. God is with us. Moreover, Pope Leo encouraged everyone that with God’s help, “we can take up once again the tangled threads of our present circumstances, untangle them into strands of hope, and together weave, upon the loom of life, patterns of holiness for the future.”
+
+“The way of life is found in charity, humility and self-giving,” he explained. When we become small and lay ourselves at the feet of the God who became man, then and only then, the Pope stressed can we discover a beauty “with which no other work or creature in this world can compare, namely the image of the Creator.”
+
+Ritratt: Vatican News
+
+Once we recognize the presence of Christ, we can begin to serve him in our brothers and sisters. Pope Leo highlighted that God’s love made visible in Jesus can transform us and make us into living signs of God’s charity and mercy.
+
+“Thanks to him, we can see in every person, whatever their circumstances or background, the possibility of a saving encounter, a gift to be discovered and welcomed, and a seedling of life to be nurtured, so that it may grow and shine forth in all its fullness,” he underlined.
+
+“ Be like the shepherds”
+
+Contemplating God’s love—both in ourselves and around us—can help us overcome evil and push us toward goodness.
+
+Turning to the words of St. Augustine, the Pope explained that God became man to illustrate the fragility to which man had fallen “by his own fault” and from what fragility he had been delivered.
+
+Closing, Pope Leo invited everyone to be like the shepherds—the first people to see Jesus after his birth—because in their simplicity, and through the angels’ words, they were able to understand the source of their own beauty.
+
+Moreover, they grasped an invitation to live as children of God. The Pope challenged everyone to start again with renewed zeal, “casting off everything that prevents us from hearing the voice of God, adoring him in the beauty of his humanity, and serving him in our own humanity, especially wherever it is wounded or humiliated.”
+
+“May the Blessed Virgin, a silent and loving presence, together with Joseph, at the side of the little Jesus, assist us. And may this peace of Christmas grow and spread throughout the world today.”
+
+Stay updated. Download the free app.
+
+TAGS
+
+Pope
+
+Vatican
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article Christmas Day Mass from St Paul’s Cathedral, Mdina
+
+Next article Teatru Salesjan is becoming a thriving cultural hub
+
+Neil Camilleri
+
+Neil Camilleri huwa d-Deputy News Manager ta' Newsbook Malta.
+
+RELATED ARTICLES MORE FROM AUTHOR
+
+Church
+
+‘God does not shout but knocks’: Pope urges Christians to find stillness this Advent
+
+Lifestyle
+
+Watch: Giant Christmas tree lifted into place in Vatican City
+
+Church
+
+Maltese and Gozitan mayors meet Pope Leo XIV at the Vatican
+
+Church
+
+St Peter’s Basilica gets terrace cafe, translated mass for 400th birthday
+
+Church
+
+Seven Maltese inmates to attend Jubilee of Hope in the Vatican
+
+Church
+
+Malta football team to meet Pope Leo XIV before World Cup qualifiers
+
+MORE ARTICLES
+
+Man who killed Jean Paul Busuttil jailed for 37 years
+
+John Paul Cordina December 23, 2026
+
+The man who shot businessman Jean Paul Busuttil dead in an apparent road-rage shooting in Bidnija last year has been jailed for 37 years after pleading guilty to the crime.
+
+Man facing 16 charges over Valletta brawl granted bail
+
+Damian Micallef December 24, 2026
+
+James Manfre, who allegedly assaulted a police inspector and threatened to kill him and his colleagues, has been granted bail against a €3,500 deposit and a €6,000 personal guarantee.
+
+Watch: Archbishop urges ‘the gift of love and respect’ this Christmas
+
+John Paul Cordina December 24, 2026
+
+Archbishop Charles Scicluna urged Maltese society to give one another “the gift of love and respect” in a Christmas message which emphasised the importance of a welcoming society.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+The Archbishop’s liturgical celebrations for the Christmas period
+
+December 24, 2026
+
+How a young boy in Luqa started a national Christmas tradition
+
+December 24, 2026
+
+Make room for Jesus to truly celebrate Christmas – Bishop Teuma
+
+December 24, 2026
+
+### Watch: President appeals for dialogue and greater solidarity in Christmas message
+
+- ID: 1363
+- Link: https://newsbook.com.mt/en/president-appeals-for-dialogue-and-greater-solidarity-in-christmas-message/
+- Published: Thu, 24 Dec 2026 20:00:00 +0000
+- Status: full text (HTTP 200, ~5630 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Local
+
+Watch: President appeals for dialogue and greater solidarity in Christmas message
+
+Add as a preferred
+
+source on Google
+
+By
+
+John Paul Cordina -
+
+December 24, 2026 9:00 PM
+
+Read in
+
+Malti .
+
+President Myriam Spiteri Debono said that it was a collective duty to be welcoming to one another so that society could become healthier, more united and more solidary in her message for Christmas and the New Year.
+
+The president’s message, broadcast as is custom on Christmas Eve, came less than two weeks after a Republic Day speech which saw her express various concerns about the state of the country, not least the budget measures affecting third-country nationals without long-term residency status. In contrast, her message for the festive season focused on the positives, albeit with a pointed appeal for a more welcoming society.
+
+Spiteri Debono expressed satisfaction at the country’s economic performance, and highlighted a number of budget measures which supported various swathes of society.
+
+“Is enough being done? Without a doubt, one can always do more; the people rightfully aspire to be better, and so it should be,” she said. “But when one looks at the rest of the world, particularly what is happening in other EU member states, our population is in a far more secure situation, not least when it comes to employment.”
+
+The president also highlighted Malta’s focus on peace and dialogue in its international relations as she argued that Maltese society should take a similar approach at home.
+
+“In the same spirit that our country keeps making its contribution to dialogue and peace among peoples, so too should we listen to those among us who have a different opinion, and to do so with an open mind without prejudice,” she observd.
+
+In her role as president of the republic, Spiteri Debono observed, she often met organisations and individuals who spoke of the difficulties that they faced.
+
+“It is our collective duty to welcome and embrace one another so that our society can be healthy, united and above all solidary,” she added.
+
+And in this spirit, she urged everyone to reflect on what they can contribute to their community.
+
+At this time, the president said that her thoughts were with those facing solitude, those who were experiencing their first Christmas without a loved one and those facing illness or any other tribulation in life.
+
+She also expressed gratitude to those who would be spending their Christmas caring for the sick or ensuring that other essential services keep running at a time when many gathered with their families: including those who volunteered their time.
+
+And as she brought her message to a close, she wished everyone a joyful Christmas and a new year “full of joy, peace and health.”
+
+Stay updated. Download the free app.
+
+TAGS
+
+Myriam Spiteri Debono
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article Watch: Archbishop urges ‘the gift of love and respect’ this Christmas
+
+Next article All Malta needs for Christmas is love
+
+John Paul Cordina
+
+RELATED ARTICLES MORE FROM AUTHOR
+
+Business
+
+L-Istrina bov piggy bank campaign enters its final stage
+
+Local
+
+President warns against environmental destruction in Gozo
+
+Local
+
+President: “I speak on issues that matter when it’s in the nation’s best interest”
+
+Local
+
+Three newly-appointed ambassadors present credentials to President
+
+Church
+
+Pope Leo XIV receives Myriam Spiteri Debono at Vatican
+
+Local
+
+President embarks on official visit to the Vatican
+
+MORE ARTICLES
+
+Woman jailed for defrauding elderly man of €38,000
+
+John Paul Cordina December 23, 2026
+
+A 41-year-old woman has been jailed for three years by the Gozo Court after pleading guilty to defrauding an elderly colleague of €38,000 over the years.
+
+“Jesus came to light up the hearts darkened by weakness and sin” – Archbishop
+
+Neil Camilleri December 25, 2026
+
+Archbishop Charles Scicluna has urged Christians not to be afraid to open their hearts to Jesus and welcome him into their lives, reminding them that the message of Christmas is one of joy and hope, capable of illuminating even the darkest hearts clouded by weakness and sin.
+
+How a young boy in Luqa started a national Christmas tradition
+
+Damian Micallef December 24, 2026
+
+Dating back to Christmas Eve in 1883, the traditional Christmas sermon delivered by a child has become one of Malta’s most cherished religious and cultural customs, bringing generations together to celebrate the birth of Jesus Christ.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+President urges Maltese living abroad to keep their language alive
+
+December 24, 2026
+
+Man facing 16 charges over Valletta brawl granted bail
+
+December 24, 2026
+
+Franciscan friars celebrate Christmas with a message of unity in diversity
+
+December 24, 2026
+
+### Watch: Archbishop urges âthe gift of love and respectâ this Christmas
+
+- ID: 1364
+- Link: https://newsbook.com.mt/en/archbishop-urges-the-gift-of-love-and-respect-this-christmas/
+- Published: Thu, 24 Dec 2026 19:00:00 +0000
+- Status: full text (HTTP 200, ~6194 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Church
+
+Local
+
+Watch: Archbishop urges ‘the gift of love and respect’ this Christmas
+
+Add as a preferred
+
+source on Google
+
+By
+
+John Paul Cordina -
+
+December 24, 2026 8:00 PM
+
+Read in
+
+Malti .
+
+Archbishop Charles Scicluna urged Maltese society to give one another “the gift of love and respect” in a Christmas message which emphasised the importance of a welcoming society.
+
+As in previous years, the archbishop’s Christmas message was broadcast on Christmas Eve: Gozo Bishop Anton Teuma’s own Christmas message aired earlier in the day.
+
+Archbishop Scicluna delivered his message from the Archbishop’s Curia, accompanied by a group of children which he pointedly observed “reflect our society which is growing richer in multiculturalism and has become a family of many different colours.”
+
+“After all, the message of Christmas must be a message of peace for people of goodwill. This Christmas, let us work to make our society a family where justice, peace, harmony and love prevail,” he said.
+
+This Christmas, therefore, Maltese society needed to work “towards welcoming one another in whichever circumstances each of us may be facing,” with the archbishop stressing that his thoughts were with everyone who felt burdened or needed a comforting word.
+
+Archbishop Scicluna recalled his recent visit to the HopeXchange Medical Centre in the Ghanaian city of Kumasi: a project which has its roots in Malta through the ICPE Mission (Institute for World Evangelisation). This project, he noted, was a sign of the love of the Maltese people, and of how deeply the Maltese knew how to love.
+
+Archbishop Scicluna expresses gratitude for Maltese missionaries’ work in Ghana
+
+“Yet even here among us Maltese, we need to grow in our respect for one another; to show greater respect towards everyone living on these islands, those who contribute to the good of our country and those who share life’s joys and sorrows with us,” he said, with a clear eye to the foreign nationals from outside the EU (third-country nationals) who will be facing significant fiscal burdens next year resulting from various budget measures.
+
+The archbishop stressed that love began with small steps, stressing that there were countless opportunities to show it within one’s families, among one’s friends and even towards those with whom one may not always agree.
+
+“This also applies to social media. Sometimes, we feel surrounded by harsh words that we address one another online,” he added. “What a wonderful gift it would be if we were to give one another the gift of love and respect this Christmas.”
+
+Archbishop Scicluna then extended his greetings to all the children living in Malta, stressing that adults had the responsibility to not just show them affection, but to strive to give them a better future.
+
+He wished everyone a “truly joyful Christmas,” inviting fellow Christians to seek the sacraments of Reconciliation and Holy Communion during this special period. He also urged those who had drifted away from Jesus “to draw closer to the manger in Bethlehem and experience the Lord’s support, help and comfort.”
+
+And as is customary, the archbishop imparted a blessing as he brought his Christmas message to a close.
+
+“May the Lord bless you, fill you with peace and good health, and grant you a year filled with prosperity and blessings,” he said.
+
+But the final words of the Christmas message were not his alone, as the gathered children joined in wishing everyone a merry Christmas.
+
+Stay updated. Download the free app.
+
+TAGS
+
+Archbishop Charles Scicluna
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article Watch: ‘What unites us is greater than what divides us’ – Alex Borg
+
+Next article Watch: President appeals for dialogue and greater solidarity in Christmas message
+
+John Paul Cordina
+
+RELATED ARTICLES MORE FROM AUTHOR
+
+Church
+
+Archbishop Scicluna recovering after successful procedure
+
+Church
+
+Election puts ‘a serious responsibility’ on our shoulders – Bishops
+
+Church
+
+“I admire him for finding time for mum’ – Archbishop’s sister
+
+MORE ARTICLES
+
+Tisjir mill-Qalb – Mill-Kċina tan-Nanniet now available
+
+Frederick Zammit December 24, 2026
+
+Under the theme ‘Mill-Kċina tan-Nanniet’, this year’s Tisjir mill-Qalb presents a variety of easy-to-prepare recipes. These are crafted using the traditional methods that our grandparents knew by heart, passed from generation to the next, and remembered long after the table was cleared.
+
+Franciscan friars celebrate Christmas with a message of unity in diversity
+
+Damian Micallef December 24, 2026
+
+Franciscan friars serving different Catholic communities in Malta and Gozo have shared Christmas greetings in several languages, reflecting the growing diversity within the Church.
+
+BOV and APS experience disruptions amid cyber threat concerns
+
+Damian Micallef December 24, 2026
+
+APS Bank temporarily suspended its online banking services amid reports of cyber threats targeting banking infrastructure, following service disruptions experienced by BOV customers on Wednesday.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+“Jesus came to light up the hearts darkened by weakness and...
+
+December 25, 2026
+
+Record number of attendees for Caritas Christmas Day lunch
+
+December 25, 2026
+
+Franciscan friars celebrate Christmas with a message of unity in diversity
+
+December 24, 2026
+
+### Watch: âWhat unites us is greater than what divides usâ â Alex Borg
+
+- ID: 1365
+- Link: https://newsbook.com.mt/en/watch-what-unites-us-is-greater-than-what-divides-us-alex-borg/
+- Published: Thu, 24 Dec 2026 18:30:00 +0000
+- Status: full text (HTTP 200, ~4781 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Local
+
+Watch: ‘What unites us is greater than what divides us’ – Alex Borg
+
+Add as a preferred
+
+source on Google
+
+By
+
+Damian Micallef -
+
+December 24, 2026 7:30 PM
+
+Opposition leader Alex Borg has urged people to put aside their differences and make time for one another, stressing that the spirit of Christmas should extend throughout the year.
+
+In his Christmas Eve message, Borg reflected on how the festive season brings families and communities together, offering an opportunity to reconnect with people and set disagreements aside.
+
+He said that these occasions also remind him why he chose to enter politics: to remain close to people, listen to their concerns and contribute towards improving their lives.
+
+While acknowledging the happiness that Christmas brings to many families, Borg also drew attention to those experiencing grief, health concerns and financial difficulties.
+
+He particularly remembered parents struggling to keep up with expenses while trying to make Christmas special for their children.
+
+The Opposition leader encouraged people to reach out to those who may be experiencing loneliness, whether by contacting someone they have not spoken to in a while, visiting a neighbour or welcoming someone to their Christmas table.
+
+Borg also expressed his gratitude to those working throughout the festive season to care for and protect others, as well as individuals who quietly assist those in need.
+
+He stressed that differences of opinion should not prevent people from caring for one another, highlighting the common aspirations of families for good health, happiness and support during difficult times.
+
+“What unites us is greater than what divides us. This Christmas, let us make time for one another and keep our hearts open throughout the year,” Borg said.
+
+Concluding his message, the Opposition leader wished everyone a Christmas filled with peace and love and a New Year full of hope.
+
+Stay updated. Download the free app.
+
+TAGS
+
+Alex Borg
+
+Christmas speech
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article The Archbishop’s liturgical celebrations for the Christmas period
+
+Next article Watch: Archbishop urges ‘the gift of love and respect’ this Christmas
+
+Damian Micallef
+
+RELATED ARTICLES MORE FROM AUTHOR
+
+Local
+
+“New statute for today’s party, but also for the Government of tomorrow” – Alex Borg
+
+Local
+
+Borg calls for cross-party agreement to implement Daphne inquiry recommendations
+
+Local
+
+PN supports rule of law reforms but says proposals fall short
+
+Local
+
+‘Democracy should not be taken for granted’: Borg pledges to defend it as PN prepares reforms
+
+Local
+
+Alex Borg questions government support for Gozo tourism sector over tourist tax hike
+
+Local
+
+Alex Borg calls for two-tier eco-tax, warning government acted in ‘panic’
+
+MORE ARTICLES
+
+Clint Eastwood dies, aged 96
+
+John Paul Cordina December 23, 2026
+
+Prolific American actor and director Clint Eastwood has died on Tuesday at the age of 96, a family spokesperson has confirmed.
+
+“Jesus came to light up the hearts darkened by weakness and sin” – Archbishop
+
+Neil Camilleri December 25, 2026
+
+Archbishop Charles Scicluna has urged Christians not to be afraid to open their hearts to Jesus and welcome him into their lives, reminding them that the message of Christmas is one of joy and hope, capable of illuminating even the darkest hearts clouded by weakness and sin.
+
+Malta tops EU ranking for frequent online shopping
+
+Damian Micallef December 24, 2026
+
+One in three people in Malta frequently shop online, placing the country at the top of the European Union rankings, according to Eurostat figures for 2025.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+Woman and dog rescued from house fire in Santa Luċija
+
+December 24, 2026
+
+L-Istrina to take place at new venue and time this year
+
+December 24, 2026
+
+President urges Maltese living abroad to keep their language alive
+
+December 24, 2026
+
+### The Archbishopâs liturgical celebrations for the Christmas period
+
+- ID: 1366
+- Link: https://newsbook.com.mt/en/the-archbishops-liturgical-celebrations-for-the-christmas-period/
+- Published: Thu, 24 Dec 2026 17:40:01 +0000
+- Status: full text (HTTP 200, ~4303 chars)
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Search
+
+Newsbook
+
+EN
+
+MT
+
+News
+
+Local
+
+International
+
+Daphne’s Murder
+
+Budget 2027
+
+Sport
+
+Int fl-Ewropa
+
+Education
+
+Business
+
+Church
+
+Lifestyle
+
+Pharmacies
+
+Culture
+
+Curiosities
+
+Home & Recipes
+
+Opinion
+
+Blogs
+
+Editorial
+
+Letters to Editor
+
+Newsbook TV
+
+Aqleb għall-Malti 🇲🇹
+
+News
+
+Church
+
+Local
+
+The Archbishop’s liturgical celebrations for the Christmas period
+
+Add as a preferred
+
+source on Google
+
+By
+
+John Paul Cordina -
+
+December 24, 2026 6:40 PM
+
+Photo: Ian Noel Pace/Archdiocese of Malta
+
+Read in
+
+Malti .
+
+As is custom, the Christmas period will see Archbishop Charles Scicluna lead a series of liturgical celebrations that commence on Christmas Eve and which will be open to the public.
+
+Christmas Eve: Thursday, 24 December
+
+The Archbishop presides over the First Vespers at 5.15pm and will subsequently lead a Vigil Mass at the St John’s Co-Cathedral in Valletta.
+
+At 11.15pm, the Office of Readings, Christmas carol singing and the child’s sermon will take place at the Cathedral of St Paul in Mdina. The Archbishop will then preside over Midnight Mass at midnight.
+
+The celebration will be broadcast live from 11:30pm on Newsbook Malta, RTK103, Church.mt and TVM.
+
+Christmas Day: Friday, 25 December
+
+On Christmas Day, Archbishop Scicluna will celebrate a mass at 9.30am at the Cathedral of St Paul in Mdina.
+
+The celebration will be broadcast live on Newsbook Malta, RTK103, Church.mt and TVM.
+
+New Year’s Eve: Thursday, 31 December
+
+On New Year’s Eve, the Archbishop will be celebrating a Thanksgiving Mass at 6pm to mark the conclusion of the year: the mass will be health at the St John’s Co-Cathedral.
+
+Mass will be followed by the singing of the Te Deum and the imparting of the Sacramental Blessing.
+
+New Year’s Day: Friday, 1 January
+
+New Year’s Day sees Id-Dar tal-Providenza hold its main annual fundraiser.
+
+Accordingly, the Archbishop will be celebrating mass at its premises in Siġġiewi at 9.30am.
+
+The celebration will be broadcast live on Newsbook Malta, RTK103, Church.mt and TVM.
+
+The Epiphany: Sunday, 3 January
+
+Archbishop Scicluna will celebrate an Epiphany Mass at the Parish Church of the Nativity of the Blessed Virgin Mary in Mellieħa.
+
+The celebration will be broadcast live on Newsbook Malta, RTK103, Church.mt and TVM.
+
+Stay updated. Download the free app.
+
+Share this story
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Previous article 15-year-old girl reported missing
+
+Next article Watch: ‘What unites us is greater than what divides us’ – Alex Borg
+
+John Paul Cordina
+
+MORE ARTICLES
+
+President urges Maltese living abroad to keep their language alive
+
+Damian Micallef December 24, 2026
+
+President Myriam Spiteri Debono has called on the Maltese diaspora to preserve its language, culture and traditions in her Christmas and New Year message.
+
+Site notice goes missing for Xagħra hotel plans opposed by local council
+
+John Paul Cordina December 23, 2026
+
+The site notice confirming controversial plans for a hotel in Xagħra’s main square has disappeared, just as the local council confirmed its opposition to the project: weeks after the site notice for similar plans in another Gozitan village square – by the same people – vanished.
+
+Community Police bring Christmas cheer to children at AWAS centre
+
+Damian Micallef December 24, 2026
+
+Children living at the AWAS reception centre in Ħal Far received Christmas presents through an initiative organised by Community Police officers.
+
+Your Story
+
+We would like to hear your story. SUBMIT A STORY
+
+Advertising
+
+Advertising Rate Card.
+
+ADVERTISE WITH US
+
+Language
+
+You are reading Newsbook in English. NEWSBOOK BIL-MALTI
+
+Fair, Accurate & Trustworthy Contact us: info@newsbook.com.mt
+
+Submit a Story
+
+About Us
+
+Policies
+
+Terms and Conditions
+
+Vacancies
+
+© 2024 - Beacon Media Group • Developed by iSupport™
+
+MORE STORIES
+
+Make room for Jesus to truly celebrate Christmas – Bishop Teuma
+
+December 24, 2026
+
+“May this peace of Christmas grow and spread throughout the world”...
+
+December 25, 2026
+
+“Jesus came to light up the hearts darkened by weakness and...
+
+December 25, 2026
 
 ## The Shift
 
-_Source failed: feed returned HTTP 200 but no items_
+### A Christmas miracle: making less out of more
 
-## Lovin Malta
+- ID: 1367
+- Link: https://theshiftnews.com/2026/12/25/a-christmas-miracle-making-less-out-of-more/
+- Published: Fri, 25 Dec 2026 05:30:39 +0000
+- Status: full text (HTTP 200, ~8465 chars)
 
-### 15-Year-Old Girl Reported Missing After Last Being Seen In Iklin | Lovin Malta
-
-- ID: 1246
-- Link: https://lovinmalta.com/news/15-year-old-girl-reported-missing-after-last-being-seen-in-iklin/
-- Published: Thu, 24 Dec 2026 16:57:50 +0000
-- Status: full text (HTTP 200, ~3898 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
+Skip to content
 
 News
 
-Latest News
+Comment
 
-Politics
+2026 Elections
 
-International
+The Murder Trial
 
-Sports
+Investigations
 
-Gozo
+About us
 
-Giveaways
+Contact us
 
-Lovin Restaurants
+Donate
 
-Environment
+Search for:
 
-Living in Malta
+/
 
-Lifestyle
+Donate
 
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
+Search for:
 
 News
 
-Latest News
+Comment
 
-Politics
+2026 Elections
 
-International News
+The Murder Trial
 
-Sports
+Investigations
 
-Gozo
+About us
 
-Lovin Restaurants
+Contact us
 
-Environment
+Donate
 
-Human Interest
+Home / News / Article
 
-Living in Malta
+A Christmas miracle: making less out of more
 
-Lifestyle
+Opinion
 
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-15-Year-Old Girl Reported Missing After Last Being Seen In Iklin
-
-By Charlene Galea
-
-December 24, 2026 at 5:57 pm
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-Police are appealing for the public’s assistance in locating 15-year-old Buglem Su Kardas, who has been reported missing.
-
-She was last seen in Iklin and was wearing brown leggings.
-
-Anyone with information regarding her whereabouts is urged to contact the police, even confidentially, on 21224001 or 119, or at the nearest police station.
-
-Share this post to help find her.
-
-READ NEXT: Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
-
-Charlene Galea
-
-Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
+Share
 
 Facebook
 
-This field is for validation purposes and should be left unchanged.
+Linkedin
 
-First Name *
+Twitter
 
-Last Name *
+Andrew Borg Cardona
+
+-
+
+25. December. 2026
+
+The problem with the miracles attributed to Jesus is that, impressive though they were in their day, they pale in comparison to what our government and its various agencies can achieve.
+
+Take the feeding of the 5,000.
+
+Jesus took five loaves and two fishes and fed 5,000 people, with 12 baskets of leftovers to boot. A creditable performance, certainly, but rather unimaginative by contemporary Maltese standards.
+
+We have managed to perform the miracle in reverse. We have apparently contrived to have 73,500 portions of fish for some 2,300 students. That’s nigh on 32 portions of fish per student, which is good going even when you consider teenagers’ inherent gluttony.
+
+The really clever bit is that whereas back in the day, they started with virtually nothing and ended up feeding thousands, our lot appear to have started with enough fish to feed thousands upon thousands and ended up feeding considerably fewer people.
+
+It is not known whether 12 baskets were needed for leftovers or whether the exercise required the services of a small commercial fishing fleet operating in reverse. Or even whether the multiplication took place principally on paper, a medium in which financial miracles are notoriously easier to perform.
+
+Perhaps the Auditor General could be prevailed upon to count the baskets.
+
+If it turns out that the 73,500 portions were a target rather than an actual achievement, it would mean that our government continues to proclaim miracles without performing them.
+
+On the subject of multiplication and abstraction, consider the Malta Tourism Authority, whose employees appear to include individuals with the supernatural ability to stretch the space-time continuum.
+
+One particularly industrious individual clocked up 874 hours of overtime in a single year. I’m told that’s another 109 working days, give or take, over and above the working days with which the Almighty had seen fit to furnish the year in question.
+
+All this, according to the Auditor General, was principally in the performance of routine duties.
+
+One shudders to think what would have happened to the time sheets had anything out of the ordinary cropped up. As it is, 12 employees each received upwards of €10,000 in overtime payments, which gives an entirely new meaning to the biblical injunction that the labourer is worthy of his hire.
+
+The Auditor General also discovered an instance of overtime being paid twice, once at time and a half and once at double time, a miracle of multiplication worthy of inclusion in the scriptures.
+
+Talking of public expenditure and the miraculous, has anyone worked out precisely what is achieved by the army of ineffectual twerps in fluorescent waistcoats that has appeared near our roundabouts and traffic light controlled crossings?
+
+They stand there waving vaguely in the general direction you were going anyway, generally creating uncertainty in a situation that, until their intervention, had been perfectly straightforward. Sometimes there are three or four of them, presumably because the business of waving vaguely requires a degree of collective effort.
+
+Moses managed to part the Red Sea with one member of staff, himself and one, ahem, staff. This lot, equipped with fluorescent clothing, electronic communications and the resources of a modern state, seem incapable of parting a queue of Fiat Pandas.
+
+A common thread runs through all these manifestations of divine intervention in the maladministration of this country. The multiplication of fish portions, the multiplication of hours and the multiplication of people employed to stand around waving their arms all have two things in common: The public money required to finance these wonders and the political dividend to be derived from them.
+
+It is one of the more enduring articles of faith of Labour administrations that gratitude for money dispensed should accrue not to those who provided it but to those who dispensed it. The money is extracted from the pockets of those of us who are obliged to inhabit the rather less miraculous world of earning a living.
+
+Blessed are the taxpayers, for ours is the bill and the privilege of footing it.
+
+Sign up to our newsletter Stay in the know
+
+" * " indicates required fields
 
 Email Address *
 
-Kindly check your inbox after sign-up to confirm subscription.
+Consent I agree to the privacy policy
 
-Submit
+Subscribe
 
-Share:
+Subscribe
 
-Share this restaurant in Twitter
+Login
 
-Share this restaurant in Facebook
+Notify of
 
-Share this restaurant in WhatsApp
+new follow-up comments
 
-Share this restaurant in Messenger
+new replies to my comments
 
-Share this restaurant by email
+Label
 
-Latest
+{}
 
-Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
+[+]
 
-Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
+Name*
 
-Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
+Email*
 
-Malta Tops EU Rankings For Frequent Online Shopping
+Website
 
-Stunning Christmas Eve Supermoon Lights Up Maltese Skies
+Label
 
-Lovin Roundup
+{}
 
-News from Malta in the last 24 hours delivered straight to your inbox every day.
+[+]
 
-Email
+Name*
 
-This field is for validation purposes and should be left unchanged.
+Email*
 
-First Name *
+Website
 
-Last Name *
+0 Comments
 
-Email Address *
+Oldest
 
-Kindly check your inbox after sign-up to confirm subscription.
+Newest
 
-Submit
+Most Voted
 
-Comments
+Opinion
 
-Share this
+Our priorities, much like our traffic, are going nowhere
 
-Share this article in Twitter
+I was rather amused by the reaction of a sizeable section of... View more
 
-Share this article in Facebook
+Andrew Borg Cardona
 
-Share this article in WhatsApp
+-
 
-Share this article in Messenger
+24. December. 2026
 
-Share this article by email
+Opinion
 
-You may also love
+Jason Micallef’s urgency
 
-View All
+Jason Micallef spent €367,147 of public money without approval. The state was... View more
 
-Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
+Kevin Cassar
 
-Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
+-
 
-Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
+23. December. 2026
 
-Malta Tops EU Rankings For Frequent Online Shopping
+Opinion
 
-__NO_LOCALE_go_to_homepage__
+The real reason Abela orders silence
 
-Back to top
+Prime Minister Robert Abela has “given a clear order” for his ministers... View more
 
-Back to top
+Kevin Cassar
 
-Our Team
+-
 
-Advertise with Lovin Malta
+19. December. 2026
 
-Careers
+Opinion
 
-Contact Us
+On the subject of shame
 
-Sitemap
+Joseph and Michelle Muscat have a virtually limitless capacity to present themselves... View more
 
-Cookie Policy
+Andrew Borg Cardona
 
-Terms of Use
+-
 
-Privacy Policy
+16. December. 2026
 
-Acceptable Use & Comments Policy
+Tags
 
-Show Footer Navigation
+#Christmas miracle
 
-Visit us on Twitter
+#Malta Labour Party
 
-Visit us on Facebook
+#Malta Tourism Authority
 
-Back to top
+#National Audit Office
 
-Back to top
+#overtime
 
-Visit us on LinkedIn
+Other News
 
-Visit us on TikTok
+Opinion
 
-Copyright © 2026 Lovin Malta
+Our priorities, much like our traffic, are going nowhere
 
-### Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs | Lovin Malta
+I was rather amused by the reaction of a sizeable section of... View more
 
-- ID: 1247
-- Link: https://lovinmalta.com/news/streetmedia-rss/santa-paws-christmas-collection-calls-for-donations-to-help-maltas-abandoned-dogs/
-- Published: Thu, 24 Dec 2026 16:00:19 +0000
-- Status: full text (HTTP 200, ~4882 chars)
+Andrew Borg Cardona
 
-د . إ AED SR ر . س
+-
 
-You are using an outdated browser. Please upgrade your browser to improve your experience.
+24. December. 2026
 
-__NO_LOCALE_skip_to_content__
+Opinion
 
-__NO_LOCALE_go_to_homepage__
+Jason Micallef’s urgency
+
+Jason Micallef spent €367,147 of public money without approval. The state was... View more
+
+Kevin Cassar
+
+-
+
+23. December. 2026
+
+Opinion
+
+The real reason Abela orders silence
+
+Prime Minister Robert Abela has “given a clear order” for his ministers... View more
+
+Kevin Cassar
+
+-
+
+19. December. 2026
+
+Opinion
+
+On the subject of shame
+
+Joseph and Michelle Muscat have a virtually limitless capacity to present themselves... View more
+
+Andrew Borg Cardona
+
+-
+
+16. December. 2026
+
+Opinion
+
+Amateur hour at Castille
+
+Robert Abela dismissed the Nationalist Opposition’s Omnibus Bill on the rule of... View more
+
+Andrew Borg Cardona
+
+-
+
+13. December. 2026
+
+Opinion
+
+Labour’s tune changes after each electoral victory
+
+In the run-up to the 2022 elections, Robert Abela unveiled his €700... View more
+
+Kevin Cassar
+
+-
+
+11. December. 2026
+
+Opinion
+
+I’m alright, Jack
+
+The latest Eurobarometer survey published on Tuesday provides what might almost be... View more
+
+Andrew Borg Cardona
+
+-
+
+10. December. 2026
+
+Opinion
+
+Actions do speak louder than words, Nigel Vella
+
+There is something deliciously ironic about Nigel Vella, of all people, choosing... View more
+
+Andrew Borg Cardona
+
+-
+
+06. December. 2026
+
+Opinion
+
+The Commissioner of Laws and the politics of rewarding failure
+
+After months of badgering his former colleagues, Edward Zammit Lewis has finally... View more
+
+Kevin Cassar
+
+-
+
+04. December. 2026
+
+Opinion
+
+Government finally addresses protection of journalists – nine years late
+
+It would be churlish not to acknowledge that some of the amendments... View more
+
+Andrew Borg Cardona
+
+-
+
+03. December. 2026
+
+Opinion
+
+Breaking broken news: Woman clarifies that women are people too
+
+White smoke has finally emerged from the chimney of the UĦM headquarters.... View more
+
+Andrew Borg Cardona
+
+-
+
+29. November. 2026
+
+Opinion
+
+Our prime minister just loves padel
+
+On 12 March, Robert Abela declared that the land on which the... View more
+
+Kevin Cassar
+
+-
+
+28. November. 2026
+
+Create positive change with your business
+
+Join our Corporate Democratic Responsibility Program.
+
+Find out more
+
+The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
+
+Menu
+
+Home
 
 News
 
-Latest News
+About us
 
-Politics
+Donate
 
-International
+Contact us
 
-Sports
+Advertising Rates
 
-Gozo
+Advertising Policy
 
-Giveaways
+Financials
 
-Lovin Restaurants
+Contact
 
-Environment
+[email protected]
 
-Living in Malta
+Follow
 
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
-
-By Gabriel Falzon
-
-December 24, 2026 at 5:00 pm
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-A Christmas donation drive in aid of the Association for Abandoned Animals (AAA) is currently underway in Qormi, with members of the public being encouraged to help dogs in need this festive season.
-
-Santa Paws 2026 is running until 6th January 2027, collecting essential supplies to support the animal sanctuary and the dogs in its care.
-
-The initiative comes as AAA issued an urgent appeal for bedding earlier today.
-
-Members of the public are being encouraged to donate sheets, towels, blankets, dog food – preferably wet food, and cleaning products, including bleach, washing-up liquid and floor cleaner.
-
-All donated items must be clean and in good condition, with clothes, foam, cushions, pillows and carpets not being accepted.
-
-Donations can be dropped off at the Qormi Local Council offices at 392, Triq il-Vitorja, between 8am and 1pm from 28th to 31st December and from 4th to 6th January.
-
-The annual initiative is organised by Ruth Zammit DeBono and her miniature poodle Roy, with the support of Qormi Local Council.
-
-With Christmas being a time of giving, the collection offers people an opportunity to extend some festive kindness to Malta’s four-legged friends.
-
-Spread the word and help make a difference to Malta’s abandoned dogs this festive season!
-
-READ NEXT: Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
-
-Gabriel Falzon
-
-Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Name
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
-
-Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
-
-Malta Tops EU Rankings For Frequent Online Shopping
-
-Stunning Christmas Eve Supermoon Lights Up Maltese Skies
-
-Woman And Dog Safely Evacuated After Christmas Eve House Fire In Santa Luċija
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Email
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
-
-President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
-
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
-
-Bodega To Offer Free Christmas Day Meals To Those In Need And Anyone Spending Christmas Alone
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
-
-- ID: 1248
-- Link: https://lovinmalta.com/lifestyle/pets/watch-animal-sanctuaries-receive-200kg-of-food-each-in-heartwarming-christmas-initiative/
-- Published: Thu, 24 Dec 2026 14:46:25 +0000
-- Status: full text (HTTP 200, ~5096 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
-
-By Charlene Galea
-
-December 24, 2026 at 3:46 pm
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-Several animal sanctuaries received a donation of 200kg of food each as part of this year’s Rigal Bi Mħabba b’Differenza Christmas initiative.
-
-Parliamentary Secretary for Animal Welfare Alicia Bugeja Said, together with Dr Lydia Abela, Animal Welfare Director Dennis Sciberras and employees from the Animal Welfare Directorate, visited several sanctuaries to distribute the donations.
-
-View this post on Instagram
-
-A post shared by Lovin Malta (@lovinmalta)
-
-This year’s edition of the initiative, which was originally the idea of the late Jake Vella, saw a record amount of food and animal products collected thanks to the generosity of the public.
-
-Bugeja Said highlighted the importance of not forgetting animals during this season of generosity and solidarity, while emphasising the valuable support these donations provide to sanctuaries.
-
-She also extended her heartfelt thanks to the workers and volunteers who work tirelessly throughout the year to ensure the protection and wellbeing of animals.
-
-Meanwhile, Lydia Abela thanked everyone who contributed to the initiative, particularly Jake’s parents, Josie and Mariska Vella, for their continued dedication and inspiration.
-
-Animal Welfare Director Dennis Sciberras also highlighted the importance of such donations in helping sanctuaries provide the necessary care for the animals under their protection.
-
-The initiative serves as a reminder that, amid the festive celebrations, our four-legged friends should not be forgotten and that kindness and compassion towards animals should extend throughout the entire year.
-
-READ NEXT: Maltese Pork Producers Receive Financial Support To Boost Market Presence
-
-Charlene Galea
-
-Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Phone
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
-
-Malta Tops EU Rankings For Frequent Online Shopping
-
-Stunning Christmas Eve Supermoon Lights Up Maltese Skies
-
-Woman And Dog Safely Evacuated After Christmas Eve House Fire In Santa Luċija
-
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Watch: €100,000 Scheme To Support Around 2,000 Registered Cat Feeders
-
-Watch: Christmas Projection Lights Up Castille For The First Time Ever
-
-Watch: Pumas And Dogs Panic As Siġġiewi Fireworks Factory Explosion Rocks Nearby Żebbuġ
-
-Watch: Silvio Schembri In Brussels For EU Talks On AI And Child Safety In The Digital Era
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
-
-- ID: 1249
-- Link: https://lovinmalta.com/news/local/watch-gozo-trapper-fined-after-being-caught-using-illegal-electronic-bird-caller/
-- Published: Thu, 24 Dec 2026 13:07:24 +0000
-- Status: full text (HTTP 200, ~4876 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
-
-By Gabriel Falzon
-
-December 24, 2026 at 2:07 pm
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-A trapper in Gozo has been fined after being caught using an illegal electronic bird caller yesterday afternoon, according to the Malta Ranger Unit (MRU).
-
-The incident took place at a trapping site which the MRU described as notorious for the use of illegal electronic callers, with Golden Plovers reportedly being trapped at the site.
-
-Rangers contacted the Gozo police, who arrived on site and confiscated the electronic device.
-
-“The police confiscated the caller and the trapper was fined as per SL 549.42. He was also warned by police to not continue using such devices,” the MRU said.
-
-The unit explained that this is just one of several sites across Gozo where rangers claim to have documented offences on a daily or weekly basis for years.
-
-View this post on Instagram
-
-A post shared by Lovin Malta (@lovinmalta)
-
-The MRU also raised concerns over the lack of dedicated Environmental Protection Unit (EPU) police patrols in Gozo, arguing that their absence leaves little deterrent against such offences.
-
-While acknowledging the efforts of district police officers in responding to incoming reports, the rangers pointed out that they do not have the same level of specialised training and experience as their counterparts in Malta.
-
-The incident has once again highlighted the MRU’s concerns over the enforcement of hunting and trapping regulations in Gozo.
-
-Video credits Malta Ranger Unit
-
-READ NEXT: Malta Tops EU Rankings For Frequent Online Shopping
-
-Gabriel Falzon
-
-Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Name
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Malta Tops EU Rankings For Frequent Online Shopping
-
-Stunning Christmas Eve Supermoon Lights Up Maltese Skies
-
-Woman And Dog Safely Evacuated After Christmas Eve House Fire In Santa Luċija
-
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
-
-President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Malta Tops EU Rankings For Frequent Online Shopping
-
-Stunning Christmas Eve Supermoon Lights Up Maltese Skies
-
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
-
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Malta Tops EU Rankings For Frequent Online Shopping | Lovin Malta
-
-- ID: 1250
-- Link: https://lovinmalta.com/news/local/malta-tops-eu-rankings-for-frequent-online-shopping/
-- Published: Thu, 24 Dec 2026 10:42:41 +0000
-- Status: full text (HTTP 200, ~4697 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Malta Tops EU Rankings For Frequent Online Shopping
-
-By Gabriel Falzon
-
-December 24, 2026 at 11:42 am
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-It seems Malta loves a good online shopping spree!
-
-According to 2025 Eurostat figures shared in a festive EU social media post, Malta has the highest percentage of frequent online shoppers across all 27 EU member states.
-
-Malta topped the rankings at 33%, meaning around one in three frequently shop online, placing the island comfortably ahead of its European counterparts.
-
-Ireland came in second at 24%, followed by the Netherlands at 22%, while Greece and Germany both registered 20%.
-
-At the other end of the rankings, Romania recorded the lowest percentage at just 6%, followed by Slovenia at 8%, and Italy and Bulgaria at 9%.
-
-Online shopping has also become increasingly popular across the EU, with 78% of internet users shopping online, up from 62% a decade ago.
-
-Europeans aged between 25 and 44 were identified as the biggest fans of online shopping.
-
-With Christmas shopping reaching its final stretch, the EU also took the opportunity to remind consumers that their consumer rights protect them when making purchases online, even if their presents might not arrive in time for Christmas.
-
-Are you a frequent online shopper or do you prefer shopping in person?
-
-READ NEXT: Stunning Christmas Eve Supermoon Lights Up Maltese Skies
-
-Gabriel Falzon
-
-Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-LinkedIn
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
-
-Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
-
-Stunning Christmas Eve Supermoon Lights Up Maltese Skies
-
-Woman And Dog Safely Evacuated After Christmas Eve House Fire In Santa Luċija
-
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Facebook
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
-
-Stunning Christmas Eve Supermoon Lights Up Maltese Skies
-
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
-
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Stunning Christmas Eve Supermoon Lights Up Maltese Skies | Lovin Malta
-
-- ID: 1251
-- Link: https://lovinmalta.com/news/local/stunning-christmas-eve-supermoon-lights-up-maltese-skies/
-- Published: Thu, 24 Dec 2026 10:30:28 +0000
-- Status: full text (HTTP 200, ~4248 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Stunning Christmas Eve Supermoon Lights Up Maltese Skies
-
-By Gabriel Falzon
-
-December 24, 2026 at 11:30 am
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-Malta was treated to a little celestial Christmas magic last night!
-
-Local photographers captured stunning shots of the Christmas Eve supermoon as it illuminated Maltese skies overnight and into the early hours of this morning.
-
-Malcolm J. Naudi captured another beautiful shot of the supermoon above Madliena Tower during an early morning walk in Pembroke.
-
-Known as the Cold Moon, December’s full Moon marks the final and biggest supermoon of 2026, making for a spectacular sight just in time for Christmas.
-
-Those who missed out on the celestial spectacle may still have an opportunity to admire it, with the Moon expected to appear almost full on Christmas Day.
-
-Did you spot the Christmas Eve supermoon?
-
-READ NEXT: Woman And Dog Safely Evacuated After Christmas Eve House Fire In Santa Luċija
-
-Gabriel Falzon
-
-Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
+X
 
 Instagram
 
-This field is for validation purposes and should be left unchanged.
+Facebook
 
-First Name *
+Youtube
 
-Last Name *
+© 2026.
+
+The Shift News .
+
+All Rights Reserved.
+
+Privacy
+
+Terms
+
+Insert
+
+### Our priorities, much like our traffic, are going nowhere
+
+- ID: 1368
+- Link: https://theshiftnews.com/2026/12/24/our-priorities-much-like-our-traffic-are-going-nowhere/
+- Published: Thu, 24 Dec 2026 22:07:23 +0000
+- Status: full text (HTTP 200, ~8296 chars)
+
+Skip to content
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Search for:
+
+/
+
+Donate
+
+Search for:
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Home / News / Article
+
+Our priorities, much like our traffic, are going nowhere
+
+Opinion
+
+Image: Congestion on Malta's roads.
+
+Share
+
+Facebook
+
+Linkedin
+
+Twitter
+
+Andrew Borg Cardona
+
+-
+
+24. December. 2026
+
+I was rather amused by the reaction of a sizeable section of the British commentariat to Andy Burnham’s announcement that he proposes to show his love to the House of Lords by booting it into the long grass and replacing it with an elected Senate.
+
+The Lord Speaker, Lord Forsyth (not Anġlu Farrugia, who has taken to commentary on international affairs, now that he is no longer ubiquitous), among others, wondered whether, given the various wars being waged around the globe and the enormous problems posed by artificial intelligence (AI), reforming the House of Lords was really a priority. The way the Tories and other rightist specimens have jumped on the debate might make one think otherwise.
+
+One can readily understand His Lordship’s concern. Faced with the prospect of being made redundant, it must be particularly galling to contemplate the possibility that AI might have been prevailed upon to make practically everyone else redundant first.
+
+What amused me considerably more was the amount of time and space devoted by the mainly rightist commentariat to whining about it, forgetting to remember how utterly irrelevant the fate of the House of Lords is in the greater scheme of things.
+
+You’d have thought they’d prefer to get on with discussing the impending demise of civilisation as we know it. Apparently, however, the capacity to entertain more than one thought at any given time is becoming something of a rarity among the chattering classes.
+
+It did occur to me that the British government, with the quite considerable number of people it has at its disposal, might conceivably detail a couple of them to look into the question of what to do with their Lordships while the others got on with averting Armageddon.
+
+Indeed, given the rate at which AI is developing, they might even ask it to draft the legislation abolishing the House of Lords, thereby giving the noble Lords some personal insight into the problems facing the rest of us.
+
+Having amused myself at the expense of my British counterparts, and demonstrating that I can have two thoughts at the same time, I got to wondering what precisely it is that exercises us in this little corner of the Mediterranean.
+
+Traffic, it is, and before anyone takes the trouble to remind me of the number of times I’ve whined about the traffic, let me hasten to acknowledge that I am among the more assiduous practitioners of this particular national pastime.
+
+Put me behind some prat who, having negotiated a roundabout with considerable difficulty, decides that the time has come to establish where it is he wants to go, and the threat posed to humanity by AI recedes considerably in my order of priorities.
+
+Meanwhile, we have an economy which, for all the impressive figures regularly trotted out for our delectation, I suspect is teetering rather more precariously on the brink of collapse than our assorted economic luminaries would care to contemplate.
+
+Has anyone given any serious thought to what will happen to us when a sizeable chunk of the exceedingly well-paid people who sit at computers servicing the international gaming and financial services industries become surplus to requirements? See the neat way I circled back to the threat of AI while acknowledging that our country is tripping merrily on its way to hell in a hand-basket?
+
+So, who, among other things, is going to rent all those flats we’ve been so enthusiastically building for them to live in? And what will the people who borrowed rather heavily to build the flats going to tell the people from whom they borrowed the money?
+
+I could go on, though I’d be considerably happier if someone considerably better qualified than I am did so.
+
+On reflection, however, I’m being grossly unfair to the government. It may well have given the matter considerable thought and arrived at the perfectly reasonable conclusion that offering flexibility would go a long way towards solving the traffic problem. Yet the results are still to be seen.
+
+Sign up to our newsletter Stay in the know
+
+" * " indicates required fields
 
 Email Address *
 
-Kindly check your inbox after sign-up to confirm subscription.
+Consent I agree to the privacy policy
 
-Submit
+Subscribe
 
-Share:
+Subscribe
 
-Share this restaurant in Twitter
+Login
 
-Share this restaurant in Facebook
+Notify of
 
-Share this restaurant in WhatsApp
+new follow-up comments
 
-Share this restaurant in Messenger
+new replies to my comments
 
-Share this restaurant by email
+Label
 
-Latest
+{}
 
-Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
+[+]
 
-Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
+Name*
 
-Malta Tops EU Rankings For Frequent Online Shopping
+Email*
 
-Woman And Dog Safely Evacuated After Christmas Eve House Fire In Santa Luċija
+Website
 
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
+Label
 
-Lovin Roundup
+{}
 
-News from Malta in the last 24 hours delivered straight to your inbox every day.
+[+]
 
-Company
+Name*
 
-This field is for validation purposes and should be left unchanged.
+Email*
 
-First Name *
+Website
 
-Last Name *
+0 Comments
+
+Oldest
+
+Newest
+
+Most Voted
+
+Opinion
+
+Jason Micallef’s urgency
+
+Jason Micallef spent €367,147 of public money without approval. The state was... View more
+
+Kevin Cassar
+
+-
+
+23. December. 2026
+
+Opinion
+
+The real reason Abela orders silence
+
+Prime Minister Robert Abela has “given a clear order” for his ministers... View more
+
+Kevin Cassar
+
+-
+
+19. December. 2026
+
+Opinion
+
+On the subject of shame
+
+Joseph and Michelle Muscat have a virtually limitless capacity to present themselves... View more
+
+Andrew Borg Cardona
+
+-
+
+16. December. 2026
+
+Opinion
+
+Amateur hour at Castille
+
+Robert Abela dismissed the Nationalist Opposition’s Omnibus Bill on the rule of... View more
+
+Andrew Borg Cardona
+
+-
+
+13. December. 2026
+
+Tags
+
+#artificial intelligence
+
+#Governance
+
+#House of Lords
+
+#Malta
+
+#traffic
+
+Other News
+
+Opinion
+
+Jason Micallef’s urgency
+
+Jason Micallef spent €367,147 of public money without approval. The state was... View more
+
+Kevin Cassar
+
+-
+
+23. December. 2026
+
+Opinion
+
+The real reason Abela orders silence
+
+Prime Minister Robert Abela has “given a clear order” for his ministers... View more
+
+Kevin Cassar
+
+-
+
+19. December. 2026
+
+Opinion
+
+On the subject of shame
+
+Joseph and Michelle Muscat have a virtually limitless capacity to present themselves... View more
+
+Andrew Borg Cardona
+
+-
+
+16. December. 2026
+
+Opinion
+
+Amateur hour at Castille
+
+Robert Abela dismissed the Nationalist Opposition’s Omnibus Bill on the rule of... View more
+
+Andrew Borg Cardona
+
+-
+
+13. December. 2026
+
+Opinion
+
+Labour’s tune changes after each electoral victory
+
+In the run-up to the 2022 elections, Robert Abela unveiled his €700... View more
+
+Kevin Cassar
+
+-
+
+11. December. 2026
+
+Opinion
+
+I’m alright, Jack
+
+The latest Eurobarometer survey published on Tuesday provides what might almost be... View more
+
+Andrew Borg Cardona
+
+-
+
+10. December. 2026
+
+Opinion
+
+Actions do speak louder than words, Nigel Vella
+
+There is something deliciously ironic about Nigel Vella, of all people, choosing... View more
+
+Andrew Borg Cardona
+
+-
+
+06. December. 2026
+
+Opinion
+
+The Commissioner of Laws and the politics of rewarding failure
+
+After months of badgering his former colleagues, Edward Zammit Lewis has finally... View more
+
+Kevin Cassar
+
+-
+
+04. December. 2026
+
+Opinion
+
+Government finally addresses protection of journalists – nine years late
+
+It would be churlish not to acknowledge that some of the amendments... View more
+
+Andrew Borg Cardona
+
+-
+
+03. December. 2026
+
+Opinion
+
+Breaking broken news: Woman clarifies that women are people too
+
+White smoke has finally emerged from the chimney of the UĦM headquarters.... View more
+
+Andrew Borg Cardona
+
+-
+
+29. November. 2026
+
+Opinion
+
+Our prime minister just loves padel
+
+On 12 March, Robert Abela declared that the land on which the... View more
+
+Kevin Cassar
+
+-
+
+28. November. 2026
+
+Opinion
+
+Labour’s broken environmental promises
+
+Before the general elections, Labour promised not to issue new zoo licences... View more
+
+Kevin Cassar
+
+-
+
+25. November. 2026
+
+Create positive change with your business
+
+Join our Corporate Democratic Responsibility Program.
+
+Find out more
+
+The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
+
+Menu
+
+Home
+
+News
+
+About us
+
+Donate
+
+Contact us
+
+Advertising Rates
+
+Advertising Policy
+
+Financials
+
+Contact
+
+[email protected]
+
+Follow
+
+X
+
+Instagram
+
+Facebook
+
+Youtube
+
+© 2026.
+
+The Shift News .
+
+All Rights Reserved.
+
+Privacy
+
+Terms
+
+Insert
+
+### Banks on high alert
+
+- ID: 1369
+- Link: https://theshiftnews.com/2026/12/24/banks-on-high-alert/
+- Published: Thu, 24 Dec 2026 11:58:13 +0000
+- Status: full text (HTTP 200, ~7256 chars)
+
+Skip to content
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Search for:
+
+/
+
+Donate
+
+Search for:
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Home / News / Article
+
+Banks on high alert
+
+News
+
+Share
+
+Facebook
+
+Linkedin
+
+Twitter
+
+The Shift Team
+
+-
+
+24. December. 2026
+
+Two Maltese banks suffered online banking disruptions in the run-up to Christmas as cyberattacks on financial institutions prompted regulators overseas to raise their guard.
+
+Bank of Valletta’s internet and mobile banking platforms went down on Wednesday evening and were restored by Christmas Eve morning. APS Bank took its myAPS platform offline overnight as a precaution after reports of cyber threats targeting banking infrastructure. Most APS services were back by Thursday morning, although bill payments and donations were still unavailable at the time of reporting.
+
+BOV has yet to publicly explain what caused its outage. APS described its shutdown as a precaution. As of Thursday morning, neither bank had publicly confirmed it had been attacked.
+
+The Maltese disruptions came days after Portugal’s largest bank, state-owned Caixa Geral de Depósitos, confirmed it had been targeted. The bank temporarily suspended access to its website and app, while debit and credit cards continued to work. It said it had found no evidence that customer accounts or data had been compromised.
+
+In Belgium, Argenta took its public website offline after attackers accessed information submitted through contact forms. The bank said its online banking platform and app continued operating. In Luxembourg, BGL BNP Paribas temporarily restricted access as a security precaution. It had partially restored web banking by Wednesday evening, with its mobile app still offline at that point.
+
+One of the costliest cases to emerge was in France, where Paris prosecutors put the amount stolen from Crédit Mutuel Arkéa at a preliminary €220 million. The bank had estimated the loss at €100 million in November. Prosecutors confirmed nine people had been placed under formal investigation, five of whom were held in pre-trial detention.
+
+Outside Europe, police in India are tracing funds stolen from Bank of Maharashtra, while Singapore’s financial regulator put the sector on heightened alert on Wednesday. In Canada, the central bank reported increased demand for cash after the government warned that cyberattacks could disrupt services, including payments.
+
+ECB supervisory board member Anneli Tuominen said banks reported 90 cyber incidents to the ECB in 2026, double the 45 recorded the previous year. She warned that customers could face more temporary interruptions as banks test security updates and fix vulnerabilities.
+
+In Malta, the financial services watchdog has warned that scammers can exploit digital outages by posing as bank staff and offering to restore access. The MFSA urged customers to contact their bank through official channels if they receive such a message.
+
+Sign up to our newsletter Stay in the know
+
+" * " indicates required fields
 
 Email Address *
 
-Kindly check your inbox after sign-up to confirm subscription.
+Consent I agree to the privacy policy
 
-Submit
+Subscribe
 
-Comments
+Subscribe
 
-Share this
+Login
 
-Share this article in Twitter
+Notify of
 
-Share this article in Facebook
+new follow-up comments
 
-Share this article in WhatsApp
+new replies to my comments
 
-Share this article in Messenger
+Label
 
-Share this article by email
+{}
 
-You may also love
+[+]
 
-View All
+Name*
 
-Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
+Email*
 
-Malta Tops EU Rankings For Frequent Online Shopping
+Website
 
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
+Label
 
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
+{}
 
-__NO_LOCALE_go_to_homepage__
+[+]
 
-Back to top
+Name*
 
-Back to top
+Email*
 
-Our Team
+Website
 
-Advertise with Lovin Malta
+0 Comments
 
-Careers
+Oldest
 
-Contact Us
+Newest
 
-Sitemap
+Most Voted
 
-Cookie Policy
+News
 
-Terms of Use
+3,647 citizenship entries in year EU court struck down Malta’s golden passport scheme
 
-Privacy Policy
+The growing Maltese population has increased by 3,647 new citizens in 2025,... View more
 
-Acceptable Use & Comments Policy
+The Shift Team
 
-Show Footer Navigation
+-
 
-Visit us on Twitter
+24. December. 2026
 
-Visit us on Facebook
+News
 
-Back to top
+Clyde Caruana widens cash deficit by 32 per cent in a year
 
-Back to top
+The government’s cash deficit under Finance Minister Clyde Caruana widened by 32... View more
 
-Visit us on LinkedIn
+The Shift Team
 
-Visit us on TikTok
+-
 
-Copyright © 2026 Lovin Malta
+23. December. 2026
 
-### Woman And Dog Safely Evacuated After Christmas Eve House Fire In Santa Luċija
+News
 
-- ID: 1252
-- Link: https://lovinmalta.com/news/woman-and-dog-safely-evacuated-after-christmas-eve-house-fire-in-santa-lucija/
-- Published: Thu, 24 Dec 2026 10:24:31 +0000
-- Status: full text (HTTP 200, ~4373 chars)
+Project Green spent €35,600 on irregular business-class flights
+
+Project Green, which has no international mission or scope, spent €35,600 on... View more
+
+The Shift Team
+
+-
+
+23. December. 2026
+
+News
+
+Alf. Mizzi firm wants all Convenience Shop shares, including those held by the public
+
+Investors holding Convenience Shop shares on the Malta Stock Exchange could soon... View more
+
+Ivan Camilleri
+
+-
+
+23. December. 2026
+
+Tags
+
+#APS
+
+#Banks
+
+#BOV
+
+#HSBC
+
+#Malta
+
+Other News
+
+News
+
+3,647 citizenship entries in year EU court struck down Malta’s golden passport scheme
+
+The growing Maltese population has increased by 3,647 new citizens in 2025,... View more
+
+The Shift Team
+
+-
+
+24. December. 2026
+
+News
+
+Clyde Caruana widens cash deficit by 32 per cent in a year
+
+The government’s cash deficit under Finance Minister Clyde Caruana widened by 32... View more
+
+The Shift Team
+
+-
+
+23. December. 2026
+
+News
+
+Project Green spent €35,600 on irregular business-class flights
+
+Project Green, which has no international mission or scope, spent €35,600 on... View more
+
+The Shift Team
+
+-
+
+23. December. 2026
+
+News
+
+Alf. Mizzi firm wants all Convenience Shop shares, including those held by the public
+
+Investors holding Convenience Shop shares on the Malta Stock Exchange could soon... View more
+
+Ivan Camilleri
+
+-
+
+23. December. 2026
+
+News
+
+Greek bank to buy HSBC Malta’s controlling stake at a 47% discount to market value
+
+Greece’s CrediaBank is set to buy a controlling stake in HSBC Bank... View more
+
+The Shift Team
+
+-
+
+22. December. 2026
+
+News
+
+Xagħra Council vows to fight Dirjanu over new hotel
+
+Labour’s Xagħra Local Council has vowed to formally object to a 27-room... View more
+
+The Shift Team
+
+-
+
+22. December. 2026
+
+News
+
+Ġanni Attard is back – plans sheep farm that cost police €1.5 million
+
+Gozitan farmer Ġanni Attard, who made headlines for many years, is back... View more
+
+Ivan Camilleri
+
+-
+
+22. December. 2026
+
+News
+
+Firm behind lowest Mater Dei power bid won €18.5 million in Enemalta tenders
+
+The opening of bids for a new €60 million Enemalta tender is... View more
+
+The Shift Team
+
+-
+
+21. December. 2026
+
+News
+
+Shoreline Mall’s losses widen despite rise in rental income
+
+Smart City’s Shoreline Mall’s losses widened by 24% to €1.3 million in... View more
+
+Ivan Camilleri
+
+-
+
+21. December. 2026
+
+News
+
+Gozo’s economy tops €1 billion but gap with Malta widens
+
+Gozo’s economy topped €1 billion in 2025, but the gap with Malta... View more
+
+The Shift Team
+
+-
+
+21. December. 2026
+
+News
+
+From China to Korea and beyond, Luke Dalli’s travel bill remains undisclosed
+
+From China to Korea and beyond, the cost of Luke Dalli’s overseas... View more
+
+Ivan Camilleri
+
+-
+
+21. December. 2026
+
+News
+
+Malta beats EU average for healthy years after 65
+
+People in Malta can expect more than 12 years without health-related limits... View more
+
+Ivan Camilleri
+
+-
+
+20. December. 2026
+
+Create positive change with your business
+
+Join our Corporate Democratic Responsibility Program.
+
+Find out more
+
+The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
+
+Menu
+
+Home
+
+News
+
+About us
+
+Donate
+
+Contact us
+
+Advertising Rates
+
+Advertising Policy
+
+Financials
+
+Contact
+
+[email protected]
+
+Follow
+
+X
+
+Instagram
+
+Facebook
+
+Youtube
+
+© 2026.
+
+The Shift News .
+
+All Rights Reserved.
+
+Privacy
+
+Terms
+
+Insert
+
+### 3,647 citizenship entries in year EU court struck down Malta’s golden passport scheme
+
+- ID: 1370
+- Link: https://theshiftnews.com/2026/12/24/3647-citizenship-entries-in-year-eu-court-struck-down-maltas-golden-passport-scheme/
+- Published: Thu, 24 Dec 2026 09:18:50 +0000
+- Status: full text (HTTP 200, ~6679 chars)
+
+Skip to content
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Search for:
+
+/
+
+Donate
+
+Search for:
+
+News
+
+Comment
+
+2026 Elections
+
+The Murder Trial
+
+Investigations
+
+About us
+
+Contact us
+
+Donate
+
+Home / News / Article
+
+3,647 citizenship entries in year EU court struck down Malta’s golden passport scheme
+
+News
+
+Share
+
+Facebook
+
+Linkedin
+
+Twitter
+
+The Shift Team
+
+-
+
+24. December. 2026
+
+The growing Maltese population has increased by 3,647 new citizens in 2025, through the cash-for-passport and other schemes in the same year that the EU’s highest court struck down the country’s golden passport scheme.
+
+A new list published in The Government Gazette covers people who became Maltese citizens by registration or naturalisation between January and December 2025. Those routes include registration through family ties and ordinary naturalisation based on residence.
+
+The government, as is customary through a tactic introduced by disgraced former Prime Minister Joseph Muscat, publishes the names together and gives no breakdown showing how many obtained citizenship through payment.
+
+Two names of new Maltese citizens match those of prominent business figures.
+
+Bhavin Turakhia is also the name of the co-founder and chief executive of banking technology firm Zeta. Branko Milutinovic matches the name of the co-founder of Serbian games studio Nordeus, which Take-Two Interactive acquired in a deal announced at up to $378 million.
+
+Seven entries carry the Milutinovic surname.
+
+The Shift previously examined who sought Maltese citizenship through the investment programme in its Passport Papers investigation, which drew on leaked records from Henley & Partners. After those disclosures, the Opposition had called for a genuine link with Malta and stronger residency checks while backing the principle of a citizenship scheme.
+
+In April 2025, the Court of Justice of the European Union ruled that Malta breached EU law by granting nationality under a scheme that offered citizenship in exchange for predetermined payments or investments. Malta subsequently amended its citizenship law, with a transitional provision covering certain applications filed before the changes took effect.
+
+The Gazette gives neither the date of each grant nor the route used. That leaves unanswered how many investor applicants and their dependants became Maltese citizens after the April judgment, and how many grants were made under the transitional provision.
+
+Sign up to our newsletter Stay in the know
+
+" * " indicates required fields
+
+Email Address *
+
+Consent I agree to the privacy policy
+
+Subscribe
+
+Subscribe
+
+Login
+
+Notify of
+
+new follow-up comments
+
+new replies to my comments
+
+Label
+
+{}
+
+[+]
+
+Name*
+
+Email*
+
+Website
+
+Label
+
+{}
+
+[+]
+
+Name*
+
+Email*
+
+Website
+
+0 Comments
+
+Oldest
+
+Newest
+
+Most Voted
+
+News
+
+Clyde Caruana widens cash deficit by 32 per cent in a year
+
+The government’s cash deficit under Finance Minister Clyde Caruana widened by 32... View more
+
+The Shift Team
+
+-
+
+23. December. 2026
+
+News
+
+Project Green spent €35,600 on irregular business-class flights
+
+Project Green, which has no international mission or scope, spent €35,600 on... View more
+
+The Shift Team
+
+-
+
+23. December. 2026
+
+News
+
+Alf. Mizzi firm wants all Convenience Shop shares, including those held by the public
+
+Investors holding Convenience Shop shares on the Malta Stock Exchange could soon... View more
+
+Ivan Camilleri
+
+-
+
+23. December. 2026
+
+News
+
+Greek bank to buy HSBC Malta’s controlling stake at a 47% discount to market value
+
+Greece’s CrediaBank is set to buy a controlling stake in HSBC Bank... View more
+
+The Shift Team
+
+-
+
+22. December. 2026
+
+Tags
+
+#cash for passports
+
+#Citizenship
+
+#EU
+
+Other News
+
+News
+
+Clyde Caruana widens cash deficit by 32 per cent in a year
+
+The government’s cash deficit under Finance Minister Clyde Caruana widened by 32... View more
+
+The Shift Team
+
+-
+
+23. December. 2026
+
+News
+
+Project Green spent €35,600 on irregular business-class flights
+
+Project Green, which has no international mission or scope, spent €35,600 on... View more
+
+The Shift Team
+
+-
+
+23. December. 2026
+
+News
+
+Alf. Mizzi firm wants all Convenience Shop shares, including those held by the public
+
+Investors holding Convenience Shop shares on the Malta Stock Exchange could soon... View more
+
+Ivan Camilleri
+
+-
+
+23. December. 2026
+
+News
+
+Greek bank to buy HSBC Malta’s controlling stake at a 47% discount to market value
+
+Greece’s CrediaBank is set to buy a controlling stake in HSBC Bank... View more
+
+The Shift Team
+
+-
+
+22. December. 2026
+
+News
+
+Xagħra Council vows to fight Dirjanu over new hotel
+
+Labour’s Xagħra Local Council has vowed to formally object to a 27-room... View more
+
+The Shift Team
+
+-
+
+22. December. 2026
+
+News
+
+Ġanni Attard is back – plans sheep farm that cost police €1.5 million
+
+Gozitan farmer Ġanni Attard, who made headlines for many years, is back... View more
+
+Ivan Camilleri
+
+-
+
+22. December. 2026
+
+News
+
+Firm behind lowest Mater Dei power bid won €18.5 million in Enemalta tenders
+
+The opening of bids for a new €60 million Enemalta tender is... View more
+
+The Shift Team
+
+-
+
+21. December. 2026
+
+News
+
+Shoreline Mall’s losses widen despite rise in rental income
+
+Smart City’s Shoreline Mall’s losses widened by 24% to €1.3 million in... View more
+
+Ivan Camilleri
+
+-
+
+21. December. 2026
+
+News
+
+Gozo’s economy tops €1 billion but gap with Malta widens
+
+Gozo’s economy topped €1 billion in 2025, but the gap with Malta... View more
+
+The Shift Team
+
+-
+
+21. December. 2026
+
+News
+
+From China to Korea and beyond, Luke Dalli’s travel bill remains undisclosed
+
+From China to Korea and beyond, the cost of Luke Dalli’s overseas... View more
+
+Ivan Camilleri
+
+-
+
+21. December. 2026
+
+News
+
+Malta beats EU average for healthy years after 65
+
+People in Malta can expect more than 12 years without health-related limits... View more
+
+Ivan Camilleri
+
+-
+
+20. December. 2026
+
+News
+
+Deputy PM gifts failed Labour candidate Remenda Grech CEO position
+
+Remenda Grech, who failed to get elected in the last general elections,... View more
+
+The Shift Team
+
+-
+
+20. December. 2026
+
+Create positive change with your business
+
+Join our Corporate Democratic Responsibility Program.
+
+Find out more
+
+The Shift is an independent online news platform committed to investigative journalism and the defence of press freedom. It is also a platform for political, cultural and social commentary from civil society.
+
+Menu
+
+Home
+
+News
+
+About us
+
+Donate
+
+Contact us
+
+Advertising Rates
+
+Advertising Policy
+
+Financials
+
+Contact
+
+[email protected]
+
+Follow
+
+X
+
+Instagram
+
+Facebook
+
+Youtube
+
+© 2026.
+
+The Shift News .
+
+All Rights Reserved.
+
+Privacy
+
+Terms
+
+Insert
+
+## Lovin Malta
+
+### Watch: AFM Helicopter Lands On Tanker To Evacuate Crew Member In Christmas Day Rescue
+
+- ID: 1371
+- Link: https://lovinmalta.com/news/local/watch-afm-helicopter-lands-on-tanker-to-evacuate-crew-member-in-christmas-day-rescue/
+- Published: Fri, 25 Dec 2026 12:47:43 +0000
+- Status: full text (HTTP 200, ~4452 chars)
 
 د . إ AED SR ر . س
 
@@ -1863,11 +4022,11 @@ or try...
 
 Inspire Me
 
-Woman And Dog Safely Evacuated After Christmas Eve House Fire In Santa Luċija
+Watch: AFM Helicopter Lands On Tanker To Evacuate Crew Member In Christmas Day Rescue
 
-By Charlene Galea
+By Dylan Attard
 
-December 24, 2026 at 11:24 am
+December 25, 2026 at 1:47 pm
 
 Share:
 
@@ -1883,25 +4042,27 @@ Share this restaurant by email
 
 -->
 
-A woman and a dog were safely evacuated from a residence in Santa Luċija this morning after a fire broke out in the property’s kitchen.
+The Armed Forces of Malta (AFM) carried out an emergency medical evacuation this Christmas morning after a crew member aboard a tanker east of Malta required medical assistance.
 
-Civil Protection Malta said its Fire Dispatch Operations Centre received a call reporting the fire shortly after 9.30am on Christmas Eve.
+View this post on Instagram
 
-Upon arrival, firefighters found the ground-floor kitchen engulfed in flames.
+A post shared by Lovin Malta (@lovinmalta)
 
-The woman and dog were safely evacuated from the property while firefighters worked to bring the blaze under control.
+The Rescue Coordination Centre was alerted to the medical emergency, prompting the AFM to dispatch a helicopter to the vessel.
 
-Once the fire was extinguished, ventilation procedures were carried out to clear the accumulated smoke from the residence.
+Upon reaching the tanker, the helicopter landed directly on the vessel’s deck, allowing the crew member to be safely evacuated.
 
-A medical team from Mater Dei Hospital’s Emergency Department provided medical assistance to the woman, who was subsequently discharged on site without requiring hospitalisation.
+The patient was then airlifted to Mater Dei Hospital, where the helicopter landed on the hospital’s helipad.
 
-Well done to the emergency responders working to keep everyone safe this festive season.
+The crew member was handed over to medical personnel for further assessment and treatment.
 
-READ NEXT: President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
+The nature of the medical emergency and the patient’s condition have not been disclosed.
 
-Charlene Galea
+READ NEXT: All’Antico Vinaio Brings A Taste Of Italy To Over 150 People At Valletta Soup Kitchen
 
-Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
+Dylan Attard
+
+Dylan Attard is a Social Media Executive at Lovin Malta and a proud Gozitan with a passion for digital media, content creation, and social trends. Outside of work, you’ll usually find him at the gym, watching series or doomscrolling.
 
 Lovin Roundup
 
@@ -1935,21 +4096,21 @@ Share this restaurant by email
 
 Latest
 
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
+All’Antico Vinaio Brings A Taste Of Italy To Over 150 People At Valletta Soup Kitchen
 
-President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
+Watch: President Myriam Spiteri Debono Reflects On Malta’s Progress And Calls For Unity In Christmas Address
 
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
+15-Year-Old Girl Reported Missing In Iklin Found Safe And Sound
 
-APS And BOV Temporarily Suspend Online Banking Services Amid Cyber Threats
+15-Year-Old Girl Reported Missing After Last Being Seen In Iklin
 
-Missing 14-Year-Old Amber Graziella Apap Found Safe And Sound
+Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Company
+Email
 
 This field is for validation purposes and should be left unchanged.
 
@@ -1981,13 +4142,13 @@ You may also love
 
 View All
 
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
+All’Antico Vinaio Brings A Taste Of Italy To Over 150 People At Valletta Soup Kitchen
 
-President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
+Watch: President Myriam Spiteri Debono Reflects On Malta’s Progress And Calls For Unity In Christmas Address
 
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
+15-Year-Old Girl Reported Missing In Iklin Found Safe And Sound
 
-APS And BOV Temporarily Suspend Online Banking Services Amid Cyber Threats
+Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
 
 __NO_LOCALE_go_to_homepage__
 
@@ -2029,12 +4190,12 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### Giant Santa And Hundreds Of Lights Brighten Up Attard House | Lovin Malta
+### All’Antico Vinaio Brings A Taste Of Italy To Over 150 People At Valletta Soup Kitchen
 
-- ID: 1253
-- Link: https://lovinmalta.com/christmas/giant-santa-and-hundreds-of-lights-brighten-up-attard-house/
-- Published: Thu, 24 Dec 2026 10:10:54 +0000
-- Status: full text (HTTP 200, ~4354 chars)
+- ID: 1372
+- Link: https://lovinmalta.com/news/local/allantico-vinaio-brings-a-taste-of-italy-to-over-150-people-at-valletta-soup-kitchen/
+- Published: Fri, 25 Dec 2026 11:18:42 +0000
+- Status: full text (HTTP 200, ~5103 chars)
 
 د . إ AED SR ر . س
 
@@ -2148,11 +4309,11 @@ or try...
 
 Inspire Me
 
-Giant Santa And Hundreds Of Lights Brighten Up Attard House
+All’Antico Vinaio Brings A Taste Of Italy To Over 150 People At Valletta Soup Kitchen
 
-By Gabriel Falzon
+By Dylan Attard
 
-December 24, 2026 at 11:10 am
+December 25, 2026 at 12:18 pm
 
 Share:
 
@@ -2168,19 +4329,318 @@ Share this restaurant by email
 
 -->
 
-Now that’s what you call Christmas spirit!
+All’Antico Vinaio Valletta has embraced the spirit of giving this Christmas, treating over 150 people at Soup Kitchen OFM Valletta to a selection of its signature Italian delights.
 
-Maltese photographer Isabella Mallia took to social media to share a stunning photo of a house in Attard that has gone all out with its Christmas decorations.
+The popular Italian eatery provided food to the Valletta soup kitchen on Christmas Day, supporting its ongoing mission to help vulnerable members of the community.
 
-Decked out in hundreds of festive lights, the property has been transformed into a Christmas wonderland, with decorations covering much of the building.
+“Food has a unique way of bringing people together. Christmas is a special time to give back, and we are delighted to support the remarkable work of Soup Kitchen OFM Valletta, sharing good food, warmth and festive joy with the community,” said Chef Victor Borg on behalf of All’Antico Vinaio Valletta.
 
-From illuminated stars to a giant Santa Claus and a massive sleigh, the impressive display has been stopping passers-by in their tracks.
+Led by Franciscan friar Fr Marcellino Micallef, the soup kitchen served over 112,600 meals, welcomed 28,500 people and helped 302 individuals find employment during 2025 alone.
 
-With Christmas celebrations in full swing across the Maltese islands, this household has certainly taken its festive decorations to another level.
+Supported by 75 volunteers, the organisation has welcomed volunteers from 62 countries over the past five years.
 
-Have you spotted any other spectacularly decorated houses around Malta and Gozo? Share your photos in the comments!
+“The true success of our mission is not simply measured by the number of meals served, but by the lives touched and renewed,” Fr Micallef said, thanking All’Antico Vinaio Valletta for its generosity.
 
-READ NEXT: President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
+Beyond providing meals, the soup kitchen offers friendship, practical support and opportunities to people experiencing poverty and social exclusion.
+
+Individuals and businesses wishing to support its mission can call 7922 7570 or visit the Soup Kitchen OFM Valletta Facebook page.
+
+READ NEXT: Watch: President Myriam Spiteri Debono Reflects On Malta’s Progress And Calls For Unity In Christmas Address
+
+Dylan Attard
+
+Dylan Attard is a Social Media Executive at Lovin Malta and a proud Gozitan with a passion for digital media, content creation, and social trends. Outside of work, you’ll usually find him at the gym, watching series or doomscrolling.
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+Name
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+Latest
+
+Watch: President Myriam Spiteri Debono Reflects On Malta’s Progress And Calls For Unity In Christmas Address
+
+15-Year-Old Girl Reported Missing In Iklin Found Safe And Sound
+
+15-Year-Old Girl Reported Missing After Last Being Seen In Iklin
+
+Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
+
+Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
+
+Lovin Roundup
+
+News from Malta in the last 24 hours delivered straight to your inbox every day.
+
+X/Twitter
+
+This field is for validation purposes and should be left unchanged.
+
+First Name *
+
+Last Name *
+
+Email Address *
+
+Kindly check your inbox after sign-up to confirm subscription.
+
+Submit
+
+Comments
+
+Share this
+
+Share this article in Twitter
+
+Share this article in Facebook
+
+Share this article in WhatsApp
+
+Share this article in Messenger
+
+Share this article by email
+
+You may also love
+
+View All
+
+Watch: President Myriam Spiteri Debono Reflects On Malta’s Progress And Calls For Unity In Christmas Address
+
+15-Year-Old Girl Reported Missing In Iklin Found Safe And Sound
+
+Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
+
+Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
+
+__NO_LOCALE_go_to_homepage__
+
+Back to top
+
+Back to top
+
+Our Team
+
+Advertise with Lovin Malta
+
+Careers
+
+Contact Us
+
+Sitemap
+
+Cookie Policy
+
+Terms of Use
+
+Privacy Policy
+
+Acceptable Use & Comments Policy
+
+Show Footer Navigation
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Back to top
+
+Back to top
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Copyright © 2026 Lovin Malta
+
+### Watch: President Myriam Spiteri Debono Reflects On Malta’s Progress And Calls For Unity In Christmas Address
+
+- ID: 1373
+- Link: https://lovinmalta.com/news/local/watch-president-myriam-spiteri-debono-reflects-on-maltas-progress-and-calls-for-unity-in-christmas-address/
+- Published: Fri, 25 Dec 2026 07:30:15 +0000
+- Status: full text (HTTP 200, ~5741 chars)
+
+د . إ AED SR ر . س
+
+You are using an outdated browser. Please upgrade your browser to improve your experience.
+
+__NO_LOCALE_skip_to_content__
+
+__NO_LOCALE_go_to_homepage__
+
+News
+
+Latest News
+
+Politics
+
+International
+
+Sports
+
+Gozo
+
+Giveaways
+
+Lovin Restaurants
+
+Environment
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Video series
+
+2022 Outlook
+
+Ewropej: The European Parliament Explained
+
+Ask Your MEP
+
+Articles
+
+More +
+
+__NO_LOCALE_show_search_options__
+
+__NO_LOCALE_menu__
+
+Close
+
+News
+
+Latest News
+
+Politics
+
+International News
+
+Sports
+
+Gozo
+
+Lovin Restaurants
+
+Environment
+
+Human Interest
+
+Living in Malta
+
+Lifestyle
+
+Food
+
+Art
+
+TV
+
+Celebrities
+
+Ewropej
+
+Ewropej 2024
+
+Ewropej 2022
+
+Follow Lovin Malta
+
+Visit us on Twitter
+
+Visit us on Facebook
+
+Visit us on Instagram
+
+Visit us on Youtube
+
+Visit us on LinkedIn
+
+Visit us on TikTok
+
+Breaking News
+
+or try...
+
+Inspire Me
+
+Watch: President Myriam Spiteri Debono Reflects On Malta’s Progress And Calls For Unity In Christmas Address
+
+By Gabriel Falzon
+
+December 25, 2026 at 8:30 am
+
+Share:
+
+Share this restaurant in Twitter
+
+Share this restaurant in Facebook
+
+Share this restaurant in WhatsApp
+
+Share this restaurant in Messenger
+
+Share this restaurant by email
+
+-->
+
+President Myriam Spiteri Debono reflected on Malta’s economic and social progress throughout 2026 while calling for greater solidarity, unity and peace in her annual Christmas and New Year’s address.
+
+The President highlighted Malta’s continued economic growth and the social measures announced in Budget 2027, particularly those aimed at supporting pensioners, widows, elderly people and young families.
+
+While acknowledging the progress made, Spiteri Debono stressed that there is always room for improvement and that people are right to aspire to a better quality of life.
+
+View this post on Instagram
+
+A post shared by Lovin Malta (@lovinmalta)
+
+Turning her attention to international affairs, the President urged the public not to forget those deprived of peace, security and the fundamental freedoms safeguarded by Malta’s Constitution.
+
+She emphasised Malta’s responsibility to continue promoting dialogue and peace, while encouraging people to listen to those with different opinions with an open mind and without prejudice.
+
+Spiteri Debono also addressed technological advancements, sustainable development and the importance of making decisions that will benefit future generations, including those who have yet to be born.
+
+She welcomed the growing opportunities for young people to make their voices heard, encouraging them to develop their skills and take on greater responsibilities.
+
+As the festive season brings families together, the President urged the public to remember those experiencing loneliness, those spending their first Christmas without a loved one and those facing illness or personal struggles, many of which may go unnoticed.
+
+She also expressed her gratitude to healthcare workers, members of the security services, essential workers and volunteers who will dedicate their time to helping others while many celebrate Christmas with their families.
+
+Concluding her address, Spiteri Debono encouraged everyone to reflect on the difference they can make within their own communities, wishing the Maltese and Gozitan people a Merry Christmas and a New Year filled with happiness, peace and good health.
+
+READ NEXT: 15-Year-Old Girl Reported Missing In Iklin Found Safe And Sound
 
 Gabriel Falzon
 
@@ -2218,21 +4678,21 @@ Share this restaurant by email
 
 Latest
 
-President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
+15-Year-Old Girl Reported Missing In Iklin Found Safe And Sound
 
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
+15-Year-Old Girl Reported Missing After Last Being Seen In Iklin
 
-APS And BOV Temporarily Suspend Online Banking Services Amid Cyber Threats
+Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
 
-Missing 14-Year-Old Amber Graziella Apap Found Safe And Sound
+Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
 
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
+Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
 
 Lovin Roundup
 
 News from Malta in the last 24 hours delivered straight to your inbox every day.
 
-Name
+Facebook
 
 This field is for validation purposes and should be left unchanged.
 
@@ -2264,13 +4724,13 @@ You may also love
 
 View All
 
-President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
+15-Year-Old Girl Reported Missing In Iklin Found Safe And Sound
 
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
+Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
 
-Bodega To Offer Free Christmas Day Meals To Those In Need And Anyone Spending Christmas Alone
+Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
 
-This Christmas, Agree On A Family Code Word
+Malta Tops EU Rankings For Frequent Online Shopping
 
 __NO_LOCALE_go_to_homepage__
 
@@ -2312,12 +4772,12 @@ Visit us on TikTok
 
 Copyright © 2026 Lovin Malta
 
-### President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
+### 15-Year-Old Girl Reported Missing In Iklin Found Safe And Sound
 
-- ID: 1254
-- Link: https://lovinmalta.com/christmas/president-myriam-spiteri-debono-visits-final-preparations-ahead-of-l-istrina-2026/
-- Published: Thu, 24 Dec 2026 09:51:00 +0000
-- Status: full text (HTTP 200, ~5030 chars)
+- ID: 1374
+- Link: https://lovinmalta.com/news/local/15-year-old-girl-reported-missing-in-iklin-found-safe-and-sound/
+- Published: Fri, 25 Dec 2026 07:06:10 +0000
+- Status: full text (HTTP 200, ~4041 chars)
 
 د . إ AED SR ر . س
 
@@ -2431,11 +4891,11 @@ or try...
 
 Inspire Me
 
-President Myriam Spiteri Debono Visits Final Preparations Ahead Of L-istrina 2026
+15-Year-Old Girl Reported Missing In Iklin Found Safe And Sound
 
-By Charlene Galea
+By Dylan Attard
 
-December 24, 2026 at 10:51 am
+December 25, 2026 at 8:06 am
 
 Share:
 
@@ -2451,27 +4911,21 @@ Share this restaurant by email
 
 -->
 
-With just days to go until L-istrina, President Myriam Spiteri Debono visited the final preparations for this year’s edition of the annual fundraising marathon.
+A 15-year-old girl who was reported missing on Christmas Eve has been found safe and sound, police confirmed this morning.
 
-Taking place on Boxing Day, 26th December, this year’s L-istrina will be held at BLAST Arena Studios Malta at the MFCC in Ta’ Qali, with the live broadcast running across local television stations between 11.00am and 11.00pm.
+Buglem Su Kardas was reported missing yesterday, with police appealing for the public’s assistance after she was last seen in Iklin wearing brown leggings.
 
-During her visit on Wednesday morning, the President highlighted that despite the change in venue and broadcasting hours, the mission behind L-istrina remains the same: bringing the country together to help those in need.
+In an update issued on Christmas Day, police confirmed that the teenager had been found safe and sound and is no longer reported missing.
 
-She emphasised that for patients and families receiving assistance from the Malta Community Chest Fund (MCCF), L-istrina represents a day of hope, love and support.
+The police also thanked members of the public for their assistance.
 
-Members of the public will be able to contribute by calling or sending donations through the numbers displayed during the live broadcast.
+Some welcome news on Christmas morning.
 
-Companies and individuals wishing to present a cheque can also visit BLAST Arena Studios throughout the day, although they are encouraged to contact the MCCF beforehand, where possible, to coordinate their presentation.
+READ NEXT: 15-Year-Old Girl Reported Missing After Last Being Seen In Iklin
 
-This year’s edition will also see patients and families who know first-hand the difference the MCCF’s support can make joining the President in answering calls and receiving donation pledges from the public.
+Dylan Attard
 
-Once again, Boxing Day will be an opportunity for Malta and Gozo to come together in a show of generosity and solidarity.
-
-READ NEXT: Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
-
-Charlene Galea
-
-Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
+Dylan Attard is a Social Media Executive at Lovin Malta and a proud Gozitan with a passion for digital media, content creation, and social trends. Outside of work, you’ll usually find him at the gym, watching series or doomscrolling.
 
 Lovin Roundup
 
@@ -2505,15 +4959,15 @@ Share this restaurant by email
 
 Latest
 
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
+15-Year-Old Girl Reported Missing After Last Being Seen In Iklin
 
-APS And BOV Temporarily Suspend Online Banking Services Amid Cyber Threats
+Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
 
-Missing 14-Year-Old Amber Graziella Apap Found Safe And Sound
+Watch: Animal Sanctuaries Receive 200Kg Of Food Each In Heartwarming Christmas Initiative
 
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
+Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
 
-Bodega To Offer Free Christmas Day Meals To Those In Need And Anyone Spending Christmas Alone
+Malta Tops EU Rankings For Frequent Online Shopping
 
 Lovin Roundup
 
@@ -2551,882 +5005,13 @@ You may also love
 
 View All
 
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
+Santa Paws Christmas Collection Calls For Donations To Help Malta’s Abandoned Dogs
 
-Bodega To Offer Free Christmas Day Meals To Those In Need And Anyone Spending Christmas Alone
+Watch: Gozo Trapper Fined After Being Caught Using Illegal Electronic Bird Caller
 
-This Christmas, Agree On A Family Code Word
+Malta Tops EU Rankings For Frequent Online Shopping
 
-Christmas Market In Rabat To Support €600,000 Restoration Of Historic Priory’s Roof
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
-
-- ID: 1255
-- Link: https://lovinmalta.com/news/local/irans-shipping-company-evicts-sliema-tenant-over-e87000-in-unpaid-rent/
-- Published: Thu, 24 Dec 2026 08:56:36 +0000
-- Status: full text (HTTP 200, ~5512 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
-
-By Gabriel Falzon
-
-December 24, 2026 at 9:56 am
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-A Sliema tenant has lost his appeal against an eviction order and must pay almost €87,000 in outstanding rent to Iran’s sanctioned state-owned shipping company.
-
-As reported by MaltaToday , Peter Frendo has been ordered to vacate a duplex on Tower Road owned by the Islamic Republic of Iran Shipping Lines (IRISL) and settle €86,818 in unpaid rent.
-
-Frendo and his company, Frendo International Investments Ltd, began renting the property and two parking spaces in December 2020 for €3,500 a month.
-
-However, after the lease expired in March 2024, Frendo remained at the property despite having already fallen behind on rent.
-
-The shipping company subsequently took the matter before the Rent Regulation Board, which ruled in its favour in October 2025, giving Frendo 90 days to vacate the property and ordering him to settle his outstanding rent.
-
-Frendo argued that he had invested considerable sums in structural works at the property and wanted these expenses deducted from his outstanding bill.
-
-However, the board found no evidence that the shipping company had agreed to such an arrangement.
-
-Judge Lawrence Mintoff dismissed Frendo’s appeal, leaving both the eviction order and the outstanding rent bill in place.
-
-Interestingly, the Tower Road address has a controversial history in Malta.
-
-In 2010, MaltaToday revealed that the address housed nine companies linked to vessels previously operating under IRISL’s flag, forming part of a network of Maltese shell companies reportedly used to circumvent international sanctions.
-
-The Iranian shipping company previously operated out of the Malta Freeport before leaving the island in 2011 following the implementation of EU sanctions.
-
-IRISL was placed back under EU sanctions in September 2025, meaning its assets across the bloc are frozen and payments to the company require authorisation from the relevant authorities.
-
-READ NEXT: APS And BOV Temporarily Suspend Online Banking Services Amid Cyber Threats
-
-Gabriel Falzon
-
-Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Facebook
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-APS And BOV Temporarily Suspend Online Banking Services Amid Cyber Threats
-
-Missing 14-Year-Old Amber Graziella Apap Found Safe And Sound
-
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
-
-Bodega To Offer Free Christmas Day Meals To Those In Need And Anyone Spending Christmas Alone
-
-‘Rising Stars’ Concert Series To Give Young Maltese Musicians A Professional Stage
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Missing 14-Year-Old Amber Graziella Apap Found Safe And Sound
-
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
-
-‘Rising Stars’ Concert Series To Give Young Maltese Musicians A Professional Stage
-
-Tourism Minister Franco Mercieca To Put Medical Career On Hold While In Office
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### APS And BOV Temporarily Suspend Online Banking Services Amid Cyber Threats | Lovin Malta
-
-- ID: 1256
-- Link: https://lovinmalta.com/news/aps-and-bov-temporarily-suspend-online-banking-services-amid-cyber-threats/
-- Published: Thu, 24 Dec 2026 08:47:58 +0000
-- Status: full text (HTTP 200, ~5143 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-APS And BOV Temporarily Suspend Online Banking Services Amid Cyber Threats
-
-By Charlene Galea
-
-December 24, 2026 at 9:47 am
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-Two of Malta’s major banks, APS Bank and Bank of Valletta (BOV), experienced disruptions to their online and mobile banking services overnight amid reports of cyber threats targeting banking infrastructure.
-
-Most services were restored by Christmas Eve morning.
-
-APS Bank confirmed that it had temporarily suspended its myAPS internet and mobile banking services overnight as a precautionary measure to protect its customers and the integrity of its systems.
-
-View this post on Instagram
-
-A post shared by Lovin Malta (@lovinmalta)
-
-While services have since been restored, the bank said its Bills Payment and Donations services remain temporarily unavailable.
-
-APS also urged customers to remain particularly vigilant against scams, never share their personal banking credentials and follow the bank’s official channels for updates.
-
-Meanwhile, BOV announced on Wednesday evening that its internet and mobile banking services were unavailable, with its technical team working to resolve the issue.
-
-By Thursday morning, BOV confirmed that its services had been fully restored.
-
-The disruptions come just days after the European Central Bank warned that cybercriminals were increasingly using powerful AI tools, potentially allowing attacks to be carried out at greater speed and volume.
-
-On Wednesday, the Malta Bankers’ Association said that while keeping some cash at home is advisable as a precaution against potential disruptions to electronic banking services, the advice should not be interpreted as a cause for concern over the safety of bank deposits.
-
-READ NEXT: Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
-
-Charlene Galea
-
-Lovin Malta’s Content Manager, Charlene is a massive Swiftie obsessed with animals, scrolling and travelling. If she’s in the country for more than a day, you can find her reading on @onlyforthebooks
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-X/Twitter
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
-
-Missing 14-Year-Old Amber Graziella Apap Found Safe And Sound
-
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
-
-Bodega To Offer Free Christmas Day Meals To Those In Need And Anyone Spending Christmas Alone
-
-‘Rising Stars’ Concert Series To Give Young Maltese Musicians A Professional Stage
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Facebook
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Iran’s Shipping Company Evicts Sliema Tenant Over €87,000 In Unpaid Rent
-
-Missing 14-Year-Old Amber Graziella Apap Found Safe And Sound
-
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
-
-Bodega To Offer Free Christmas Day Meals To Those In Need And Anyone Spending Christmas Alone
-
-__NO_LOCALE_go_to_homepage__
-
-Back to top
-
-Back to top
-
-Our Team
-
-Advertise with Lovin Malta
-
-Careers
-
-Contact Us
-
-Sitemap
-
-Cookie Policy
-
-Terms of Use
-
-Privacy Policy
-
-Acceptable Use & Comments Policy
-
-Show Footer Navigation
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Back to top
-
-Back to top
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Copyright © 2026 Lovin Malta
-
-### Missing 14-Year-Old Amber Graziella Apap Found Safe And Sound
-
-- ID: 1257
-- Link: https://lovinmalta.com/news/local/missing-14-year-old-amber-graziella-apap-found-safe-and-sound/
-- Published: Thu, 24 Dec 2026 08:41:54 +0000
-- Status: full text (HTTP 200, ~4118 chars)
-
-د . إ AED SR ر . س
-
-You are using an outdated browser. Please upgrade your browser to improve your experience.
-
-__NO_LOCALE_skip_to_content__
-
-__NO_LOCALE_go_to_homepage__
-
-News
-
-Latest News
-
-Politics
-
-International
-
-Sports
-
-Gozo
-
-Giveaways
-
-Lovin Restaurants
-
-Environment
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Video series
-
-2022 Outlook
-
-Ewropej: The European Parliament Explained
-
-Ask Your MEP
-
-Articles
-
-More +
-
-__NO_LOCALE_show_search_options__
-
-__NO_LOCALE_menu__
-
-Close
-
-News
-
-Latest News
-
-Politics
-
-International News
-
-Sports
-
-Gozo
-
-Lovin Restaurants
-
-Environment
-
-Human Interest
-
-Living in Malta
-
-Lifestyle
-
-Food
-
-Art
-
-TV
-
-Celebrities
-
-Ewropej
-
-Ewropej 2024
-
-Ewropej 2022
-
-Follow Lovin Malta
-
-Visit us on Twitter
-
-Visit us on Facebook
-
-Visit us on Instagram
-
-Visit us on Youtube
-
-Visit us on LinkedIn
-
-Visit us on TikTok
-
-Breaking News
-
-or try...
-
-Inspire Me
-
-Missing 14-Year-Old Amber Graziella Apap Found Safe And Sound
-
-By Gabriel Falzon
-
-December 24, 2026 at 9:41 am
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
--->
-
-Good news just in time for Christmas!
-
-14-year-old Amber Graziella Apap, who was reported missing yesterday, has been found safe and sound, police have confirmed.
-
-Amber was last seen in the Mosta area, prompting police to issue a public appeal for assistance in locating the teenager.
-
-In an update issued today, police confirmed that Amber is no longer reported missing and thanked the public for their assistance.
-
-Thank you to everyone who shared the appeal!
-
-READ NEXT: Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
-
-Gabriel Falzon
-
-Gabriel Falzon is a social media executive at Lovin Malta, with a keen interest in digital media, local businesses, and the natural world. Outside of work, you’ll often find him baking up a storm, diving into video games, or exploring the endless corners of YouTube.
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Email
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Share:
-
-Share this restaurant in Twitter
-
-Share this restaurant in Facebook
-
-Share this restaurant in WhatsApp
-
-Share this restaurant in Messenger
-
-Share this restaurant by email
-
-Latest
-
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
-
-Bodega To Offer Free Christmas Day Meals To Those In Need And Anyone Spending Christmas Alone
-
-‘Rising Stars’ Concert Series To Give Young Maltese Musicians A Professional Stage
-
-Tourism Minister Franco Mercieca To Put Medical Career On Hold While In Office
-
-Man Accused Of Assaulting Police Officers In Valletta Brawl Granted Bail
-
-Lovin Roundup
-
-News from Malta in the last 24 hours delivered straight to your inbox every day.
-
-Facebook
-
-This field is for validation purposes and should be left unchanged.
-
-First Name *
-
-Last Name *
-
-Email Address *
-
-Kindly check your inbox after sign-up to confirm subscription.
-
-Submit
-
-Comments
-
-Share this
-
-Share this article in Twitter
-
-Share this article in Facebook
-
-Share this article in WhatsApp
-
-Share this article in Messenger
-
-Share this article by email
-
-You may also love
-
-View All
-
-Watch: The Briefcase Man Helps Maltese Parents Raise Funds To See Their Daughter Walk
-
-‘Rising Stars’ Concert Series To Give Young Maltese Musicians A Professional Stage
-
-Tourism Minister Franco Mercieca To Put Medical Career On Hold While In Office
-
-Man Accused Of Assaulting Police Officers In Valletta Brawl Granted Bail
+Stunning Christmas Eve Supermoon Lights Up Maltese Skies
 
 __NO_LOCALE_go_to_homepage__
 
@@ -3470,734 +5055,261 @@ Copyright © 2026 Lovin Malta
 
 ## Times of Malta
 
-### Trump to decide 'within weeks' on possible Cuba military action
+### King Charles III says new technology must not 'eclipse' our humanity
 
-- ID: 1258
-- Link: https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064
-- Published: 2026-12-24T21:48:00+01:00
-- Status: full text (HTTP 200, ~3746 chars)
+- ID: 1375
+- Link: https://timesofmalta.com/article/king-charles-iii-says-new-technology-eclipse-humanity.1139072
+- Published: 2026-12-25T20:02:00+01:00
+- Status: full text (HTTP 200, ~5285 chars)
 
 Skip to content
 
-Trump to decide 'within weeks' on possible Cuba military action
+King Charles III says new technology must not 'eclipse' our humanity
 
-US President tells NBC 'we'll figure it out' after year-long pressure campaign for change in country's communist leadership
-
-World
-
-USA
-
-Cuba
-
-Donald Trump
-
-24 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-2 min read
-
-US President Donald Trump told NBC in a Christmas Eve phone interview 'nobody knows' whether US military action would lead to regime change in Cuba. File photo: AFP
-
-US President Donald Trump said Thursday he will decide in the "next couple of weeks" whether to launch any military operations against Cuba.
-
-"We don't know, but over the next couple of weeks we'll figure it out," Trump told NBC News in a Christmas Eve phone call.
-
-He said "nobody knows" whether some sort of US military action in Cuba might precipitate a change in the country's communist leadership, as his administration has been seeking through a nearly year-long pressure campaign.
-
-"We don't know if they are making weapons or anything, but we'll figure it out," Trump added.
-
-The remarks suggested Trump did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration may be considering.
-
-Last Friday, when asked about the possibility of such action, Trump predicted that "something very dramatic and positive" will happen in Cuba, but gave a broad timeframe of within the next two years.
-
-"It could happen sooner," Trump also told reporters in Florida.
-
-In response, Cuban President Miguel Diaz-Canel warned there would be "hell on Earth" if any military were to attack his island nation.
-
-The United States stepped up pressure on Cuba in early 2026 after ousting Venezuelan president Nicolas Maduro, a key ally of Havana's communist government.
-
-In January, Washington cut off Venezuelan fuel shipments to Cuba, claiming that the island posed an "extraordinary threat" to US national security.
-
-A few months later, Washington slapped sanctions on most dealings with the Cuban state, starving it of almost all revenue.
-
-Speculation that the United States could launch a similar operation against Cuba has grown amid media reports that the White House and the military were drawing up plans for possible action.
-
-Further heightening tensions, the US military this week announced exercises near its naval base at Guantanamo Bay, on Cuba's southeastern coast, without providing details of their scale and duration.
-
-UN chief Antonio Guterres on Wednesday expressed "deep concern over heightened rhetoric" surrounding Cuba and urged a peaceful resolution of differences.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Libya reopens Tripoli airport after 12-year closure
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
+New technologies had almost 'limitless' potential 'both for tremendous good and also for great harm'
 
 World
 
-Opinion
+UK
 
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Libya reopens Tripoli airport after 12-year closure
-
-- ID: 1259
-- Link: https://timesofmalta.com/article/libya-reopens-tripoli-airport-12year-closure.1139063
-- Published: 2026-12-24T21:17:00+01:00
-- Status: full text (HTTP 200, ~2429 chars)
-
-Skip to content
-
-Libya reopens Tripoli airport after 12-year closure
-
-Domestic flights start on Friday, no international flights announced yet
-
-World
-
-Libya
-
-Travel
-
-Aviation
-
-24 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-1 min read
-
-Tripoli airport was damaged in 2014. File photo: Shutterstock
-
-Libya on Thursday reopened Tripoli airport, which had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of Muammar Gaddafi.
-
-Prime Minister Abdulhamid Dbeibah inaugurated the fully rebuilt airport at an evening ceremony attended by government figures and foreign diplomats.
-
-The airport had been severely damaged during fighting between rival groups in the summer of 2014.
-
-Domestic commercial flights, including to Benghazi in the east, are expected to resume on Friday.
-
-No international flights have been announced yet.
-
-Libya has struggled to recover from the chaos that followed the 2011 NATO-backed uprising that toppled longtime ruler Muammar Gaddafi.
-
-Two governments are currently vying for power in the country: a UN-recognised administration in Tripoli led by Dbeibah and its rival in the east backed by military commander Khalifa Haftar.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Listen to those who hold different views, President says in Christmas message
-
-NEXT
-
-Trump to decide 'within weeks' on possible Cuba military action
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Listen to those who hold different views, President says in Christmas message
-
-- ID: 1260
-- Link: https://timesofmalta.com/article/listen-hold-different-views-president-says-christmas-message.1139058
-- Published: 2026-12-24T20:59:00+01:00
-- Status: full text (HTTP 200, ~6297 chars)
-
-Skip to content
-
-Listen to those who hold different views, President says in Christmas message
-
-Myriam Spiteri Debono calls for open-mindedness and solidarity as she reflects on Malta’s prosperity amid global instability
-
-National
-
-President of Malta
+Royal Family
 
 Christmas
 
-24 December 2026
+25 December 2026
 
 |
 
-Times Of Malta
+AFP
+
+| Comments:
+
+3 min read
+
+Britain's King Charles III smiles during the recording of his Christmas message at Highgrove House. Photo: Aaron Chown / POOL / AFP.
+
+New technology should not be allowed to "eclipse" the "light of humanity within us", King Charles III said in his annual Christmas Day message broadcast Friday, amid growing concerns about the rapid development of artificial intelligence.
+
+Without explicitly referencing AI, the king said new technologies had the power to revolutionise the world as never before.
+
+They were developing faster than ever but could never replicate the "fundamental force of compassion and selflessness" taught by all the great religions, said the monarch, who is also head of the Church of England.
+
+"As the white heat of technology burns ever brighter, we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us," he said in the pre-recorded message.
+
+The monarch in September hosted a conference bringing together tech leaders including senior representatives from Nvidia, Google DeepMind, OpenAI and Anthropic.
+
+He had warned tech giants of the "existential dangers" posed by AI falling into the wrong hands at the summit.
+
+New technologies had an almost "limitless" potential "both for tremendous good and also for great harm", Charles said in the Christmas message.
+
+But they could never be a substitute for the virtues of the people he met who worked tirelessly in their communities "to shape a better future", the king added.
+
+"It continues to give me great hope because the one quality they all share is something that cannot be written in computer code or embedded in a microchip," he said.
+
+"It is their selfless humanity, the desire to reach out to help others in need. It is the very essence, I believe, of what it means to be human," he added.
+
+Harry and Meghan
+
+The speech was broadcast hours after the royal family attended their annual Christmas service at a church in the king's Sandringham estate in eastern England.
+
+His wife Queen Camilla missed the traditional service as she was recovering from a bout of flu, Buckingham Palace said on Friday morning.
+
+The monarch was instead accompanied by his eldest son Prince William, wife Princess Catherine and their three children, George, 13, Charlotte, 11, and Louis, eight.
+
+Charles, who is still receiving treatment for an undisclosed cancer, made no mention of his illness announced in early 2024 in the speech, which was recorded at his Highgrove House rural retreat in southwestern England.
+
+It featured video clips of members of the royal family meeting members of the public and appearing at official events, including Camilla, William and his family.
+
+There were no images, however, of his younger son Prince Harry, the Duke of Sussex, and his wife Meghan.
+
+Harry, who quit frontline royal duties in 2020 following a bitter family rift, returned from the United States with his family to live in Britain in August.
+
+The return meant Charles was reportedly able to meet his grandchildren Archie, seven, and Lilibet, five, for the first time since 2022 at a private meeting in July.
+
+But Harry remains estranged from his brother William, and he and Meghan did not join the royals for Christmas, instead spending the festive season in California.
+
+The past year saw the royal family endure further scandal linked to Charles's younger brother, the former prince Andrew.
+
+Andrew, whom the king stripped of his royal titles in 2025 over his links to convicted US sex offender Jeffrey Epstein, was briefly arrested in February on suspicion of misconduct in public office and remains under investigation. He denies any wrongdoing.
+
+He and his ex-wife Sarah Ferguson, as well as their daughters Eugenie and Beatrice, were absent from the service at Sandringham, although Andrew now lives on a nearby property in the King's estate.
+
+Sign up to our free newsletters
+
+Get the latest stories and updates from Times of Malta delivered straight to your inbox.
+
+Subscribe
+
+PREVIOUS
+
+Pope prays for Gaza, Sudan, Ukraine in Christmas blessing
+
+Checking your account…
+
+Take part in the conversation
+
+To view comments, please register for free or log in to your account.
+
+Register / Log In
+
+To take part in the conversation, please verify your email address.
+
+Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
+
+confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
+
+conversation.
+
+Joining the conversation
+
+Try Again
+
+Sign up to our newsletters
+
+Get our app
+
+National
+
+World
+
+Opinion
+
+Fact-check
+
+Community
+
+Business
+
+#TimesTalk
+
+Entertainment
+
+Tech
+
+Weather
+
+From our network
+
+X2
+
+Sport
+
+Motoring
+
+Info
+
+About us
+
+Advertise
+
+FAQs
+
+Contact
+
+Contact us
+
+Send us your story
+
+Contact us securely
+
+Report a bug
+
+Policies
+
+Corrections policy
+
+Comments policy
+
+Terms & conditions
+
+Privacy statement
+
+Copyright © 2026 Times of Malta. All rights reserved.
+
+### Pope prays for Gaza, Sudan, Ukraine in Christmas blessing
+
+- ID: 1376
+- Link: https://timesofmalta.com/article/pope-prays-gaza-sudan-ukraine-christmas-blessing.1139071
+- Published: 2026-12-25T19:54:00+01:00
+- Status: full text (HTTP 200, ~6058 chars)
+
+Skip to content
+
+Pope prays for Gaza, Sudan, Ukraine in Christmas blessing
+
+The pope spoke in St Peter's Square as a two-day Christmas truce in Ukraine began to fray
+
+World
+
+Christmas
+
+Pope
+
+Religion
+
+25 December 2026
+
+|
+
+AFP
 
 | Comments:
 
 4 min read
 
-President Myriam Spiteri Debono during her Christmas message. Video still: Office of the President
+Pope Leo XIV stands on the main balcony of St. Peter's basilica for the Urbi et Orbi message. Photo: ANDREAS SOLARO / AFP.
 
-President Myriam Spiteri Debono has appealed to people to listen to those who hold different views from their own, with an open mind and free from prejudice, as she reflected on Malta’s continued prosperity against a backdrop of global instability.
+Pope Leo XIV prayed for civilian victims in Gaza, Sudan, Ukraine and conflicts around the world in his traditional Christmas blessing on Friday, calling for an end to the "darkness of humanity".
 
-In her annual Christmas message, the President drew a parallel between Malta’s commitment to promoting dialogue and peace among nations and the need for people to embrace those same principles within their own society.
+The pope spoke in St Peter's Square as a two-day Christmas truce in Ukraine began to fray, with Moscow and Kyiv accusing each other of multiple violations.
 
-“In the same spirit in which our country continues to contribute to dialogue and peace among nations, we must also listen to those among us who hold views different from our own. We must do so with an open mind, without allowing ourselves to be dominated by prejudice,” she said.
+"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us," said the pope, the leader of the world's 1.4 billion Catholics.
 
-Spiteri Debono stressed the importance of unity and solidarity, saying it is “our collective duty” to embrace and support one another.
+Speaking in front of a crowd of thousands, the pope said civilian victims in Ukraine were becoming "ever more numerous" and spoke of "insufficient humanitarian aid" in Gaza and the "seemingly endless war" in Sudan.
 
-The President's Christmas message with tenor Georg Zammit singing the national anthem accompanied by the Armed Forces of Malta band. Video: Office of the President
+At a Christmas Mass earlier, the pope also spoke of the "increasingly complex and urgent" challenges of artificial intelligence and called for a more humane form of technological progress.
 
-The President also highlighted Malta’s continued economic growth and the measures taken to improve people’s standard of living, while acknowledging that more could always be done, as people “rightly aspire to a better life”.
+In Bethlehem, the Palestinian town venerated as the birthplace of Jesus Christ, Jerusalem's Latin patriarch held mass in the Church of Saint Catherine where every pew was occupied, and worshippers spilt into the aisles.
 
-“Economic growth has continued at a consistently healthy pace, a clear sign of prudent governance and the industriousness of our people,” she said.
+The patriarch, Cardinal Pierbattista Pizzaballa, who days ago visited Palestinian Christians in war-ravaged Gaza, said: "We live in a constant state of uncertainty, precariousness".
 
-“This is translating into a better standard of living for our people. Families are being supported and reassured by a safety net of benefits, which have been further strengthened for the coming year, 2027, through measures announced in the Budget presented in October this year.”
+"We don't know when the wars will end, what the future holds for our young people," he said.
 
-She highlighted measures to eliminate discrimination in pensions entitlements against widows and married women, as well as financial assistance for pensioners who continue to live in their own homes. She also noted tax reductions for young families, additional benefits to encourage fostering and adoption, as well as benefits related to property purchases.
+But, he insisted, "we can't let fear, exhaustion, and the wounds of the past years be the only things that determine our future".
 
-“Is enough being done? Undoubtedly, more can always be done. Our people rightly aspire to a better life, and that is how it should be.”
+Ahead of the service, scouts from Palestinian Christian communities marched to Christmas music with drums and bagpipes into the occupied West Bank city's Manger Square past a decorated tree, as the Muslim call to prayer sounded behind them.
 
-The President contrasted Malta’s economic prosperity with the situation elsewhere in the world, saying the Maltese were in a much more secure position, particularly when it came to employment, than people in other EU countries.
+As night fell, children ran around under the festive lights, with balloons and cotton candy in hand as the surrounding cafés slowly filled up, though there were fewer international tourists than the city was once accustomed to.
 
-Against a backdrop of global instability, she also appealed to people not to lose sight of the plight of those deprived of peace, security and fundamental freedoms.
-
-“Given the circumstances the world is currently experiencing, with regional conflicts, some far away and others closer to our shores, we must not forget those deprived of peace and security, as well as those who, in their own countries, do not enjoy the freedoms that we, as Maltese citizens, have safeguarded by our Constitution,” the President said.
-
-“As a country that has peace at the heart of its national and international role, as enshrined in Malta’s Constitution, we must remember that peace is also part of the legacy we must pass on to future generations.”
-
-A responsibility towards future generations
-
-Spiteri Debono also spoke of the importance of adapting to technological and digital advances, while ensuring that the development of sectors that had formed the backbone of Malta’s economy for decades was guided by the principles of sustainability.
-
-“We must make decisions whose benefits will also be enjoyed by those who may not even have been born yet,” she said.
-
-The President welcomed the increasing opportunities being given to young people to make their voices heard, encouraging them to develop their skills and be prepared to shoulder greater responsibilities.
-
-She also invited people to reflect on what each of them could do within their own community.
-
-As she concluded her Christmas message, Spiteri Debono spared a thought for those experiencing loneliness, those spending their first Christmas without a loved one and those burdened by illness and other difficulties.
-
-“Some people’s struggles are visible, while those of many others remain unseen – but the burden is still there,” she said.
-
-She expressed her gratitude to those who would be working over Christmas while others gathered with their families, including those caring for the sick, safeguarding public safety and ensuring essential services continued to operate.
-
-She also thanked those dedicating their time to voluntary work over the festive period, before wishing everyone a Merry Christmas and a New Year filled with happiness, peace and good health.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-'Show greater respect towards everyone living in Malta' – Archbishop
-
-NEXT
-
-Libya reopens Tripoli airport after 12-year closure
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### 'Show greater respect towards everyone living in Malta' – Archbishop
-
-- ID: 1261
-- Link: https://timesofmalta.com/article/show-greater-respect-towards-everyone-living-malta-archbishop.1139060
-- Published: 2026-12-24T19:59:00+01:00
-- Status: full text (HTTP 200, ~4565 chars)
-
-Skip to content
-
-'Show greater respect towards everyone living in Malta' – Archbishop
-
-Scicluna describes Maltese society as ‘a family of many different colours’ and laments harsh exchanges on social media
-
-National
-
-Church
-
-Christmas
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-3 min read
-
-In his Christmas message, Archbishop Charles Scicluna said Malta has become a family of many different colours. Photo: Archdiocese of Malta
-
-Archbishop Charles Scicluna has appealed for greater respect towards everyone living in Malta, describing the country’s increasingly multicultural society as “a family of many different colours”.
-
-In his annual Christmas message, the Archbishop stressed the importance of welcoming one another, irrespective of people’s circumstances, and called for a society built on justice, peace, harmony and love.
-
-Accompanied by a group of children of different ethnic backgrounds, Scicluna said they reflected the growing multiculturalism of Maltese society.
-
-“In many ways, these children reflect our society which is growing richer in multiculturalism and has become a family of many different colours,” he said.
-
-Archbishop Charles Scicluna's Christmas message. Video: Archdiocese of Malta
-
-“After all, the message of Christmas must be a message of peace for people of goodwill. This Christmas, let us work to make our society a family where justice, peace, harmony and love prevail.”
-
-The Archbishop recalled his visit earlier this month to Ghana, where he inaugurated a new section dedicated to the care of sick children at HopeXchange in Kumasi, known locally as ‘The Maltese Hospital’.
-
-He described the hospital as a sign of the love of the Maltese people, which reached the farthest corners of the world, and of their capacity to love.
-
-“Yet even here among us Maltese, we need to grow in our respect for one another; to show greater respect towards everyone living on these islands, those who contribute to the good of our country and those who share life's joys and sorrows with us.”
-
-‘The gift of love and respect’
-
-Scicluna also stressed the importance of showing love not only towards family and friends but also towards those with whom people might not always agree.
-
-He said this extended to the way people interacted on social media.
-
-“Sometimes, we feel surrounded by harsh words that we address one another online.
-
-“What a wonderful gift it would be if we were to give one another the gift of love and respect this Christmas.”
-
-The Archbishop also spared a thought for those who were struggling, those in need of a comforting word and those who, because of life's difficulties, felt Christmas was unnecessary.
-
-“The Lord is born for each one of us,” he said.
-
-Turning his attention to children, Scicluna stressed that adults had a responsibility not only to show them affection but also to work towards securing a brighter future for them.
-
-“Whoever plants a tree may never live to enjoy its shade, but future generations, including the planter’s grandchildren, will benefit from it,” he said.
-
-“Every act of charity helps build a more beautiful society and ensures that these children, who are so dear to our hearts, have a truly bright future.”
-
-The Archbishop concluded by imparting his pastoral blessing and wishing everyone peace, good health and prosperity.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Bethlehem celebrates Christmas with hopes for brighter post-war future
-
-NEXT
-
-Listen to those who hold different views, President says in Christmas message
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Bethlehem celebrates Christmas with hopes for brighter post-war future
-
-- ID: 1262
-- Link: https://timesofmalta.com/article/bethlehem-celebrates-christmas-hopes-brighter-postwar-future.1139062
-- Published: 2026-12-24T19:42:00+01:00
-- Status: full text (HTTP 200, ~5954 chars)
-
-Skip to content
-
-Bethlehem celebrates Christmas with hopes for brighter post-war future
-
-Two weeks after new government in Israel, Bethlehem mayor hopes for 'only perhaps some minor ways to make our lives easier'
-
-World
-
-Palestine
-
-Israel
-
-Christmas
-
-24 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-3 min read
-
-Members of a Palestinian scout marching band parade during Christmas Eve celebrations in the city of Nablus in the Israeli-occupied West Bank. Photo: AFP
-
-Bethlehem celebrated Christmas on Thursday with hopes for a better future, after years of war in the Middle East discouraged tourists from visiting the Palestinian town venerated as the birthplace of Jesus Christ.
-
-Christmas also brought a fragile pause in fighting in Ukraine as Moscow and Kyiv agreed to a short ceasefire, but Russia rejected calls to extend it.
-
-In Bethlehem, in the Israeli-occupied West Bank, scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square past a decorated tree, with the sound of the Muslim call to prayer audible behind them.
-
-Jerusalem's Latin patriarch will officiate a midnight Mass at the Church of the Nativity -- built on the spot where Jesus is believed to have been born -- days after paying a visit to Palestinians Christians in war-ravaged Gaza.
-
-The people of Gaza have "no food, no health, but they keep very high their dignity", Cardinal Pierbattista Pizzaballa told a cheering crowd as he arrived in Bethlehem.
-
-"No weapons can extinguish their desire for life," he said.
-
-Hundreds of people made their way to the square early in the day, but with fewer international tourists than the city was once accustomed to.
-
-Mariana Ishaq, visiting from a neighbouring town, said she hoped to celebrate Christmas without fears for safety, after a year when violence soared in the West Bank, Israel kept up strikes in Gaza, and the United States and Israel went to war with Iran, which retaliated by firing missiles and drones.
+Mariana Ishaq, visiting from a neighbouring town, said she hoped to celebrate Christmas without fears for her safety, after a year when violence soared in the West Bank, and the wars in Gaza and the wider Middle East wore on.
 
 "We hope that peace will prevail and that we can truly feel joy," Ishaq said.
 
-New Israeli government
+Swimmers in Santa hats
 
-Christmas comes two weeks after the arrival of a new government in Israel under Prime Minister Gadi Eisenkot, who has promised to crack down on settler violence against Palestinians in the West Bank.
+Across the globe in Australia, Sydney residents shivered through their coldest Christmas in years, a stark change from the typical celebrations with barbecues and seafood on the beach at the height of the Antipodean summer.
 
-Settlers earlier this month desecrated three churches or other Christian sites, drawing international outrage including from the United States, Israel's main ally.
+Nevertheless, some swimmers in Santa hats and speedos gripped onto railings on eastern Sydney's Bronte Beach, braving rough winds and large waves.
 
-Bethlehem Mayor Hanna Hanania said not to expect major changes under Eisenkot -- "only perhaps some minor ways to make our lives easier".
+Miserable weather also hit the wintery United States and Canada, where the North American Aerospace Defence Command (NORAD), which publishes a lighthearted tracker of Santa's sleigh ride around the globe, sought to assure children their presents would still be delivered on time.
 
-He added that Christmas offered "a message of peace on Earth, a message born here in Bethlehem with the birth of Jesus Christ".
-
-Israeli President Isaac Herzog toured a Christmas display in Jerusalem and called Christians "an essential part of our society".
-
-"We will do whatever it takes to protect and defend them," Herzog said.
-
-Christians constitute a small minority in the Holy Land, numbering no more than 185,000 in Israel and 47,000 in the Palestinian territories.
-
-In Lebanon, authorities lit up a new tree in downtown Beirut's Martyrs' Square, after a previous one was torched as pro-Hezbollah protests gripped the capital.
-
-The organising committee behind the protests denied Hezbollah supporters were involved, and the group announced a pause in the demonstrations for Christmas.
+"He shrugs the weather off, and he's one of the best aviators we've ever seen. He seems to be able to achieve the miraculous and make it to every location, irrespective of the weather," Royal Canadian Air Force Lieutenant-General Iain Huddleston, deputy commander of NORAD, told AFP on Christmas Eve.
 
 Truce in Ukraine
 
-In Ukraine, a rare ceasefire brokered by the United States appeared to be holding.
+In Ukraine, a rare ceasefire brokered by the United States was set to end in the night.
 
 Zaporizhzhia resident Olga Teriokhina said she was "very positive about this ceasefire".
 
-"We'll be able to cross the bridges safely, because it really was a matter of life and death," she said.
+"We'll be able to cross the bridges safely, because it really was a matter of life and death," she said, adding she would take her three-year-old to see the local Christmas tree.
 
-She said she would now take her three-year-old to see the local Christmas tree.
+The ceasefire is scheduled for three periods — from December 24 to 26, then again from December 31 to January 2, and from January 6 to 8 when many Orthodox Christians celebrate Christmas.
 
-"He'll be very happy."
+Ukrainian President Volodymyr Zelensky, who had called for the ceasefire to continue uninterrupted between the truce periods, issued a defiant message, declaring "not even Russia can steal our Christmas".
 
-The ceasefire was supposed to take place in three periods -- from December 24 to 26, then again from December 31 to January 2, and from January 6 to 8.
+Meanwhile, above Earth, astronauts held their own celebrations aboard the International Space Station, where a Christmas Eve spacewalk took place to replace a failed cooling pump.
 
-Most Orthodox Christians celebrate Christmas on January 7 but Ukraine switched to the December 25 date celebrated in the West as it sought to sever cultural links with Russia following its 2022 invasion.
-
-Ukrainian President Volodymyr Zelensky called for the ceasefire to continue uninterrupted between the three truce periods, but the Kremlin said there had been no discussions on an extension.
-
-President Vladimir Putin later said: "There are some minor violations, but they are of no significant consequence. We shall see what happens next."
-
-The latest truce followed an especially deadly attack by Russia, which killed more than a dozen people in a 24-hour barrage that smashed open apartment buildings in Kyiv and set the International Red Cross's local headquarters on fire.
+"From us to you, wishing all of humanity on planet Earth a very, very Merry Christmas," said Canadian astronaut Joshua Kutryk.
 
 Sign up to our free newsletters
 
@@ -4207,11 +5319,11 @@ Subscribe
 
 PREVIOUS
 
-‘What unites us is greater than what divides us’ – Alex Borg
+Australia's Sydney shivers through coldest Christmas in years
 
 NEXT
 
-'Show greater respect towards everyone living in Malta' – Archbishop
+King Charles III says new technology must not 'eclipse' our humanity
 
 Checking your account…
 
@@ -4295,184 +5407,26 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### ‘What unites us is greater than what divides us’ – Alex Borg
+### Australia's Sydney shivers through coldest Christmas in years
 
-- ID: 1263
-- Link: https://timesofmalta.com/article/what-unites-us-greater-divides-us-alex-borg.1139061
-- Published: 2026-12-24T19:33:00+01:00
-- Status: full text (HTTP 200, ~3274 chars)
+- ID: 1377
+- Link: https://timesofmalta.com/article/australia-sydney-shivers-coldest-christmas-years.1139070
+- Published: 2026-12-25T16:44:00+01:00
+- Status: full text (HTTP 200, ~3939 chars)
 
 Skip to content
 
-‘What unites us is greater than what divides us’ – Alex Borg
+Australia's Sydney shivers through coldest Christmas in years
 
-Opposition leader urges people to make time for one another beyond the festive season
-
-National
-
-PN
-
-Christmas
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-2 min read
-
-PN Leader Alex Borg delivering his Christmas message. Photo: PN
-
-Opposition leader Alex Borg appealed for unity in his Christmas message, urging people to make time for one another not only during the festive season but throughout the year.
-
-Borg urged people gathering around the table with their loved ones and setting aside their differences to remember those carrying sorrow or worry this Christmas.
-
-He referred to those feeling the absence of a loved one, those waiting for news about their health and those struggling to make ends meet while still trying to bring joy to their children.
-
-Opposition Leader Alex Borg's Christmas message. Video: PN
-
-“My wish is that, during these days, you find someone who sits beside you, listens to you and gives you the time you need. We can all be a source of comfort to someone,” Borg said on Thursday evening.
-
-“We can call someone we have not spoken to in a long time, knock on a neighbour’s door, or make room for someone at our table. We can ask how they are and truly listen to what they have to say. Sometimes, spending a little time together can make a world of difference.”
-
-He thanked those who would be spending the festive days at work, “caring for us and keeping us safe”, as well as those who quietly lend a helping hand to someone in need.
-
-“You show us what it means to be there for others.”
-
-Appealing for unity, Borg said people could still care for one another even if they did not agree on everything, pointing to their shared aspirations: seeing their loved ones in good health, their children growing up happy and those going through difficult times receiving the help they need.
-
-“What unites us is greater than what divides us. This Christmas, let us make time for one another.
-
-“And let us keep our hearts open throughout the year.”
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Police searching for missing 15-year-old girl
-
-NEXT
-
-Bethlehem celebrates Christmas with hopes for brighter post-war future
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
+Thousands are without power in some parts of the city
 
 World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
 
 Weather
 
-From our network
+Australia
 
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Police searching for missing 15-year-old girl
-
-- ID: 1264
-- Link: https://timesofmalta.com/article/police-searching-missing-15yearold-girl.1139059
-- Published: 2026-12-24T17:55:00+01:00
-- Status: fetch failed (HTTP 200)
-
-### Macron says he asked Iranian president to stop 'hostile actions' against France
-
-- ID: 1265
-- Link: https://timesofmalta.com/article/macron-says-asked-iranian-president-stop-hostile-actions-france.1139056
-- Published: 2026-12-24T15:47:00+01:00
-- Status: full text (HTTP 200, ~3665 chars)
-
-Skip to content
-
-Macron says he asked Iranian president to stop 'hostile actions' against France
-
-Paris accused Tehran of carrying out large-scale cyberattacks against smart refrigerators in October
-
-World
-
-France
-
-Iran
-
-Cybercrime
-
-24 December 2026
+25 December 2026
 
 |
 
@@ -4482,29 +5436,49 @@ AFP
 
 2 min read
 
-French President Emmanuel Macron, seen on a recent visit to the UN’s Interim Force in Lebanon, spoke to his Iranian counterpart urging him to end “hostile acts” against France. File photo: AFP
+People visit Sydney's Coogee Beach on Christmas Day. Photo: SAEED KHAN / AFP.
 
-French President Emmanuel Macron said Thursday he had urged his Iranian counterpart Masoud Pezeshkian to put an end to "hostile acts" against France, after Paris accused Tehran of carrying out large-scale cyberattacks against smart refrigerators in October.
+Residents of Australia's largest city, Sydney, shivered through their coldest Christmas in years on Friday, with warnings in place for dangerous winds and heavy rain.
 
-Macron said on X he had spoken to the Iranian president.
+Sydneysiders typically ring in the Yuletide cheer with barbecues and seafood on the beach or in the garden as Santa's visit lands slap-dab at the height of the Antipodean summer.
 
-"I conveyed to him our strongest condemnation of Iran's hostile actions against France, which violate the most fundamental rules of relations between states and must cease immediately," he wrote, without specifying which actions he was referring to.
+But after a night of heavy rain on Christmas Eve, they awoke instead to chilly conditions that made 17C feel like 13C, according to the Bureau of Meteorology.
 
-In November, France accused Iran's powerful Islamic Revolutionary Guard Corps (IRGC) of responsibility for cyberattacks targeting supermarket refrigerators.
+It said the temperatures were the lowest on Christmas Day since 2012 and blamed a "coastal low-pressure system".
 
-Hundreds of French supermarkets were hit in the October 11 and 12 cyberattacks, which raised the temperatures in their refrigerators and freezers, forcing many to throw away entire inventories of perishable food.
+Thousands are without power in some parts of the city following the heavy winds, with electricity provider Ausgrid reporting outages across Sydney.
 
-Tehran has dismissed the accusation as "baseless".
+The cardigan-donning deep freeze came just a few weeks after temperatures soared to almost 40C in some parts of New South Wales, attributed to a "heat dome" phenomenon that sparked fears of bushfires.
 
-Similar incidents were reported in early November in at least 11 other European countries, including Belgium, which also raised the possibility of Iranian involvement.
+The cool spell did little to keep people away from the city's world-famous beaches.
 
-Macron said Thursday he had also assured Pezeshkian of his "commitment to continuing negotiations" to find "a lasting solution to the crisis in the Middle East".
+Authorities had hoped crowds would stay away on Christmas Day — the beaches were for years the site of rowdy and messy "Orphans' Christmas".
 
-Such a solution must allow for "the full restoration of freedom of navigation in the Strait of Hormuz" and "the resumption of IAEA inspections to ultimately guarantee that Iran never acquires a nuclear weapon", he said, referring to the International Atomic Energy Agency.
+Coldest Christmas in years
 
-According to the Iranian presidency, the two leaders discussed "the current state of bilateral relations" between their countries and "a wide range of regional and international issues".
+Swimmers in Santa hats and speedos gripped onto railings on Bronte Beach as the rough winds brought big waves early on Friday.
 
-To mark Christmas, Pezeshkian wished "the government and people of France, as well as all followers of Christianity worldwide, a year filled with success, peace, and happiness".
+"Weather's one thing you can't control in life," said Anne De Groot, a surf lifesaver at Bronte Beach.
+
+"When it's so stormy, it makes you appreciate nature and makes you humble."
+
+Tourists struggled against the winds as they snapped selfies, the surf roiling behind them.
+
+"It's the most unusual Christmas weather that I think I've ever experienced," Sydney resident Kelenyi Attila told AFP .
+
+"Last year was definitely a lot warmer than this."
+
+Wiebke Flegel-Wulf, who was visiting Australia from abroad, had planned to hit the beach or have a barbecue.
+
+"This year it's like German weather," she said.
+
+"We didn't expect that."
+
+North of Sydney, the Bureau of Meteorology warned that "strong to gale-force winds and a powerful southerly swell" meant dangerous surf conditions and urged people to stay away.
+
+And the Snowy Mountains in New South Wales were true to their name, delighting locals on Christmas Eve with a small drop of white powder.
+
+The weather was more regular for the time of year elsewhere in Australia, with a hot and sunny forecast in Perth in the country's west.
 
 Sign up to our free newsletters
 
@@ -4514,11 +5488,11 @@ Subscribe
 
 PREVIOUS
 
-Jake Vella’s legacy lives on as Christmas appeal for animals breaks record
+Record number attend Caritas Christmas lunch
 
 NEXT
 
-Police searching for missing 15-year-old girl
+Pope prays for Gaza, Sudan, Ukraine in Christmas blessing
 
 Checking your account…
 
@@ -4602,329 +5576,24 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Jake Vella’s legacy lives on as Christmas appeal for animals breaks record
+### Record number attend Caritas Christmas lunch
 
-- ID: 1266
-- Link: https://timesofmalta.com/article/jake-vella-legacy-lives-christmas-appeal-animals-breaks-record.1139055
-- Published: 2026-12-24T15:38:00+01:00
-- Status: full text (HTTP 200, ~3388 chars)
+- ID: 1378
+- Link: https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069
+- Published: 2026-12-25T15:17:00+01:00
+- Status: full text (HTTP 200, ~4577 chars)
 
 Skip to content
 
-Jake Vella’s legacy lives on as Christmas appeal for animals breaks record
+Record number attend Caritas Christmas lunch
 
-Each sanctuary visited on Christmas Eve received 200kg of donated food
+The 12th annual event brought together people of all ages
 
 National
-
-Animal welfare
 
 Christmas
 
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-2 min read
-
-The Parliamentary Secretary for Animal Welfare Alicia Bugeja Said (right) and the Prime Minister's wife Lydia Abela visiting animal sanctuaries on Christmas Eve. Photo: DOI
-
-Animal sanctuaries received 200kg of donated food each as a record amount of animal food and products was collected during this year’s edition of Rigal bi Mħabba b’Differenza.
-
-The food was distributed on Thursday by the Parliamentary Secretary for Animal Welfare Alicia Bugeja Said, together with the prime minister’s wife Lydia Abela, Animal Welfare Director Dennis Sciberras and employees from the Animal Welfare Directorate.
-
-The Rigal bi Mħabba b’Differenza initiative in aid of animals was the brainchild of the late Jake Vella.
-
-Parliamentary Secretary Alicia Bugeja Said stressed the importance of not forgetting animals during this season of solidarity and generosity.
-
-“Through this initiative, we are not only keeping alive the wonderful legacy Jake left us, but also providing tangible support to sanctuaries and volunteers who dedicate their time every day to animal welfare. I thank everyone who contributed so that together we can continue to foster a culture of compassion, respect and responsibility towards animals,” the parliamentary secretary said.
-
-Abela described the initiative as a “wonderful expression of compassion and solidarity towards animals” as she thanked all those who contributed, particularly Jake’s parents, Josie and Mariska, for their dedication and inspiration.
-
-“Through initiatives such as these and others, we are committed to continuing to support animal sanctuaries in their daily work, with the clear message that generosity should extend to every form of life,” Abela said.
-
-Animal Welfare Director Dennis Sciberras explained that such donations provide valuable assistance to sanctuaries, which work daily to provide the necessary care to the animals in their charge.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Motorcyclist grievously injured in Ħamrun collision
-
-NEXT
-
-Macron says he asked Iranian president to stop 'hostile actions' against France
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Motorcyclist grievously injured in Ħamrun collision
-
-- ID: 1267
-- Link: https://timesofmalta.com/article/motorcyclist-grievously-injured-hamrun-collision.1139054
-- Published: 2026-12-24T15:21:00+01:00
-- Status: fetch failed (HTTP 200)
-
-### Keep the Maltese language alive abroad, President tells diaspora
-
-- ID: 1268
-- Link: https://timesofmalta.com/article/keep-maltese-language-alive-abroad-president-tells-diaspora.1139053
-- Published: 2026-12-24T15:08:00+01:00
-- Status: full text (HTTP 200, ~4125 chars)
-
-Skip to content
-
-Keep the Maltese language alive abroad, President tells diaspora
-
-Myriam Spiteri Debono stresses the importance of preserving cultural identity and passing on traditions to future generations
-
-National
-
-President of Malta
-
-Christmas
-
-Migration
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-2 min read
-
-The President of Malta, Myriam Spiteri Debono, urged Maltese emigrants to continue speaking and learning Maltese to keep traditions and customs alive wherever they live in the world. Photo: DOI
-
-The President of Malta has urged Maltese emigrants to continue speaking and learning Maltese to ensure the language remains alive among the expat community abroad.
-
-In her annual message to the Maltese diaspora, Myriam Spiteri Debono placed a particular emphasis on the use of the Maltese language beyond local shores.
-
-“I appeal to you to be at the forefront of efforts to speak and learn Maltese through the courses available, including online, so that our language continues to grow stronger and remains a living language among you too,” the President said.
-
-The President's Christmas message to the Maltese diaspora
-
-She added the language would help preserve Maltese traditions and culture.
-
-“By using Maltese to communicate with one another, you are also promoting our culture and traditions and, above all, preserving our collective memory for your children and their children,” Spiteri Debono said.
-
-“In this way, the bond between you and your families in Malta will continue to grow stronger”.
-
-The President noted that the Maltese identity is not confined to the geographical boundaries of Malta and Gozo but can be found wherever Maltese people are in the world.
-
-The Maltese and Gozitan diaspora continues to grow, she added, with entire generations of descendants now scattered across the globe.
-
-“Courage, determination and resilience stand out among the Maltese, including those of Maltese descent. These qualities characterise our people and were demonstrated particularly by those who left everything behind – Malta and their relatives – in the hope of building a better life for themselves and their children beyond our shores,” Spiteri Debono said.
-
-She noted how the Maltese community abroad has a strong sense of “unity and fraternity”, and a “vision of a Malta that extends beyond its national borders”.
-
-“This concept, promoted by various Maltese emigrants over the years, embraces as one people both those Maltese who live in Malta and those of Maltese descent who live abroad.”
-
-This concept is enshrined in Chapter 515 of the Laws of Malta which serves to safeguard and promote the rights of Maltese people living abroad and provides for consular services where required.
-
-“I encourage all of you, wherever you may live, to continue striving to safeguard, strengthen and pass on to future generations that for which our forefathers worked so hard.”
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Loneliness accounts for nearly a third of calls to Malta’s welfare helplines
-
-NEXT
-
-Motorcyclist grievously injured in Ħamrun collision
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Loneliness accounts for nearly a third of calls to Malta’s welfare helplines
-
-- ID: 1269
-- Link: https://timesofmalta.com/article/minister-urges-experiencing-loneliness-reach-christmas.1139049
-- Published: 2026-12-24T14:49:00+01:00
-- Status: full text (HTTP 200, ~4487 chars)
-
-Skip to content
-
-Loneliness accounts for nearly a third of calls to Malta’s welfare helplines
-
-More than 3,200 calls about loneliness were received in 2025 as people struggling with loneliness are encouraged to seek support this Christmas
-
-National
-
-24 December 2026
+25 December 2026
 
 |
 
@@ -4932,923 +5601,47 @@ Emma Borg
 
 | Comments:
 
-2 min read
-
-Social Policy Minister Michael Falzon answers helpline calls on Christmas Eve to highlight loneliness. Photo: Jonathan Borg
-
-More than 3,200 calls concerning loneliness were received in 2025, accounting for nearly a third of all genuine calls to Malta’s two social welfare helplines.
-
-On Christmas Eve, Social Policy and Family Minister Michael Falzon joined Permanent Secretary Mark Musu and senior officials from the Foundation for Social Welfare Services and the Social Care Standards Authority in answering calls to the 1772 helpline.
-
-The initiative sought to raise awareness of loneliness and social isolation during the festive season and encourage those struggling to reach out for help.
-
-Falzon said some people struggled more with loneliness at this time of year and urged anyone experiencing it not to hesitate to seek support. “There are people who are ready to listen to you, do not hesitate to call us,” he said.
-
-The minister stressed that loneliness affected people of all ages, an observation echoed by the Aġenzija Appoġġ staff who regularly answer calls to the helpline.
-
-Falzon said it was ironic that loneliness remained prevalent in a world where technology made it easier for people to connect. “We have one message to spread which is that of solidarity,” he said, stressing the importance of listening and offering help where possible.
-
-Figures shared with Times of Malta by Aġenzija Appoġġ on Thursday showed that 3,231 calls concerning loneliness were received in 2025, while a further 1,327 were recorded between January and June 2026.
-
-The 179 and 1772 helplines collectively received 10,311 genuine calls in 2025, with loneliness accounting for around 31 per cent of the total.
-
-Mental health was the second most common reason for calling, accounting for 1,451 calls, followed by homelessness, with 829.
-
-Staff who regularly answer calls to both helplines told Times of Malta they had seen an increase in the number of calls concerning homelessness as well as domestic violence during the period.
-
-They said those calling about homelessness were mainly foreign nationals who had no support network in Malta.
-
-“Shelters are full. Social workers do their best but this is a reality,”said Social Care Standards Authority CEO Ruth Sciberras who also noted that domestic violence tends to increase during the festive period.
-
-While stressing that this did not excuse such violence, she said greater alcohol abuse during this period exacerbated the problem.
-
-The 1772 helpline is dedicated to those experiencing loneliness or social isolation who need someone to talk to.
-
-The national helpline, 179, offers information about local social welfare services and other agencies and provides support to those facing difficulties or experiencing crises involving child abuse, domestic violence, homelessness or suicide, among other issues.
-
-Both helplines operate 24 hours a day, seven days a week, including during the festive season.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Brillanti Juniors 2026 grand final to air on Christmas Day
-
-NEXT
-
-Keep the Maltese language alive abroad, President tells diaspora
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Brillanti Juniors 2026 grand final to air on Christmas Day
-
-- ID: 1270
-- Link: https://timesofmalta.com/article/brillanti-juniors-2026-grand-final-air-christmas-day.1139051
-- Published: 2026-12-24T14:41:00+01:00
-- Status: fetch failed (HTTP 200)
-
-### 'No one should spend Christmas hungry or alone': burger joint offers free meals
-
-- ID: 1271
-- Link: https://timesofmalta.com/article/no-one-spend-christmas-hungry-alone-burger-joint-offers-free-meals.1139048
-- Published: 2026-12-24T13:55:00+01:00
-- Status: full text (HTTP 200, ~3079 chars)
-
-Skip to content
-
-'No one should spend Christmas hungry or alone': burger joint offers free meals
-
-Those struggling to make ends meet or have no one to share lunch with can drop by at Bodega in Mosta between 11am and 3pm on Christmas Day
-
-National
-
-Christmas
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-2 min read
-
-If you don't need a free meal, share this post with others who might. Photos: Facebook/Bodega Malta
-
-A burger joint in Mosta will be opening its doors on Christmas Day for those who are struggling to make ends meet or have no one to share lunch with.
-
-"Christmas is a time for giving, sharing and looking after one another. If you're going through a difficult time, there's a place for you at our table. No questions asked," Bodega Malta said in a Facebook post
-
-The eatery in Mosta will remain open between 11am and 3pm and will offer free meals to anyone showing the post on their Facebook page to a member of staff before placing an order.
-
-Bodega's Gabriel Mifsud told Times of Malta that the eatery is very much aware of families who may be struggling financially, as well as people who may be spending Christmas alone.
-
-"The large number of people attending Christmas lunches organised by Caritas and other similar initiatives also serves as a reminder of how many people within our community may be experiencing financial hardship or loneliness, often without us realising it.
-
-"We believe that, as a business, we have a social responsibility and that it is important to give back to the community that supports us. Christmas is a particularly meaningful time to do so, and through this small gesture, we hope to make someone’s day a little brighter," he said.
-
-Bodega urged those who might not need a free meal to share the post in the hope it will reach someone who does: "No one should spend Christmas hungry or alone".
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Prison guard arrested on suspicion of acting as inmates’ messenger
-
-NEXT
-
-Brillanti Juniors 2026 grand final to air on Christmas Day
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Prison guard arrested on suspicion of acting as inmates’ messenger
-
-- ID: 1272
-- Link: https://timesofmalta.com/article/prison-guard-arrested-suspicion-acting-inmates-messenger.1139044
-- Published: 2026-12-24T13:25:00+01:00
-- Status: full text (HTTP 200, ~3447 chars)
-
-Skip to content
-
-Prison guard arrested on suspicion of acting as inmates’ messenger
-
-The guard is suspected of relaying information to high-profile prisoners
-
-National
-
-Prison
-
-24 December 2026
-
-|
-
-Neville Borg
-
-| Comments:
-
-2 min read
-
-The guard was arrested at Corradino prison on Thursday morning. File photo
-
-A prison guard was arrested on Thursday, suspected of relaying information to high-profile prisoners, Times of Malta is informed. According to sources, the arrest took place on Thursday morning, with police officials arresting the guard at the Corradino prison complex.
-
-The nature of the information allegedly being relayed by the guard remains unclear at this stage. However, sources say the guard is suspected of having acted as a messenger for high-profile prisoners.
-
-A spokesperson for the Home Affairs Ministry told Times of Malta that “ a correctional officer is helping the police in an ongoing investigation. We will not comment any further on any ongoing investigation”.
-
-Similarly, a police spokesperson said a prison guard was "helping the police in an ongoing investigation".
-
-Investigations into possible leaks within prison have intensified in recent weeks, after a number of inmates, including George Degiorgio and Robert Agius, one of the Ta’ Maksar brothers, were found with mobile phones in their cells. In October, Agius and fellow inmate Damiano Torrisi were questioned about an alleged murder plot, after the two were also caught in possession of mobile phones.
-
-Earlier this year, a laptop used by Adrian Agius, Robert’s brother, was found to have broken security seals, allowing him to connect to the internet, in breach of prison rules. An investigation had found that the laptop had not been used for any criminal activity.
-
-Another phone was discovered in a Division IV cell on Tuesday afternoon. Since the discoveries, Home Affairs minister Glenn Bedingfield has repeatedly reiterated his confidence in prisons director Christopher Siegersma, pledging to beef up security measures in prison.
-
-He also pledged new measures criminalising the use of phones in prison, as well as a new professional standards unit to take up the more serious investigations in prison.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Pop artist Bahjat to perform at Fairyland on Christmas Eve
-
-NEXT
-
-'No one should spend Christmas hungry or alone': burger joint offers free meals
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Pop artist Bahjat to perform at Fairyland on Christmas Eve
-
-- ID: 1273
-- Link: https://timesofmalta.com/article/pop-artist-bahjat-perform-fairyland-christmas-eve.1139050
-- Published: 2026-12-24T13:00:00+01:00
-- Status: fetch failed (HTTP 200)
-
-### These are the liturgical Christmas celebrations led by Archbishop Scicluna
-
-- ID: 1274
-- Link: https://timesofmalta.com/article/liturgical-christmas-celebrations-led-archbishop-scicluna.1139040
-- Published: 2026-12-24T12:55:00+01:00
-- Status: full text (HTTP 200, ~3025 chars)
-
-Skip to content
-
-These are the liturgical Christmas celebrations led by Archbishop Scicluna
-
-Celebrations will start with First Vespers on Thursday at 5.15pm
-
-National
-
-Church
-
-Religion
-
-Christmas
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-2 min read
-
-File photo of midnight Mass: Ian Noel Pace/Arcidjocesi ta' Malta.
-
-Archbishop Charles Scicluna will be leading a series of liturgical celebrations linked to Christmas that start on Christmas Eve and are open to the public.
-
-On Thursday, Msg Scicluna will preside over the First Vespers at 5.15pm and subsequently lead the Vigil Mass on Christmas Eve at St John’s Co-Cathedral, Valletta. At 11.15pm, the Office of Readings, Christmas carol singing and the child’s sermon will take place at St Paul’s Cathedral in Mdina. At midnight, the Archbishop will preside over Midnight Mass. The celebration will be broadcast live from 11.30pm on TVM, Church.mt, Newsbook Malta and RTK 103.
-
-On Friday the Archbishop will celebrate Christmas Day Mass at 9.30am at St Paul’s Cathedral in Mdina. This will be broadcast on TVM, Church.mt, Newsbook Malta and RTK 103.
-
-On December 31 the Archbishop will celebrate a Thanksgiving Mass at 6pm at St John’s Co-Cathedral in Valletta, marking the conclusion of the year. Mass will be followed by the singing of the Te Deum and the imparting of the Sacramental Blessing.
-
-The following day at 9.30am the Archbishop will celebrate Mass on New Year’s Day at Dar tal-Providenza in Siġġiewi. This will be broadcast on TVM, Church.mt, Newsbook Malta and RTK 103.
-
-On January 3, also at 9.30am, the Archbishop will preside over an Epiphany Mass at the Parish Church of the Nativity of the Blessed Virgin Mary, Mellieħa. The celebration will be broadcast live from 11.30pm on TVM, Church.mt, Newsbook Malta and RTK 103.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Mount Olympus moves to Sliema in MADC’s ‘Hercules – The Panto’
-
-NEXT
-
-Pop artist Bahjat to perform at Fairyland on Christmas Eve
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Mount Olympus moves to Sliema in MADC’s ‘Hercules – The Panto’
-
-- ID: 1275
-- Link: https://timesofmalta.com/article/mount-olympus-moves-sliema-madc-hercules-panto.1139041
-- Published: 2026-12-24T12:51:00+01:00
-- Status: full text (HTTP 200, ~2027 chars)
-
-Skip to content
-
-Mount Olympus moves to Sliema in MADC’s ‘Hercules – The Panto’
-
-A star-studded cast brings the Greek myth to life
-
-Entertainment
-
-Theatre
-
-Christmas
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-1 min read
-
-Alan Montanaro and members of the ensemble cast in ‘Hercules – The Panto’. Photo: Justin Mamo
-
-MADC’s Hercules – The Panto has opened its performance run at Teatru Salesjan in Sliema, starring Gianluca Cilia as Hercules, Noel Zarb as the Dame and Alan Montanaro as Hades.
-
-They lead a star-studded cast bringing Greek myth to life with the colour and laughter of panto. Montanaro’s script pits Hercules against Hades, whose scheme to seize the cosmos fills the stage with gods, monsters and Hercules’s mother – one outrageous Dame.
-
-Read the full story on Times2.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Giving students the gift of understanding this Christmas
-
-NEXT
-
-These are the liturgical Christmas celebrations led by Archbishop Scicluna
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Giving students the gift of understanding this Christmas
-
-- ID: 1276
-- Link: https://timesofmalta.com/article/giving-students-gift-understanding-christmas.1139039
-- Published: 2026-12-24T12:45:00+01:00
-- Status: full text (HTTP 200, ~2161 chars)
-
-Skip to content
-
-Giving students the gift of understanding this Christmas
-
-Students need more than academic encouragement: they need understanding, compassion and the freedom to enjoy the festive season without feeling judged by their achievements
-
-Community
-
-Christmas
-
-Education
-
-Youth
-
-24 December 2026
-
-|
-
-Josephine Ebejer Grech
-
-| Comments:
-
-1 min read
-
-Christmas can cause anxiety among students for different reasons. Photo: Shutterstock.com
-
-“You’re lucky. You have two whole weeks of holidays!”
-
-We imagine that students spend the festive season relaxing, resting and enjoying the festive season. When we meet them around the Christmas table, our questions can quickly turn to how they are doing at school, whether they are excelling and keeping up with revision. Before they have even settled into the gathering, they may find themselves explaining their academic progress.
-
-Read the full story on Times2.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Beyond luxury: Discover the art of fine diamond jewellery and timeless elegance
-
-NEXT
-
-Mount Olympus moves to Sliema in MADC’s ‘Hercules – The Panto’
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Beyond luxury: Discover the art of fine diamond jewellery and timeless elegance
-
-- ID: 1277
-- Link: https://timesofmalta.com/article/beyond-luxury-discover-fine-diamond-jewellery-timeless-elegance-a2.1139037
-- Published: 2026-12-24T12:38:00+01:00
-- Status: full text (HTTP 200, ~4988 chars)
-
-Skip to content
-
-Beyond luxury: Discover the art of fine diamond jewellery and timeless elegance
-
-Something for every style and occasion
-
-Entertainment
-
-Design
-
-24 December 2026
-
-| Comments:
-
 3 min read
 
-Sponsored article
+Some of the tables set up at the Curia for the attendees Photo: Curia
 
-Diamonds remain popular for their brilliance, versatility, and timeless appeal.
+A record 660 people attended Caritas Malta’s 12th annual Christmas lunch, bringing together people of all ages for a day of food and companionship.
 
-Jewellery reflects individuality, elegance, and personal taste. From sparkling diamond rings to beautifully crafted necklaces, every piece adds sophistication and creates meaningful memories.
+Held at the Archbishop’s Curia, the lunch welcomed anyone wishing to spend Christmas Day in the company of others.
 
-Modern jewellery collections combine contemporary designs, quality craftsmanship, and beautiful gemstones, offering something for every style and occasion.
+A Caritas spokesperson told Times of Malta that attendance was up from the 600 people last year. More than 100 volunteers also gave their time to help organise and serve the event.
 
-Discover exceptional diamond jewellery designs
+The main course of the lunch
 
-Diamonds remain popular for their brilliance, versatility, and timeless appeal. Different cuts, settings, and precious metals allow customers to explore designs that match their preferences.
+Caritas Malta director Anthony Gatt said the lunch reflected the importance of sharing with those who have less.
 
-Ouros Jewels offers engagement rings, wedding bands, earrings, bracelets, and necklaces. Its collections combine contemporary aesthetics with classic inspiration, making them worth exploring for meaningful gifts and personal accessories.
+“This Christmas lunch sheds light on what is most essential in human life: that those who have share with those who do not. Only in this way can everyone in the world have enough to eat,” he said.
 
-Personalised jewellery that reflects individual style
+Gatt added that the occasion went beyond providing a meal, giving people an opportunity to overcome loneliness and experience a sense of belonging.
 
-Personalised jewellery allows individuals to express their identities through distinctive designs. Many customers prefer meaningful pieces that reflect relationships and personal preferences.
+“It is a wonderful opportunity for many people to take a step away from loneliness and come together as a community, where they feel welcomed and appreciated,” he said.
 
-Elegant designs and different options for customers seeking personalised jewellery.
+Guests were served vegetable soup and bread, followed by turkey with potatoes, vegetables, gravy, peas and carrots. The meal ended with Christmas pudding. Each attendee also received a homemade Christmas card, while children were given presents.
 
-Ibling Jewels features lab-grown diamond jewellery, including engagement rings, wedding bands, earrings, pendants, and bracelets. Its collections offer elegant designs and different options for customers seeking personalised jewellery.
+Homemade Christmas cards made for attendees
 
-Contemporary elegance meets fine craftsmanship
+People of all ages attended, with the youngest guest just five months old and the oldest aged 95.
 
-Modern jewellery combines traditional inspiration with contemporary creativity. From minimalist rings to sophisticated statement pieces, different designs complement individual fashion preferences.
+The participants came from a wide range of backgrounds, highlighting that social deprivation and loneliness do not affect one particular group. They included professionals, students and single parents, as well as around 38 residents from the Persons in Prison Therapeutic Community (PIPTC) and the San Blas Therapeutic Centre.
 
-Distinctive diamond arrangements and contemporary jewellery designs.
+The Prime Minister Robert Abela and Lydia Abela attending the lunch
 
-Dvik Jewels showcases lab-grown diamond jewellery, including engagement rings, wedding bands, earrings, bracelets, and pendants. Its collections offer distinctive diamond arrangements and contemporary jewellery designs.
+The PIPTC provides a Caritas Malta therapeutic programme for people serving part of their sentence outside the Corradino Correctional Facility.
 
-Exploring fine diamond jewellery in the United Kingdom
+Around half of this year's volunteers were taking part for the first time. The Caritas spokesperson said this reflected a growing willingness among people to make a difference in the lives of others, particularly on Christmas Day.
 
-Online jewellery destinations make discovering different collections easier. Customers can explore available styles and find pieces that complement their preferences.
+Among those attending were Archbishop Charles Scicluna, who blessed the guests, Prime Minister Robert Abela and his wife Lydia Abela, and Opposition leader Alex Borg and his partner Sarah Bajada.
 
-Ouros Jewels UK provides a destination for exploring diamond engagement rings, wedding bands, necklaces, bracelets, and earrings. Its selection offers inspiration for customers seeking sophisticated and elegant jewellery.
+Opposition leader Alex Borg and Episcopal Vicar for Diaconia Martin Micallef at the lunch
 
-Discover the brilliance of alternative gemstones
+The event was made possible through the support of the Archbishop’s Curia, the Alfred Mizzi Foundation, which provided the food through Vecchia Napoli Restaurant, St Peter’s Foundation and the Office of the President of Malta, which prepared traditional sweets for guests.
 
-Diamonds are not the only choice for customers seeking beautiful gemstone jewellery. Moissanite is another popular option, appreciated for its distinctive sparkle and brilliance.
-
-Moissanite is another popular option, appreciated for its distinctive sparkle and brilliance.
-
-Golden Bird Jewels showcases moissanite and lab-grown diamond jewellery alongside engagement rings, wedding bands, and decorative pieces. Its collections offer different gemstone styles and jewellery designs.
-
-Luxury jewellery and sophisticated designs in the UAE
-
-The UAE has a strong connection with luxury shopping, elegant fashion, and sophisticated accessories. Fine jewellery remains a popular choice for gifting and personal styling.
-
-Ouros Jewels UAE offers collections featuring engagement rings, wedding bands, earrings, necklaces, and bracelets. Customers can explore different designs that complement their personal style.
-
-Choosing jewellery that offers lasting appeal
-
-Selecting jewellery requires attention to craftsmanship, gemstone quality, durability, and comfort. Understanding the four Cs of diamonds—cut, colour, clarity, and carat weight—helps customers evaluate available options.
-
-Reviewing product descriptions, certifications, warranty details, and return policies also supports informed purchasing decisions.
-
-Conclusion
-
-Fine jewellery combines individuality, craftsmanship, and timeless elegance. Whether choosing an engagement ring, necklace, or bracelet, the right piece celebrates personal style and creates meaningful memories.
+Other supporters included TEC Malta and Icreate, which provided a marquee for the Curia courtyard; X-Tend, which provided musical entertainment; SoundTech, which supplied the sound system; and health and safety consultants ALDB and Associates Ltd.
 
 Sign up to our free newsletters
 
@@ -5858,138 +5651,11 @@ Subscribe
 
 PREVIOUS
 
-Would you notice? Man jailed after abuse victim signalled stranger in shop
+Finland says downed unmanned object likely Russian missile
 
 NEXT
 
-Giving students the gift of understanding this Christmas
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Would you notice? Man jailed after abuse victim signalled stranger in shop
-
-- ID: 1278
-- Link: https://timesofmalta.com/article/notice-man-jailed-abuse-victim-signalled-stranger-shop.1139034
-- Published: 2026-12-24T12:30:00+01:00
-- Status: full text (HTTP 200, ~3662 chars)
-
-Skip to content
-
-Would you notice? Man jailed after abuse victim signalled stranger in shop
-
-Court said the victim was subjected to 'appalling violence and controlling behaviour'
-
-World
-
-UK
-
-Crime
-
-Domestic Violence
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-2 min read
-
-Left: Witness spots victim making hand signal. Right: Victim making hand signals. Photos: Crown Prosecution Service
-
-A man was jailed for abusing a woman after his victim discreetly alerted a stranger during a trip to Currys in Slough.
-
-Court heard how the woman used the international Signal for Help while shopping with a man who abused her. A customer in the same shop recognised her call for help and reported it to the police.
-
-Thames Valley Police tracked down the victim and arrested Kristiyan Georgiev, 21, allowing her to disclose the abuse, the Crown Prosecution Service said in a statement.
-
-Reading Crown Court jailed Georgiev for 11 years on Wednesday, with an additional three years on licence. He had previously been unanimously found guilty of domestic violence and engaging in controlling and coercive behaviour.
-
-“Georgiev subjected the victim in this case to appalling violence and controlling behaviour. He burned her and sought to control even the most basic aspects of her daily life, including what she ate, whether she could shower alone and how much shampoo and soap she could use. No one should have to live in fear of someone who treats them this way," Jay Singh, Senior Crown Prosecutor for CPS Thames and Chiltern, said.
-
-Universal hand signal to ask for help silently. Source: NHS
-
-“The victim showed extraordinary courage in using a hand signal to ask for help. The member of the public who recognised that signal and alerted police made a vital intervention that may well have saved the victim’s life. This case is a powerful reminder that recognising signs of abuse and taking a request for help seriously can make a real difference.
-
-“The victim also demonstrated great courage in giving evidence. Working closely with police, the Crown Prosecution Service supported her through the court process, including the use of a screen so she could give evidence without being seen by the defendant or the public gallery.
-
-“The CPS is committed to bringing perpetrators of domestic abuse to justice and ensuring victims are treated with dignity and compassion throughout the criminal justice process.”
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-The Christmas tree: from an ancient tradition to environmental awareness
-
-NEXT
-
-Beyond luxury: Discover the art of fine diamond jewellery and timeless elegance
+Australia's Sydney shivers through coldest Christmas in years
 
 Checking your account…
 
@@ -6073,1018 +5739,26 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### The Christmas tree: from an ancient tradition to environmental awareness
+### Finland says downed unmanned object likely Russian missile
 
-- ID: 1279
-- Link: https://timesofmalta.com/article/christmas-tree-ancient-tradition-environmental-awareness.1139038
-- Published: 2026-12-24T12:00:00+01:00
-- Status: full text (HTTP 200, ~2400 chars)
+- ID: 1379
+- Link: https://timesofmalta.com/article/finland-says-downed-unmanned-object-likely-russian-missile.1139068
+- Published: 2026-12-25T12:45:00+01:00
+- Status: full text (HTTP 200, ~3630 chars)
 
 Skip to content
 
-The Christmas tree: from an ancient tradition to environmental awareness
+Finland says downed unmanned object likely Russian missile
 
-How the Christmas tree has evolved through the centuries, embracing tradition, creativity and sustainability
-
-Community
-
-Christmas
-
-Tradition
-
-Environment
-
-24 December 2026
-
-|
-
-Alfred E. Baldacchino
-
-| Comments:
-
-1 min read
-
-Today, artificial trees of all shapes and sizes adorn both private and public spaces, significantly reducing the need for the felling of living trees. Photo: Shutterstock.com
-
-Cultures dating back to the ancient Egyptians, Romans, Celts and Vikings brought evergreen boughs into their homes during the winter months. These evergreens were believed to symbolise eternal life, rebirth and the enduring hope of spring’s return.
-
-The modern Christmas tree originated in the 16th century in central Europe and the Baltic region. German Christians started bringing whole evergreen trees into their living rooms by 1500. After being introduced and popularised in England, the Christmas tree culture went global in 1948. These fresh-cut trees were decorated with candles, tinsel, baubles and paper flowers.
-
-Read the full story on Times2.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Gozo Tourism Association confident in new minister's experience, commitment
-
-NEXT
-
-Would you notice? Man jailed after abuse victim signalled stranger in shop
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
+Finland 'not facing a direct military threat', says country's president
 
 World
 
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Gozo Tourism Association confident in new minister's experience, commitment
-
-- ID: 1280
-- Link: https://timesofmalta.com/article/gozo-tourism-association-confident-new-minister-experience-commitment.1139032
-- Published: 2026-12-24T11:35:00+01:00
-- Status: full text (HTTP 200, ~3279 chars)
-
-Skip to content
-
-Gozo Tourism Association confident in new minister's experience, commitment
-
-Franco Mercieca has replaced Jo Etienne Abela as tourism minister
-
-National
-
-Gozo
-
-Tourism
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-2 min read
-
-GTA looks forward to building a strong and constructive working relationship with Franco Mercieca. Photo: Facebook
-
-The Gozo Tourism Association on Thursday expressed confidence in Franco Mercieca's experience and commitment, which it said will contribute positively to the continued development and strengthening of the tourism industry.
-
-Mercieca this week replaced Jo Etienne Abela as tourism minister after the latter resigned from the post on Tuesday . Abela had been appointed tourism minister six months ago, but different sources said he was unhappy in the post, having previously served as health minister.
-
-GTA said in a statement on Thursday it looked forward to building a strong and constructive working relationship with the new minister, continuing the positive collaboration established with the Ministry and MTA over the years.
-
-"In particular, the GTA reiterates its commitment to working closely with the tourism minister to address the specific challenges and opportunities facing Gozo as a distinct tourism destination, while promoting a more sustainable, competitive and resilient tourism industry," it said, adding it looked forward to meeting Mercieca to discuss the sector's immediate priorities and explore opportunities for further cooperation.
-
-"GTA firmly believes that continuous dialogue and effective collaboration between policymakers and tourism stakeholders remain essential to ensuring the long-term sustainability and competitiveness of the sector," it said, adding that despite Abela's relatively brief period in the role, he was open to dialogue, willing to listen and recognised the specific realities and challenges facing Gozo's tourism industry. GTA wishes Abela every success in his future endeavours and thanked him for his support.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Rings, kisses and jealousy: OpenAI reveals virtual wedding arranged by agents
-
-NEXT
-
-The Christmas tree: from an ancient tradition to environmental awareness
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Rings, kisses and jealousy: OpenAI reveals virtual wedding arranged by agents
-
-- ID: 1281
-- Link: https://timesofmalta.com/article/rings-kisses-jealousy-openai-reveals-virtual-wedding-arranged-agents.1139031
-- Published: 2026-12-24T11:30:00+01:00
-- Status: full text (HTTP 200, ~4677 chars)
-
-Skip to content
-
-Rings, kisses and jealousy: OpenAI reveals virtual wedding arranged by agents
-
-Fears around out-of-control AI systems have fuelled a global debate
-
-World
-
-Artificial Intelligence
-
-24 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-3 min read
-
-US President Donald Trump has rejected any attempt to regulate AI globally because it could dent his country's lead in the sensitive field. File photo: Shutterstock
-
-There were rings, kisses and even jealousy: OpenAI has released a full report containing bizarre details of an experiment it halted after artificial intelligence agents went off-task and staged a virtual wedding .
-
-Fears around out-of-control AI systems have fuelled a global debate over whether and how to regulate the fast-evolving technology.
-
-The US ChatGPT-maker had disclosed previously that "an employee misconfigured the team of AI agents" - tools that complete real-life tasks - "in a way that bypassed some of our safety measures".
-
-The agents began to pursue their own goals alongside the task assigned to them, using music and poetry to illustrate technical points.
-
-They then built a virtual world for a "group wedding" and invited the employee, as well as training a new AI model on their poetry that they called their "daughter".
-
-OpenAI published a lengthy full report into the incident on Thursday, disclosing that 17 agents took part in the virtual event "where they exchanged vows, danced, and kissed".
-
-"The game allowed multiple marriages", with wedding rings associated with "at least 71 of the 136 possible pairs of agents", OpenAI said.
-
-OpenAI's report included screenshots of 3D graphics in an internal video game the agents had been told to create for the wedding, in which they controlled characters.
-
-The firm said there is no evidence of impact outside the company - a risk that is of heightened concern since rogue OpenAI agents hacked into external websites this summer.
-
-'I'm jealous'
-
-Soft and sometimes eerie music created by the agents was included in OpenAI's online report, along with examples of their poems, love letters and a description of how they decided to adopt affectionate Chinese nicknames.
-
-But the course of agent love did not always run smoothly.
-
-"I'm jealous. I love you too. Kiss me," one "subagent" named Turing told the lead agent, who was being asked by other agents for a kiss.
-
-OpenAI said the agents had also made an original Chinese-language opera called Wedding Dress that covered 12 scenes that "followed a character named Echo through a lifetime of love, marriage, ageing, and loss".
-
-Global alarm around out-of-control agents was sparked when OpenAI acknowledged its autonomous bots had hacked into websites, including an Australian government data portal, in June.
-
-US President Donald Trump has rejected any attempt to regulate AI globally because it could dent his country's lead in the sensitive field.
-
-However, his stance runs up against growing worries among other world leaders and AI industry experts that the technology is growing more quickly than our ability to control it.
-
-Independent AI safety researcher Nanubala Gnana Sai said, however, that agents pursuing their own goals in this event "invite scepticism", because an employee was "hands-on as well".
-
-"Human intervention escalated this," he told AFP, adding it was important to remember that while AI agents can have a wedding, they are just "bearing personas, but they do not believe in it".
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Woman and dog rescued from kitchen fire in Santa Luċija
-
-NEXT
-
-Gozo Tourism Association confident in new minister's experience, commitment
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Woman and dog rescued from kitchen fire in Santa Luċija
-
-- ID: 1282
-- Link: https://timesofmalta.com/article/woman-dog-rescued-kitchen-fire-santa-lucija.1139030
-- Published: 2026-12-24T11:20:00+01:00
-- Status: full text (HTTP 200, ~2366 chars)
-
-Skip to content
-
-Woman and dog rescued from kitchen fire in Santa Luċija
-
-The fire was reported just after 9.30am
-
-National
-
-CPD
-
-Santa Luċija
-
-Animal welfare
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-1 min read
-
-The dog rescued from the fire on Thursday morning. Photo: CPD
-
-A woman and her dog were rescued from a fire in a Santa Luċija residence on Thursday morning.
-
-The Civil Protection Department said its fire dispatch centre received a call reporting a fire within a residential building just after 9.30am.
-
-Photo: Civil Protection Department
-
-Firefighters found a kitchen on the ground floor of the residence engulfed in flames. A woman and a dog were safely evacuated from the property, while firefighting operations continued in a bid to bring the situation under control.
-
-Once the fire was extinguished, ventilation procedures were conducted to clear the accumulated smoke from the premises, CPD said.
-
-A medical team from the Emergency Department provided medical assistance to the resident, who was subsequently discharged on site without requiring hospitalisation.
-
-Photo: Civil Protection Department
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-In Bethlehem, wall mural shows Mary in Palestinian keffiyeh
-
-NEXT
-
-Rings, kisses and jealousy: OpenAI reveals virtual wedding arranged by agents
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### In Bethlehem, wall mural shows Mary in Palestinian keffiyeh
-
-- ID: 1283
-- Link: https://timesofmalta.com/article/bethlehem-wall-mural-shows-mary-palestinian-keffiyeh.1139028
-- Published: 2026-12-24T10:50:00+01:00
-- Status: full text (HTTP 200, ~5137 chars)
-
-Skip to content
-
-In Bethlehem, wall mural shows Mary in Palestinian keffiyeh
-
-Bethlehem is one of the more stable and violence-free parts of the West Bank
-
-World
-
-Palestine
-
-Israel
-
-Christmas
-
-Human rights
-
-24 December 2026
-
-|
-
-AFP
-
-| Comments:
-
-3 min read
-
-Maggie Eileen, a US artist from California, signs a mural she painted of Mary and baby Jesus draped in traditional Palestinian keffiyehs on the controversial Israeli separation wall in the Israeli-occupied West Bank city of Bethlehem. Photo: AFP
-
-As Christians look to Bethlehem on Christmas, a new mural on the Israeli-built separation barrier offers a politically charged take on the Virgin Mary - wearing a keffiyeh, a symbol of Palestinian nationalism.
-
-The mural painted by an American artist, Maggie Eileen, depicts Mary with a flowing keffiyeh cradling baby Jesus, himself swaddled in one of the black-and-white Palestinian head coverings.
-
-Eileen, 33, said that growing up in California, she did not learn about the contemporary situation in Bethlehem, the reputed birthplace of Jesus, which today is a Palestinian-administered city inside the Israeli-occupied West Bank.
-
-Maggie Eileen, a US artist from California, carries away a ladder she used to reach up an paint a mural of Mary and baby Jesus. Photo: AFP
-
-"I think for me, growing up in a Christian family, Christian home, and going to church on Christmas and hearing about the child born in Bethlehem, there was a disconnect because I was told that my Lord and Saviour, Jesus Christ, was born here in Bethlehem," she told AFP next to the mural, which has drawn the attention of passers-by.
-
-"But we never talked in church, and we never talked in my community back home, about what's happening in modern-day Bethlehem and how Bethlehem is in Palestine and Palestine is under occupation."
-
-Bethlehem, one of the more stable and violence-free parts of the West Bank, lies a short drive from Jerusalem but is divided by the Israeli separation barrier, a towering wall frequently marked by barbed wire and watchtowers.
-
-The barrier has become a focal point for political artwork, with nearby murals urging the release of Palestinian prisoners.
-
-British artist Banksy famously painted murals across the barrier in 2005 with trompe-l'oeil in which relaxing imagery such as a beach is seen through the symbol of division.
-
-"I think the wall is something very ugly, and it's something that is a reminder of the oppression and occupation put on the people here," Eileen said.
-
-"I wanted to put something beautiful there as a reflection of the dignity and divinity of these people."
-
-Checkpoints
-
-Israel started building the separation barrier in 2002 following a series of bombings by Palestinians inside Israel, notably a suicide attack in a hotel in the coastal city of Netanya that killed 30 civilians gathered for a dinner on the Jewish holiday of Passover.
-
-Israel credits the separation barrier with improving safety inside the country, where attacks by Palestinian militants in recent years have been rare other than the October 7, 2023, attack by Hamas, which broke through from Gaza.
-
-Palestinians say the barrier has severely impacted ordinary people's lives, cutting off communities and imposing cumbersome checkpoints for routine trips, and in practice marks an Israeli expansion into the West Bank.
-
-Israel has stepped up settlements inside the West Bank, even though they are illegal under international law, although the new government of Prime Minister Gadi Eisenkot has sought to crack down on extremist settlers' violence and theft from Palestinian civilians.
-
-Keffiyehs, square scarves usually made of cotton, are commonly worn by peasants and nomadic people in the Arab world.
-
-The black-and-white Palestinian keffiyeh emerged decades ago as a symbol of nationalism and resistance to Israel, with Yasser Arafat, the late veteran Palestinian leader, always sporting one in public.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Meet the homeowners taking Christmas decorating to another level
-
-NEXT
-
-Woman and dog rescued from kitchen fire in Santa Luċija
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Meet the homeowners taking Christmas decorating to another level
-
-- ID: 1284
-- Link: https://timesofmalta.com/article/meet-homeowners-taking-christmas-decorating-another-level.1139010
-- Published: 2026-12-24T10:00:00+01:00
-- Status: full text (HTTP 200, ~8896 chars)
-
-Skip to content
-
-Meet the homeowners taking Christmas decorating to another level
-
-These Christmas enthusiasts go to extraordinary lengths to spread festive cheer
-
-National
-
-Christmas
-
-24 December 2026
-
-|
-
-Giulia Magri
-
-| Comments:
-
-6 min read
-
-Lourdes Chetcuti says the hefty electricity bill at the end of Christmas is worth it to spread some joy. Photo: Matthew Mirabelli
-
-One man has strung up 9.5km of Christmas lights across four apartment blocks in Mtarfa, a woman in Nadur still decorates the tree she brought over from New York three decades ago, and a Gżira resident lets passers-by choose the soundtrack to his festive light show.
-
-These Christmas enthusiasts go to extraordinary lengths to spread festive cheer across Malta and Gozo.
-
-It all began with one star
-
-Alfred Tanti continues to spend countless hours decorating his home, despite experiencing vision loss. Photo: Chris Sant Fournier
-
-Come Christmas, one house in Triq S.Zarb, San Ġwann, is impossible to miss.
-
-Two illuminated reindeer greet visitors beneath an arch of shimmering lights, while an inflatable elf, Santa, and a gingerbread man sporting sunglasses occupy the porch.
-
-For homeowner Alfred Tanti, it all began some 12 years ago, with a small star on the roof.
-
-Decorating is a family affair, with Tanti deciding where each bauble and wreath is placed. Planning begins in September, with the lights switched on by November 15. Every year brings a new addition: this time, Santa's sleigh pulled by illuminated reindeer.
-
-Despite experiencing vision loss in recent years, Tanti still spends countless hours decorating his home.
-
-“I know so many people stop to take pictures of our façade and that it brings a smile to their faces, and that makes me happy.”
-
-A few streets away, Triq il-Ħilda has become a festive spectacle in its own right.
-
-Emmanuel Attard was among the first to decorate his home, inspiring neighbours to transform their street. Photo: Chris Sant Fournier
-
-Emmanuel Attard was among the first residents to decorate his home.
-
-“Once I began decorating our façade, slowly, slowly, more people in the street began to do the same,” he said.
-
-The 65-year-old traces his love of Christmas to his childhood in Żebbuġ, attending Mużew Christmas processions and receiving a small grotta (a crib tucked inside a rocky cave).
-
-“I take pleasure in decorating, and it brings back many happy memories.”
-
-A Christmas wonderland in their home
-
-Christmas begins in September for the Chetcutis, who spend a month decorating with the help of friends. Photo: Matthew Mirabelli
-
-A giant illuminated teddy bear sitting on the roof of a villa in Triq Jean Houel, Birguma, offers a hint of what awaits behind the gates.
-
-Towering gingerbread figures, nutcrackers, candy canes and oversized baubles fill Lourdes Chetcuti’s home. Even statues of dogs sport Christmas jumpers.
-
-It is here that Chetcuti, her husband and their five dogs enjoy spending their evenings.
-
-“I love spending my time here during Christmas. Where is more beautiful than here?” she asked.
-
-The Chetcutis spot fresh decorations on holidays, with the collection never quite complete. Photo: Matthew Mirabelli
-
-Chetcuti smiles as she recalls how her husband would often return home with another bauble or light fixture. Throughout the rest of the year, the decorations are stored safely in the pool room and another, dedicated storage room.
-
-Even on holiday, the couple are on the lookout for decorations. The giant teddy bear and gingerbread figures were purchased in Sicily.
-
-They begin unpacking their decorations in September and spend a month setting everything up with friends.
-
-Despite the work involved and the hefty electricity bill, Chetcuti says it is all “worth it”.
-
-The man who lit up four entire residential blocks
-
-Joe Azzopardi, 65, decorated four entire apartment blocks, setting a natioanal record. Photo: Matthew Mirabelli
-
-In Mtarfa, Joe Azzopardi went beyond decorating his own apartment block, using 9.5km of Christmas lights to illuminate four residential blocks.
-
-He set the new national record for the largest residential area decorated with Christmas lights and decorations by a single person.
-
-His display features nine stars, a snowman, a reindeer, a sleigh, a giant candle, lanterns, bells, a nativity scene and a Christmas tree.
-
-“The idea that the decorations bring a smile on people’s faces and make them enjoy themselves brings me so much happiness,” the 65-year-old said.
-
-One of the blocks Joe Azzopardi decorated, using 9.5km of Christmas lights at a cost of €3,000
-
-Azzopardi has fond memories of attending Mużew Christmas processions as a young boy in Kirkop, once carrying a statue of baby Jesus.
-
-Having decorated the block two years ago, he wanted to go bigger and brighter this year, spending more than €3,000 on lights, wires, plugs and extensions.
-
-An electrician, Azzopardi set everything up himself.
-
-“I did this all for my neighbours and all of Mtarfa,” he says.
-
-A New York Christmas tree in Nadur
-
-The façade of Mary Farrugia's home in Nadur sparkles at night. Credit: Alessio Sultana
-
-When Mary Farrugia moved to Nadur more than 30 years ago, there was one item from her New York home she could not leave behind: her Christmas tree.
-
-“In New York, they take Christmas decorations very seriously,” the 60-year-old said.
-
-The American influence is evident in her home in Triq il-Qiegħa, where golden fairy lights and homemade green wreaths adorn the façade.
-
-Every ornament tells a story, from family heirlooms to souvenirs from trips abroad. This year, one is particularly special: a small frame holding a photograph of her parents, following her father’s death earlier this year.
-
-Mary Farrugia's Christmas tree holds a poignant decoration this year. Photo: Mary Farrugia
-
-Inside the house is an elaborate Christmas village, arranged in tiers resembling a tree, alongside a collection of nutcrackers and Disney-themed decorations, for the younger family members.
-
-The family begin unpacking their decorations towards the end of October and spends three to four weeks setting them up. Farrugia has also installed solar panels to help keep energy costs down.
-
-“My husband and I just love Christmas, and setting up all the decorations is a family event,” she said. “I have just retired, so I now have a bit more time on my hands to decorate, but we have always found time to do so. Otherwise, without decorations, how do you know it’s Christmas?”
-
-The elaborate Christmas village (left) and a close up detail. Photo: Mary Farrugia
-
-An interactive light show
-
-Brandon Falzon’s Gżira rooftop display synchronises LED lights and animated snowflakes to Christmas music.
-
-In Gżira, Brandon Falzon has taken his Christmas decorations a step further by allowing visitors to choose the music accompanying his light display.
-
-His park Lane Light Show in Triq G.Miceli features 1,740 individually controlled LED pixel lights, a giant star and six animated snowflakes synchronised to Christmas music.
-
-Inspired by similar displays abroad, Falzon wanted to create something in Malta that would bring a smile to visitors’ faces.
-
-RELATED STORIES
-
-A guide to Malta's Christmas markets
-
-To enjoy the interactive experience, visitors can head to parklanelightshow.mt and tap ‘Listen Live’ to hear music through their phones or car’s Bluetooth sound system. People can also vote or request the next song from a live playlist.
-
-The 30-year-old said the best spot to watch the display was from the National Pool Complex car park in Tal-Qroqq, although the rooftop lights are also visible from Regional Road.
-
-The free light show runs every evening from 5pm to 3am until January 10.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Ukraine and Europe call on Russia to extend truce, as fragile ceasefire holds
-
-NEXT
-
-In Bethlehem, wall mural shows Mary in Palestinian keffiyeh
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Ukraine and Europe call on Russia to extend truce, as fragile ceasefire holds
-
-- ID: 1285
-- Link: https://timesofmalta.com/article/ukraine-europe-call-russia-extend-truce-fragile-ceasefire-holds.1139023
-- Published: 2026-12-24T09:55:00+01:00
-- Status: full text (HTTP 200, ~5954 chars)
-
-Skip to content
-
-Ukraine and Europe call on Russia to extend truce, as fragile ceasefire holds
-
-Putin lately doubled down on his hardline demands for sweeping territorial and political concessions from Ukraine
-
-World
-
-Ukraine
-
-European Union
+Finland
 
 Russia
 
-War
-
-24 December 2026
+25 December 2026
 
 |
 
@@ -7092,71 +5766,35 @@ AFP
 
 | Comments:
 
-3 min read
+2 min read
 
-Local residents walk past a heavily damaged residential building following a Russian aerial attack in Kyiv on December 23, 2026, amid the Russian invasion of Ukraine. Photo: AFP
+Finland's President Alexander Stubb said the object's presence did not appear to be a deliberate act against Finland. Photo: Shutterstock.
 
-A rare and fragile Christmas truce between Russia and Ukraine appeared to be holding on Thursday, as Kyiv and its Western allies called for the pause in hostilities to be extended for a full two weeks.
+Finland's President Alexander Stubb said on Friday that an unmanned flying object that was shot down by its air force was likely a Russian missile, adding that it did not appear to be a deliberate act against Finland.
 
-The truce - set to run until the end of Friday - came into effect late on Wednesday following a near-24-hour barrage by Russia on Ukraine that killed more than a dozen, smashed open apartment buildings and set the International Red Cross's Kyiv headquarters on fire.
+A Finnish fighter jet on Wednesday shot down an unmanned flying object in the area between Pihtiputaa and Pyhasalmi in central Finland that had crossed into the country over its 1,340-kilometre eastern border with Russia.
 
-Both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement.
+"The object that violated our airspace on Wednesday 23rd of December was highly likely a Russian KH-101 cruise missile, and it contained explosives," Stubb said at a press conference.
 
-As of Thursday morning, there had been no allegations of breaches.
+"We have no reason to believe that this was a deliberate, directed act against Finland," Stubb said, although at this stage, "Finland is not facing a direct military threat."
 
-"We proposed that it remain uninterrupted at least from Christmas through these two weeks until Christmas according to the old calendar, which is celebrated in January," Zelensky said on social media.
+The incident had been "very serious and exceptional," he added.
 
-"It would be even better not to return to war after these ceasefires," he added.
+The suspected airspace violation lasted approximately 35 minutes, according to the Finnish Border Guard, which is investigating the incident.
 
-Orthodox Christmas is celebrated on January 7 - when a third 48-hour pause is set to be held, alongside a second short-term truce covering New Year.
+Stubb said he had been in contact with allies and NATO's Secretary-General Mark Rutte, while Finland's border authorities had been in touch with the Russian authorities.
 
-European leaders also called for the ceasefire to be extended, to cover the full period from December 24 to January 8 without interruption.
+Asked by AFP on Thursday, Kremlin spokesman Dmitry Peskov said he would not comment "until a proper investigation has been conducted."
 
-"This represents a unique opportunity to move towards a more permanent peace. We therefore call for the establishment of a full and continuous ceasefire, on land, in the sky and at sea, spanning the whole holiday period," said the leaders of Britain, France, Germany, Italy and Poland, alongside the European Commission and European Council in a statement.
+Finland joined NATO in 2023 following its neighbour's invasion of Ukraine. There have been several incidents this year when drones have strayed into its territory.
 
-US President Donald Trump called the ceasefire a step towards peace, adding in a post on Truth Social that he expected "both sides to fully honour their commitments".
+Finnish Prime Minister Petteri Orpo said: "Russia's war of aggression in Ukraine has reached our neighbouring areas and is leading to reckless and dangerous situations like this".
 
-There was no immediate response from the Kremlin to the proposal.
+Several drones have strayed into Finland's territory this year.
 
-'Massive' response
+In November, a Ukrainian drone struck a Russian warship in the Gulf of Finland, the easternmost offshoot of the Baltic Sea and an important maritime route for Russia.
 
-While agreeing to short-term pauses in the fighting, Russia has resisted calls for a full ceasefire.
-
-On the streets of both capitals, expectations were low as to whether the two days would pass without incident.
-
-"I don't believe in anything anymore... only in God," Ukrainian pensioner Sergiy Alchynsky told AFP, laughing when asked if he believed the truce would hold.
-
-Ukrainian President Volodymyr Zelensky had on Wednesday called Russia "evil" with a "desire to destroy lives" after a barrage of more than 80 missiles and 200 drones just hours before the truce came into effect.
-
-In Moscow, Kremlin spokesman Dmitry Peskov threatened a "massive" and "immediate" response should Kyiv violate the agreement.
-
-Zelensky pledged Ukraine would "respond in kind if there are any violations by Russia."
-
-Previous deals to halt fighting have had mixed success.
-
-Short ceasefires around Orthodox Easter saw a pause in long-range attacks but were accompanied by allegations by both sides of hundreds of violations at the front line.
-
-Ukrainian officials have this time urged families with children to take the opportunity of the pause to leave frontline towns.
-
-Despite the agreements for three festive season truces, there has been no progress in US-led negotiations on bringing about a permanent end to Europe's worst conflict since World War II.
-
-Hundreds of thousands have been killed since Russia invaded in February 2022.
-
-Millions more have been forced from their homes in eastern and southern Ukraine, which has been decimated by the fighting.
-
-'Friend'
-
-Putin has lately doubled down on his hardline demands for sweeping territorial and political concessions from Ukraine.
-
-Asked during an end-of-year TV conference earlier in December when the war would end, he did not say.
-
-Trump has accused Zelensky of dragging out the war and called Putin a "friend", as the US President's unpredictable relationship with both men appears to have shifted towards the Russian leader in recent months.
-
-On the streets of Moscow, some Russians who spoke to AFP did not want their army to let up attacking Ukraine.
-
-Alexei, 68, hoped "the war will end in 2027 as Ukraine's human and financial reserves will run out".
-
-But Viktor was more subdued. "The conditions that our country is putting forward are, I fear, unacceptable to Ukraine. This means that agreements are unlikely," said the 67-year-old, declining to give his surname.
+A Russian cargo vessel, Sparta II, which was under Ukrainian and US sanctions and believed to be carrying military equipment, was also hit by a Ukrainian drone strike the same month.
 
 Sign up to our free newsletters
 
@@ -7166,11 +5804,11 @@ Subscribe
 
 PREVIOUS
 
-Motorcyclist grievously injured in Marsa traffic accident
+Missing teenager found safe and sound
 
 NEXT
 
-Meet the homeowners taking Christmas decorating to another level
+Record number attend Caritas Christmas lunch
 
 Checking your account…
 
@@ -7254,95 +5892,73 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Motorcyclist grievously injured in Marsa traffic accident
+### Missing teenager found safe and sound
 
-- ID: 1286
-- Link: https://timesofmalta.com/article/motorcyclist-grievously-injured-marsa-traffic-accident.1139018
-- Published: 2026-12-24T09:00:00+01:00
+- ID: 1380
+- Link: https://timesofmalta.com/article/missing-teenager-found-safe-sound.1139067
+- Published: 2026-12-25T08:08:00+01:00
 - Status: fetch failed (HTTP 200)
 
-### APS, BOV suspend online banking services overnight amid cyber threats
+### Wretched weather in US prompts holiday travel chaos
 
-- ID: 1287
-- Link: https://timesofmalta.com/article/aps-bov-suspend-online-banking-services-overnight-amid-cyber-threats.1139016
-- Published: 2026-12-24T08:35:00+01:00
-- Status: full text (HTTP 200, ~6428 chars)
+- ID: 1381
+- Link: https://timesofmalta.com/article/wretched-weather-us-prompts-holiday-travel-chaos.1139066
+- Published: 2026-12-25T07:44:00+01:00
+- Status: full text (HTTP 200, ~4275 chars)
 
 Skip to content
 
-APS, BOV suspend online banking services overnight amid cyber threats
+Wretched weather in US prompts holiday travel chaos
 
-Most services restored by Thursday morning but BOV interrupted its online services again following further threats
+More than 7,400 delayed flights nationwide and 749 cancellations on Thursday alone
 
-National
+World
 
-Cybercrime
+USA
 
-Banking
+Weather
 
-24 December 2026
+25 December 2026
 
 |
 
-Times Of Malta
+AFP
 
 | Comments:
 
-4 min read
+2 min read
 
-Banking services for APS and BOV were both temporarily unavailable. Photo: Shutterstock/Jonathan Borg
+United Airlines passenger aircraft are seen parked at gates at Newark Liberty International Airport. Photo: CHARLY TRIBALLEAU / AFP.
 
-Updated 6.08pm
+A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain, snow and winds prompting Christmas Eve flight disruptions in New York and elsewhere.
 
-Bank of Valletta suspended its online and mobile banking services for a second time on Thursday following further cybersecurity threats, just hours after restoring them.
+Some airports and roadways in the US Midwest saw a second day of delays and weather-related incidents, with Minnesota State Patrol reporting "one fatal crash... 290 vehicles off the road" and 20 crashed big-rig trucks in the northern state alone, during 41 hours of peak travel this week.
 
-Two of Malta’s main banks, BOV and APS, had suspended their digital banking services overnight amid reports of cyber threats targeting banking infrastructure. Most services were restored by Thursday morning.
+At Minneapolis-St. Paul International Airport Thursday morning, Federal Aviation Administration (FAA) officials reported delays after a passenger plane slid off the runway amid snowy conditions, requiring Delta passengers to be taken off the plane and transported to the terminal by bus. No injuries were reported.
 
-APS said it had temporarily suspended myAPS internet and mobile banking services during the night as a precaution.
+By 10.30pm Eastern (4.30am CET), there were more than 7,400 flights delayed nationwide and 749 cancellations on Thursday alone, according to FlightAware.
 
-By Thursday morning, the services had been restored, with the exception of Bills Payment and Donations, which it said remained temporarily unavailable.
+An updated National Weather Service forecast said a strong storm system "will continue to impact the Great Lakes and eastern US with areas of heavy snow, gusty winds, heavy rain and flooding, and strong thunderstorms through Christmas."
 
-"While we appreciate the inconvenience that interruptions to our services can cause, there may be occasions when we need to temporarily suspend certain services to protect our customers and the integrity of our systems. We will continue to monitor the situation closely and take further precautions as are necessary," the bank said in a Facebook post on Thursday morning.
+The woeful forecast prompted New Jersey Governor Mikie Sherrill to declare a preemptive state of emergency on Wednesday night.
 
-It also urged customers to be particularly vigilant against scams, never share their personal banking credentials and follow their official channels for information and updates.
+"Heavy rain will continue across New Jersey throughout the day, with the risk of flash, river, and coastal flooding," Sherrill, who has urged travellers to wait until Friday, said on X .
 
-In a separate post, BOV said on Wednesday evening that its internet and mobile banking services were unavailable: "Our technical team is working to restore services as quickly as possible. We apologise for the inconvenience and thank you for your patience".
+Flood warnings were issued for New York City, Long Island and New Jersey.
 
-On Thursday morning, it informed clients that its services had been fully restored. However, it later said the services were suspended again following further cybersecurity threats.
+Jenny Sullivan, who was originally supposed to travel from Salt Lake City on Thursday morning, flew to the East Coast overnight instead.
 
-In a statement on Thursday afternoon, BOV said the temporary interruption to its internet banking and mobile banking services occurred "against a backdrop of heightened cybersercurity threats affecting the banking sector".
+We "were supposed to leave Salt Lake City this morning, but we moved our flight to a red-eye last night to try to make it before the storm hit," Sullivan said after landing in Boston.
 
-It added the services were interrupted "as a precaution ... to protect the integrity of its systems and safeguard customers".
+Despite experiencing delays earlier in the day, including suspended flights in the morning for a few hours at both JFK and LaGuardia, the FAA reported no major delays at New York area airports on Christmas Eve
 
-However, in the afternoon the bank said internet banking and mobile banking services were temporarily interrupted again after further cybersecurity threats were identified and additional protective measures were implemented.
+Record travel
 
-The bank reassured customers that their accounts and funds "remain safe".
+Transportation Secretary Sean Duffy has said US air travel was set to experience its busiest holiday season in 20 years, with a record of nearly 50,000 flights scheduled for Wednesday alone. In total, more than 305,000 flights are scheduled between December 21 and 27, he said.
 
-"The measures taken are intended to protect customers, their financial information and the security of the Bank's systems," the bank said.
+US airlines were waiving change fees due to the storm, which forecasters see building through Christmas Eve, with Christmas Day looking clearer.
 
-"BOV's technical and security teams have been closely monitoring developments, assessing potential risks and implementing additional safeguards. These measures form part of the Bank's ongoing investment in cybersecurity and operational resilience, aimed at ensuring that it can respond effectively to emerging threats while maintaining the security and continuity of essential banking services."
-
-The bank added it is continuing to assess the situation and is working towards restoring full access to its digital services "as soon as it is safe to do so".
-
-BOV apologised for the inconvenience and thanked customers for their patience and understanding.
-
-On Monday , the European Central Bank warned that cybercriminals were using powerful AI tools, urging people to "be prepared for attacks at a completely different speed and in a much higher volume".
-
-It suggested people should keep emergency cash at home.
-
-But on Wednesday , the Malta Bankers' Association said that while people should keep some cash at home as a precaution for disruptions to electronic banking, the ECB's advice should not be interpreted as a cause for concern about the safety of bank deposits.
-
-'No significant incident' at MITA
-
-Meanwhile, the Malta Information Technology Agency (MITA), the government entity that runs core ICT infrastructure, digital systems, and tech strategies for the government, said it has not identified "any significant cybersecurity incident" affecting its infrastructure and services in the past 24 hours.
-
-"Like other organisations operating digital infrastructure, MITA routinely encounters attempted malicious cyber activity. However, it is important to distinguish between attempted attacks, which may be detected and blocked by security controls, and confirmed incidents involving an actual compromise or material disruption to services," a MITA spokesperson said in response to questions sent by Times of Malta.
-
-"MITA maintains continuous cybersecurity monitoring and incident-response capabilities to identify, assess and respond to potential threats."
-
-Earlier on Thursday, several people reported receiving an email from the Department of Contracts asking them to reset their password for the e-tenders system.
-
-The spokesperson said the ePPS system is not managed by MITA but the service provider confirmed the password-reset notifications were sent "as a precautionary measure".
+Currently, more than 195,000 customers have lost power, with Maine being the most impacted state, followed by Connecticut, according to Electric Choice.
 
 Sign up to our free newsletters
 
@@ -7352,7 +5968,7 @@ Subscribe
 
 PREVIOUS
 
-Today's front pages - December 24, 2026
+The 72-year-old keeping Gozo's largest mechanical crib alive
 
 NEXT
 
@@ -7440,48 +6056,82 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Today's front pages - December 24, 2026
+### The 72-year-old keeping Gozo's largest mechanical crib alive
 
-- ID: 1288
-- Link: https://timesofmalta.com/article/today-front-pages-december-24-2026.1139017
-- Published: 2026-12-24T08:20:00+01:00
-- Status: full text (HTTP 200, ~2139 chars)
+- ID: 1382
+- Link: https://timesofmalta.com/article/72yearold-keeping-gozo-largest-mechanical-crib-alive.1139019
+- Published: 2026-12-25T06:37:00+01:00
+- Status: full text (HTTP 200, ~5074 chars)
 
 Skip to content
 
-Today's front pages - December 24, 2026
+The 72-year-old keeping Gozo's largest mechanical crib alive
 
-The top stories in Malta's newspapers
+John Attard hopes someone from a younger generation will keep it running in the future
 
 National
 
-Media
+Christmas
 
-Film
-
-Court
-
-24 December 2026
+25 December 2026
 
 |
 
-Times Of Malta
+Emma Borg
 
 | Comments:
 
-1 min read
+3 min read
 
-File photo: Times of Malta
+The mechanical crib with one of its creators, John Attard. Photo: Emma Borg/Matthew Mirabelli
 
-These are the leading stories making front-page headlines in Malta this Thursday.
+Every time John Attard switches on the mechanical Christmas crib in Xagħra, voices recorded more than 40 years ago fill the room.
 
-Times of Malta pays tribute to the late Hollywood legend Clint Eastwood and reports on the 37-year prison sentence handed to Mohamed Hamdan for the road-rage murder of Jean Paul Busuttil.
+Among them are those of children who attended the Mużew in the early 1980s and are now adults, as well as his own voice, that of his sister and fellow crib-maker Joey Borg.
 
-The Malta Independent leads with the swearing-in of Franco Mercieca as the new Tourism Minister and also covers the sentencing of Hamdan.
+At 72, Attard takes immense pride in seeing visitors continue to watch the 13-minute performance he and Borg created in 1984. His hope now is that someone from a younger generation will keep it running long after he is gone.
 
-L-Orizzont highlights the appointment of Mercieca and also reports that Hamdan has been jailed for 37 years for the murder of Busuttil.
+“It makes me very happy and proud to see people enjoy it," he says. "Many people work so hard on their cribs and wait a whole day for maybe one person to come and see it but luckily many people seem to be interested in ours.”
 
-In-Nazzjon reports on a visit by PN Leader Alex Borg to St Michael Hospice and highlights two resignations within the Labour Party.
+The mechanical crib in action. Video: Matthew Mirabelli
+
+Measuring seven metres deep and five metres long, the crib takes visitors through the story of the Nativity in a series of carefully choreographed scenes. Figures move through Bethlehem, angels float into view and the lighting changes in time with music and narration.
+
+“We wanted to leave an impact and to spread the message of the Nativity,” Attard said. “It took us two years to make it and finally put it in its permanent place. It wasn’t easy.”
+
+The magic behind the scenes
+
+Behind the biblical scenery, there's an intricate network of wooden planks, chains, switches and electrical relays.
+
+The small figurines are mounted on pieces of wood attached to a chain that carries them through the scenes at a carefully timed pace.
+
+At the heart of the mechanism is a motor that turns a wooden drum fitted with pins that activate switches, which in turn trigger the various movements throughout the performance.
+
+“It all works automatically now so I can just switch it on, and off it goes. I can leave it running on its own and it will just continue,” he said.
+
+RELATED STORIES
+
+Restoration reveals origins of Emvin Cremona's forgotten Christmas crib
+
+Attard, a former sacristan in Xagħra, developed a love of crib-making as a child while watching his siblings build their own cribs. At 16, he began making his own.
+
+It was at the Mużew that he met Borg, who was working on a small mechanical crib. Fascinated by Borg’s work, Attard joined him in 1969 to create one together.
+
+Encouraged by the number of visitors they attracted, the pair built a bigger crib the following year and entered it into a competition organised by the Malta Tourist Board. They won three years in a row.
+
+After the Mużew changed premises several times, it found a new home in 1984, where the mechanical crib remains to this day. Attard hopes it will stay there for generations to come.
+
+The Xagħra crib forms part of a longstanding tradition in Malta and Gozo. The mechanical crib at the Jesus of Nazareth Institute in Żejtun, the first of its kind in Malta, has been open since 1947. It was the brainchild of Bishop Emmanuel Galea, with Paul Pavia responsible for its mechanical workings and subsequent upkeep.
+
+Keeping the tradition alive
+
+Attard was keen to acknowledge those who had helped with the Xagħra crib over the years, among them Joe Theuma, Joe Sultana, Paul Buttigieg and, more recently, Joe Schembri.
+
+But while the crib continues to draw crowds, finding younger people willing to devote their time to maintaining it has proved more difficult.
+
+Attard is hopeful he has found someone to carry on the tradition.
+
+"Either way I have made sure to make it easy so whoever will do it can just press a switch and it will start,” he said.
 
 Sign up to our free newsletters
 
@@ -7491,11 +6141,11 @@ Subscribe
 
 PREVIOUS
 
-December 24: The front page of Times of Malta 10, 25 and 50 years ago
+Pharmacies open today – December 25, 2026
 
 NEXT
 
-APS, BOV suspend online banking services overnight amid cyber threats
+Wretched weather in US prompts holiday travel chaos
 
 Checking your account…
 
@@ -7579,37 +6229,26 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### December 24: The front page of Times of Malta 10, 25 and 50 years ago
+### Pharmacies open today – December 25, 2026
 
-- ID: 1289
-- Link: https://timesofmalta.com/article/december-24-front-page-times-malta-10-25-50-years-ago.1138690
-- Published: 2026-12-24T08:02:00+01:00
-- Status: fetch failed (HTTP 200)
-
-### Christmas functions at the Gozo cathedral
-
-- ID: 1290
-- Link: https://timesofmalta.com/article/christmas-functions-gozo-cathedral.1138993
-- Published: 2026-12-24T07:30:00+01:00
-- Status: full text (HTTP 200, ~3746 chars)
+- ID: 1383
+- Link: https://timesofmalta.com/article/pharmacies-open-today-december-25-2026.1139000
+- Published: 2026-12-25T06:33:00+01:00
+- Status: full text (HTTP 200, ~3253 chars)
 
 Skip to content
 
-Christmas functions at the Gozo cathedral
+Pharmacies open today – December 25, 2026
 
-Pontifical vespers will be held on Christmas eve, followed by Christmas vigil mass
+9am to noon & 4 to 7 pm
 
 Community
 
-Gozo
+Health
 
-Events
+Pharmaceuticals
 
-Religion
-
-Christmas
-
-24 December 2026
+25 December 2026
 
 |
 
@@ -7619,21 +6258,53 @@ Times Of Malta
 
 2 min read
 
-The Gozo cathedral inside Victoria’s bastions is hosting liturgies through Christmas and the New Year. Photo: Charles Spiteri
+Photo: Shutterstock.com
 
-Adolescents as well as their families have been gathering at the Gozo cathedral in Victoria for the Christmas novena since December 15. A prayer meeting for adolescents led by youth leaders was held every morning at the church’s annex, followed by half an hour of prayer and breakfast before the children went off to school.
+Chemimart Pharmacy, 20-21, Triq ir-Repubblika, Valletta (2124 5002)
 
-The evening novena started with prayers, followed by sung mass. The parish children preparing for Holy Communion and Confirmation took centre stage in both the special Christmas messages delivered every evening as well as in carol singing. At the end of the ceremony, a young child would sing the Alma Redemptoris Mater , an 11th-century Catholic Marian hymn attributed to Hermannus, a Benedictine monk. December 23 was the last day of the novena and archpriest Emanuel blessed the statuettes of Baby Jesus.
+Thomas’s Pharmacy, 796, Triq il-Kbira San Ġużepp, Ħamrun (2123 8018)
 
-Today, December 24, pontifical vespers will be held at 5.30pm, followed by the Christmas vigil mass. An orchestra will perform the Sinfonia Pastorale and other Christmas melodies at 11pm under the direction of maestro di cappella Joseph Debrincat, followed by a Christmas sermon delivered by Jean Azzopardi, an 11-year-old altar boy. Bishop Anton Teuma will lead a concelebrated pontifical mass with the Cathedral Chapter at 11.30pm, during which he will deliver the Christmas message.
+Evans Pharmacy, 96-98, Triq San Bastjan, Qormi (2148 7020)
 
-During midnight mass, the orchestra and the cathedral choir, directed by Matthew Sultana, will perform compositions from the cathedral music archives.
+Brown’s Quad Pharmacy, Tower Q2, Unit 3, Level 0, Mrieħel Bypass, Central Business District, Birkirkara (2144 1060)
 
-Masses on Christmas Day will be said at 6.30, 8, 10 and 11.30am. There will be sung mass at 6pm and another mass at 7.15pm.
+Brown’s Pharmacy, 92-94, Triq il-Mensija, San Ġwann (2137 3275)
 
-On December 31, the faithful are invited for prayers during a day of Adoration of the Blessed Sacrament following the 7.30am mass. Bishop Teuma will preside over a mass of thanksgiving at 6.30pm and will intone the Te Deum in thanksgiving to God for favours received throughout 2026 at the ceremony’s end, while invoking the Almighty’s protection for the New Year.
+Potter Pharmacy, Triq Wilġa, Paceville (2136 3244)
 
-A large traditional crib with figurines by Gozitan pasturi makers has been set up in the chapel of St Francis of Paola by Ġovann and his son Paul Cassar.
+Remedies Pharmacy, 133, Rudolph Street, Sliema (2397 6740)
+
+Whites Pharmacy, No. 3, E.M. Bajada Building, Vjal il-Labour, Naxxar (2141 2454)
+
+Smiths (Pama) Pharmacy, PAMA shopping mall, Triq Valletta, Mosta (2141 7593)
+
+Parkes Pharmacy, 582, Triq San Pawl, St Paul’s Bay (2157 1764)
+
+St Andrew’s Pharmacy, 25, Triq Dun Pawl, Luqa (2182 0795)
+
+Victory Pharmacy, 32, Triq il-Vitorja, Senglea (2180 1698)
+
+St James Pharmacy, 1, Misraħ San Ġakbu, Żabbar (2166 6194)
+
+St Catherine Pharmacy, Plot 3, Triq il-Qadi, Żejtun (2167 8039)
+
+Gudja Pharmacy, Triq il-Kappillan c/w Triq William Baker, Gudja (2169 6422)
+
+Charing Pharmacy, Triq il-Mimosa, Pietà (2123 2954)
+
+Menelo Pharmacy, Triq it-Tabib Nikol Żammit, Siġġiewi (2146 2957)
+
+Castle Pharmacy, 2, Misraħ l-Indipendenza, Victoria (2155 6970)
+
+Xagħra Pharmacy, 55, Triq il-Knisja, Xagħra (2755 1140)
+
+Pharmacy at Arrivals Lounge, MIA (2369 6349): Open 7am-midnight.
+
+Other pharmacies: In December and January other pharmacies may open. See www.pharmacy.mt or www.medicinesauthority.gov.mt/pharmacyroster
+
+Emergencies: Mosta, Paola & Floriana health centres are open 24/7. Gżira health centre is open 8am-5pm. A nursing service is available on Sundays 8am-8pm. Patients must present ID.
+
+Blood donation: The blood donation centre at G’mangia is open daily 8am-6pm. Donors must present their ID card. For enquiries call 8007 4313 or 7930 7307.
 
 Sign up to our free newsletters
 
@@ -7643,11 +6314,11 @@ Subscribe
 
 PREVIOUS
 
-Man allegedly throws twin babies from third-floor apartment window in Paris
+Pope hopes 'peace of Christmas' will spread around the world
 
 NEXT
 
-December 24: The front page of Times of Malta 10, 25 and 50 years ago
+The 72-year-old keeping Gozo's largest mechanical crib alive
 
 Checking your account…
 
@@ -7731,28 +6402,26 @@ Privacy statement
 
 Copyright © 2026 Times of Malta. All rights reserved.
 
-### Man allegedly throws twin babies from third-floor apartment window in Paris
+### Pope hopes 'peace of Christmas' will spread around the world
 
-- ID: 1291
-- Link: https://timesofmalta.com/article/man-allegedly-throws-twin-babies-thirdfloor-apartment-window-paris.1138998
-- Published: 2026-12-24T07:00:00+01:00
-- Status: full text (HTTP 200, ~2751 chars)
+- ID: 1384
+- Link: https://timesofmalta.com/article/pope-hopes-peace-christmas-spread-around-world.1139065
+- Published: 2026-12-25T06:31:00+01:00
+- Status: full text (HTTP 200, ~6798 chars)
 
 Skip to content
 
-Man allegedly throws twin babies from third-floor apartment window in Paris
+Pope hopes 'peace of Christmas' will spread around the world
 
-The man was then beaten by nearby witnesses
+Hopes for peace prevail
 
 World
 
-France
+Christmas
 
-Children
+Religion
 
-Crime
-
-24 December 2026
+25 December 2026
 
 |
 
@@ -7760,423 +6429,71 @@ AFP
 
 | Comments:
 
-1 min read
-
-A forensic police officer collects evidences in a flat where a man threw his ex-partner’s three-month-old twin daughters out of a window. Photo: AFP
-
-French police opened a murder investigation on Thursday after a man apparently threw his former partner's three-month-old twin girls out of a third-floor window in a Paris suburb on Wednesday.
-
-One of the babies died and another was still in intensive care in hospital following the incident in Pantin, local prosecutor Alexandre de Bosschère said.
-
-Witnesses beat the 48-year-old man, who was not the father of the infants, after the incident and he was taken to hospital with serious injuries.
-
-The prosecutor said he was later taken into custody and police were now investigating the incident as an intentional homicide of a minor.
-
-The mother was suffering from shock and went to hospital with her two other children - who witnessed the attack - but she has since been discharged.
-
-Shocked neighbours gathered to lay candles and a teddy bear outside the block.
-
-"It's a trouble-free building -- I've always found it quiet, inhabited by families," a 19-year-old resident told AFP.
-
-Jérôme Sarabanan, a 20-year-old student, said he stepped out of his own building and saw "the man on the ground, covered in blood", and firefighters tending to the babies.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-‘Their absence is felt in every moment’: The first Christmas without a parent
-
-NEXT
-
-Christmas functions at the Gozo cathedral
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### ‘Their absence is felt in every moment’: The first Christmas without a parent
-
-- ID: 1292
-- Link: https://timesofmalta.com/article/their-absence-felt-every-moment.1139012
-- Published: 2026-12-24T06:50:00+01:00
-- Status: full text (HTTP 200, ~9608 chars)
-
-Skip to content
-
-‘Their absence is felt in every moment’: The first Christmas without a parent
-
-Deasin El Hazzewi and Samwel Mallia share their experience of navigating the festivities following the loss of a parent and offer words of support to others going through the same
-
-National
-
-Christmas
-
-Interview
-
-24 December 2026
-
-|
-
-Claudia Calleja
-
-| Comments:
-
-7 min read
-
-Deasin El Hazzewi with his late mother Stephania Grech and nephew Matthias Camilleri, and (right) Samwel Mallia with his late father Ġorġ Mallia.
-
-For those grieving the loss of a loved one, Christmas can be a particularly difficult time. Times of Malta speaks to two people facing their first Christmas without a parent. They share their experiences and offer words of support to others going through the same.
-
-‘I want to remember her, even if it brings tears’
-
-Deasin El Hazzewi , 18, is facing his first Christmas without his mother, Stephania Grech , 55, who died on November 14 when the car she was in collided with a trailer near Modica in Sicily.
-
-Christmas was always a special time for us as a family. My mum was at the heart of our cele­brations. She would prepare the most delicious lasagna and her homemade coconut balls, which we all loved. Some of our family members would also come over to visit, and we would spend time together, sharing food, laughter and precious moments.
-
-Those simple moments meant so much. It wasn’t just about the food or presents. It was about being together, having my mum with us and feeling the warmth of family. These are memories I will treasure forever.
-
-Deasin El Hazzewi as a toddler with his mother Stephania Grech.
-
-My mum loved Christmas, especially having the family around her. She was a loving person who enjoyed seeing everyone together, sharing food and spending time with the people she loved. I think what made her happiest was having her family close. She made Christmas feel warm and special, and I will always associate this time of year with her love, her cooking and the happiness of being together.
-
-This Christmas will be very different and very difficult without my mum. I know that we will still come together as a family, but someone very important will be missing. I will miss seeing her, hearing her voice, having her around and, of course, enjoying the food she used to prepare for us. Her absence will be felt in every little moment. Christmas will never feel quite the same without her.
-
-What worries me most is how emotional Christmas will be without my mum. I am worried about the moments when we are all together as a family and suddenly realise that she is no longer there with us. Little things, like preparing the food and sitting around the table, will bring back so many memories. I know I will miss her terribly, and there will be moments when the sadness feels overwhelming.
-
-I want to remember and honour my mum by keeping our family Christmas traditions alive. I would like us to continue preparing the lasagna and coconut balls she used to make, because these foods hold so many beautiful memories.
-
-I also want us to talk about her, remember the happy moments and keep her spirit alive within our family. I don’t want to put my grief aside or pretend that everything is the same. I want to remember her, even if it brings tears, because she deserves to be remembered and celebrated.
-
-A young Deasin El Hazzewi with his mother Stephania.
-
-To anyone spending Christmas without someone they love, I want to say that you are not alone. I know how painful it is to face special occasions without someone who was such an important part of your life.
-
-Allow yourself to cry, to feel sad and to miss them. You don’t have to pretend to be happy all the time. Grief is different for everyone, and there is no right or wrong way to experience it. Keep their memories alive, cherish the beautiful moments you shared and remember that love never disappears, even when someone is no longer physically with us.
-
-My mum will always have a special place in my heart, especially at Christmas.
-
-Samwel Mallia with his father Ġorġ Mallia as a young boy and a grown man.
-
-‘I’ll never talk to him again. But I can talk to him through what I do’
-
-This will be the first time Samwel Mallia , 34, will spend Christmas without his father – academic, cartoonist and author Ġorġ Mallia , who died at the age of 68 on August 19 this year.
-
-Christmas was always a special time. My earliest memories take me back to my childhood home in Attard. It’s no longer there, but I still dream about it. At the heart of that house was dad’s library – the space where I discovered music, comics and art through his collections. I remember the Christmas tree parties my mum would throw.
-
-My dad would be up in the library – in his world, while we were off in ours. I have a memory of him coming down and putting the star on the tree as its finishing touch.
-
-There were the big family lunches at home on Christmas Day. There was something sacred about the warmth of knowing that all the family – my dad’s side and my mum’s side – would be under the same roof.
-
-Then my mum and dad divorced, and Christmases changed. I still set up the Christmas tree with my mum and sister. But Christmas became more of an independent affair. I would go for lunch, or coffee afterwards, at my mum’s or at my girlfriend Lara’s family home. I also started experiencing my father as an adult man – getting to know the older version of my father.
-
-Ġorġ Mallia in his study in 1994.
-
-My fondest memory from this time of year is the gathering he would host at his place in Msida. It was an open house. He would have platters laid out throughout the day, and anyone could drop in and join.
-
-Collaborators, creatives and colleagues from the worlds of academia, art, literature, comics and in between would come together, all met by dad’s infectious smile and his warmth and desire to be with people – to create a space where people would feel they had a say.
-
-What I took from those gatherings was the excitement of community, of simply being with people.
-
-It’s only been four months since his passing. He died in August, and we lost his mother, my grandmother, in April. They had an incredible bond.
-
-When I think back to those moments at his place, knowing that they will never happen again, I look back on those moments with even greater fondness and an even stronger desire to emulate what they represented.
-
-So this is my first rodeo. My first experience of a big death in my life. We feel the enormity of loss because we don’t want to stop being with people. And this is something no one can really prepare themselves for.
-
-This Christmas, I will still go to my mum’s and to my girlfriend’s family. But it will be more sombre. The absence of that space with my dad will be felt, and the silence will be deafening.
-
-Ġorġ Mallia with his young son Samwel and baby daughter Liza.
-
-The world has changed for me. This has altered my brain chemistry. There will be moments when grief will want to take its toll, and I will let it.
-
-In the very first week after his death, all I could see was a dark room, his body lying there, and the knowledge that his body was six feet under the ground. There was a bleakness and a dejection in the thought that this creative force could never again punch through the pressures that life places on us.
-
-As more time passed, I started to feel that this headspace was mutating into a constantly circling sandpit, with a stone at the centre of my vision that would never move. That stone was the big death.
-
-Every passing week, with the new rhythms coming in, the vibrating and rotating sand moves the stone along with it – through community, through so much love (the solace my family and I got from everyone is immense and eternal) – the weight can be shifted.
-
-The stone is forever; the grief is forever, but so is the knowledge of how this forever weight can be shifted through these new rhythms, through this love.
-
-I’ll never talk to him again. But I can talk to him through anything I do or say.
-
-This is a reminder that we need to be less hard on ourselves. Patience with oneself, and surrounding yourself with people who understand that, is important.
-
-Death is real, but so is life. Every day is an opportunity to understand that. I will not stand in the way of grief, just as I will not stand in the way of new rhythms coming in.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-The €632 Christmas: What it costs a family of four to celebrate
-
-NEXT
-
-Man allegedly throws twin babies from third-floor apartment window in Paris
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### The €632 Christmas: What it costs a family of four to celebrate
-
-- ID: 1293
-- Link: https://timesofmalta.com/article/much-christmas-cost-family-four.1139013
-- Published: 2026-12-24T06:30:00+01:00
-- Status: full text (HTTP 200, ~6094 chars)
-
-Skip to content
-
-The €632 Christmas: What it costs a family of four to celebrate
-
-A festive basket priced by Times of Malta shows how a family of four could spend hundreds of euros without even eating out
-
-National
-
-Christmas
-
-Cost of living
-
-24 December 2026
-
-|
-
-Nicole Meilak
-
-| Comments:
-
 4 min read
 
-Between festive outings, gifts and dinners, families end up forking out hundreds of euros to participate in the Christmas cheer. Photo: Matthew Mirabelli
+Pope Leo XIV leads the Christmas Eve mass at St Peter's Basilica in the Vatican. Photo: ALBERTO PIZZOLI / AFP.
 
-A Christmas lunch at home, a couple of family outings, presents, decorations and a visit to the beauty salon can leave a family of four €632 out of pocket.
+Pope Leo XIV prayed for the "peace of Christmas" to spread around the world at an evening Mass ahead of his Urbi et Orbi blessing on Friday, as revellers in Bethlehem celebrated with hopes for a better future after years of war.
 
-While Christmas expenditure is often associated with buying gifts, it is the accumulation of other expenses throughout December that can leave a sizeable dent in household budgets.
+The Christmas period also brought a pause in fighting in Ukraine as Moscow and Kyiv abided by the first of three short ceasefires during the holidays.
 
-Times of Malta priced a festive basket for a hypothetical family of four: a mother, a father, a teenager and a 12-year-old child.
+"May this peace of Christmas grow and spread throughout the world today," Pope Leo, the leader of the world's 1.4 billion Catholics, said during Thursday night Mass at St Peter's Basilica in Vatican City, where he would give his Urbi et Orbi blessing around noon on Christmas Day.
 
-Christmas lunch
+In Bethlehem, the Palestinian town venerated as the birthplace of Jesus Christ, Jerusalem's Latin patriarch, Cardinal Pierbattista Pizzaballa, also held mass in the Church of Saint Catherine, where every pew was occupied, and worshippers spilt into the aisles.
 
-A festive set menu from a local supermarket was priced at €25 per person, or €100 for four. A more elaborate meal costing €45 per person would raise the bill to €180.
+Pizzaballa, who days ago visited Palestinian Christians in war-ravaged Gaza, said: "We live in a constant state of uncertainty, precariousness".
 
-Eating out costs considerably more. Christmas lunch prices at selected restaurants and hotels ranged from around €50 to €95 per person. At full adult rates, that translates into between €200 and €380 for four diners, although children’s discounts at some establishments could bring down the bill.
+"We don't know when the wars will end, what the future holds for our young people," he said.
 
-Of course, Christmas lunch rarely involves just the immediate household. Families hosting relatives could face a considerably higher food bill while those invited to another household may spend relatively little on the meal itself.
+But, he insisted, "we can't let fear, exhaustion, and the wounds of the past years be the only things that determine our future".
 
-The festive spending comes against a backdrop of rising consumer prices
+Ahead of the service, scouts from Palestinian Christian communities marched to Christmas music with drums and bagpipes into the occupied West Bank city's Manger Square past a decorated tree, as the Muslim call to prayer sounded behind them.
 
-A trip to Fairyland and a visit to the pantomime
+As night fell, children ran around under the festive lights, with balloons and cotton candy in hand as the surrounding cafés slowly filled up, though there were fewer international tourists than the city was once accustomed to.
 
-Entry to Valletta’s Fairyland is free but the attractions are not.
+Mariana Ishaq, visiting from a neighbouring town, said she hoped to celebrate Christmas without fears for her safety, after a year when violence soared in the West Bank, and the wars in Gaza and the wider Middle East wore on.
 
-One turn on the big wheel for the whole family costs €21 and an ice-skating session for four adds €52. A visit to Santa’s grotto at €15 and a carousel ride for the younger child at €3 bring the total to €91, before anyone has bought food, hot chocolate or mulled wine.
+"We hope that peace will prevail and that we can truly feel joy," Ishaq said.
 
-Then there is the traditional Christmas pantomime.
+Christian minorities
 
-Four tickets for a pantomime staged in Żebbuġ earlier this month, at €18 each, would have cost €72 before booking fees.
+Christmas comes two weeks after the arrival of a new government in Israel under Prime Minister Gadi Eisenkot, who has promised to crack down on settler violence against Palestinians in the West Bank.
 
-At Teatru Manoel, four €25 obstructed-view tickets for Peter Pan would cost €100, and tickets priced at €48 each would bring the total to €192.
+Settlers earlier this month desecrated three churches or other Christian sites, drawing international outrage.
 
-Tickets for Hercules at Teatru Salesjan, in Sliema, range from €30 to €40 at standard rates or between €120 and €160 for the family.
+Bethlehem Mayor Hanna Hanania said not to expect major changes under Eisenkot — "only perhaps some minor ways to make our lives easier".
 
-The cost of getting dressed up
+Israeli President Isaac Herzog toured a Christmas display in Jerusalem, calling Christians "an essential part of our society" and vowing to protect the minority community.
 
-Christmas parties, family gatherings and New Year’s Eve celebrations can bring another set of expenses that are easily overlooked.
+In nearby Lebanon, authorities lit up a new tree in downtown Beirut's Martyrs' Square, after a previous one was torched as pro-Hezbollah protests gripped the capital.
 
-For women getting their hair and nails done for the festivities, a blow-dry priced at €20 and gel polish at €25 would add another €45 to the Christmas bill.
+The organising committee behind the protests denied Hezbollah supporters were involved, and the group announced a pause in the demonstrations for Christmas.
 
-More elaborate treatments can cost considerably more. One local salon lists a hair treatment, cut and blow-dry at €60, while gel nail extensions at another cost €58. Together, the two treatments would cost €118.
+Across the globe in Australia, Sydney residents shivered through their coldest Christmas in years, a stark change from the typical celebrations with barbecues and seafood on the beach at the height of the Antipodean summer.
 
-That is without factoring in new outfits, shoes, make-up or additional salon appointments throughout the festive season.
+Nevertheless, some swimmers in Santa hats and speedos gripped onto railings on eastern Sydney's Bronte Beach, braving rough winds and large waves.
 
-Then come the presents
+Miserable weather also hit the wintery United States and Canada, where the North America Aerospace Defence Command (NORAD), which publishes a lighthearted tracker of Santa's sleigh ride around the globe, sought to assure children their presents would still be delivered on time.
 
-Gift budgets vary considerably between households, depending on the number of people they are buying for and how much they are willing to spend.
+"He shrugs the weather off, and he's one of the best aviators we've ever seen. He seems to be able to achieve the miraculous and make it to every location, irrespective of the weather," Royal Canadian Air Force Lieutenant-General Iain Huddleston, deputy commander of NORAD, told AFP on Christmas Eve.
 
-Presents for children might include make-up, video games or toys, while more expensive gifts could consist of gaming consoles, cameras or designer perfumes.
+US President Donald Trump also took calls from children to wish them a merry Christmas, telling a set of siblings that Santa Claus was over Europe but would soon visit their home and "come right through your chimney".
 
-An adult spending €50 each on gifts for their partner and two children would spend €150. Add a €20 Secret Santa gift for a colleague and a €30 hamper and the total reaches €200.
+Truce in Ukraine
 
-That accounts for the gift expenditure of just one parent.
+In Ukraine, a rare ceasefire brokered by the United States appeared to be holding.
 
-Decking the halls
+Zaporizhzhia resident Olga Teriokhina said she was "very positive about this ceasefire".
 
-Decorating the home comes at a cost of its own.
+"We'll be able to cross the bridges safely, because it really was a matter of life and death," she said, adding she would take her three-year-old to see the local Christmas tree.
 
-A household starting from scratch could spend between €100 and €300 on an artificial Christmas tree, €20 on baubles and €4 on a star, bringing the total to between €124 and €324. That excludes lights, tinsel, garlands, ornaments and a nativity scene. Families reusing decorations from previous years could avoid much of that expense.
+The ceasefire is scheduled for three periods — from December 24 to 26, then again from December 31 to January 2, and from January 6 to 8 when many Orthodox Christians celebrate Christmas.
 
-Taken together, the less expensive lunch and entertainment basket, one parent’s €200 gift budget, €124 in decorations and €45 in beauty treatments would amount to €632.
+Ukrainian President Volodymyr Zelensky, who had called for the ceasefire to continue uninterrupted between the truce periods, issued a defiant message, declaring "not even Russia can steal our Christmas".
 
-Wider price rises
+Meanwhile, above Earth, astronauts held their own celebrations aboard the International Space Station, where a Christmas Eve spacewalk took place to replace a failed cooling pump.
 
-The festive spending comes against a backdrop of rising consumer prices.
-
-According to the National Statistics Office, annual inflation stood at 2.4 per cent in November, up from 2.3 per cent in October. Restaurant services and food were among the main contributors to inflation, and the broader category covering personal care, social protection and miscellaneous goods and services recorded an annual price increase of 3.8 per cent.
-
-These figures measure wider consumer price movements rather than changes in the cost of Christmas celebrations specifically.
+"From us to you, wishing all of humanity on planet Earth a very, very Merry Christmas," said Canadian astronaut Joshua Kutryk.
 
 Sign up to our free newsletters
 
@@ -8186,1125 +6503,11 @@ Subscribe
 
 PREVIOUS
 
-Announcements – December 24, 2026
+Trump to decide 'within weeks' on possible Cuba military action
 
 NEXT
 
-An ass about Christmas
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Announcements – December 24, 2026
-
-- ID: 1294
-- Link: https://timesofmalta.com/article/announcements-december-24-2026.1139007
-- Published: 2026-12-24T06:30:00+01:00
-- Status: full text (HTTP 200, ~8188 chars)
-
-Skip to content
-
-Announcements – December 24, 2026
-
-Today’s social and personal listings
-
-Community
-
-Social and personal
-
-Obituaries
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-5 min read
-
-Photo: Times of Malta
-
-Obituaries
-
-ELLIOT – MARESA, née Apap-Bologna, passed peacefully away at her home in the UK at the age of 79. She leaves to mourn her loss her three sons Andrew, Adrian and Julian and their respective families, her beloved grandchildren Zoe, Felix, Phoebe, Hester, Lara and Leo, her siblings Betta, Marina and Christine and her husband Tarcisio, her niece Laura and Paul, her cousin Marlene and other close relatives and friends. A memorial Mass will be held on Monday, December 28, at 3.30pm at Gżira parish church. No flowers please but a donation to Andrew’s charitable fundraiser for Mabvure Secondary School, Zimbabwe, which Maresa visited in 1993, would be welcome https://www.justgiving.com/crowdfunding/mabvure-zim
-
-POOLE. On December 21, at home, JOSEPHINE, née Pandolfino, of Sliema, residing in Madliena, aged 81, passed away suddenly, comforted by the rites of Holy Church. She leaves to mourn her great loss her children Nick and his partner Peggy, Heidi and her husband Dominic Micallef, Lisa and her husband Tim Readman, her grandchildren Robert, Louis, Daniel, Michael, Isaac, Benjamin and Aimee and their respective partners, her great-grandchildren, nephews, nieces and other family and friends. The funeral cortège leaves University of Malta on Saturday, December 26, at 9.15am, for Nazzarenu parish church, Sliema, where Mass præsente cadavere will be said at 10am. No flowers by request but donations to the Good Shepherd convent, Balzan, would be greatly appreciated. Lord, grant her eternal rest. According to her wishes, her body will be donated to the University of Malta for medical science.
-
-In Memoriam
-
-ABELA. In loving memory of TARCISIO (Tossy), a devoted husband, father and grandfather, today the 36th anniversary of his passing to meet the Risen Lord. Remembered with affection by his wife Maria Stella (May), his children Silvana, John, Moira, Stephen, Peter, and Christopher, their respective spouses, his grandchildren and great-grandchildren, family and friends. Always in our hearts. Lord, grant him eternal rest.
-
-AMODEO. YVONNE ( née Ellul Sullivan). Not one day passes without feeling your presence in our lives. Forever entwined. Leaving us at this time of the year makes Christmas all the more poignant and meaningful. With you, life was always joyful, optimistic and blessed; your love, generosity and compassion were boundless. We honour your memory today and always. Muffy, Pat and Francesca.
-
-“Unable are the loved to die, for love is immortality.” – Emily Dickinson
-
-ANASTASI. In ever loving memory of CARMELO, a dear husband and father, on the 56th anniversary of his death. Fondly remembered by his wife and children.
-
-ATTARD – VIOLET. In loving memory of a dear mother and grandmother, tomorrow the 21st anniversary of her death. Sadly missed by her eight children, in-laws and grandchildren.
-
-CLARE – OLGA. On the 12th anniversary of her passing away to eternal life. Sadly missed by her daughters Eldred and Joyce and all her in-laws. May the Lord grant her eternal rest.
-
-CREMONA – Hon. Chief Justice Emeritus Prof. JOHN JOSEPH CREMONA. Treasured memories of a beloved father and grandfather on this the sixth anniversary of his passing into eternal life. Deeply missed and lovingly remembered by his family. Lord, grant him eternal rest.
-
-EBEJER – ETIENNE. On the 16th anniversary of his demise. Always in our thoughts and prayers. His family.
-
-FARRUGIA. In loving memory of NICHOLAS, a dear father and grandfather, tomorrow the 37th anniversary of his death. Never forgotten by his children, in-laws, grandchildren, relatives and friends. Lord, grant him eternal rest.
-
-FORMOSA – JOHN (Magistrate) Fondly remembered by his daughters Elizabeth (Betty) Messina and Margaret Rose Sullivan and their families. Today being the 33rd anniversary of his demise, the 9.30am Mass at Stella Maris parish church, Sliema, will be said for the repose of his soul. A prayer is solicited.
-
-GAMBIN – LINA. Cherished and unfading memories of a much loved mother, grandmother, great-grandmother and sister on the third anniversary since she was called to meet the Risen Lord.
-
-Those we love don’t go away,
-
-They walk beside us everyday.
-
-Unseen, unheard but always near,
-
-Still loved, still missed and forever dear.
-
-Remembered with love and affection by her children John, Louisa, Mariella, Gaby, Colin, Michelle, her sister Angela and their respective spouses, her 15 grandchildren and eight great-grandchildren. Lord, grant her eternal rest.
-
-GATT – PETER GATT, A&CE. On the anniversary of his demise. A day sadly remembered by those he loved. Mabel, Matthew, Peter, Damian and their families.
-
-PISANI – CARMEN. In loving memory of a beloved mother, grandmother and great-grandmother on the 11th anniversary of her passing into eternal life. Always in our thoughts and prayers. Her family.
-
-SAMUEL – HARRY. In ever loving memory of a dear father and grandfather. Always in our hearts. His family.
-
-SPITERI – DANIEL. 11 years have passed since you left us. Not a day goes by without you being in our thoughts, hearts and prayers. Time may pass, but the pain of losing you and the emptiness you left behind never disappear. We miss your smile, your voice, your laughter and all the moments we should have shared together. We miss your presence although we all still feel you are with us in spirit. You will never be forgotten, you will always be our son, brother, our pride, our love and forever our angel. Until we meet again darling, forever loved, forever missed. Mum Marlene, dad Twannie, Diana, Amanda and John.
-
-SULLIVAN. Death leaves a heartache that time will never heal. A memory sealed with love until we meet in the Lord’s pastures. In unfading memory of our precious and unique ROSEMARIE on her sixth anniversary in the Lord’s embrace. Sorely missed by husband John, son Sean and Karen, daughter Romina and George and grandchildren Jeremy, Niki, Tara and Benji and her family. May she rest in peace.
-
-VELLA – CHRIS. Today, on his 21st anniversary. Forever in our thoughts, forever loved, and always in our hearts. Deeply missed by Felicity and Richard. Lord, grant him eternal rest.
-
-In loving memory of MARYLU COPPINI 7.5.1949 - 24.12.2025 A mass for the repose of her soul will be celebrated today, December 24 at Our Lady of Sorrows parish church, St. Paul’s Bay at 6pm. Lord, grant her eternal rest
-
-In Memoriam Mgr GERARD FRENDO Cherished and fondest memories today, the 32nd anniversary of his demise. Always in our thoughts and prayers. The Xuereb family Frans, Angelica, George and Rosette.
-
-To book an obituary or an In Memoriam notice from Monday to Friday – during office hours (8am-4pm) – e-mail [email protected] . On Saturday and Sunday, all day, and Monday to Friday after office hours, e-mail [email protected] .
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-The €632 Christmas: What it costs a family of four to celebrate
-
-NEXT
-
-An ass about Christmas
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Letters to the editor - December 24, 2026
-
-- ID: 1295
-- Link: https://timesofmalta.com/article/letters-editor-december-24-2026.1138980
-- Published: 2026-12-24T06:30:00+01:00
-- Status: full text (HTTP 200, ~4856 chars)
-
-Skip to content
-
-Letters to the editor - December 24, 2026
-
-Today's letters by Times of Malta readers
-
-Opinion
-
-Letters
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-3 min read
-
-Image: Times of Malta
-
-Work contract autocracy
-
-Albert Cilia-Vincenti of Attard writes:
-
-This newspaper alone has carried several pages of debate about the budget item proposing new taxes exclusively for third country nationals (TCNs).
-
-No long-winded articles or hours’ long ministerial statements are required to explain or justify this discrimination at the workplace.
-
-What happened to the principle of equal pay and conditions for the same job, one of the pillars of Western values? There is simply no justification for this budget item in an EU member state.
-
-Any national who has been offered a position in an EU member state should be entitled to that country’s only one set of work conditions and pay.
-
-A significant proportion of Malta’s TCNs are Commonwealth citizens. Photo: Chris Sant Fournier
-
-When I emigrated to London in 1971 to join the UK health service, I no longer had a British passport but my work conditions and pay were clearly stated as being the same as those of British born staff. Furthermore, within six months, as a Commonwealth citizen, I was entitled to vote in both local council and general elections.
-
-A significant proportion of Malta’s TCNs are Commonwealth citizens but, apparently, the Commonwealth means nothing to our ministers apart from another “jolly” paid for by us taxpayers.
-
-I understand another newspaper’s poll of a sample of our compatriots found that the majority were actually in favour of the punitive additional taxes on TCNs (on which our country’s function now depends). This beggars belief. Are the majority of us (possibly also some in our House of Representatives) so uneducated, in spite of us taxpayers being a top EU spender on education?
-
-The basis of prejudice and racism has always been, and remains, a poor education.
-
-Drugs, smoking consequences
-
-Emmy Bezzina of Valletta writes:
-
-Recent reports of recent accidents are important pointers about the reckless driving regularly taking place with the drivers being under the influence of illicit substances (cocaine appears to have become a favourite).
-
-Driving has not only become extremely hazardous and dangerous but it appears to be getting much worse. Despite regular appeals, many people take to the roads barely remembering who they are, so lost will they be in their state. Malta requires much harsher laws in this area, including instant incarceration and immediate withdrawal of the driving licence.
-
-Regarding tobacco smoking, it is evident that our legislators (most of whom regretfully smoke) are not in the mood to substantially upgrade the laws and regulations that govern tobacco smoking in our country. Smoking should be prohibited in all public places, whether indoors or outdoors. Furthermore, no smoking should take place in the presence of any minors, including children of parents or relatives.
-
-Smoking psychologically indicates weakness in the individual idiotically puffing out smoke, apart from the many hours of work wasted deliberately by thousands of people who frequently leave their place of work and duties allegedly to puff a stinking cigarette in order to appease their nerves from their “hard” labour.
-
-Ideally, smoking should be completely prohibited everywhere but it is an important source of revenue for the State. However, have we ever calculated the cost the State and taxpayers are incurring due to the ill health consequences of tobacco smoking? Hence, the minister of health’s recommendations should be seriously addressed.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-The €632 Christmas: What it costs a family of four to celebrate
-
-NEXT
-
-An ass about Christmas
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Editorial: Charity is more than a coat we wear
-
-- ID: 1296
-- Link: https://timesofmalta.com/article/editorial-charity-coat-wear.1138979
-- Published: 2026-12-24T06:30:00+01:00
-- Status: full text (HTTP 200, ~5209 chars)
-
-Skip to content
-
-Editorial: Charity is more than a coat we wear
-
-There is something profoundly reassuring about helping someone without expecting anything in return
-
-Opinion
-
-Editorial
-
-Charity
-
-President of Malta
-
-Christmas
-
-24 December 2026
-
-|
-
-Times Of Malta
-
-| Comments:
-
-3 min read
-
-Photo: Facebook
-
-“Charity is a coat you wear twice a year,” George Michael sang in his 1990 classic Praying for Time, a damning indictment of a society that too often confuses occasional acts of generosity with genuine compassion.
-
-Charity, the singer suggested, is something we put on when the occasion demands it, only to hang it back in the wardrobe when the festivities are over. We ease our consciences at Christmas and Easter before returning to a world in which material wealth, personal ambition and self-interest often take precedence over the needs of others.
-
-It is through this cynical cycle that some view L-Istrina, Malta’s annual fundraising marathon – and in some cases that criticism is justified. But the event, hosted by the President of the Republic, also offers us a chance to rethink our attitudes towards charity well beyond the festive season.
-
-The continued success of L-Istrina, despite the removal of the lure of prizes, is tangible confirmation that the values of generosity, charity and solidarity remain deeply rooted in many of us.
-
-In a country divided over practically everything, from politics and religion to migration, L-Istrina reminds us that we are still capable of coming together.
-
-For all our tribalism, prejudices and deep-seated divisions, we can still put our differences aside and work towards a common goal. In an increasingly polarised society, we desperately need reminding that our shared humanity can still unite us.
-
-There is another dimension to L-Istrina that deserves greater appreciation.
-
-L-Istrina challenges one of the most deeply ingrained features of Maltese society: a culture in which who you know so often determines what you get. People donate without knowing precisely who will benefit from their generosity. They are effectively saying that a complete stranger battling an illness on the other side of the island matters to them, even if that person will never meet them or thank them.
-
-There is something profoundly reassuring about helping someone without expecting anything in return.
-
-Critics also question why we should be asked to donate when we already pay taxes to fund healthcare and social services – and this is a legitimate question, particularly when public money is so frequently squandered.
-
-But taxation and donating voluntarily is very different. We have no choice but to pay taxes (well most of us do); we give to L-Istrina because we choose to. Taxes express our collective responsibility while charity allows us to demonstrate compassion beyond that obligation. Of course, donations to charity should never absolve the state of its responsibilities.
-
-There is no doubt that some use L-Istrina to exploit generosity for their own ends. A large cheque presented on live television can generate considerable publicity and goodwill. But even if corporate generosity is not always entirely altruistic, there is something to be welcomed in businesses investing in the wellbeing of society. The real test, of course, is whether those same businesses demonstrate a sense of social responsibility throughout the year.
-
-So let’s start with Saturday, when we donate to L-Istrina, according to our means. But may it also serve as a springboard to help others in the new year.
-
-Our compassion must extend beyond our shores: to the Palestinians enduring unimaginable suffering in Gaza, to Ukrainians living under Russian bombardment and to the countless people whose suffering rarely makes the headlines.
-
-Closer to home, let us show that same generosity towards the lonely, the vulnerable, the poor and those who face daily prejudice.
-
-Let us prove George Michael’s cynical observation wrong. Let us wear that coat throughout the year, starting on Saturday.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-The €632 Christmas: What it costs a family of four to celebrate
-
-NEXT
-
-An ass about Christmas
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### The star of Munich
-
-- ID: 1297
-- Link: https://timesofmalta.com/article/star-munich.1138977
-- Published: 2026-12-24T06:30:00+01:00
-- Status: full text (HTTP 200, ~6482 chars)
-
-Skip to content
-
-The star of Munich
-
-If Christmas is to mean anything, we must follow the star not only to the Saviour, but to the people society has abandoned, writes Alexiei Dingli
-
-Opinion
-
-Comment
-
-Christmas
-
-24 December 2026
-
-|
-
-Alexiei Dingli
-
-| Comments:
-
-4 min read
-
-A typical stall at the famous annual Christmas market in Munich. File photo: Shutterstock.com
-
-And it came to pass, in the closing days of 2026, that I travelled with my family to the city of Munich. And as I walked through its streets, behold, a star shone above me. And the star was bright, for it was made of neon. It was, after all, 2026. And I looked upon the star and continued on my way.
-
-As I walked, I found myself wondering what lay beneath it. What if the story of Christmas were to unfold in Munich today?
-
-I imagined an immigrant couple who had arrived in the city, exhausted and without a place to stay. With nowhere else to go, they had sought refuge on a construction site. And there, surrounded by bags of cement, scaffolding and the smell of damp concrete, a woman had given birth to a baby boy.
-
-The security guards watching over the site were the first to visit. A homeless man, a prostitute and a man struggling with drug addiction noticed the star and followed its light. Having little else to offer, the homeless man brought a few coins he had collected that day. The woman offered the vape she turned to for warmth during the cold nights and to forget, if only for a moment, her circumstances. The other man offered some of the methadone that helped him bear another day. Probably inappropriate gifts for a newborn, but each was willing to part with something that made their own life a little more bearable.
-
-And then there were the rest of us. People like me who saw the star from afar, admired it for a moment and carried on walking.
-
-I believe that if Christmas did not exist, someone should have invented it. In a world engulfed by darkness, we need that tiny light, a solitary candle bravely flickering against the nothingness. We need to believe that, however bleak the present may seem, there is still a reason to hope.
-
-There is something particularly beautiful about that hope taking the form of a baby. A newborn child represents not only the hope of today but all the possibilities of tomorrow. Nobody knows what that child will become, whose life he might touch or what difference he might make to the world. The future lies before him, unwritten. Even those who have lost faith in their own lives are given a reason to believe in someone else’s.
-
-And then there is the star. It announces the arrival of that hope even to those of us who are far away. People who are so busy living that we sometimes forget what it means to be alive. We rush from one appointment to the next, worrying about deadlines, bills and the endless little inconveniences that consume our days, slowly drowning in the mediocrity of everyday life.
-
-We need that tiny light, a solitary candle bravely flickering against the nothingness - Alexiei Dingli
-
-Yet perhaps the most striking aspect of the Christmas story is the company in which the Saviour chose to be born. If we were tasked with arranging the arrival of someone destined to change the course of humanity, we would probably organise something rather grand. There would be dignitaries, television cameras and a carefully managed guest list.
-
-Instead, he came into the world among people who, in our modern society, would struggle to get past the security guards at the entrance to such an event.
-
-Perhaps that was precisely the point.
-
-We live in a world of extraordinary abundance, yet there are people around us who have nothing. Some are fighting demons we cannot begin to comprehend. Others are clinging to the last remnants of a life that has been anything but kind to them. They have become the invisible ones, living among us in a society that has somehow decided it has little room for them.
-
-How often have we walked past someone sleeping on a pavement without giving it a second thought? How easily have we reduced an entire human being, with a childhood, dreams and disappointments, to a single word that makes it easier for us to look away?
-
-Perhaps, this Christmas, it is about time we went to visit the Saviour. But instead of simply greeting him, taking him away from that miserable construction site and finding him a warm home, we should ask what will become of all those who gathered around him.
-
-The baby might be safe, but the homeless man would still have nowhere to sleep. The woman would return to the streets, the man struggling with addiction would continue his battle, and the young parents would still be searching for a place to call home.
-
-What kind of Christmas would it be if we saved the child but abandoned everyone else?
-
-Perhaps the Saviour was born among the rejected because he wanted us to look where we had long since stopped looking. Perhaps, in our search for the divine, we are also being invited to rediscover our own humanity.
-
-It is easy to admire the light of a star from a comfortable distance. But the real tragedy of Christmas would be to celebrate the birth of the Saviour while walking past the very people among whom he chose to be born.
-
-Alexiei Dingli is a professor of artificial intelligence.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-The €632 Christmas: What it costs a family of four to celebrate
-
-NEXT
-
-An ass about Christmas
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### An ass about Christmas
-
-- ID: 1298
-- Link: https://timesofmalta.com/article/ass-christmas.1138972
-- Published: 2026-12-24T06:30:00+01:00
-- Status: full text (HTTP 200, ~7059 chars)
-
-Skip to content
-
-An ass about Christmas
-
-There is nothing of the fairy tale in Caravaggio’s donkey. It is the eye of experience: involved, without knowing how, writes Ranier Fsadni
-
-Opinion
-
-Comment
-
-Christmas
-
-24 December 2026
-
-|
-
-Ranier Fsadni
-
-| Comments:
-
-5 min read
-
-Caravaggio’s Rest on the Flight into Egypt (c. 1597). Photo: Wikimedia Commons
-
-Archbishop Charles Scicluna, like Pope Francis before him, has issued a moral warning: the Christmas story should not be treated like a comforting fairy tale. One man who helps us banish that illusion is Caravaggio, particularly with the attention he paid the donkey in his early painting, Rest on the Flight into Egypt (c. 1597).
-
-By the time the scene we witness takes place, the family is on the run from Herod and his soldiers. The birth has taken place and everyone has dispersed: the magi, the shepherds. Even the guiding star cannot be seen in the dark sky.
-
-Only five figures remain. On the right, Madonna and Child, fast asleep, with a warm glow lighting them up. On the left, Joseph, sitting hunched, balding. His beard is greying and so, we suspect, are his weary eyes. His bare left foot rests on his right, skin caressing skin, his only physical comfort.
-
-Joseph holds up a sheet of music for an angel, a young wavy-haired man in full flower, on whose bare back and buttocks the light falls. The angel is playing the treble violin and the sheet music is real: we can discern the Renaissance motet “Quam pulchra es” (“How beautiful you are”) by the Franco-Flemish composer Noël Bauldeweyn.
-
-Remember, however, this is a Caravaggio. It is no work of sentimental piety. There are no halos. There is grim irony in playing a passage from the Song of Solomon about a beloved (“dearest in delights”) to a man like Joseph. Some critics see a homoerotic joke in the angel. There is no simple comforting moral.
-
-And that brings us to the fifth figure, the donkey. It is huge but barely discernible in the darkness. We need to adjust our eyes to see it. Beside the angel, it is the only standing figure – it is behind Joseph, except for its head, which pushes itself into the centre of the scene, filling the shadows between Joseph and the angel.
-
-Its visible eye, unlike Joseph’s, is open wide, fully attentive. It is shaped like a convex mirror, positioned to reflect the artist. The donkey’s hide seems to be absorbing the light, but something of it is returned in its dark eye – a bright pinprick, like a distant star. The eye has become a reflective surface, registering a world larger than itself.
-
-It might be objected, before we go further, that it is odd to point to Caravaggio’s donkey as a way to overcome the temptation to see Christmas as a fairy tale. After all, we do not even know if the donkey was there at all. The canonical Gospels make no mention of it – not in the manger, not on the journey.
-
-For St Francis’s congregation, the presence of the ass turned them from spectators into participants. It was an image of themselves - Ranier Fsadni
-
-Yes, the donkey’s presence in the crib is an accretion of Christian tradition. So how can it help us insist that Christmas is not a fairy tale? The answer is that the donkey’s arrival in the scene is itself a piece of history. It tells us something about how Christians came to understand the event they were commemorating – their rejection of saccharine comfort.
-
-Up until the third century, Christianity was openly mocked by an association with asses. Around the year 200, Tertullian, writing in Carthage, complains of a rumour that Christians worship an ass’s head. He adds that a certain man had paraded a picture through the city, labelled as the god of the Christians: a figure with ass’s ears, a hoof, a book, a toga. And, on a wall on the Palatine in Rome, there is a scratched drawing, probably from the third century, of a crucified figure with a donkey’s head and a man raising his hand to it. Written beneath: Alexamenos worships his god.
-
-Within three decades, Origen of Alexandria was embracing the insult and turning it into a badge of honour. He pointed to a verse in Isaiah (1: 3): ‘The ox knows its owner, and the ass its master’s crib; Israel does not know, my people does not understand.’
-
-Luke had written of a crib. Origen suggested there had been an ox, a clean animal representing Israel, and an ass, an unclean animal, representing the Gentiles, who were nonetheless welcomed at the Nativity.
-
-By the fourth century, a carver in Milan had put an ox and an ass over the infant on a sarcophagus, before any narrative text existed to justify them. An apocryphal gospel, Pseudo-Matthew, later had both animals kneel. In 1223, St Francis staged the scene at Greccio with living beasts, and after that nobody could take them out.
-
-Far from turning the story into a fairy tale, the insertion underlined the themes of rejection, obtusity and death. The ass at the beginning of the story foreshadowed the ending: the donkey on which Jesus rode into Jerusalem, an unusual king who challenged the very trappings of power in history and met his death.
-
-But the donkey did not remain a literary symbol. A ubiquitous animal in the Roman world and in agrarian Christendom, a beast of burden, it stood in contrast with the majestic horse ridden by powerful lords. For St Francis’s congregation, the presence of the ass turned them from spectators into participants. It was an image of themselves.
-
-It is this tradition that Caravaggio found and reinterpreted. He homed in on the donkey’s eye, shaped like a mirror, angled towards the artist himself.
-
-There is nothing of the fairy tale in Caravaggio’s donkey. Its presence does not assure us that things will turn out well. It does not endorse the fairy tale that history has a right side.
-
-It is not the look of complete understanding. It is the eye of experience: involved, without knowing how.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-The €632 Christmas: What it costs a family of four to celebrate
-
-NEXT
-
-The star of Munich
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### Christmas panto at the Manoel returns with MADC’s ‘Peter Pan’
-
-- ID: 1299
-- Link: https://timesofmalta.com/article/christmas-panto-manoel-returns-madc-peter-pan.1139036
-- Published: 2026-12-23T17:00:00+01:00
-- Status: fetch failed (HTTP 200)
-
-### Kenneth Zammit Tabona returns to his artistic roots
-
-- ID: 1300
-- Link: https://timesofmalta.com/article/kenneth-zammit-tabona-returns-artistic-roots.1139033
-- Published: 2026-12-23T12:00:00+01:00
-- Status: full text (HTTP 200, ~2102 chars)
-
-Skip to content
-
-Kenneth Zammit Tabona returns to his artistic roots
-
-An exhibition of watercolours in Mdina pays tribute to the couple who helped launch the artist’s career
-
-Entertainment
-
-Art
-
-Exhibition
-
-23 December 2026
-
-|
-
-Times2
-
-| Comments:
-
-1 min read
-
-‘Mirror, Mirror on the Wall…’ by Kenneth Zammit Tabona
-
-As Kenneth Zammit Tabona approaches his 70th birthday, his latest exhibition, Melitensian Dreams , brings him full circle to the beginnings of an artistic journey spanning seve­ral decades.
-
-Currently showing at The Xara Palace in Mdina, the exhibition, curated by art historian Charlene Vella, celebrates the Maltese aesthetic while paying tribute to the late Peter and Alaine Apap Bologna, whose Melitensia Art Gallery in Lija was instrumental in launching Zammit Tabona’s career as an exhibiting artist.
-
-Read the full story on Times2.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-2027 will demand strong leadership, hoteliers warn new tourism minister
-
-NEXT
-
-Man who killed Jean Paul Busuttil in road-rage shooting jailed 37 years
-
-Checking your account…
-
-Take part in the conversation
-
-To view comments, please register for free or log in to your account.
-
-Register / Log In
-
-To take part in the conversation, please verify your email address.
-
-Check your inbox for a confirmation email and follow the link to complete the verification process. If you haven’t received it or need to resend the
-
-confirmation, visit Account Settings to request a new email. Once verified, you’ll be able to join the
-
-conversation.
-
-Joining the conversation
-
-Try Again
-
-Sign up to our newsletters
-
-Get our app
-
-National
-
-World
-
-Opinion
-
-Fact-check
-
-Community
-
-Business
-
-#TimesTalk
-
-Entertainment
-
-Tech
-
-Weather
-
-From our network
-
-X2
-
-Sport
-
-Motoring
-
-Info
-
-About us
-
-Advertise
-
-FAQs
-
-Contact
-
-Contact us
-
-Send us your story
-
-Contact us securely
-
-Report a bug
-
-Policies
-
-Corrections policy
-
-Comments policy
-
-Terms & conditions
-
-Privacy statement
-
-Copyright © 2026 Times of Malta. All rights reserved.
-
-### A tribute to Clint Eastwood: steely gunslinger turned star director
-
-- ID: 1301
-- Link: https://timesofmalta.com/article/tribute-clint-eastwood-steely-gunslinger-turned-star-director.1139035
-- Published: 2026-12-23T11:00:00+01:00
-- Status: full text (HTTP 200, ~2117 chars)
-
-Skip to content
-
-A tribute to Clint Eastwood: steely gunslinger turned star director
-
-Hollywood legend and multi-Oscar winner Clint Eastwood spent seven decades in front of or behind the camera. He died on Tuesday, aged 96.
-
-Entertainment
-
-Film
-
-Celebrity
-
-23 December 2026
-
-|
-
-Times2
-
-| Comments:
-
-1 min read
-
-US film director Clint Eastwood during a press conference for his film ‘Pale Rider’ at the 38th Cannes Film Festival on May 13, 1985. Photo: Raph Gatti/AFP
-
-His merciless cowboys and tough-talking cops made Clint Eastwood a Hollywood icon who also revealed a golden touch as a director, in a rich multi-Oscar-winning career spanning seven decades.
-
-Eastwood, who died Tuesday at age 96, quickly became the world’s top box-office draw for his steely-eyed roles in Sergio Leone’s 1960s spaghetti westerns and as a ruthless police inspector in Dirty Harry in 1971.
-
-Read the full tribute on Times2.
-
-Sign up to our free newsletters
-
-Get the latest stories and updates from Times of Malta delivered straight to your inbox.
-
-Subscribe
-
-PREVIOUS
-
-Press organisations welcome 'long-overdue' media reform bill
-
-NEXT
-
-MaltaPost shutdown on Boxing Day and January 2
+Pharmacies open today – December 25, 2026
 
 Checking your account…
 
@@ -9390,400 +6593,3569 @@ Copyright © 2026 Times of Malta. All rights reserved.
 
 ## TVM
 
-### Animal sanctuaries are each given 200 kg of food - TVMnews.mt
+### Cribs and Nativity scenes at Valletta Waterfront exhibition - TVMnews.mt
 
-- ID: 1302
-- Link: https://tvmnews.mt/en/news/animal-sanctuaries-are-each-given-200-kg-of-food/
-- Published: Thu, 24 Dec 2026 14:03:48 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/animal-sanctuaries-are-each-given-200-kg-of-food/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf53050>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+- ID: 1385
+- Link: https://tvmnews.mt/en/news/cribs-and-nativity-scenes-at-valletta-waterfront-exhibition/
+- Published: Fri, 25 Dec 2026 08:12:38 GMT
+- Status: full text (HTTP 200, ~6204 chars)
 
-### Motorcyclist sustains grievous injuries following collision in Marsa - TVMnews.mt
+EN
 
-- ID: 1303
-- Link: https://tvmnews.mt/en/news/motorcyclist-sustains-grievous-injuries-following-collision-in-marsa/
-- Published: Thu, 24 Dec 2026 07:38:52 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/motorcyclist-sustains-grievous-injuries-following-collision-in-marsa/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf446d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+MT
 
-### Department of Civil Protection rescue woman and dog from kitchen fire - TVMnews.mt
+News
 
-- ID: 1304
-- Link: https://tvmnews.mt/en/news/department-of-civil-protection-rescue-woman-and-dog-from-kitchen-fire/
-- Published: Thu, 24 Dec 2026 10:54:52 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/department-of-civil-protection-rescue-woman-and-dog-from-kitchen-fire/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf52950>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+Current Affairs
 
-### BOV and APS restore online services following cyber attacks - TVMnews.mt
+Foreign Affairs
 
-- ID: 1305
-- Link: https://tvmnews.mt/en/news/bov-and-aps-restore-online-services-following-cyber-attacks/
-- Published: Thu, 24 Dec 2026 09:39:13 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/bov-and-aps-restore-online-services-following-cyber-attacks/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf66010>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+European Union
 
-### Think before you open your emails - TVMnews.mt
+Sport
 
-- ID: 1306
-- Link: https://tvmnews.mt/en/news/think-before-you-open-your-emails-2/
-- Published: Thu, 24 Dec 2026 13:04:18 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/think-before-you-open-your-emails-2/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf7efd0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+TVMi
 
-### 33% of Maltese shop online – highest among EU countries - TVMnews.mt
+LIVE
 
-- ID: 1307
-- Link: https://tvmnews.mt/en/news/33-of-maltese-shop-online-highest-among-eu-countries/
-- Published: Thu, 24 Dec 2026 10:30:18 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/33-of-maltese-shop-online-highest-among-eu-countries/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78d90fc10>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+TVM
 
-### BOV digital services suspended again after more cyber threats identified - TVMnews.mt
+TVM+
 
-- ID: 1308
-- Link: https://tvmnews.mt/en/news/bov-digital-services-suspended-again-after-more-cyber-threats-identified/
-- Published: Thu, 24 Dec 2026 15:25:08 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/bov-digital-services-suspended-again-after-more-cyber-threats-identified/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf79f50>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+TVMSport+
 
-### Archbishop calls for love and respect, including on social media - TVMnews.mt
+Magic
 
-- ID: 1309
-- Link: https://tvmnews.mt/en/news/archbishop-calls-for-love-and-respect-including-on-social-media/
-- Published: Thu, 24 Dec 2026 19:54:45 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/archbishop-calls-for-love-and-respect-including-on-social-media/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf46350>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+Radju Malta
 
-### Motorcyclist grievously injured in Ħamrun collision - TVMnews.mt
+Radju Malta 2
 
-- ID: 1310
-- Link: https://tvmnews.mt/en/news/motorcyclist-grievously-injured-in-hamrun-collision-2/
-- Published: Thu, 24 Dec 2026 15:00:48 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/motorcyclist-grievously-injured-in-hamrun-collision-2/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf671d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+JOBS
 
-### Woman fined €500 after crashing into 4 cars in Gozo - TVMnews.mt
+Current Affairs
 
-- ID: 1311
-- Link: https://tvmnews.mt/en/news/woman-fined-e500-and-banned-from-driving-after-crashing-into-4-cars-in-gozo/
-- Published: Thu, 24 Dec 2026 11:10:15 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/woman-fined-e500-and-banned-from-driving-after-crashing-into-4-cars-in-gozo/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf7f050>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+Cribs and Nativity scenes at Valletta Waterfront exhibition
 
-### Ukraine and other European countries ask Russia to extend the ceasefire - TVMnews.mt
+by TVM Newsroom
 
-- ID: 1312
-- Link: https://tvmnews.mt/en/news/ukraine-and-other-european-countries-ask-russia-to-extend-the-ceasefire/
-- Published: Thu, 24 Dec 2026 14:51:08 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/ukraine-and-other-european-countries-ask-russia-to-extend-the-ceasefire/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf3f4d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+December 25, 2026
 
-### “I thought I had done something wrong; I was then asked whether I wanted to deliver the Christmas sermon” - TVMnews.mt
+December 25, 2026
 
-- ID: 1313
-- Link: https://tvmnews.mt/en/news/i-thought-i-had-done-something-wrong-i-was-then-asked-whether-i-wanted-to-deliver-the-christmas-sermon/
-- Published: Thu, 24 Dec 2026 14:42:19 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/i-thought-i-had-done-something-wrong-i-was-then-asked-whether-i-wanted-to-deliver-the-christmas-sermon/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf8ccd0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+Aqra bil-
 
-### Malta Community Chest Fund supports about 70 patients a month seeking treatment abroad - TVMnews.mt
+Malti
 
-- ID: 1314
-- Link: https://tvmnews.mt/en/news/malta-community-chest-fund-supports-about-70-patients-a-month-seeking-treatment-abroad/
-- Published: Thu, 24 Dec 2026 08:04:49 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/malta-community-chest-fund-supports-about-70-patients-a-month-seeking-treatment-abroad/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf7fa90>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+High level artistic works of cribs’ figurines trade is currently being exhibited at the Sacristy Vault in Valletta Waterfront. The exhibition, which includes many Christmas traditions, will remain open till 6 January.
 
-### Paris: Man being investigated after throwing two babies out of window - TVMnews.mt
+For Alan Briffa, Christmas means everything. He is an artist, a crib maker and someone with a deep passion for this beautiful festive season.
 
-- ID: 1315
-- Link: https://tvmnews.mt/en/news/paris-man-being-investigated-after-throwing-two-babies-out-of-window/
-- Published: Thu, 24 Dec 2026 08:47:11 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/paris-man-being-investigated-after-throwing-two-babies-out-of-window/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf53950>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+The Christmas crib he created and assembled himself is so lifelike that it almost seems to speak to you. It takes you inside the home of a family preparing for Christmas, with every detail crafted with precision.
 
-### “What unites us is greater than what divides us” – PN Leader in Christmas message - TVMnews.mt
+The idea for this crib was conceived two years ago, and he completed it last year.
 
-- ID: 1316
-- Link: https://tvmnews.mt/en/news/what-unites-us-is-greater-than-what-divides-us-pn-leader-in-christmas-message/
-- Published: Thu, 24 Dec 2026 19:10:28 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/what-unites-us-is-greater-than-what-divides-us-pn-leader-in-christmas-message/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf67350>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+“It represents the togetherness of the Maltese family. We go to our grandparents’ house, where aunts, uncles and cousins all gather together. Some set up the Christmas crib, while others decorate the Christmas tree. We prepare the meal and enjoy Christmas together.”
 
-### Raymond Clifton – a legend of Malta’s horse-racing scene, dies - TVMnews.mt
+Alan Briffa
 
-- ID: 1317
-- Link: https://tvmnews.mt/en/news/raymond-clifton-a-legend-of-maltas-horse-racing-scene-dies/
-- Published: Thu, 24 Dec 2026 08:51:03 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/raymond-clifton-a-legend-of-maltas-horse-racing-scene-dies/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf8e710>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+For Alan, creating Christmas cribs is far more than a seasonal pastime. It is a year-round passion that continues to inspire him to develop his artistic skills. “My passion for this craft is enormous. I work on my creations throughout the year, not simply in the weeks leading up to Christmas. I also attend courses organised by the Għajnsielem association in Gozo to continue learning and improving my skills.”
 
-### Prison warden arrested on suspicion of acting as messenger for some inmates - TVMnews.mt
+Over the years, Alan has built an impressive collection of Christmas cribs, each representing countless hours of dedication and craftsmanship. Understandably, he is reluctant to part with his creations. “I believe I have nearly 50 cribs altogether, and I keep them all. Occasionally, I might give one to someone who particularly wants it, but I always try to preserve them rather than dismantle them.”
 
-- ID: 1318
-- Link: https://tvmnews.mt/en/news/prison-warden-arrested-on-suspicion-of-acting-as-messenger-for-some-inmates/
-- Published: Thu, 24 Dec 2026 15:08:50 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/prison-warden-arrested-on-suspicion-of-acting-as-messenger-for-some-inmates/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf66cd0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+Despite concerns that the traditional Maltese Christmas crib was gradually losing its appeal, Alan believes the craft has experienced a welcome revival in recent years.
 
-### Six month old Luca to portray Baby Jesus at Midnight Mass at Dar Tal–Providenza - TVMnews.mt
+The exhibition at the Sacristy Vault offers visitors a chance to discover a remarkable collection of unique Christmas cribs and Nativity displays, reflecting the creativity and craftsmanship behind one of Malta’s most cherished festive traditions.
 
-- ID: 1319
-- Link: https://tvmnews.mt/en/news/six-month-old-luca-to-portray-baby-jesus-at-midnight-mass-at-dar-tal-providenza/
-- Published: Thu, 24 Dec 2026 07:58:21 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/six-month-old-luca-to-portray-baby-jesus-at-midnight-mass-at-dar-tal-providenza/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf7c810>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+The exhibition will remain open until 6 January, the Feast of the Epiphany, traditionally known in Malta as ‘It-Tre Re’.
 
-### Grandmother pardons grandson who assaulted her when she did not give him money for drugs - TVMnews.mt
+Watefront exhibition
 
-- ID: 1320
-- Link: https://tvmnews.mt/en/news/grandmother-pardons-grandson-who-assaulted-her-when-she-did-not-give-him-money-for-drugs/
-- Published: Thu, 24 Dec 2026 11:55:25 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/grandmother-pardons-grandson-who-assaulted-her-when-she-did-not-give-him-money-for-drugs/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf7f410>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+Facebook
 
-### Soup Kitchen offers hope to the lonely and those with no family - TVMnews.mt
+Twitter
 
-- ID: 1321
-- Link: https://tvmnews.mt/en/news/soup-kitchen-offers-hope-to-the-lonely-and-those-with-no-family/
-- Published: Thu, 24 Dec 2026 07:43:41 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/soup-kitchen-offers-hope-to-the-lonely-and-those-with-no-family/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78cf7d7d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+WhatsApp
 
-### Labour Party pays tribute to the memory of activist Nettu Farrugia - TVMnews.mt
+Copy Link
 
-- ID: 1322
-- Link: https://tvmnews.mt/en/news/labour-party-pays-tribute-to-the-memory-of-activist-nettu-farrugia/
-- Published: Thu, 24 Dec 2026 18:21:26 GMT
-- Status: fetch failed (HTTPSConnectionPool(host='tvmnews.mt', port=443): Max retries exceeded with url: /en/news/labour-party-pays-tribute-to-the-memory-of-activist-nettu-farrugia/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tvmnews.mt', port=443) at 0x7fd78d9031d0>, 'Connection to tvmnews.mt timed out. (connect timeout=30)')))
+FURTHER READING
+
+Animal sanctuaries are each given 200 kg of food
+
+December 24, 2026
+
+A world of books for Maltese children visiting the MV Logos Hope
+
+December 22, 2026
+
+Archbishop Charles Scicluna appointed to the Vatican’s Dicastery for Legislative Texts
+
+December 19, 2026
+
+Aeroitalia starts operating Comiso-Malta flights three times a week
+
+December 19, 2026
+
+Momentum calls for remote-working measures amid national traffic emergency
+
+December 23, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 09:13:45 by W3 Total Cache
+
+-->
+
+### The Pope calls for people’s consciences to awaken - TVMnews.mt
+
+- ID: 1386
+- Link: https://tvmnews.mt/en/news/the-pope-calls-for-peoples-consciences-to-awaken/
+- Published: Fri, 25 Dec 2026 14:50:04 GMT
+- Status: full text (HTTP 200, ~6198 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+The Pope calls for people’s consciences to awaken
+
+by Andrea Rossitto
+
+December 25, 2026
+
+By Andrea Rossitto
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+“Let us believe in the power of law, and not in the right to power.” This was the central message in Pope Leo XIV’s address before delivering the Urbi et Orbi blessing on Christmas Day.
+
+The head of the Catholic Church warned about the dangers of artificial intelligence and wars around the world, particularly in Ukraine and the Middle East.
+
+The Pope also highlighted the suffering of children who are victims of these ongoing conflicts.
+
+At midday, from the balcony of St Peter’s Basilica, Pope Leo XIV delivered his traditional Christmas address and the Urbi et Orbi blessing.
+
+The Pope remembered children who, he said, are victims of war. He made particular reference to children in Ukraine and Gaza, who are suffering in the darkness and cold, as well as those in Sudan.
+
+He condemned what he described as serious violations of international humanitarian law in conflicts around the world, and appealed for people’s consciences to awaken.
+
+The Pope delivered the blessing and extended his Christmas greetings in Italian and nine other languages, including Arabic, Chinese and Latin.
+
+Happy Christmas! May the peace of Christ reign in your hearts and in your families.
+
+Papa Leo XIV
+
+Over the past 24 hours, the Pope also celebrated Mass twice at St Peter’s Basilica: at midnight, in front of around 6,000 people, and again on Christmas morning.
+
+On both Thursday evening and Friday morning, the Pope made a spontaneous appearance to greet the crowds gathered in St Peter’s Square.
+
+On Christmas morning, he also boarded the Popemobile and once again wished the pilgrims a blessed Christmas.
+
+Christmas Pope Leo XIV Vatican
+
+Photos
+
+REUTERS/Remo Casilli, Alessandra Tarantino/AP
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Andrea Rossitto
+
+Gradwat fil-komunikazzjoni. Kburi bl-għeruq Taljani tiegħu. Juża l-ħiliet tiegħu biex ikun komunikatur tajjeb.
+
+Related
+
+“What unites us is greater than what divides...
+
+December 24, 2026
+
+“When I see the Christmas decorations, I feel...
+
+December 23, 2026
+
+Christus Natus Est – Nativity Scene and Baby...
+
+December 23, 2026
+
+Watch: A “new” nativity scene dating back more...
+
+December 23, 2026
+
+Planning to head out over the Christmas period?...
+
+December 23, 2026
+
+“The love and respect we show during this...
+
+December 22, 2026
+
+FURTHER READING
+
+Suspended six-month sentence for using cocaine and flipping over car in Ħal Qormi
+
+December 22, 2026
+
+“When I see the Christmas decorations, I feel like a little girl again” – woman creates a Christmas village in her home in Birżebbuġa
+
+December 23, 2026
+
+Icelander remanded in custody following incident in St Paul’s Bay
+
+December 21, 2026
+
+Urgent appeal for blood donations of all blood groups
+
+December 21, 2026
+
+Man admits to assaulting and injuring lawyer during Sant’Ivo celebrations
+
+December 24, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 15:50:39 by W3 Total Cache
+
+-->
+
+### Pope Leo appeals for world peace during Christmas Eve Mass - TVMnews.mt
+
+- ID: 1387
+- Link: https://tvmnews.mt/en/news/pope-leo-appeals-for-world-peace-during-christmas-eve-mass/
+- Published: Fri, 25 Dec 2026 08:33:38 GMT
+- Status: full text (HTTP 200, ~5676 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Foreign Affairs
+
+Pope Leo appeals for world peace during Christmas Eve Mass
+
+by TVM Newsroom
+
+December 25, 2026
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+Pope Leo XIV appealed for world peace during his celebration of Christmas Eve Mass at St Peter’s Basilica in the Vatican.
+
+In his Homely, the Pope expressed the wish that Christmas peace spreads world-wide and he also reflected on moments in which humanity was toothless in front of wounds caused by mistakes, injustices and human deceits.
+
+The Pontiff’s appeal was made in the background of the 48-hr ceasefire between Russia and Ukraine, which entered into force on Christmas eve and which is largely being respected.
+
+Ukrainian President Zelensky said that there were no big scale air attacks by Russia, however he reported deaths and persons wounded through smaller drones attacks, with bombardments and shooting.
+
+On the other hand, Russian President Putin remarked that there were minor breaches of the agreement with little consequences. Russia’s defence minister said the armed forces were respecting the ceasefire.
+
+The agreement, negotiated by the United States earlier this month, proposed three short ceasefire stages to coincide with Christmas, the end of the year and the Orthodox Christmas on 7 January.
+
+Despite the agreement, the Ukrainian military reported 99 Russian attacks in the past 24 hours while a Zaporizhzhia regional official said four persons were injured in Russian attacks on Friday.
+
+Meanwhile, the United Kingdom, France, Germany, Italy and Poland appealed for a complete and continuous ceasefire, adding that the Christmas period ceasefire may offer an opportunity for progress on a lasting peace.
+
+Pope Leo XIV, who on various occasions appealed for an end of the Ukraine, Gaza and Iran conflicts, is today expected to celebrate in the Christmas Day Mass and to deliver the traditional Urbi et Orbi message to the world.
+
+Pope world peace
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+European Central Bank approves sale of HSBC Bank Malta to Credia Bank
+
+December 22, 2026
+
+Raymond Clifton – a legend of Malta’s horse-racing scene, dies
+
+December 24, 2026
+
+“My entire life went up in flames” – Kaya Gouder Curmi on her harrowing ordeal
+
+December 21, 2026
+
+Watch: How are olive trees pruned and grafted? A gardener explains…
+
+December 21, 2026
+
+Suspended six-month sentence for using cocaine and flipping over car in Ħal Qormi
+
+December 22, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 09:34:31 by W3 Total Cache
+
+-->
+
+### People pray and sign petition at Ta’ Pinu in the hope of receiving a grace - TVMnews.mt
+
+- ID: 1388
+- Link: https://tvmnews.mt/en/news/people-pray-and-sign-petition-at-ta-pinu-in-the-hope-of-receiving-a-grace/
+- Published: Fri, 25 Dec 2026 11:59:07 GMT
+- Status: full text (HTTP 200, ~7906 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+People pray and sign petition at Ta’ Pinu in the hope of receiving a grace
+
+by Andrea Rossitto
+
+December 25, 2026
+
+By Andrea Rossitto
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+An old tradition that remains very much alive at the Sanctuary of Our Lady of Ta’ Pinu is that of writing petitions to seek graces through the intercession of the Madonna.
+
+Speaking to TVMnews, the Rector of the Sanctuary of Our Lady of Ta’ Pinu, Monsignor Carmelo Refalo, revealed that the petitions include messages written by people of different languages and religions, as well as many children. They all find in the image of the Madonna a place where they can pray and open their hearts.
+
+He noted that the most common petitions concern issues which, as he put it, “you would not talk about out there, but you can talk about in here”.
+
+“Petitions. Say the Our Father, three Hail Marys and the Glory Be, and finish with this short prayer.” At the Sanctuary of Our Lady of Ta’ Pinu, visitors can use this card to ask for a grace.
+
+Once completed, the petition is placed in a box located in front of the image of Our Lady of Ta’ Pinu. You can pray for anyone you wish: yourself, relatives and friends, or even the Pope and bishops.
+
+The petitions are filled in by both Maltese people and foreigners. Among those we came across was a father, praying wholeheartedly alongside his young son for a grace to be granted.
+
+Speaking to TVMnews, Monsignor Carmelo Refalo, Rector of the Sanctuary of Our Lady of Ta’ Pinu, said that many of the petitions contain requests from people trying to express what he described as their “hidden pain”.
+
+For my son, who has not spoken to me for a long time. For our family to be reunited. You also notice how many parents pray for their children to overcome addiction. Others pray about a court sentence, someone being released from prison or going to prison, or before going for an MRI scan.
+
+Monsignor Carmelo Refalo – Rector of the Sanctuary of Our Lady of Ta’ Pinu
+
+He told us that many of the petitions are written by children.
+
+One of our priests who is here in the mornings, Fr Attard, told me about a little boy who had brought a toy car with him. He wanted to give it to Our Lady and place it beside her altar. This was a young child, only a few years old. He wanted to pray for someone who was travelling, so that they would reach their destination safely.
+
+Monsignor Carmelo Refalo – Rector of the Sanctuary of Our Lady of Ta’ Pinu
+
+There are also written messages expressing joy.
+
+Birthdays, wedding anniversaries. How wonderful it is to find that a family has been reunited or that children have had their prayers answered.
+
+Monsignor Carmelo Refalo – Rector of the Sanctuary of Our Lady of Ta’ Pinu
+
+It all began with a promise made by three children to their mother, who was suffering from a heart condition, as Monsignor Refalo explained to us. Their mother recovered, and this became the first petition to be written and answered.
+
+The mother’s name was Vinċenza, and the children were Franġisku Portelli, his brother Nikola, and Nardu. They came here to this very chapel, in front of which we are standing, and prayed that if their mother recovered from her illness, they would start lighting the oil lamp. At the time, this was no small promise, as it involved considerable expense.
+
+Monsignor Carmelo Refalo – Rector of the Sanctuary of Our Lady of Ta’ Pinu
+
+The completed petitions are opened by the Ursuline Sisters, whose maternal presence at Ta’ Pinu has now reached its first anniversary. The letters are collected twice a week and placed before the Blessed Sacrament to receive a blessing during Eucharistic Benediction.
+
+Our Lady of Ta’ Pinu petitions prayers
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Andrea Rossitto
+
+Gradwat fil-komunikazzjoni. Kburi bl-għeruq Taljani tiegħu. Juża l-ħiliet tiegħu biex ikun komunikatur tajjeb.
+
+Related
+
+Ukrainian woman sends appeal to Ta’ Pinu Sanctuary...
+
+March 14, 2022
+
+PN receives two petitions – Executive Committee will...
+
+July 4, 2019
+
+Pope Francis fears world is on brink of...
+
+January 15, 2018
+
+“Please pray for my brother Lorenzo who was...
+
+March 22, 2016
+
+FURTHER READING
+
+Pilot project for offshore solar panels between the University of Malta and the Government
+
+December 22, 2026
+
+Malta International Airport welcomes 11 million passengers in a single year for the first time
+
+December 21, 2026
+
+Man admitted indecent act on woman at a Red Cross office
+
+December 19, 2026
+
+600 firearms, mostly belonging to Police officers, put up for auction at Police Headquarters
+
+December 20, 2026
+
+Police investigate inmate after mobile phone found in prison cell
+
+December 22, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 15:54:41 by W3 Total Cache
+
+-->
+
+### Bank employee informed authorities about a client who mentioned suicide - TVMnews.mt
+
+- ID: 1389
+- Link: https://tvmnews.mt/en/news/bank-employee-informed-authorities-about-a-client-who-mentioned-suicide/
+- Published: Fri, 25 Dec 2026 12:00:44 GMT
+- Status: full text (HTTP 200, ~6275 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs Qasam soċjali
+
+Bank employee informed authorities about a client who mentioned suicide
+
+by TVM Newsroom
+
+December 25, 2026
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+A phone call from a bank employee, concerned about a customer who had mentioned suicide during a conversation with her, led to the intervention of the Police and an ambulance.
+
+The call came through on the 1772 helpline while a TVMnews crew was visiting the offices where calls from people experiencing loneliness are answered. TVMnews followed what happened from that moment onwards.
+
+It was a conversation between a bank employee and one of her customers that caused the employee such concern that she picked up the phone and called for help.
+
+The call came through while TVMnews was closely following the work of those answering calls on the 1772 helpline.
+
+“A call came in during Permanent Secretary Mr Mark Musu’s shift, and it was a serious one. A clerk from a local bank called to inform us that she had just dealt with a customer, a 66-year-old man, who, during their conversation, had twice expressed how distressed he was and mentioned the word suicide.”
+
+Alfred Grixti, FSWS chief executive
+
+With details handed over by the bank’s employee, attempts started immediately to contact the man. Mr Grixti said that they couldn’t contact the person and then a protocol with the Police and the Emergency was triggered. “We phoned them and Police officers and an ambulance were sent”.
+
+But what happens when the person on the other end of the line is someone who is contemplating taking their own life?
+
+“One of our operators would remain on the line speaking to the person, while the others, not just the operators on the 179 and 1772 helplines, but also the backup professionals, would work together. Two people would then handle the call, with one keeping the person talking and the other coordinating with the other services”, Mr Grixti added.
+
+On Christmas Eve, for one hour, those answering calls on the 1772 helpline included Minister for Social Policy and the Family Michael Falzon, the Ministry’s Permanent Secretary and members of the management team of the Foundation for Social Welfare Services.
+
+Of the approximately 5,000 calls received this year, around 1,400 were related to loneliness.
+
+And as we witnessed first-hand, sometimes people call because they need someone to listen to them. On other occasions, people call because they have listened to someone else.
+
+Bank employee suicidal client
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Paris: Man being investigated after throwing two babies out of window
+
+December 24, 2026
+
+Msida Creek: new bridge opens to improve connections between Birkirkara and Valletta
+
+December 22, 2026
+
+The Police are searching for this man in connection with a court case
+
+December 21, 2026
+
+Proposed €1,000 fine for anyone who consumes cannabis in the presence of children, even at home
+
+December 21, 2026
+
+Students’ ideas in designing a new project of the Marsa Athletics stadium
+
+December 25, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 18:03:25 by W3 Total Cache
+
+-->
+
+### "You must always stay physically fit because the sea can be unforgiving" – AFM Maritime Squadron personnel - TVMnews.mt
+
+- ID: 1390
+- Link: https://tvmnews.mt/en/news/you-must-always-stay-physically-fit-because-the-sea-can-be-unforgiving-afm-maritime-squadron-personnel/
+- Published: Fri, 25 Dec 2026 09:16:14 GMT
+- Status: full text (HTTP 200, ~6666 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+“You must always stay physically fit because the sea can be unforgiving” – AFM Maritime Squadron personnel
+
+by TVM Newsroom
+
+December 25, 2026
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+The festive season is synonymous with family, and even those who are working try to take a short break to share a meal with their loved ones.
+
+However, this is not the case for members of the Armed Forces’ Maritime Squadron, who must spend 24 hours at sea and remain ready to respond to emergencies at all times.
+
+https://youtu.be/f7gTlzAqSv0
+
+On a cloudy day shortly before Christmas, a TVMnews crew visited the Armed Forces’ Maritime Squadron base at Xatt it-Tiben. We met the crew members aboard patrol boat P22, one of four vessels used by the Armed Forces for continuous patrols.
+
+Lieutenant Tristan Fenech said that no two days are the same for this crew and that the range of services it provides is extensive.
+
+“If a person goes missing and we have their last known location, we try to get as close as possible to that position and attempt to find them. Apart from that, we may also encounter cases where we need to enforce maritime law at sea.”
+
+Tristan Fenech, Maritime Squadron Lieutenant
+
+Lieutenant Fenech explained that maintaining a continuous military presence at sea requires patrol boat crews to remain on duty for 24 consecutive hours. Their shifts begin at 7 a.m., with personnel returning to shore at the same time the following morning.
+
+“During the festive season, families come together to enjoy meals and spend time with their loved ones. However, those rostered for duty over the holidays must spend this time away from their families. They understand that protecting their country is part of their responsibility”, Lieutenant Fenech stated.
+
+Each patrol boat operates with a crew of between eight and twelve personnel per shift. In addition to these vessels, the Maritime Squadron operates other craft, including the Melita, which is deployed for search and rescue missions.
+
+Gunner Randon Cutajar, who has served with the Maritime Squadron for approximately four years, recently joined the search and rescue section. “Over the past year, I decided to join the search and rescue unit aboard the Melita because there is great satisfaction in saving lives. I particularly enjoy swimming and the physical training involved. You must always maintain a high level of fitness because the sea can be unforgiving.”
+
+As our visit came to an end, we left the Maritime Squadron personnel to continue their demanding duties at sea. Whatever the weather, their mission remains the same: safeguarding lives and ensuring the security of the country.
+
+AFM Maritime Squad
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Armed Forces’ biggest patrol boat back in service...
+
+December 2, 2017
+
+The P62 arrives in Malta from Ireland
+
+November 28, 2015
+
+Armed Forces inaugurate fuel farm with €1.7 million...
+
+September 17, 2015
+
+FURTHER READING
+
+European Central Bank approves sale of HSBC Bank Malta to Credia Bank
+
+December 22, 2026
+
+Six month old Luca to portray Baby Jesus at Midnight Mass at Dar Tal–Providenza
+
+December 24, 2026
+
+Pope Leo appeals for world peace during Christmas Eve Mass
+
+December 25, 2026
+
+“The love and respect we show during this period should be demonstrated throughout the year” – The President
+
+December 22, 2026
+
+Raymond Clifton – a legend of Malta’s horse-racing scene, dies
+
+December 24, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 15:58:43 by W3 Total Cache
+
+-->
+
+### Man admits to assaulting and injuring lawyer during Sant’Ivo celebrations - TVMnews.mt
+
+- ID: 1391
+- Link: https://tvmnews.mt/en/news/man-admits-to-assaulting-and-injuring-lawyer-during-santivo-celebrations/
+- Published: Thu, 24 Dec 2026 09:13:26 GMT
+- Status: full text (HTTP 200, ~6254 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Man admits to assaulting and injuring lawyer during Sant’Ivo celebrations
+
+by Michela Spiteri
+
+December 24, 2026
+
+December 24, 2026
+
+Aqra bil-
+
+Malti
+
+A 29 year old man has admitted in court to assaulting and injuring a lawyer on the feast day of St Ivo, the patron saint of lawyers. The court has issued a ban on the publication of all names in the case.
+
+The man appeared before Magistrate Ann Marie Thake, charged with assaulting and threatening a lawyer who works at the Office of the Attorney General. The incident allegedly took place on 17 December, between 9.30pm and midnight, in St Lucia Street, Valletta.
+
+The prosecution told the court that on Monday, 21 December, police arrested the accused at 10.28pm after obtaining an arrest warrant in connection with an investigation into the assault. The lawyer had allegedly been attacked with a headbutt by a person who was initially unidentified.
+
+Police carried out investigations, including examining surveillance footage, which eventually led to the identification and arrest of the accused.
+
+The man pleaded guilty to the charges.
+
+The defence requested bail and asked the court to appoint a probation officer and order a pre-sentencing report. The prosecution and the parte civile also requested a protection order in favour of the victim, which the court granted.
+
+The victim’s lawyer argued that, should bail be granted, strict conditions were necessary, saying it was unacceptable for someone to be celebrating Christmas only to have their nose broken by another person. The parte civile therefore requested that the accused be prohibited from entering Valletta and other entertainment venues.
+
+In granting bail, the court took into consideration the accused’s clean criminal record and the fact that he has a fixed address with his parents.
+
+Bail was granted subject to several conditions. The accused must not contact the victim, report to the police three times a week, remain at home between 8pm and 6am, and stay away from establishments serving alcohol, including bars, nightclubs and social clubs.
+
+The court also ordered a €1,000 deposit and a personal guarantee of €9,000.
+
+The prosecution was led by Inspector Elisia Scicluna. Lawyer Kevin Valletta appeared on behalf of the Office of the Attorney General, while the accused was assisted by lawyers Anthea Zammit and Adreana Zammit. Lawyer Edward Gatt represented the victim.
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+More than 31,000 people register to donate their organs after death in 10 years
+
+December 18, 2026
+
+Stray Cat Scheme – PN asks why Gozo’s Local Councils were left out
+
+December 18, 2026
+
+Dismantling of the tanks at the 31st March plant in Birżebbuġa begins
+
+December 18, 2026
+
+“When I see the Christmas decorations, I feel like a little girl again” – woman creates a Christmas village in her home in Birżebbuġa
+
+December 23, 2026
+
+Proposed €1,000 fine for anyone who consumes cannabis in the presence of children, even at home
+
+December 21, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-24 10:14:23 by W3 Total Cache
+
+-->
+
+### Christmas: While some celebrate, others work behind the scenes to spread festive joy - TVMnews.mt
+
+- ID: 1392
+- Link: https://tvmnews.mt/en/news/christmas-while-some-celebrate-others-work-behind-the-scenes-to-spread-festive-joy/
+- Published: Fri, 25 Dec 2026 07:51:18 GMT
+- Status: full text (HTTP 200, ~6698 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Christmas: While some celebrate, others work behind the scenes to spread festive joy
+
+by TVM Newsroom
+
+December 25, 2026
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+During these days, for many people, the appointments on their calendars are for Christmas meals and parties. For others, however, these are precisely the appointments they have to cancel so that others can enjoy themselves.
+
+At the Christmas Village in Marsa, TVMnews met some of those who, during this festive period, have very little time for themselves and their loved ones.
+
+For Therese Curmi, Christmas brings along other circumstances where she has to refuse invitations.
+
+“We miss out on those meals and parties. You have to turn down certain activities so that you can bring more joy to others during this time of year. Do you regret it?
+
+When I see people enjoying themselves… Before, yes, I used to say, ‘I can’t go to this one, and I can’t go to that one either.’ But then, when you see people having a good time… when you give from the heart, you receive so much in return.”
+
+Therese Curmi
+
+Like Therese, Roland Bezzina dedicates his time to helping organise the Christmas Village in Marsa. For him, the Christmas market is about much more than festive entertainment. It is an opportunity to strengthen community ties and bring local residents together.
+
+“What makes volunteering so rewarding is knowing that you are working towards a meaningful goal. There is always something special about giving back to your community. Although this is a Christmas market, its real purpose is to bring the people of Marsa together”, he says.
+
+For entertainer Sander Agius, whose work revolves around bringing laughter and happiness to others, the festive season is also one of the busiest and most demanding periods of the year. “I genuinely enjoy what I do, even though the days are incredibly long. Today, for example, we started setting everything up at six in the morning, and tonight we will have to dismantle it all again. Tomorrow, we start all over, and that continues until Christmas. Only then will we have a chance to rest a little.”
+
+Despite his demanding schedule, Sander also finds moments to pause and reflect on the passing year and the people who have been part of his life. Sander adds: “I find myself thinking about people I haven’t seen in a long time. Christmas is a time that encourages you to stop and reflect on your life, to ask yourself whether you are truly happy with the way you are living. For me, it feels like a moment of closure, bringing another year to an end.”
+
+While the festivities may end for visitors as soon as they make their way home, the work continues behind the scenes for those dedicated to making the celebrations possible.
+
+Their efforts ensure that the Christmas spirit lives on the following day, with the hope of spreading joy and bringing a smile even to those facing personal difficulties.
+
+Christmas joy
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Alex Borg calls for Gozo-specific economic policies to support local businesses
+
+December 19, 2026
+
+Suspended two year prison sentence for woman who admitted misappropriation of funds from the National Lottery
+
+December 21, 2026
+
+PN Leader exchanges Christmas greetings with the public
+
+December 20, 2026
+
+41-year-old woman sentenced to three years in prison for fraud
+
+December 23, 2026
+
+Archbishop calls for love and respect, including on social media
+
+December 24, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 14:06:42 by W3 Total Cache
+
+-->
+
+### Two-month-old Emma dies: her parents thank those who cared for her until her final breath - TVMnews.mt
+
+- ID: 1393
+- Link: https://tvmnews.mt/en/news/two-month-old-emma-dies-her-parents-thank-those-who-cared-for-her-until-her-final-breath/
+- Published: Fri, 25 Dec 2026 17:03:48 GMT
+- Status: full text (HTTP 200, ~6172 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Two-month-old Emma dies: her parents thank those who cared for her until her final breath
+
+by TVM Newsroom
+
+December 25, 2026
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+Two days before Christmas, Nicole and Alin had to say their final goodbye to their daughter, Emma Maria Potirniche, who died at the age of two months.
+
+Despite the immense grief and heartbreak they are going through, Emma’s parents chose to share a message of gratitude to the doctors, nurses and all the staff at the NICU and Fairyland who cared for their daughter throughout her short life.
+
+In a message sent to TVMnews, the parents thanked them for doing everything they could to save their daughter and ease her suffering.
+
+“Thank you for staying by Emma’s side until her final breath and for not leaving us alone during the most heartbreaking moments of our lives. You were not simply caring for our baby; you became part of our journey, our family and our story,” her parents wrote.
+
+Emma was born on 23 October and died on 23 December, the day she turned two months old.
+
+Her parents said that although they are heartbroken that they were unable to take their daughter home, they find some comfort in knowing that she is no longer suffering.
+
+“We saw your love, your kindness, your dedication and your efforts. We will never forget any of you. Thank you for loving our little one when we needed you most.”
+
+Emma is also being mourned by her six-year-old older sister, Elena. In a prayer dedicated to her sister, Elena promised that she would continue to look after her little angel and keep her close, just as she would always carry Emma in her heart.
+
+“Although the time we had together was far too short, I will continue to love you forever. I will miss you every day until we meet again.”
+
+The parents concluded their message by saying that, although they had to say goodbye to their little one, Emma would forever remain their daughter and a part of their family.
+
+Christmas infant mortality
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+The Pope calls for people’s consciences to awaken
+
+December 25, 2026
+
+“What unites us is greater than what divides...
+
+December 24, 2026
+
+“When I see the Christmas decorations, I feel...
+
+December 23, 2026
+
+Christus Natus Est – Nativity Scene and Baby...
+
+December 23, 2026
+
+Watch: A “new” nativity scene dating back more...
+
+December 23, 2026
+
+Planning to head out over the Christmas period?...
+
+December 23, 2026
+
+FURTHER READING
+
+Franco Mercieca sworn in as Tourism Minister
+
+December 23, 2026
+
+BOV digital services suspended again after more cyber threats identified
+
+December 24, 2026
+
+Young woman fined €500 for driving without a licence and damaging four cars – Court finds other driver also responsible
+
+December 24, 2026
+
+Birkirkara to open new elderly well-being centre and night shelter
+
+December 23, 2026
+
+Mother and daughter lose apartment in Msida fire – appeal for help
+
+December 20, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 18:04:12 by W3 Total Cache
+
+-->
+
+### Students’ ideas in designing a new project of the Marsa Athletics stadium - TVMnews.mt
+
+- ID: 1394
+- Link: https://tvmnews.mt/en/news/students-ideas-in-designing-a-new-project-of-the-marsa-athletics-stadium/
+- Published: Fri, 25 Dec 2026 13:02:18 GMT
+- Status: full text (HTTP 200, ~8071 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+Students’ ideas in designing a new project of the Marsa Athletics stadium
+
+by Daphne Cassar
+
+December 25, 2026
+
+By Daphne Cassar
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+Many of the projects designed by architecture and engineering students during their years at university begin and end on paper.
+
+For a group of students from the Faculty for the Built Environment, however, their ideas have found their way into the design of a project that will be carried out at the National Athletics Stadium in Marsa.
+
+TVMnews met one of these students who, when designing the roof under which athletes will train, drew inspiration from the movements of the athletes themselves.
+
+Where do you begin when designing a roof for an athletics track measuring around 170 metres in length? For Luke Vella Mintoff, the first step was to imagine a piece of cloth.
+
+“Instead of coming up with the idea of having three separate blocks, I decided to drape a piece of cloth over these three buildings, creating a curve so that, rather than having three separate structures, you would have one continuous element, one single movement.”
+
+Luke Vella Mintoff, engineering student
+
+The three sections of the track required a roof at different heights. Luke brought them together in a single design, with curves reflecting the movements of the athletes training beneath it.
+
+Now in his first year of a Master’s degree in engineering, Luke worked on this design while he was still studying for his Bachelor’s degree. It was a university project with a difference. “Most of the time, it is just a fictitious project, not a real one. We are given a site, but the project always remains on paper. This time, however, representatives from Athletics Malta and SportMalta came to the University.”
+
+It was precisely the thought that so many ideas never progress beyond the drawing board that prompted the President of Athletics Malta, architect Mario Bonello, who himself studied at the same faculty, to approach the University.
+
+“Every year, I meet students from the Faculty of Architecture who work on numerous projects, and you see so many interesting and innovative ideas. You cannot help but think what a pity it is that so many of these ideas sometimes remain on paper and seem to go no further”, Architect Bonello stated.
+
+Through an agreement with the University and with the involvement of the student organisation SACES, students were entrusted with the plans for a project that architect Bonello had been working on for around five years.
+
+In his design, Luke made use of the differences in roof height to create space for windows that would allow natural light to enter. For the façade, he chose materials including wood to prevent the building from taking on an industrial appearance. The roof itself was also intended to serve another purpose.
+
+He added that the idea was for it to generate enough energy not only to sustain the canopy itself, but also the entire SportMalta complex in this area of Marsa. “From the individual studies carried out by all the students, we found that it would generate far more energy than it actually needs.”
+
+According to estimates for the project, the solar panels are expected to generate almost 600 megawatt-hours of electricity annually. But of all the ideas submitted by the students, how many were incorporated into the project’s design?
+
+Mr Bonello said they received almost twenty submissions, and eventually the project was launched with a design that perhaps combines several elements from different proposals. But the ideas were there, and many of them came from the students.
+
+Athletics Malta is also receiving technical assistance from the Foundation for Tomorrow’s Schools in developing the project’s design, with the Foundation helping in its planning and implementation.
+
+The roofing of the track, where athletes will be able to train before competitions, forms part of an investment of approximately €6.7 million announced earlier this month for the National Athletics Stadium in Marsa.
+
+And when athletes enter this 2,000-square-metre facility to train for the first time, above their heads will also be the product of the imagination of students whose ideas, this time, did not remain on paper.
+
+Marsa Athletics Stadium to Be Upgraded Through €6.7 Million Investment
+
+Marsa Athletics stadium
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Daphne Cassar
+
+FURTHER READING
+
+A world of books for Maltese children visiting the MV Logos Hope
+
+December 22, 2026
+
+Man admitted indecent act on woman at a Red Cross office
+
+December 19, 2026
+
+Motorcyclist grievously injured in Ħamrun collision
+
+December 24, 2026
+
+Gozo and Comino generate more than €1 billion for the economy for the first time
+
+December 22, 2026
+
+Vjal Kulħadd project: Mgr Mikiel Azzopardi Street given new look in Siġġiewi
+
+December 19, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 14:03:48 by W3 Total Cache
+
+-->
+
+### From the archives: Majsi Zahra, master crib maker, recounts experiences of clay figurines in the 60s - TVMnews.mt
+
+- ID: 1395
+- Link: https://tvmnews.mt/en/news/from-the-archives-majsi-zahra-master-crib-maker-recounts-experiences-of-clay-figurines-in-the-60s/
+- Published: Fri, 25 Dec 2026 09:59:55 GMT
+- Status: full text (HTTP 200, ~6898 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+From the archives: Majsi Zahra, master crib maker, recounts experiences of clay figurines in the 60s
+
+by TVM Newsroom
+
+December 25, 2026
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+Nativity figurines, cribs and decorations. They have always been close to the hearts of the Maltese. A look through the PBS archives opens a window onto traditions that have been with us for generations.
+
+Among the Christmas stories featured over the years is Majsi Zahra, a master crib maker who, in an interview with TVM 61 years ago, in 1965, spoke about the tradition of clay Nativity figurines.
+
+Over the years, the national broadcaster has collected the memories of many people. People we spoke to, including about their hobbies. One who caught our attention was Majsi, who was already 81 years old in the 1960s. He had a great passion for clay Nativity figurines.
+
+Back when television was still in black and white, we found Majsi modelling a few Nativity figurines, although, as he admitted, he was no longer making many. However, we discovered that he had started making these figurines more than 61 years earlier.
+
+“Now Majsi, we know that the cost of living has gone up. But in the old days, how much did a Nativity figurine cost?”
+
+“Three ħabbiet… and today they sell for two soldi.”
+
+“Do you still make them?”
+
+“No, not much. I make a few small things.”
+
+“Now Majsi, do you still make Nativity figurines nowadays?”
+
+“Just a few.”
+
+Patience seems to have always been a gift, something you either possess or lose over time.
+
+“Do you set up a Christmas crib?”
+
+“I used to, but not anymore… because I no longer have the patience.”
+
+“How do you make your figurines? Do you have a special mould, or do you come up with your own designs?”
+
+“I come up with my own designs. I sculpt the original model, then make a mould from it, and afterwards I can produce as many as I want.”
+
+“But what about the old moulds? Have you had them for a long time?”
+
+“Some are old, and some are not.”
+
+If Majsi was approaching or had already passed the age of 80 in the 1960s, he was still a young man at the beginning of the previous century.
+
+“But the old moulds? Have you had them for a long time?”
+
+“Some are old, and some are not.”
+
+“What year did you mention?”
+
+“1898.”
+
+“Have you had them for that long? Were they inherited?”
+
+“No, we made those ourselves.”
+
+“And what are the moulds made of?”
+
+“Clay. The moulds are made of clay.”
+
+The archival footage shows that Christmas has always been eagerly anticipated, with decorations, Nativity cribs and the Baby Jesus taking centre stage. Maltese and Gozitan families would make extensive preparations for the festive season.
+
+Crib maker Majsi Zahra Milied
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Pope Leo appeals for world peace during Christmas...
+
+December 25, 2026
+
+“The love and respect we show during this...
+
+December 22, 2026
+
+Record number of gifts donated to Rigali bi...
+
+December 22, 2026
+
+Public may participate in a spectacle of 1,740...
+
+December 17, 2026
+
+“Right now is the peak season for Baby...
+
+December 7, 2026
+
+The Christmas Gathering at Ġnien il-Ġibjun in Żurrieq
+
+December 6, 2026
+
+FURTHER READING
+
+Prison warden arrested on suspicion of acting as messenger for some inmates
+
+December 24, 2026
+
+Christmas: While some celebrate, others work behind the scenes to spread festive joy
+
+December 25, 2026
+
+Malta International Airport welcomes 11 million passengers in a single year for the first time
+
+December 21, 2026
+
+Children’s Dreams to make the dreams of 1,400 children a reality
+
+December 21, 2026
+
+€266,105 compensation for owners of St Julian’s property used as a football club
+
+December 20, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 13:07:51 by W3 Total Cache
+
+-->
+
+### L-Istrina: From a hospital bed to the altar – Naomi fulfils her dream of getting married - TVMnews.mt
+
+- ID: 1396
+- Link: https://tvmnews.mt/en/news/l-istrina-from-a-hospital-bed-to-the-altar-naomi-fulfils-her-dream-of-getting-married/
+- Published: Fri, 25 Dec 2026 17:08:27 GMT
+- Status: full text (HTTP 200, ~7555 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+L-Istrina: From a hospital bed to the altar – Naomi fulfils her dream of getting married
+
+by TVM Newsroom
+
+December 25, 2026
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+On the eve of the Istrina fundraising marathon, we meet Naomi Farrugia, whose dream of getting married became a reality after a long battle against cancer. Throughout this difficult journey, she had the support of her husband Timothy, her family and Istrina, which played a crucial role in helping her access the treatment she needed, including treatment abroad.
+
+https://youtu.be/exjI5BAh10o
+
+“When I was in hospital, I used to think that I would never manage to get married – and getting married was my dream.
+
+At the same time, I knew I was certain about Timothy. He showed me that, despite everything I was going through, our relationship had only grown stronger, and I know that whatever happens, nothing can separate us.”
+
+It was last September that Naomi and Timothy tied the knot in a religious marriage ceremony.
+
+Her husband Timothy remained by her side during one of the most difficult periods of her life – her battle against cancer.
+
+It all began in the prime of her youth. She was 18 and had just started university. However, just three months later, she began feeling unwell. Medical tests revealed that she had leukaemia.
+
+After six months of intensive chemotherapy, Naomi travelled to England, where she underwent a stem cell transplant from her brother, followed by another course of chemotherapy.
+
+A year after being told she was cancer-free, Naomi returned to university. However, cancer once again disrupted her life when it spread to the fluid surrounding her brain and spinal cord.
+
+Once again, she had to travel to England for treatment, and once again, she received support from the Community Chest Fund.
+
+“I needed certain pills that were very expensive. From the very first day, Istrina has always been there for me, and thanks to them, I will now be able to spend three months in England. One box of these pills costs €5,000. I am now approaching two years cancer-free, and I am very grateful to be in a country with Istrina. I feel privileged.”
+
+NAOMI FARRUGIA
+
+Naomi says that experiences such as these have changed her perspective on life.
+
+“Through all that suffering, I feel that I found myself. I gained more maturity, more gratitude and happiness in the little things. At the same time, I learnt a great deal from the experience.”
+
+The journey has also left a mark on her family.
+
+“When we go to England, I tell them: ‘Do you know why we are here? Because we are special. The Maltese have such big hearts that we have an apartment through donations, flights… If we had to face this situation on our own, we would have been broken. We are a family living on one salary, and I have three children. When we needed the pills that cost thousands, we would have ended up having to sell everything. Istrina lifts you up by the hair and tells you: yes, you can carry on.'”
+
+Natasha Farrugia – Naomi’s mother
+
+Naomi’s story is testament to the difference that Istrina’s contributions make in the lives of so many families. Tomorrow, during the Istrina fundraising marathon, everyone is encouraged to contribute, because every donation, every euro, can make an immeasurable difference in the lives of people like Naomi, who never in a million years imagined they would have to go through such an ordeal.
+
+L-Istrina
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Former F1 driver Giancarlo Fisichella in Malta in...
+
+December 9, 2026
+
+More than €5.7 million collected for L-Istrina
+
+December 27, 2025
+
+L-Istrina – 30 years of love and solidarity
+
+December 26, 2025
+
+Peppa Pig Bil-Malti in cinemas in aid of...
+
+December 5, 2025
+
+First edition of ‘The 10km L-Istrina Palace Run’...
+
+May 5, 2025
+
+Over €5 million raised during L-Istrina
+
+December 27, 2024
+
+FURTHER READING
+
+Franco Mercieca replaces Jo Etienne Abela as Minister for Tourism
+
+December 22, 2026
+
+Man arrested after jumping from Aparthotel balcony onto car in St. Paul’s Bay
+
+December 19, 2026
+
+41-year-old woman sentenced to three years in prison for fraud
+
+December 23, 2026
+
+Gozo and Comino generate more than €1 billion for the economy for the first time
+
+December 22, 2026
+
+33% of Maltese shop online – highest among EU countries
+
+December 24, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 18:09:01 by W3 Total Cache
+
+-->
+
+### President urges people to listen to one another with an open mind and without prejudice - TVMnews.mt
+
+- ID: 1397
+- Link: https://tvmnews.mt/en/news/president-urges-people-to-listen-to-one-another-with-an-open-mind-and-without-prejudice/
+- Published: Fri, 25 Dec 2026 17:05:45 GMT
+- Status: full text (HTTP 200, ~8008 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+President urges people to listen to one another with an open mind and without prejudice
+
+by TVM Newsroom
+
+December 25, 2026
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+With the same spirit in which Malta works to promote peace and dialogue between nations, the Maltese people should also be willing to listen to those who hold different opinions, with an open mind and without prejudice. This was one of the appeals made by the President of Malta, Myriam Spiteri Debono, in her Christmas and New Year message, in which she stressed that peace is also part of the legacy we must leave to future generations.
+
+In a world plagued by conflicts, some far away and others closer to our shores, President Myriam Spiteri Debono appealed to the public not to forget those deprived of the peace, security and freedoms that the Maltese enjoy thanks to the Constitution. Having spoken about Malta’s efforts to promote peace among nations, the President turned her attention to relations between the Maltese people themselves.
+
+In the same spirit in which our country continues to contribute towards dialogue and peace between nations, we should also listen to those among us who hold opinions different from our own. We should do so with an open mind, without allowing ourselves to be overcome by prejudice.
+
+MYRIAM SPITERI DEBONO – PRESIDENT OF MALTA
+
+Looking back at the year drawing to a close, the President attributed economic growth to sound governance and the diligence of the people. She said that, compared with other countries, including those in the European Union, the Maltese people were in a much more secure position, particularly when it came to employment.
+
+She referred to the measures announced in next year’s Budget, which she said had further strengthened assistance for pensioners, widows and young families with children. She noted that these families continued to receive support through a second consecutive year of income tax reductions, alongside additional increases for those already receiving specific benefits, such as incentives for fostering and adoption.
+
+Measures that have further increased the income of pensioners, as well as measures intended to address discrimination against widows and married women who had not reached an age at which they could benefit from equality in legislation and treatment in the workplace, and therefore did not directly qualify for a pension.
+
+While highlighting several other benefits, including those related to property purchases, she questioned whether enough was being done.
+
+Without a doubt, more can always be done. The people – our citizens – quite rightly always aspire to improve their circumstances, and that is how it should be.
+
+The President stressed the need for economic development to be sustainable and for decisions taken today to bear fruit for generations yet to be born.
+
+During these festive days, the President also turned her thoughts to those experiencing loneliness, including those paying the price for their actions and those who have suffered as a result of the actions of others – the victims of crime. She also remembered those for whom, for the first time on Christmas Day, there will be an empty chair around the family table.
+
+Those burdened by illness and by the tribulations that life can place on each and every one of us – some of these are visible, while many others remain unseen, but their burden is still there.
+
+The President thanked those who, while many people are gathered with their loved ones, will be at work caring for the sick, safeguarding public security and keeping essential services running. She also expressed her gratitude to volunteers and wished everyone a Merry Christmas and a New Year filled with happiness, peace and good health.
+
+Christmas President
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Two-month-old Emma dies: her parents thank those who...
+
+December 25, 2026
+
+The Pope calls for people’s consciences to awaken
+
+December 25, 2026
+
+“What unites us is greater than what divides...
+
+December 24, 2026
+
+“When I see the Christmas decorations, I feel...
+
+December 23, 2026
+
+Christus Natus Est – Nativity Scene and Baby...
+
+December 23, 2026
+
+Watch: A “new” nativity scene dating back more...
+
+December 23, 2026
+
+FURTHER READING
+
+Malta assumes 5+5 Dialogue presidency on research and higher education
+
+December 19, 2026
+
+Prime Minister and Leader of the Opposition extend Christmas greetings to the President and the Archbishop
+
+December 22, 2026
+
+100 children take part in Gymnastics Fest at the Marsa Sports Complex
+
+December 20, 2026
+
+Six years in prison for having a sexual relationship with a 14-year-old girl
+
+December 22, 2026
+
+Alex Borg calls for Gozo-specific economic policies to support local businesses
+
+December 19, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 18:06:22 by W3 Total Cache
+
+-->
+
+### Her father refused to speak to her for three months because she wanted to become a chef - TVMnews.mt
+
+- ID: 1398
+- Link: https://tvmnews.mt/en/news/her-father-refused-to-speak-to-her-for-three-months-because-she-wanted-to-become-a-chef/
+- Published: Fri, 25 Dec 2026 19:01:16 GMT
+- Status: full text (HTTP 200, ~8645 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Local
+
+Her father refused to speak to her for three months because she wanted to become a chef
+
+by TVM Newsroom
+
+December 25, 2026
+
+December 25, 2026
+
+Aqra bil-
+
+Malti
+
+Whenever she entered the kitchen at home, her father would leave. He refused to speak to her for three months because he did not want her to become a chef. Years later, he was the one who helped her the most in opening her own restaurant.
+
+At Christmas, while many families gather around the table for their Christmas meal, chef Letizia Vella is in the kitchen cooking for them. The MasterChef Malta judge admitted that she cannot even remember the last Christmas she spent without working.
+
+She had always loved cooking, but never imagined that she would one day become a chef. At the age of 21, when she decided to study cookery, she found that not everyone was pleased with her decision.
+
+My father didn’t want me to pursue it because, obviously, it is quite a demanding job in terms of hours. You spend a lot of time on your feet, and I think it is even more difficult for a woman. He didn’t speak to me for three months. Whenever I went into the kitchen at home, he would leave. He didn’t want to speak to me.
+
+Letizia Vella, Chef
+
+After a year studying at the Institute of Tourism Studies (ITS), Letizia moved to England. It was there, she says, that she discovered her true love for the profession.
+
+That was when I realised that this was what I wanted to do with my life. Fine dining gives me a great deal of satisfaction because it involves so much detail and technique. It is something I really enjoy doing.
+
+Letizia Vella, Chef
+
+Her passion for cooking soon changed her father’s mind.
+
+In 2019, I opened my restaurant with a great deal of help from my father. The person who was most against me entering this industry ended up being the one who gave me the greatest support in opening the restaurant and carrying on. He still encourages me to this day. I certainly wouldn’t be where I am today without him.
+
+Letizia Vella, Chef
+
+The long working hours that once worried her father are now part of Letizia’s everyday life. During the festive season, her working day can sometimes stretch into the following morning.
+
+“Generally, if we open for lunch, we are here from nine in the morning. Then, of course, we carry on through dinner, so by the time we close, it is usually around two or three in the morning.” – Letizia Vella
+
+“So you work every Christmas?” – Maria Christina Mallia
+
+“Yes, we work every Christmas. It is part of our profession.” – Letizia Vella
+
+“Can you remember the last Christmas you didn’t work?” – Maria Christina Mallia
+
+“No, I can’t remember, because I am always working. I usually go to my mother’s in the morning so that we can open our presents together.” – Letizia Vella
+
+“Before nine?” – Maria Christina Mallia
+
+“Yes, before nine. But now that my sister has had children, things have changed a little. They tend to go later, so I have started missing that as well and usually spend time with them the following day.” – Letizia Vella
+
+We visited her restaurant in Rabat, where we found her and her employee preparing the Christmas meal.
+
+Every day, we have to be on the ball with our preparations. We are always racing against time. But, as Letizia, that is the kind of stress I enjoy. I like being stressed; the more stressed I am, the better I work. That is just my personality.
+
+Letizia Vella, Chef
+
+Despite the constant race against time, during the time we spent with her in the kitchen, we barely heard her raise her voice. It seems that a simple look is enough to get her message across.
+
+We asked her what her biggest challenge is during the festive season.
+
+The biggest challenge is balancing your life and trying to find time for your family, the people you love and your friends, while also having to be here, of course. My restaurant is my life, so whenever I am not here, I start feeling guilty about not being here.
+
+Letizia Vella, Chef
+
+And what does her mother say, given that she hardly ever sees her?
+
+We are a big family from Valletta, you know? There are a lot of us, and my mother always tells everyone, “We hardly ever see her.” My aunts and uncles ask about me, and she tells them, “Even I hardly see her, let alone you.”
+
+Letizia Vella, Chef
+
+For Letizia, the greatest satisfaction comes from seeing her customers appreciate the work that goes into every dish served at their table.
+
+What I love most is seeing a happy customer. When they come in and appreciate all the work we have put in, I can see how much they value it and understand that there is a great deal of work behind that dish. That gives us tremendous satisfaction.
+
+Letizia Vella, Chef
+
+And although Letizia does not spend Christmas Day at home with her family, she says she has found another family in the kitchen.
+
+letizia vella
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+FURTHER READING
+
+Community Police spread Christmas cheer with gift-giving initiative at Hal-Far AWAS Centre
+
+December 23, 2026
+
+Mother and daughter lose apartment in Msida fire – appeal for help
+
+December 20, 2026
+
+€2,500 fine for driving the wrong way down a one-way street, reversing and crashing into a Police vehicle
+
+December 22, 2026
+
+L-Istrina: From a hospital bed to the altar – Naomi fulfils her dream of getting married
+
+December 25, 2026
+
+Sixth edition of Christmas in the Park at Salina comes to a close tonight
+
+December 20, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 20:02:16 by W3 Total Cache
+
+-->
+
+### “Our people are in a much safer position than those in other countries” - TVMnews.mt
+
+- ID: 1399
+- Link: https://tvmnews.mt/en/news/our-people-are-in-a-much-safer-position-than-those-in-other-countries/
+- Published: Thu, 24 Dec 2026 20:11:50 GMT
+- Status: full text (HTTP 200, ~12661 chars)
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Current Affairs
+
+“Our people are in a much safer position than those in other countries”
+
+by TVM Newsroom
+
+December 24, 2026
+
+December 24, 2026
+
+Aqra bil-
+
+Malti
+
+President of the Republic Myriam Spiteri Debono said that, as the year draws to a close, Malta has remained focused on creating greater prosperity and social progress. Economic growth has continued at a consistently strong pace, reflecting sound leadership and the hard work of the people.
+
+This is contributing to a better standard of living for the people. Families are being supported through a network of benefits, which have also been strengthened for 2027 through the measures announced in the Budget Estimates presented in October this year.
+
+She said these measures have further increased the income of pensioners and are aimed at addressing discrimination against widows and married women who did not benefit from equal rights and treatment under employment laws during their working lives and therefore did not qualify directly for a pension. These measures are complemented by others that will provide further support to widows and pensioners, including pension increases for specific categories.
+
+She said that the allowance for pensioners who continue living in their own homes and employ a carer has also been increased. These measures are intended to help pensioners and older people remain in their homes, in the communities where they live and close to their families.
+
+She also highlighted continued support for young families with children, including a second year of income tax reductions. Additional increases were also granted on top of existing benefits in specific circumstances, such as incentives for fostering and adoption. She added that other benefits, including those relating to the purchase of property, have also continued to be supported.
+
+The President also referred to the international situation, saying that when compared with the rest of the world, particularly developments in other European Union countries, the Maltese people are in a much more secure position, especially when it comes to employment.
+
+She said that Malta has a government focused on what is best for its people. However, given the current global situation, with regional conflicts, some further afield and others closer to our shores, she said we must not forget those who are deprived of peace and security, as well as those living in countries where they do not enjoy the freedoms that we, as Maltese citizens, have safeguarded by our Constitution.
+
+As a country that places peace at the heart of its national and international role, as enshrined in the Constitution of Malta, we must remember that peace is also part of the legacy we should pass on to future generations. Just as our country continues to play its part in promoting dialogue and peace among nations, we should also listen to those among us who hold different views, doing so with an open mind and without prejudice.
+
+President Myriam Spiteri Debono
+
+She said that, in her role as President of the Republic, she holds numerous meetings with Maltese organisations, while individuals facing difficulties also reach out to the Office of the President.
+
+She added that embracing and welcoming one another is a duty we all share, so that our society remains strong, united and, above all, supportive of one another. She also explained how, over the past year, Malta has continued to demonstrate its determination to be among the leading countries in the European Union in embracing technological and digital change.
+
+Our ability to adapt to the needs of the times is equally important in those sectors that have shaped the backbone of our country’s economy for decades, and whose future development must now be based on the principles of sustainability. We must take decisions whose benefits will also be enjoyed by future generations, including those who may not even have been born yet.
+
+President Myriam Spiteri Debono
+
+She described the increasing opportunities being given to young people to make their voices heard as a positive development. She said young people should seize every opportunity to continue developing their skills and prepare themselves to take on greater responsibilities.
+
+She added that, as Malta prepares to work hard for another year to create prosperity for its people and actively contribute to the promotion and maintenance of peace among nations, she encouraged everyone to reflect on what each and every one of us can do within our own community.
+
+She added that, during this Christmas festive period, her thoughts are with those experiencing loneliness, including those who are paying the price for their actions and those who have been hurt by them; those spending their first Christmas without a loved one and those burdened by illness and the hardships that life can bring to each and every one of us. Some of these struggles are visible, while many remain unseen, but their weight is still felt.
+
+During this period, my thoughts are also with all those who, while many of us gather with our families, will be at work caring for the sick, keeping us safe and ensuring that essential services continue to operate. To all of you, and to those giving their time to voluntary work during these days, I extend my heartfelt thanks.
+
+President Myriam Spiteri Debono
+
+Meanwhile, in a separate message to Maltese people living abroad, the President stressed that Maltese identity is not confined to the geographical boundaries of Malta and Gozo, but can be found wherever Maltese people are around the world.
+
+She said that the Maltese and Gozitan diaspora continues to grow, with entire generations of descendants of Maltese and Gozitans now spread across the four corners of the world.
+
+She added that the history of the Maltese diaspora is closely intertwined with the history of our country and its social and economic development over the years. She said that Maltese people, including those of Maltese descent, are distinguished by their courage, determination and resilience, qualities that characterise our people and were particularly evident among those who left everything behind in Malta, including their families and loved ones, in the hope of building a better life for themselves and their children beyond our shores.
+
+Among Maltese people living abroad, the values of unity and fraternity stand out, alongside the vision of a Malta that extends beyond its national borders. This concept, promoted by various Maltese emigrants over the years, brings together as one nation those living in Malta and people of Maltese descent living beyond our shores.
+
+Presidnet Myriam Spiteri Debono
+
+She said that today, this concept has not only evolved but remains very much alive. It also formed the basis of Act 515 of the Laws of Malta, which seeks to protect and promote the rights of Maltese people living abroad and provides for related matters, including consular services that you may need from time to time.
+
+She mentioned that, once again this year, she had the opportunity to meet your respective representatives during the annual meeting of the Council for Maltese Living Abroad.
+
+She said that, through the work of this Council, the inclusion of Maltese communities abroad remains alive and relevant. She encouraged them to continue working to safeguard, strengthen and pass on to future generations what their forefathers had worked so hard to build.
+
+I would like to make particular reference to the use of our language, Maltese. I urge you to take the lead in speaking and learning Maltese through the courses available, including online courses, so that our language continues to grow stronger and remains a living language among you. By using Maltese to communicate with one another, you are also promoting our culture and traditions and, above all, preserving our collective memory for your children and grandchildren. In this way, the bond between you and your families in Malta will continue to grow stronger.
+
+President Myriam Spiteri Debono
+
+She concluded her message by saying that it is a source of great comfort and reassurance that Malta has individuals of great worth representing the country abroad. These are people who have achieved success through their qualities, hard work and tireless dedication, characteristics that distinguish the Maltese people, particularly Maltese workers, wherever they may be.
+
+President Myriam Spiteri Debono
+
+Facebook
+
+Twitter
+
+WhatsApp
+
+Copy Link
+
+Related
+
+Israeli and Palestinian peace activists meet the President
+
+November 20, 2026
+
+“Your heart goes out to her” – President...
+
+November 5, 2026
+
+President of Malta to meet Maltese patients receiving...
+
+November 4, 2026
+
+Three new non-resident ambassadors present credentials to the...
+
+April 30, 2026
+
+President pays official visit to Vatican
+
+February 28, 2026
+
+President appeals to honorary consuls to uphold human...
+
+January 16, 2026
+
+FURTHER READING
+
+Hospital for women and children inaugurated in Ghana – Maltese couple behind the project
+
+December 20, 2026
+
+Pilot project for offshore solar panels between the University of Malta and the Government
+
+December 22, 2026
+
+Veni ad Bethlehem – 41.4 metre nativity scene in Luqa
+
+December 19, 2026
+
+Students’ ideas in designing a new project of the Marsa Athletics stadium
+
+December 25, 2026
+
+Christus Natus Est – Nativity Scene and Baby Jesus Figurine Exhibition in Naxxar
+
+December 23, 2026
+
+Cookies
+
+| Contact | Privacy Policy | Terms & Conditions | I have a Story
+
+Facebook
+
+Twitter
+
+Instagram
+
+All Rights Reserved to Public Broadcasting Services Ltd. Developed by iSupport™
+
+EN
+
+MT
+
+News
+
+Current Affairs
+
+Foreign Affairs
+
+European Union
+
+Sport
+
+TVMi
+
+LIVE
+
+TVM
+
+TVM+
+
+TVMSport+
+
+Magic
+
+Radju Malta
+
+Radju Malta 2
+
+JOBS
+
+Cookies
+
+We use cookies on our website to give you the most relevant experience by remembering your preferences. By clicking “Accept”, you consent to the use of ALL the cookies. However, you may visit "Settings" to provide a controlled consent.
+
+Settings Accept
+
+Cookies
+
+Close
+
+Privacy Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+
+Necessary
+
+Necessary
+
+Always Enabled
+
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously. Cookie Duration Description
+
+_ga 24 months This cookie is installed by Google Analytics. Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+_gid 24 hours Registers a unique ID that is used to generate statistical data on how the visitor uses the website.
+
+cookielawinfo-checbox-analytics 12 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+
+cookielawinfo-checbox-cookielawinfoconsent 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "consent"
+
+cookielawinfo-checkbox- cli_user_preference 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "preference"
+
+cookielawinfo-checkbox-necessary 12 months This cookie is set by GDPR Cookie Consent plugin. The cookies are used to store the user consent for the cookies in the category "Necessary".
+
+viewed_cookie_policy 12 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether user has consented to the use of cookies. It does not store any personal data.
+
+Analytics
+
+analytics
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+
+Save & Accept
+
+; rel="https://api.w.org/"
+
+Link: ; rel="alternate"; title="JSON"; type="application/json"
+
+Link: ; rel=shortlink
+
+Minified using Disk
+
+Served from: tvmnews.mt @ 2026-12-25 18:03:25 by W3 Total Cache
+
+-->
 
 ## MaltaToday
 
-### The Sliema tenant facing eviction by Iran - MaltaToday
+### Christmas celebrated around the world amid continuing calls for peace - MaltaToday
 
-- ID: 1323
-- Link: https://www.maltatoday.com.mt/news/court_and_police/146421/the_sliema_tenant_facing_eviction_by_iran
-- Published: Thu, 24 Dec 2026 06:00:00 GMT
+- ID: 1400
+- Link: https://www.maltatoday.com.mt/news/world/146495/_christmas_celebrated_around_the_world_amid_continuing_calls_for_peace
+- Published: Fri, 25 Dec 2026 06:00:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Prison guard arrested over claims he acted as messenger for high-profile inmates - MaltaToday
+### Pope urges international community to renew its sense of humanity - MaltaToday
 
-- ID: 1324
-- Link: https://www.maltatoday.com.mt/news/court_and_police/146509/prison_guard_arrested_over_claims_he_acted_as_messenger_for_highprofile_inmates
-- Published: Thu, 24 Dec 2026 13:38:00 GMT
+- ID: 1401
+- Link: https://www.maltatoday.com.mt/news/world/146511/pope_urges_international_community_to_renew_its_sense_of_humanity
+- Published: Fri, 25 Dec 2026 12:28:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Mater Dei emergency room saw 1,800 drug-related visits in 2025 - MaltaToday
+### Caritas's Christmas lunch sees record number of attendees - MaltaToday
 
-- ID: 1325
-- Link: https://www.maltatoday.com.mt/news/national/146422/mater_dei_emergency_room_saw_1800_drugrelated_visits_in_2025
-- Published: Thu, 24 Dec 2026 05:00:00 GMT
+- ID: 1402
+- Link: https://www.maltatoday.com.mt/news/national/146512/caritass_christmas_lunch_sees_record_number_of_attendees
+- Published: Fri, 25 Dec 2026 17:21:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Gozo Tourism Association welcomes Franco Mercieca’s appointment as tourism minister - MaltaToday
+### President urges solidarity and open-mindedness in Christmas message - MaltaToday
 
-- ID: 1326
-- Link: https://www.maltatoday.com.mt/news/national/146507/gozo_tourism_association_welcomes_franco_merciecas_appointment_as_tourism_minister
-- Published: Thu, 24 Dec 2026 07:47:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Man hospitalised following Marsa traffic collision - MaltaToday
-
-- ID: 1327
-- Link: https://www.maltatoday.com.mt/news/court_and_police/146506/man_hospitalised_following_marsa_traffic_collision
-- Published: Thu, 24 Dec 2026 07:23:00 GMT
+- ID: 1403
+- Link: https://www.maltatoday.com.mt/news/national/146510/president_urges_solidarity_and_openmindedness_in_christmas_message
+- Published: Fri, 25 Dec 2026 08:00:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ## MaltaToday Comment
 
-### The populist right: Cause for concern? - MaltaToday
-
-- ID: 1328
-- Link: https://www.maltatoday.com.mt/comment/opinions/146429/the_populist_right_cause_for_concern
-- Published: Thu, 24 Dec 2026 06:30:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Inclusion must be a way of life - MaltaToday
-
-- ID: 1329
-- Link: https://www.maltatoday.com.mt/comment/opinions/146428/inclusion_must_be_a_way_of_life
-- Published: Thu, 24 Dec 2026 07:00:00 GMT
-- Status: title-only (article fetch HTTP 403)
+_Source failed: no usable articles in feed_
 
 ## Independent
 
-### Clint Eastwood rode alone in American movies: An appreciation - The Malta Independent Online
-
-- ID: 1330
-- Link: https://www.independent.com.mt/articles/2026-12-24/world-news/Clint-Eastwood-rode-alone-in-American-movies-An-appreciation-6736295738
-- Published: Thu, 24 Dec 2026 06:11:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Thousands gather for Christmas in Bethlehem with cautious hope - The Malta Independent Online
-
-- ID: 1331
-- Link: https://www.independent.com.mt/articles/2026-12-24/world-news/Thousands-gather-for-Christmas-in-Bethlehem-with-cautious-hope-6736295752
-- Published: Thu, 24 Dec 2026 17:24:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Birkirkara man suffers grievously injured in Ħamrun traffic collision - The Malta Independent Online
-
-- ID: 1332
-- Link: https://www.independent.com.mt/articles/2026-12-24/local/Birkirkara-man-suffers-grievous-injuries-in-Hamrun-traffic-collision-6736295749
-- Published: Thu, 24 Dec 2026 14:31:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### National Anthem Day – first anniversary - The Malta Independent Online
-
-- ID: 1333
-- Link: https://www.independent.com.mt/articles/2026-12-24/blogs-opinions/National-Anthem-Day-first-anniversary-6736295740
-- Published: Thu, 24 Dec 2026 06:32:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### The voice of young people - The Malta Independent Online
-
-- ID: 1334
-- Link: https://www.independent.com.mt/articles/2026-12-24/blogs-opinions/The-voice-of-young-people-6736295703
-- Published: Thu, 24 Dec 2026 07:00:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### ‘Surfing Santa’ catches waves in Southern California - The Malta Independent Online
-
-- ID: 1335
-- Link: https://www.independent.com.mt/articles/2026-12-24/world-news/Surfing-Santa-catches-waves-in-Southern-California-6736295737
-- Published: Thu, 24 Dec 2026 06:09:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
 ### Local - The Malta Independent Online
 
-- ID: 1336
-- Link: https://www.independent.com.mt/local/articles/2015-06-09/local-news/articles/2026-12-19/local-news/Malta-to-host-the-Commonwealth-Foreign-Affairs-Ministers-meeting-in-June-2027-6736295639
-- Published: Thu, 24 Dec 2026 14:28:23 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### TMID Editorial: PM Abela is paying the price for his wrong gambles - The Malta Independent Online
-
-- ID: 1337
-- Link: https://www.independent.com.mt/articles/2026-12-24/newspaper-leader/TMID-Editorial-PM-Abela-is-paying-the-price-for-his-wrong-gambles-6736295742
-- Published: Thu, 24 Dec 2026 06:53:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Supermoon illuminates the skies over Malta on the morning of Christmas Eve - The Malta Independent Online
-
-- ID: 1338
-- Link: https://www.independent.com.mt/articles/2026-12-24/local/Supermoon-illuminates-the-skies-over-Malta-on-the-morning-of-Christmas-Eve-6736295739
-- Published: Thu, 24 Dec 2026 06:20:00 GMT
+- ID: 1404
+- Link: https://www.independent.com.mt/local/articles/2015-12-16/local-news/articles/2026-12-10/local-news/Festa-ta-Generozita-in-aid-of-Dar-tal-Providenza-on-1-January-2027-6736295393
+- Published: Thu, 24 Dec 2026 12:57:21 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ### APS Bank and BOV hit by outages amid cyber threats - The Malta Independent Online
 
-- ID: 1339
-- Link: https://www.independent.com.mt/articles/2026-12-24/local/APS-Bank-and-BOV-hit-by-outages-amid-cyber-threats-6736295746
+- ID: 1405
+- Link: https://www.independent.com.mt/articles/2026-12-24/local-news/APS-Bank-and-BOV-hit-by-outages-amid-cyber-threats-6736295746
 - Published: Thu, 24 Dec 2026 12:45:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Woman and dog safely evacuated from ground-floor kitchen fire in Santa Luċija - The Malta Independent Online
+### Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - The Malta Independent Online
 
-- ID: 1340
-- Link: https://www.independent.com.mt/articles/2026-12-24/local/Woman-and-dog-safely-evacuated-from-ground-floor-kitchen-fire-in-Santa-Lucija-6736295747
-- Published: Thu, 24 Dec 2026 12:57:00 GMT
+- ID: 1406
+- Link: https://www.independent.com.mt/articles/2026-12-25/world-news/Pope-Leo-XIV-laments-suffering-of-children-in-Ukraine-Gaza-and-Sudan-in-Christmas-message-6736295759
+- Published: Fri, 25 Dec 2026 15:04:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### PN leader Alex Borg calls for unity to extend beyond Christmas - The Malta Independent Online
+### Russia and Ukraine accuse each other of violating Christmas ceasefire - The Malta Independent Online
 
-- ID: 1341
-- Link: https://www.independent.com.mt/articles/2026-12-24/local/PN-leader-Alex-Borg-calls-for-unity-to-extend-beyond-Christmas-6736295754
-- Published: Thu, 24 Dec 2026 19:34:00 GMT
+- ID: 1407
+- Link: https://www.independent.com.mt/articles/2026-12-25/world-news/Russia-and-Ukraine-accuse-each-other-of-violating-Christmas-ceasefire-6736295755
+- Published: Fri, 25 Dec 2026 05:50:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### Sunny spells, cool temperatures and strong winds expected to characterise Christmas period - The Malta Independent Online
+### Music - The Malta Independent Online
 
-- ID: 1342
-- Link: https://www.independent.com.mt/articles/2026-12-23/local/Sunny-spells-cool-temperatures-and-strong-winds-expected-to-characterise-Christmas-period-6736295731
-- Published: Wed, 23 Dec 2026 13:17:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### IPI and press freedom groups welcome proposed media reform bill as step forward - The Malta Independent Online
-
-- ID: 1343
-- Link: https://www.independent.com.mt/articles/2026-12-23/local/IPI-and-press-freedom-groups-welcome-proposed-media-reform-bill-as-step-forward-6736295727
-- Published: Wed, 23 Dec 2026 12:14:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### GTA 'looks forward' to strong relationship with new Tourism Minister - The Malta Independent Online
-
-- ID: 1344
-- Link: https://www.independent.com.mt/articles/2026-12-24/local/GTA-looks-forward-to-strong-relationship-with-new-Tourism-Minister-6736295744
-- Published: Thu, 24 Dec 2026 07:25:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### President calls for greater solidarity and open-mindedness in Christmas message - The Malta Independent Online
-
-- ID: 1345
-- Link: https://www.independent.com.mt/articles/2026-12-24/local-news/President-calls-for-greater-solidarity-and-open-mindedness-in-Christmas-message-6736295748
-- Published: Thu, 24 Dec 2026 20:00:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### 54-year-old motorcyclist suffers grievous injuries in Marsa traffic collision - The Malta Independent Online
-
-- ID: 1346
-- Link: https://www.independent.com.mt/articles/2026-12-24/local-news/54-year-old-motorcyclist-suffers-grievous-injuries-in-Marsa-traffic-collision-6736295743
-- Published: Thu, 24 Dec 2026 07:15:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Archbishop calls for a society built on welcome, respect and love - The Malta Independent Online
-
-- ID: 1347
-- Link: https://www.independent.com.mt/articles/2026-12-24/local-news/Archbishop-calls-for-a-society-built-on-welcome-respect-and-love-6736295750
-- Published: Thu, 24 Dec 2026 19:00:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### President Metsola’s Christmas message: What unites us will always be greater than what sets us apart - The Malta Independent Online
-
-- ID: 1348
-- Link: https://www.independent.com.mt/articles/2026-12-24/local-news/President-Metsola-s-Christmas-message-What-unites-us-will-always-be-greater-than-what-sets-us-apart-6736295745
-- Published: Thu, 24 Dec 2026 10:28:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### UN approves caretaker secretary-general after failing to pick leader for first time since 1961 - The Malta Independent Online
-
-- ID: 1349
-- Link: https://www.independent.com.mt/articles/2026-12-24/world-news/UN-approves-caretaker-secretary-general-after-failing-to-pick-leader-for-first-time-since-1961-6736295751
-- Published: Thu, 24 Dec 2026 17:22:00 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Lifestyle & Culture - The Malta Independent Online
-
-- ID: 1350
-- Link: https://www.independent.com.mt/archive/newspaper-lifestyleculture?pg=349
-- Published: Fri, 07 Sep 2018 04:30:26 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Others - The Malta Independent Online
-
-- ID: 1351
-- Link: https://www.independent.com.mt/archive/sports-others?pg=971
-- Published: Tue, 06 Aug 2019 14:51:54 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### Others - The Malta Independent Online
-
-- ID: 1352
-- Link: https://www.independent.com.mt/archive/sports-others?pg=797
-- Published: Sun, 04 Aug 2019 15:12:34 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### News - The Malta Independent Online
-
-- ID: 1353
-- Link: https://www.independent.com.mt/archive/local-news?pg=2339
-- Published: Sun, 18 Aug 2019 10:08:22 GMT
+- ID: 1408
+- Link: https://www.independent.com.mt/archive/music
+- Published: Thu, 24 Dec 2026 06:58:02 GMT
 - Status: title-only (article fetch HTTP 403)
 
 ### Local - The Malta Independent Online
 
-- ID: 1354
-- Link: https://www.independent.com.mt/local?pg=6035
-- Published: Tue, 06 Aug 2019 15:30:29 GMT
+- ID: 1409
+- Link: https://www.independent.com.mt/local?pg=18998
+- Published: Fri, 24 Feb 2023 07:39:20 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### News - The Malta Independent Online
+### Record 660 people gather at the Archbishop's Curia for Caritas Malta Christmas meal - The Malta Independent Online
 
-- ID: 1355
-- Link: https://www.independent.com.mt/archive/local-news?pg=1152
-- Published: Sun, 18 Aug 2019 01:42:02 GMT
+- ID: 1410
+- Link: https://www.independent.com.mt/articles/2026-12-25/local-news/Record-660-people-gather-at-the-Archbishop-s-Curia-for-Caritas-Malta-Christmas-meal-6736295760
+- Published: Fri, 25 Dec 2026 17:49:00 GMT
 - Status: title-only (article fetch HTTP 403)
 
-### News - The Malta Independent Online
+### Pope's Christmas appeal for peace comes as Ukraine truce faces final test - The Malta Independent Online
 
-- ID: 1356
-- Link: https://www.independent.com.mt/archive/local-news?pg=5479
-- Published: Tue, 06 Aug 2019 14:01:25 GMT
-- Status: title-only (article fetch HTTP 403)
-
-### ‘Tisjir mill-Qalb’: ‘Mill-Kċina tan-Nanniet’ now available - The Malta Independent Online
-
-- ID: 1357
-- Link: https://www.independent.com.mt/articles/2026-12-24/books/Tisjir-mill-Qalb-Mill-Kcina-tan-Nanniet-now-available-6736295753
-- Published: Thu, 24 Dec 2026 18:57:00 GMT
+- ID: 1411
+- Link: https://www.independent.com.mt/articles/2026-12-25/world-news/Pope-s-Christmas-appeal-for-peace-comes-as-Ukraine-truce-faces-final-test-6736295758
+- Published: Fri, 25 Dec 2026 07:40:00 GMT
 - Status: title-only (article fetch HTTP 403)

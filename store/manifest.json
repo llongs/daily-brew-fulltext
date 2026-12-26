@@ -1,7 +1,7 @@
 {
-  "max_id": 1357,
-  "updated_utc": "2026-12-25 04:35 UTC",
-  "last_run_new": 112,
+  "max_id": 1411,
+  "updated_utc": "2026-12-26 04:35 UTC",
+  "last_run_new": 54,
   "files": [
     "2026-12-15.jsonl",
     "2026-12-16.jsonl",
@@ -13,6 +13,7 @@
     "2026-12-22.jsonl",
     "2026-12-23.jsonl",
     "2026-12-24.jsonl",
-    "2026-12-25.jsonl"
+    "2026-12-25.jsonl",
+    "2026-12-26.jsonl"
   ]
 }
